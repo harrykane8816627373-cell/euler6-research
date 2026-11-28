@@ -23,4 +23,6 @@
 ## 第二轮的理论输入
 
 - 限定支撑后的 Selmer 矩阵使用标准 2-同源四次式。区分逐处有点、Selmer 群包含类和该类来自有理点，参见 [Schaefer–Stoll 的下降算法](https://ftp.mathe2.uni-bayreuth.de/stoll/papers/p-descent-long.pdf)。
-- 两项纤维的局部判据及 $D=2017$ 的局部可解性由 Newton–Rouse 已记录。第二轮给出对特定支撑的简短矩阵排除证书和无限族的密度证明。其无限性用到 [Stevenhagen–Lenstra 的 Chebotarev 定理叙述](https://websites.math.leidenuniv.nl/algebra/Lenstra-Chebotarev.pdf)。矩阵和共同支撑的推导均在本仓库中给出。
+- 两项纤维的局部判据及 $D=2017$ 的局部可解性由 Newton–Rouse 已记录。第二轮给出对特定支撑的简短矩阵排除证书和无限族的密度证明。其无限性用到 [Lenstra 的 Chebotarev 定理叙述](https://websites.math.leidenuniv.nl/algebra/Lenstra-Chebotarev.pdf)。矩阵和共同支撑的推导均在本仓库中给出。
+
+第三轮的两种附加行将 $r^2+s^2$ 与 $\Phi_{12}(r/s)s^4$ 的本原分解用在实际提升上。两条具体纤维都落在 Newton–Rouse 的有限研究范围内。本轮的贡献是这些参数的独立附加行证书，以及无穷族和联合符号的证明。二次互反及其分圆场背景可参见 [Stevenhagen 的 Kummer 理论讲义](https://websites.math.leidenuniv.nl/algebra/Stevenhagen-Kummer.pdf)。
