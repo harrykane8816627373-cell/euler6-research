@@ -28,3 +28,5 @@
 第三轮的两种附加行将 $r^2+s^2$ 与 $\Phi_{12}(r/s)s^4$ 的本原分解用在实际提升上。两条具体纤维都落在 Newton–Rouse 的有限研究范围内。本轮的贡献是这些参数的独立附加行证书，以及无穷族和联合符号的证明。二次互反及其分圆场背景可参见 [Stevenhagen 的 Kummer 理论讲义](https://websites.math.leidenuniv.nl/algebra/Stevenhagen-Kummer.pdf)。
 
 第四轮的四项整局部判据沿用平面六次曲线的 Hasse–Weil 方法，证明大素数处无需再做有限表检查。互补对符号则取自 $D_{ij}+D_{kl}=f^6-a^6$ 和两个 Eisenstein 二次因子的模 4 结构，证明附在研究笔记中。这里仅说明相对于仓库前几轮的推进。参见 [Newton–Rouse 的大素数处局部方法](https://arxiv.org/html/2101.09390v2#S4)。
+
+本轮的 Eisenstein 下降使用范数欧几里得性与共轭因子的唯一分解，把立方商的因子提升成带取向的六次幂类。$D=5042,451865$ 由来稿第六轮提出，当前仓库用与该轮秩界不同的直接下降重新证实。新增的应用是三项归一化射线的覆盖排除，以及五项余数的共同坐标检验。没有在本轮验证来稿的一般 3-同源 Selmer 矩阵，也不主张这些下降形式的文献首创。参见 [Garrett 的二次整数环分解笔记](https://www-users.cse.umn.edu/~garrett/m/mfms/notes_c/factorization_zetas.pdf) 与 [本仓库证明](../descent/eisenstein_sixth_lifts.md)。

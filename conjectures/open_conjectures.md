@@ -5,5 +5,5 @@
 3. 能否在多个相交的两项纤维上建立显式高度界、改进的 Chabauty 条件或一个有限 Mordell–Weil 筛？仅知道每个单纤维由 Faltings 定理给出有限点。
 4. $U_5$ 是否有定义在 $\mathbb Q$ 上、带有有理点的非对称有理或椭圆曲线？能否构造一个七项恒等式的有效特化，使恰好两个坐标为零，其余全非零？已知单个七项数值等式没有可独立调零的参数。
 5. $X_5(\mathbb Q)$ 的 Zariski 闭包是什么？即使能证明非稠密，仍须判定所有可能承载有理点的子簇，包括其与 $U_5$ 的交。
-6. 每个 $R=f^6-a^6$ 都有 [奇赋值三次触发素数](../descent/odd_cyclotomic_trigger.md)。能否将其给出的至少一组单位互补配对的三次等式，与全部两项余数的实际提升条件联合起来？[二次触发](../descent/complementary_pair_characters.md) 缺失时，这个问题仍然存在。
-7. 三项方程的 B2 具有 [新增的模 7 支撑约束](../theory/k3_branch_audit.md)。能否处理剩余有至少两个合格素因子的 B2 参数，或排除 B1 的全部参数？
+6. 每个 $R=f^6-a^6$ 都有 [奇赋值三次触发素数](../descent/odd_cyclotomic_trigger.md)。[Eisenstein 六次幂下降](../descent/eisenstein_sixth_lifts.md) 已可检验其单位边上的共同坐标。能否由 $f,a$ 控制这些边的有序六次类，进而对整个参数族产生排除？[二次触发](../descent/complementary_pair_characters.md) 缺失时尤其需要处理非单位边。
+7. 三项方程的 B2 具有[模 7 支撑约束](../theory/k3_branch_audit.md)。归一化 $F=f/\gcd(f,a)\le100000$ 的射线已经用六次幂下降全部排除。能否对 $F>100000$ 的 B2 或 B1 证明统一排除条件？
