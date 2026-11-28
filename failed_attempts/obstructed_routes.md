@@ -60,4 +60,4 @@
 
 ## 路线 F13：在分圆三次幂的两个亏格 2 模型上照搬同一椭圆商 [部分受阻]
 
-无扭转模型的自反变换 $s\mapsto1/s$ 给出秩零的椭圆商。含 3 的扭转需要 $s\mapsto3^{-2/3}/s$ 才有同一变换，不能把那个商作为此模型在 $\mathbb Q$ 上的映射使用。余下问题可直接对 $C_3$ 做 Jacobian 下降。现在只有由 Faltings 定理得到的有限性。[两个模型](../descent/cyclotomic_cubes.md)
+无扭转模型的自反变换 $s\mapsto1/s$ 给出秩零的椭圆商。含 3 的扭转需要 $s\mapsto3^{-2/3}/s$ 才有同一变换，不能把那个商作为此模型在 $\mathbb Q$ 上的映射使用。后续通过 Jacobian 2-下降和模 41 的挠点检验，已求出 $C_3(\mathbb Q)=\{(1,0)\}$。[替代证明](../descent/cubic_twist_points.md)

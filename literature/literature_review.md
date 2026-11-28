@@ -32,3 +32,5 @@
 本轮的 Eisenstein 下降使用范数欧几里得性与共轭因子的唯一分解，把立方商的因子提升成带取向的六次幂类。$D=5042,451865$ 由来稿第六轮提出，当前仓库用与该轮秩界不同的直接下降重新证实。新增的应用是三项归一化射线的覆盖排除，以及五项余数的共同坐标检验。没有在本轮验证来稿的一般 3-同源 Selmer 矩阵，也不主张这些下降形式的文献首创。参见 [Garrett 的二次整数环分解笔记](https://www-users.cse.umn.edu/~garrett/m/mfms/notes_c/factorization_zetas.pdf) 与 [本仓库证明](../descent/eisenstein_sixth_lifts.md)。
 
 分圆因子比值的立方障碍使用 PARI/GP 2.17.4 的代数 2-下降秩界。[函数文档](https://pari.math.u-bordeaux.fr/dochtml/html-stable/Elliptic_curves.html#ellrank) 明确区分无条件秩界和数值解析秩。含 3 的扭转只使用 [Faltings 定理](https://doi.org/10.1007/BF01388432) 的有限性。相消边的模 13 投影由初等因子分解和首位线性关系推出。[本仓库证明与证书](../descent/cyclotomic_cubes.md)。
+
+本次计算将含 3 的扭转写成首一奇次数模型，使用 [Stoll 的 2-下降](https://www.impan.pl/shop/en/publication/transaction/download/product/83397) 的平方类、局部维数和好约化赋值结论。数域的类群与单位均经过 [PARI/GP 的无条件核验](https://pari.math.u-bordeaux.fr/dochtml/html-stable/General_number_fields.html#bnfcertify)。曲线唯一有理点由模 41 函数空间检验证明。[明确的局部生成元和有限证书](../descent/cubic_twist_points.md)。
