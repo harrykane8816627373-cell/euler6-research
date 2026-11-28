@@ -26,3 +26,5 @@
 - 两项纤维的局部判据及 $D=2017$ 的局部可解性由 Newton–Rouse 已记录。第二轮给出对特定支撑的简短矩阵排除证书和无限族的密度证明。其无限性用到 [Lenstra 的 Chebotarev 定理叙述](https://websites.math.leidenuniv.nl/algebra/Lenstra-Chebotarev.pdf)。矩阵和共同支撑的推导均在本仓库中给出。
 
 第三轮的两种附加行将 $r^2+s^2$ 与 $\Phi_{12}(r/s)s^4$ 的本原分解用在实际提升上。两条具体纤维都落在 Newton–Rouse 的有限研究范围内。本轮的贡献是这些参数的独立附加行证书，以及无穷族和联合符号的证明。二次互反及其分圆场背景可参见 [Stevenhagen 的 Kummer 理论讲义](https://websites.math.leidenuniv.nl/algebra/Stevenhagen-Kummer.pdf)。
+
+第四轮的四项整局部判据沿用平面六次曲线的 Hasse–Weil 方法，证明大素数处无需再做有限表检查。互补对符号则取自 $D_{ij}+D_{kl}=f^6-a^6$ 和两个 Eisenstein 二次因子的模 4 结构，证明附在研究笔记中。这里仅说明相对于仓库前几轮的推进。参见 [Newton–Rouse 的大素数处局部方法](https://arxiv.org/html/2101.09390v2#S4)。
