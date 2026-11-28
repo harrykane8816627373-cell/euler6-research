@@ -36,3 +36,5 @@
 本次计算将含 3 的扭转写成首一奇次数模型，使用 [Stoll 的 2-下降](https://www.impan.pl/shop/en/publication/transaction/download/product/83397) 的平方类、局部维数和好约化赋值结论。数域的类群与单位均经过 [PARI/GP 的无条件核验](https://pari.math.u-bordeaux.fr/dochtml/html-stable/General_number_fields.html#bnfcertify)。曲线唯一有理点由模 41 函数空间检验证明。[明确的局部生成元和有限证书](../descent/cubic_twist_points.md)。
 
 三项曲线的三次同源核和 Kummer 函数来自 [Cohen–Pazuki](https://www.impan.pl/shop/en/publication/transaction/download/product/82564)。本仓库直接比较差式点与和式点的局部 Kummer 类，并从有理素数与 Eisenstein 素因子的剩余类构造必要矩阵。这个上界证书不需要附件的三次互反对角公式，也未将矩阵宣称为完整的 Selmer 群。[秩障碍与证明](../descent/k3_cubic_rank.md)。
+
+两项六次幂到 $M_D,M_{4D},M_{D^3}$ 的有理映射见 [Newton–Rouse §5](https://arxiv.org/html/2101.09390v2#S5)，其定理 6 用非挠性得到秩非零条件。本轮比较局部三次类得到秩至少 2 的条件，并将其中一个类写成实二次域的指定理想与单位。理想类模立方的一般方法见 [Cohen–Pazuki §4](https://www.impan.pl/shop/en/publication/transaction/download/product/82564)。[配对的证明与证书](../descent/mordell_pair_rank.md)。

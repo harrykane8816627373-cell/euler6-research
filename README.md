@@ -6,8 +6,8 @@
 |---:|---|
 | 2 | 无解，由三次 Fermat 定理推出。 |
 | 3 | 仅 B1、B2 可能，且本原解须有 $f/\gcd(f,a)>100000$。对应立方曲线若秩为 1，还须满足额外赋值及分圆支撑条件。全局存在性未定。 |
-| 4 | 已复核固定首项后余下三项的完整整局部判据。全局存在性未定。 |
-| 5 | 固定首项后有完整整局部判据。所有分支都有奇赋值的分圆素数，也有赋值不被 3 整除的分圆素数。模 13 的六次类可与固定右端的首位联检。全局存在性未定。 |
+| 4 | 固定首项后有完整整局部判据。本原解须有至少 3 对满足三个椭圆商各自秩至少 2。全局存在性未定。 |
+| 5 | 所有分支都具有两类分圆赋值条件。含任一特殊单位位置的每一对，其三个椭圆商均须秩至少 2，B5 因此覆盖十对中的九对。全局存在性未定。 |
 
 ## 证明、文献与代码
 
@@ -23,6 +23,7 @@
 - [三次扭转亏格 2 曲线的完整有理点证明](descent/cubic_twist_points.md)
 - [三项方程分支与有界证书](theory/k3_branch_audit.md) · [四项方程的三项余数局部表](descent/three_sixth_local.md) · [第 5–11 轮附件复核](literature/rounds5_11_audit.md)
 - [三项方程的秩障碍](descent/k3_cubic_rank.md) · [三同源秩上界与处处局部见证](descent/cubic_rank_bounds.md)
+- [配对的三个椭圆商秩下界](descent/mordell_pair_rank.md) · [实二次域的类群与单位条件](descent/pair_quadratic_fields.md)
 - [开簇的 Brauer 群、Kummer 下降和整点区别](geometry/open_adelic_descent.md)
 - [一次独立复核后的文献说明](literature/literature_review.md)
 - [失败路线及后续研究的核心问题](failed_attempts/obstructed_routes.md) · [未证明的问题](conjectures/open_conjectures.md)
@@ -39,7 +40,9 @@ Python 3.12、SymPy 1.14.0、Lean 4.28.0 和 PARI/GP 2.17.4 已实跑。以下�
 python -m pip install sympy==1.14.0
 gp -q -f computation/verify_cyclotomic_cubes.gp
 gp -q -f computation/verify_twist3_descent.gp
+gp -q -f computation/verify_mordell_pair_rank.gp
 python computation/verify_twist3_torsion.py
+python computation/verify_mordell_pair_rank.py
 python computation/verify_k3_cubic_rank.py
 python computation/verify_cancelled_pairs13.py
 python computation/verify_eisenstein_lifts.py

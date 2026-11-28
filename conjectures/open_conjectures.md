@@ -8,3 +8,4 @@
 6. 每个 $R=f^6-a^6$ 都有 [奇赋值触发素数](../descent/odd_cyclotomic_trigger.md)。[Eisenstein 六次幂下降](../descent/eisenstein_sixth_lifts.md) 已可检验其单位边上的共同坐标，[模 13](../descent/cancelled_pairs_mod13.md) 也能检验相消边与固定右端首位。能否由 $f,a$ 控制完整的有序六次类参数，进而统一排除或构造五项表示？
 7. 三项方程的 B2 具有[模 7 支撑约束](../theory/k3_branch_audit.md)。归一化 $F=f/\gcd(f,a)\le100000$ 的射线已经用六次幂下降全部排除。[新的秩障碍](../descent/k3_cubic_rank.md) 对任意 $F$ 给出必要的 2、3 与分圆支撑条件。能否对剩下的秩一例外或秩至少为 2 的纤维证明统一排除？
 8. [亏格 2 扭转的有理点](../descent/cubic_twist_points.md) 已全部确定，三次幂障碍现在覆盖所有 $f>a>0$。能否保证存在同一个分圆素数 $q$，使 $v_q(f^6-a^6)$ 同时为奇数且不被 3 整除？在五项或较少项的假设解中，能否从这两种赋值约束进一步限制配对类？
+9. [新的三椭圆商秩下界](../descent/mordell_pair_rank.md) 与[实二次域条件](../descent/pair_quadratic_fields.md) 同时作用于共享 2、3 或 7-单位的多组配对。能否利用六次幂总和给出这些配对的共同秩上界，或证明对应的基本单位与 3-挠类条件不能同时满足？
