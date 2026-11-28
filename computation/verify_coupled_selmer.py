@@ -23,10 +23,10 @@ def eta(p):
 
 
 def supported_selmer_matrix(d):
-    """Use a positive squarefree d with d == 1 mod 8 and primes == 1 mod 4."""
+    """Return the odd-prime rows for the allowed odd and even twists."""
     factors = factorint(d)
-    if d <= 0 or d % 8 != 1 or any(p % 4 != 1 or e != 1 for p, e in factors.items()):
-        raise ValueError("d must be positive, squarefree, 1 modulo 8, with primes 1 modulo 4")
+    if d <= 0 or d % 8 not in (1, 2) or any(e != 1 or (p != 2 and p % 4 != 1) for p, e in factors.items()):
+        raise ValueError("d must be positive, squarefree, 1 or 2 modulo 8, with odd primes 1 modulo 4")
     primes = sorted(int(p) for p in factors if p % 12 == 1)
     rows = []
     for p in primes:

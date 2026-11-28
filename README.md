@@ -5,9 +5,9 @@
 | 项数 | 当前结论 |
 |---:|---|
 | 2 | 无解，由三次 Fermat 定理推出。 |
-| 3 | 仅 B1、B2 可能，B3–B5 已排除。全局存在性未定。 |
-| 4 | 全局存在性未定。 |
-| 5 | 已有四项余数的完整整局部判据。B3、B4、B5 中的假设解必触发四个偶数项的互补对平方符号约束。全局存在性未定。 |
+| 3 | 仅 B1、B2 可能，已用独立整数证书确认 $f\le100000$ 无解。全局存在性未定。 |
+| 4 | 已复核固定首项后余下三项的完整整局部判据。全局存在性未定。 |
+| 5 | 固定首项后有完整整局部判据。每个参数都有一个奇赋值的三次互补配对触发素数。全局存在性未定。 |
 
 ## 证明、文献与代码
 
@@ -17,6 +17,8 @@
 - [指定 Selmer 类的精确矩阵与无穷排除族](descent/selmer_matrix.md) · [共享素数的跨纤维约束](descent/shared_prime_coupling.md)
 - [旧矩阵之外的本原分解附加行](descent/primitive_factor_rows.md) · [模 2、3、7 的联合符号条件](descent/local_sign_patterns.md)
 - [四项余数的完整整局部判据](descent/four_sixth_local.md) · [由本原因子强制的互补对平方符号](descent/complementary_pair_characters.md)
+- [普遍奇赋值定理与三次互补条件](descent/odd_cyclotomic_trigger.md) · [偶余数的 2-同源附加行](descent/even_twist_row.md)
+- [三项方程分支与有界证书](theory/k3_branch_audit.md) · [四项方程的三项余数局部表](descent/three_sixth_local.md) · [第 5–11 轮附件复核](literature/rounds5_11_audit.md)
 - [开簇的 Brauer 群、Kummer 下降和整点区别](geometry/open_adelic_descent.md)
 - [一次独立复核后的文献说明](literature/literature_review.md)
 - [失败路线及后续研究的核心问题](failed_attempts/obstructed_routes.md) · [未证明的问题](conjectures/open_conjectures.md)
@@ -31,10 +33,12 @@ Python 3.12 与 SymPy 1.14.0 已实跑。以下命令从仓库根目录执行。
 
 ~~~sh
 python -m pip install sympy==1.14.0
+python computation/verify_odd_cyclotomic.py
+python computation/verify_k3_exact.py
 python computation/verify_four_residual.py
 python computation/verify_four_residual.py 372675286840447 1
 python computation/verify_primitive_rows.py
-python computation/verify_primitive_rows.py 65 633025 6359977
+python computation/verify_primitive_rows.py 65 3242 62714 633025 6359977
 python computation/verify_coupled_selmer.py
 python computation/verify_coupled_selmer.py 65 2017 408241
 python computation/verify_independent_round1.py

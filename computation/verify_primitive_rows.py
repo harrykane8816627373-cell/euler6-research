@@ -11,13 +11,17 @@ from verify_coupled_selmer import eta, legendre_symbol, squarefree_part, support
 
 
 def lift_system(parameter):
-    """Return the old matrix and extra prime-labelled affine rows for D."""
-    if parameter <= 0 or parameter % 8 != 1:
-        raise ValueError("D must be positive and 1 modulo 8")
+    """Return the odd-prime matrix and extra prime-labelled rows for D."""
+    if parameter <= 0:
+        raise ValueError("D must be positive")
     factorization = {int(p): e for p, e in factorint(parameter).items()}
+    if factorization.get(2, 0) % 6 not in (0, 1):
+        raise ValueError("D has an impossible 2-adic valuation for a two-term representation")
     d = prod(p for p, exponent in factorization.items() if exponent % 2)
     primes, matrix = supported_selmer_matrix(d)
     extra_rows = []
+    if d % 8 == 2:
+        extra_rows.append((2, [int(p % 8 == 5) for p in primes], 0))
     for q, exponent in sorted(factorization.items()):
         if q % 12 == 5 and exponent % 6 != 0:
             target = 1
@@ -74,8 +78,8 @@ def satisfies(rows, targets, vector):
 
 
 def certify_rows():
-    for u in range(1, 40, 2):
-        for v in range(2, 40, 2):
+    for u in range(1, 40):
+        for v in range(u + 1, 40):
             parameter = u**6 + v**6
             _, primes, matrix, extra = lift_system(parameter)
             common = gcd(u, v)
@@ -87,7 +91,7 @@ def certify_rows():
             assert satisfies(rows, targets, vector), (u, v, beta)
 
     assert lift_system(65) == (65, [13], [[0]], [(5, [1], 1)])
-    parameters = (1, 25, 65, 481, 25321 * 25, 37633 * 169, 13 * 37 * 73)
+    parameters = (1, 2, 25, 65, 481, 3242, 62714, 25321 * 25, 37633 * 169, 13 * 37 * 73)
     for parameter in parameters:
         _, primes, matrix, extra = lift_system(parameter)
         rows, targets = equations(matrix, extra)
@@ -170,7 +174,7 @@ def certify_joint_signs():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("D", nargs="*", type=int, help="parameter D of an odd pair")
+    parser.add_argument("D", nargs="*", type=int, help="parameter D of a two-term sixth-power fiber")
     args = parser.parse_args()
     if not args.D:
         certify_rows()
