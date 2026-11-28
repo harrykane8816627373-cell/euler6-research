@@ -7,7 +7,7 @@
 | 2 | 无解，由三次 Fermat 定理推出。 |
 | 3 | 仅 B1、B2 可能。对本原解的唯一奇数项 $a$，须有 $f/\gcd(f,a)>100000$。全局存在性未定。 |
 | 4 | 已复核固定首项后余下三项的完整整局部判据。全局存在性未定。 |
-| 5 | 固定首项后有完整整局部判据和奇赋值触发素数。六次类可用于检验互补对是否来自共同坐标。全局存在性未定。 |
+| 5 | 固定首项后有完整整局部判据和奇赋值触发素数。B2–B5 另有赋值不被 3 整除的分圆素数。模 13 的六次类可与固定右端的首位联检。全局存在性未定。 |
 
 ## 证明、文献与代码
 
@@ -19,6 +19,7 @@
 - [四项余数的完整整局部判据](descent/four_sixth_local.md) · [由本原因子强制的互补对平方符号](descent/complementary_pair_characters.md)
 - [普遍奇赋值定理与三次互补条件](descent/odd_cyclotomic_trigger.md) · [偶余数的 2-同源附加行](descent/even_twist_row.md)
 - [Eisenstein 六次幂下降、三项射线证书与五项共同坐标](descent/eisenstein_sixth_lifts.md)
+- [分圆因子的三次幂障碍与亏格 2 归约](descent/cyclotomic_cubes.md) · [模 13 相消边与固定右端的首位](descent/cancelled_pairs_mod13.md)
 - [三项方程分支与有界证书](theory/k3_branch_audit.md) · [四项方程的三项余数局部表](descent/three_sixth_local.md) · [第 5–11 轮附件复核](literature/rounds5_11_audit.md)
 - [开簇的 Brauer 群、Kummer 下降和整点区别](geometry/open_adelic_descent.md)
 - [一次独立复核后的文献说明](literature/literature_review.md)
@@ -30,10 +31,12 @@
 
 ## 复现
 
-Python 3.12 与 SymPy 1.14.0 已实跑。以下命令从仓库根目录执行。
+Python 3.12、SymPy 1.14.0、Lean 4.28.0 和 PARI/GP 2.17.4 已实跑。以下命令从仓库根目录执行。
 
 ~~~sh
 python -m pip install sympy==1.14.0
+gp -q -f computation/verify_cyclotomic_cubes.gp
+python computation/verify_cancelled_pairs13.py
 python computation/verify_eisenstein_lifts.py
 python computation/verify_eisenstein_lifts.py --k3-rays
 python computation/verify_odd_cyclotomic.py
@@ -52,6 +55,7 @@ lean formalization/Round1Certificate.lean
 lean formalization/Round3Local.lean
 lean formalization/Round4Local.lean
 lean formalization/EisensteinLift19.lean
+lean formalization/CancelledPairs13.lean
 ~~~
 
 第四轮带参数的命令接受 $f,a$，输出固定余数和阻碍本原整局部表示的素数。通过整局部筛选后，仍须判定是否存在全局整数表示。第三轮带参数的命令检查两项余数的旧矩阵和附加行。独立 Lean 文件使用 Lean 4.28.0 与自带 Std，核验有限余数和组合命题。第一轮证书另以三次 Fermat 定理为参数验证两项无解的归约。全局结论以各节证明为依据。
