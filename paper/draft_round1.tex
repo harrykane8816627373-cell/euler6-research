@@ -1,0 +1,65 @@
+% Historical draft from the supplied archive. For the revised results,
+% see draft_independent_round1.tex and ../PROGRESS.md.
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Arithmetic Geometry of Euler's Sixth-Power Equation:\\
+Round 1 Structural Reductions, Jacobian Decomposition, and Selmer Constraints}
+\author{Euler6 Research Repository (Round 1 Draft)}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We investigate the Diophantine equation $a^6 + b^6 + c^6 + d^6 + e^6 = f^6$ in positive integers (together with the $k = 2, 3, 4$ summand variants), viewed as rational points on the open complement $U$ of the coordinate hyperplanes in the smooth Calabi--Yau Fermat sextic fourfold $X \subset \mathbb{P}^5_{\mathbb{Q}}$. We independently verify and strengthen the elementary $2,3,7$-adic constraints, establish everywhere local solvability of $U_k(\mathbb{Q}_p)$ for all $k \ge 2$, and prove three strict constraints beyond modulo $2,3,7$ filtering: (i) exact counting laws modulo $13, 19, 31$; (ii) a global $10$-pair prime-factorization and $3$-adic valuation rigidity theorem ($v_3(u^6+v^6) \equiv 0 \pmod{6}$); and (iii) a simultaneous $6$-curve positive-rank and $2$-Selmer parity constraint derived from the complete $10$-dimensional $\mathbb{Q}$-isogeny decomposition of $\operatorname{Jac}(C_D)$ for $C_D: u^6 + v^6 = D$. We also explain why Brauer--Manin and finite \'etale descent obstructions vanish on the compactification $X$.
+\end{abstract}
+
+\section{Elementary Constraints, Local Solvability, and $k = 2,3,4,5$}
+
+\begin{theorem}[Strengthened $2,3,7$-adic constraints]
+Let $k \in \{2,3,4,5\}$ and let $(x_1,\dots,x_k,f) \in \mathbb{Z}_{>0}^{k+1}$ be a primitive solution to $\sum_{i=1}^k x_i^6 = f^6$. Then $\gcd(f,42)=1$, and for each $p \in \{2,3,7\}$ there is a unique $x_{(p)} \in \{x_1,\dots,x_k\}$ not divisible by $p$. Moreover,
+\[
+x_{(2)} \equiv \pm f \pmod{32}, \qquad x_{(3)} \equiv \pm f \pmod{243}, \qquad x_{(7)} \equiv \zeta f \pmod{7^6}
+\]
+for a unique $\zeta \in \mu_6(\mathbb{Z}_7)$. For $k = 2$, no positive integer solution exists (by Euler's theorem for $n = 3$).
+\end{theorem}
+
+\begin{proposition}[Everywhere local solvability]
+For every $k \ge 2$ and every prime $p$, $U_k(\mathbb{Q}_p) \neq \emptyset$. Indeed, for $g(T) = T^6 - (1 + (k-1)p^6)$, we have $v_p(g(1)) \ge 6 > 2 v_p(6) = 2 v_p(g'(1))$, so Hensel's lemma lifts $(1, p, \dots, p, 1)$ to a point in $U_k(\mathbb{Q}_p)$.
+\end{proposition}
+
+\begin{theorem}[Global $10$-pair factorization and $3$-adic rigidity]
+For any positive integers $u, v$ with $g = \gcd(u,v)$, $u_0 = u/g$, $v_0 = v/g$, write $D = u^6 + v^6 = g^6 A_0 B_0$ with $A_0 = u_0^2 + v_0^2$ and $B_0 = u_0^4 - u_0^2 v_0^2 + v_0^4$. Then:
+\begin{enumerate}
+  \item $\gcd(A_0, B_0) = 1$ and $3 \nmid A_0 B_0$, hence $v_3(D) \equiv 0 \pmod{6}$ always;
+  \item $v_2(D) \in \{0,1\} \pmod{6}$, and $v_q(D) \equiv 0 \pmod{6}$ for every prime $q \equiv 3 \pmod{4}$;
+  \item every odd prime dividing $A_0$ is $\equiv 1 \pmod{4}$, and every prime dividing $B_0$ is $\equiv 1 \pmod{12}$.
+\end{enumerate}
+\end{theorem}
+
+\section{Quotient Lattice and Jacobian Decomposition of $C_D : u^6 + v^6 = D$}
+
+Let $E_k : y^2 = x^3 + k$. Computing the pullbacks of invariant differentials $dX/(2Y)$ to the $10$-dimensional space $H^0(C_D, \Omega^1) = \operatorname{Span}\{u^i v^j \frac{du}{v^5} : i+j \le 3\}$ confirms full rank $10$ and yields the complete $\mathbb{Q}$-isogeny decomposition (matching Newton and Rouse, arXiv:2101.09390v2):
+\[
+\operatorname{Jac}(C_D) \sim_{\mathbb{Q}} E_D^2 \times E_{-D^2}^2 \times E_{D^3}^2 \times E_{4D}^2 \times E_{16D^2} \times E_{-4D^4}.
+\]
+In particular, the genus-$2$ bielliptic quotient $C_D^{(2)}: y^2 = D - x^6$ satisfies $\operatorname{Jac}(C_D^{(2)}) \sim_{(2,2)} E_D \times E_{-D^2}$, while the cubic curve $A^3 + B^3 = D$ is birational to $E_{-432D^2}: Y^2 = X^3 - 432 D^2$, which is $3$-isogenous over $\mathbb{Q}$ to $E_{16D^2}$ (and not $\mathbb{Q}$-isogenous to $E_{-D^2}$). The square-class conditions $6X(36D \pm Y) \in (\mathbb{Q}^\times)^2$ multiply to $1728D^2 - X^3 = (6Xuv)^2$, equivalent to $3(Zuv)^2 = D^2 - Z^3$ ($Z = D/(u^2+v^2)$), which is $3$-isogenous to $E_{-D^2}$.
+
+\section{Selmer Parity and Obstruction Limitations}
+
+\begin{theorem}[Simultaneous positive rank and $2$-Selmer parity]
+For any primitive solution to $a^6+b^6+c^6+d^6+e^6=f^6$ and any pair $(u, v)$ with $u \neq v$, $D = u^6+v^6$ satisfies $\operatorname{rank}(E_k(\mathbb{Q})) \ge 1$ simultaneously for all six curves $k \in \{D, 4D, -D^2, 16D^2, D^3, -4D^4\}$. Moreover, in all five divisibility branches, each of the four pairs $(x_{(2)}, y)$ containing the unique odd summand $x_{(2)}$ satisfies $D_{\mathrm{sf}} \equiv 1 \pmod{8}$ and $3 \nmid D_{\mathrm{sf}}$, giving root number $w(E_{D^3}) = +1$ and forcing $\dim_{\mathbb{F}_2}\operatorname{Sel}^{(2)}(E_{D^3}/\mathbb{Q}) / E_{D^3}(\mathbb{Q})[2]$ to be even and $\ge 2$.
+\end{theorem}
+
+Finally, on the smooth projective Calabi--Yau fourfold $X \subset \mathbb{P}^5_{\mathbb{Q}}$, Lefschetz hyperplane theorems and cohomology vanishing give $\operatorname{Br}(X) = \operatorname{Br}(\mathbb{Q})$ and $\pi_1^{\text{\'et}}(X_{\bar{\mathbb{Q}}}) = 1$, so Brauer--Manin and finite \'etale descent obstructions on $X$ are strictly trivial.
+
+\end{document}

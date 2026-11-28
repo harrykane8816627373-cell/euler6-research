@@ -1,0 +1,180 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\A}{\mathbb A}
+\title{Arithmetic constraints on sums of sixth powers}
+\author{Research draft}
+\date{28 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the open subset of the Fermat sextic fourfold where all
+coordinates are nonzero. We exclude three divisibility branches in the
+three-summand problem and produce a prescribed nonzero two-isogeny class
+for every unequal pair in the five-summand problem. We give a locally
+soluble pair fiber excluded by this condition, enumerate the low-genus
+quotients arising from the natural group of order 72, and distinguish
+the full algebraic Brauer--Manin obstruction on the open subset from
+every finite collection of its tests. The five-summand problem remains
+unresolved.
+\end{abstract}
+
+\section{Divisibility and a three-summand restriction}
+Write \(U_k\) for the locus with all coordinates nonzero in
+\(\sum_{i=1}^k x_i^6=f^6\). Its rational points are equivalent to positive
+integer solutions by clearing denominators and taking absolute values.
+For \(2\le k\le5\), working modulo \(8,9,7\) shows that in a primitive
+solution \(f\) is coprime to 42 and that there is exactly one left-hand
+\(p\)-unit position \(x_{(p)}\) for \(p=2,3,7\). The remaining terms are
+divisible by \(p^6\). The five branches are the five partitions of these
+three special positions. At any prime \(p\), take the first summand
+equal to 1 and all the others equal to \(p\). The polynomial
+\(T^6-1-(k-1)p^6\) at 1 satisfies the strong form of Hensel's lemma, so
+each \(U_k\) is everywhere locally soluble. Fermat's theorem of
+exponent three excludes all positive integer solutions with two summands.
+
+\begin{theorem}
+In the three-summand equation, \(x_{(2)}=x_{(3)}\).
+\end{theorem}
+\begin{proof}
+Let \(a=x_{(3)}\), \(g=(f,a)\), \(F=f/g\), \(A=a/g\). Since
+\(f^6-a^6=b^6+c^6\), for \(q\equiv3\bmod4\) the absence of a square root
+of \(-1\) gives \(v_q(b^6+c^6)=6\min(v_q(b),v_q(c))\). The same fact
+and primitivity give \(q\nmid g\). The four factors \(F-A,F+A,F^2+FA+A^2,
+F^2-FA+A^2\) share primes only over 2 and 3. Thus the primes
+\(q\equiv3\bmod4\), other than 3, have even valuation in both linear
+factors. As \(F,A\) are 3-adic units, \(v_3(F^6-A^6)=v_3(F^2-A^2)+1\).
+Exactly one linear factor therefore has odd 3-adic valuation. If \(A\)
+were even, the two positive odd linear factors would be congruent
+modulo 4. Their prime factorizations give different residues modulo 4,
+a contradiction.
+\end{proof}
+
+\section{The pair fiber and its elliptic quotients}
+For \(D\in\Q^\times\) let \(F_D\) be the plane curve
+\(u^6+v^6=Dw^6\). It is smooth of genus 10. On \(w=1\) write
+\(\omega_{a,b}=u^{a-1}v^{b-1}du/v^5\) for \(a,b\ge1,\ a+b\le5\).
+The diagonal group \((\mathbb Z/6)^2\) acts on this basis by characters
+\(\zeta_6^{ia+jb}\). The element obtained by exchanging \(u,v\) and then
+scaling by \((\zeta_6^i,\zeta_6^j)\) pulls \(\omega_{a,b}\) back to
+\(-\zeta_6^{ia+jb}\omega_{b,a}\). The genus is the dimension of the
+invariant subspace. Enumerating diagonal subgroups and stable exchange
+cosets gives 50 Galois-stable subgroups, with 22, 14 and 7 quotients in
+genera 0, 1 and 2, respectively. These numbers count subgroups.
+
+Four diagonal model types have the form \(Z^2=A+Bt^6\). If \(M_c\) denotes
+\(y^2=x^3+c\), the two quotient maps are
+\[
+(Bt^2,BZ)\in M_{AB^2},\qquad (A/t^2,AZ/t^3)\in M_{BA^2}.
+\]
+The pullbacks are proportional to \(t\,dt/Z\) and \(dt/Z\), respectively.
+The two degree-two maps give an isogeny with kernel of geometric type
+\((2,2)\). The mixed genus-two quotient comes from the order-four
+rotation \((u,v)\mapsto(v,-u)\), and is
+\(W^2=(T^3-D)(4D-T^3)\), where \(T=u^2+v^2\) and
+\(W=3Tuv(u^2-v^2)\).
+The ten independent invariant differential pullbacks yield the
+Newton--Rouse decomposition~\cite{nr}
+\[
+\operatorname{Jac}(F_D)\sim_{\Q}
+M_D^2\times M_{-D^2}^{\,2}\times M_{D^3}^{\,2}\times
+M_{4D}^{\,2}\times M_{16D^2}\times M_{-4D^4}.
+\]
+The full subgroup enumeration and the ten explicit maps are included
+with the source notes and an exact verification script.
+
+Writing \(A=u^2,B=v^2\), the cubic \(A^3+B^3=D\) is isomorphic to
+\(E_D:Y^2=X^3-432D^2\) by the inverse formulas
+\[
+A=\frac{36D+Y}{6X},\qquad B=\frac{36D-Y}{6X}.
+\]
+Both values must be nonzero squares. Requiring only their product to be
+a square gives \(S^2=1728D^2-X^3\) over \(E_D\). This double cover
+branches at six simple zeros and has genus four. Its map
+\((X,S)\mapsto(-X/4,S/8)\) lands in \(M_{27D^2}\). The map from \(E_D\)
+to \(M_{16D^2}\) is a three-isogeny and sends the cubic image of
+\((u,v)\) to \((-4u^2v^2,4(u^6-v^6))\). Passing to an elliptic quotient
+retains only part of the lifting condition.
+
+\section{A prescribed two-isogeny class}
+\begin{theorem}
+If \(u,v\) are nonzero rationals with \(|u|\ne|v|\) and \(D=u^6+v^6\),
+some prime \(p\equiv1\bmod12\) has \(v_p(D)\) odd.
+\end{theorem}
+\begin{proof}
+Clear denominators and divide the pair by its greatest common divisor,
+giving coprime integers \(r,s\). The factors
+\(A_0=r^2+s^2\) and \(B_0=r^4-r^2s^2+s^4\) are coprime since
+\(B_0=A_0^2-3r^2s^2\) and \(3\nmid A_0\). Each prime divisor of
+\(B_0\) is \(1\bmod12\), since \(r/s\) is then a root of
+\(\Phi_{12}\) in characteristic prime to 12.
+
+Here is an independent proof that \(B_0\) is nonsquare. A point
+\(w^2=t^4-t^2+1\), \(t\ne0\), gives \(h=(w+1)/t^2\) and a point
+\((2+2h,2t(h^2-1))\) on \(y^2=x(x-3)(x-4)\). The two-isogenous model
+is \(y^2=x(x^2+14x+1)\). The \(x\)-coordinate descent on the first
+curve gives the image \(\{1,2,3,6\}\). On the other curve its only
+possible nontrivial image is \(-1\), which would require
+\(N^2=-U^4+14U^2V^2-V^4\) with coprime \(U,V\). The right side is
+7 modulo 8 for mixed parity and 12 modulo 16 for odd \(U,V\).
+The two-isogeny rank formula gives rank zero. Both good reductions
+at 5 and 7 have order 8, and eight rational torsion points are
+visible. Among these, the points of nonzero ordinate have \(x=2,6\),
+giving \(t^2=1\). This proves the nonsquare assertion and the theorem.
+\end{proof}
+On \(M_{D^3}\) the point
+\((Dv^2/u^2,D^2/u^3)\) has descent class \([B_0]\) under
+\(P\mapsto[x(P)+D]\). The rational two-torsion point has class
+\([3]\), so these classes are independent. Each of the four pairs
+containing the unique odd summand in the five-summand problem has
+this property. The fiber \(D=28566721=5297\cdot5393\) has local points
+with all coordinates nonzero at every place, as checked by a finite
+certificate at the small primes, Hensel's lemma, and the Weil bound.
+It has no rational point: both prime factors are \(5\bmod12\), and
+equal summands are excluded by \(v_2(D)=0\).
+
+\section{Full versus finite descent on the open fourfold}
+Write \(U=U_5\) and \(t_i=x_i/f\). On the smooth projective closure,
+Lefschetz gives geometric Picard group \(\mathbb Z\), trivial geometric
+Brauer group, and trivial geometric \'etale fundamental group~\cite{pv}. Divisor
+localization on \(U_{\overline{\Q}}\) gives Picard group zero and unit
+group \(\overline{\Q}^{\,\times}\oplus\mathbb Z^5\), split by the \(t_i\).
+Hochschild--Serre now gives
+\[
+\operatorname{Br}_1 U/\operatorname{Br}\Q
+  = H^1(\Q,\Q/\mathbb Z)^5 .
+\]
+Evaluation of the coordinate cyclic algebras is evaluation of the
+corresponding characters on the global Artin images of the coordinate
+ideles. Their common kernel is the product of principal ideles and
+the positive real factor. All finite coordinates thus agree with a
+single rational tuple, which satisfies \(\sum t_i^6=1\). The converse
+follows from reciprocity.
+
+There is an independent proof using coordinate Kummer covers. If an
+adelic point lifts to a twist of every even degree \(m\), its coordinate
+idele valuations and real sign specify a unique rational number \(q_i\).
+The local ratios \(t_i/q_i\) must be \(m\)-th powers for every even
+\(m\), so all finite ratios equal 1. Given only finitely many such
+degrees or character orders, choose a common multiple \(m\).
+The trivial cover \(\sum z_i^{6m}=1\) has local points by Hensel and
+has points with unit coordinates at almost all primes by Lang--Weil.
+Its image satisfies the chosen finite tests. This argument uses the
+restricted product on \(U\) and yields no finite test for emptiness.
+
+\begin{thebibliography}{9}
+\bibitem{nr} A. Newton and J. Rouse, \emph{Integers that are sums of two
+rational sixth powers}, Canad. Math. Bull. 66 (2023),
+\href{https://arxiv.org/abs/2101.09390}{arXiv:2101.09390}.
+\bibitem{pv} B. Poonen and J. F. Voloch, \emph{Random Diophantine
+equations}, with Appendix A by J.-L. Colliot-Th\'el\`ene,
+\href{https://math.berkeley.edu/~poonen/papers/random.pdf}{author manuscript}.
+\bibitem{rm} G. Resta and J.-C. Meyrignac, \emph{The smallest solutions to the
+Diophantine equation \(x^6+y^6=a^6+b^6+c^6+d^6+e^6\)},
+Math. Comp. 72 (2003), 1051--1054.
+\end{thebibliography}
+\end{document}
