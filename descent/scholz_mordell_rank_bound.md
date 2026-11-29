@@ -64,6 +64,8 @@ v_2(b)<v_2(c),\qquad v_3(b)<v_3(c),\qquad 7\mid b,\quad 7\nmid c.
 $$
 这里的严格条件是对同一个底数施加的。它使实二次类群可以排除赋值方向。最后剩下的这个方向在 3 和 7 给不出 $[\xi_s]$ 与 $[\zeta]$ 的独立性，仍需新的限制。
 
+后续的[二、三同源联合障碍](coupled_two_three_rank.md)已排除 $r_+=0$ 时的最后方向。这里的三次类比较仍可在 $r_+>0$ 时用于计算 Frobenius 和进一步限制类群。
+
 取归一化差 $R_0=F^6-A^6$。若 $r_+=0$，则上述方向要求
 $$
 v_2(R_0)\equiv0\pmod6,\qquad v_3(R_0)\equiv0\pmod6,\qquad
