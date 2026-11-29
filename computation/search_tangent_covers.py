@@ -10,6 +10,7 @@ from time import perf_counter
 from sympy import factorint, integer_nthroot, isprime, primerange, sqrt_mod
 
 from search_conic_pencil import square_root
+from search_elliptic_quadruples import ODD_DIFFERENCE_PRIMES
 from verify_eisenstein_lifts import ONE, conjugate, evaluate
 from verify_eisenstein_lifts import multiply as eisenstein_multiply
 from verify_eisenstein_lifts import power as eisenstein_power
@@ -186,7 +187,7 @@ def eisenstein_classes(D):
 
 
 def numerator_obstruction(m):
-    for p in (3, 7):
+    for p in ODD_DIFFERENCE_PRIMES:
         v = 0
         while m % p == 0:
             m //= p
