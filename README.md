@@ -19,6 +19,7 @@
 - [联动比例的亏格 41 截面与带符号立方恒等式](geometry/linked_ratio_and_signed_section.md)
 - [双平方参数曲面、亏格 4 纤维与第一层联合筛](geometry/joint_cube_section.md)
 - [可控素因子支撑的余数构造](geometry/controlled_residual_pencils.md)
+- [高斯范数族的处处局部构造与第一层 K3 曲面](geometry/adelic_gaussian_pencils.md)
 - [双平方 Mordell–Weil 筛与 393 个余数的 GMP-ECM 分层](descent/mw_and_ecm_layers.md)
 - [相切子族的双向拼接、两个数域的下降与参数高度下界 1400](geometry/tangent_cover_descent.md)
 - [可提升椭圆点的秩下界、显式截面与模 31 的五对约束](geometry/tangent_mordell_sections.md)
@@ -70,6 +71,9 @@ python computation/audit_elliptic_residuals.py --trial-bound 10000000 --full-bit
 gp -s 512000000 -q -f computation/verify_linked_and_cubic.gp
 gp -s 64000000 -q -f computation/verify_joint_geometry.gp
 python computation/verify_controlled_sections.py
+python computation/search_adelic_gaussian.py --bound 360 --max-hits 1000 --ranks
+python computation/search_gaussian_ratio.py
+gp -s 512000000 -q -f computation/search_gaussian_conic.gp
 python computation/sieve_double_square_mw.py
 g++ -O3 -std=c++17 computation/find_signed_cube_sections.cpp -o find_signed_cube_sections
 ./find_signed_cube_sections 3200 > signed_sections.txt
