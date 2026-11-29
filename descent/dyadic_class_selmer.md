@@ -70,7 +70,7 @@ $$
 \dim\mathrm{Sel}^{(3)}(E/\mathbb Q)
 =t+\dim\operatorname{rad}\bigl(\langle\ ,\ \rangle_{\mathrm{CT}}\text{ on }S_+\bigr).
 $$
-这里配对是交错的，值在 $\tfrac13\mathbb Z/\mathbb Z$。因此 $\operatorname{rank}E\le2t+\nu-\operatorname{rank}\langle\ ,\ \rangle_{\mathrm{CT}}$。特别地，**当 $t=1$ 时，三项 B2 若有解，$S_+$ 上的 Cassels–Tate 配对必须恒为零**。任何非零交错配对至少有秩 2，会把秩上界降至奇 $d$ 时的 2 或偶 $d$ 时的 1。这个判据不假设 $\Sha$ 有限。它只给出应核验的配对条件，此处尚未对剩余 B2 射线完成配对计算。[van Beek–Fisher 的式 (2) 与精确列](https://www.dpmms.cam.ac.uk/~taf1000/papers/ctp-3isog.pdf)。
+这里配对是交错的，值在 $\tfrac13\mathbb Z/\mathbb Z$。因此 $\operatorname{rank}E\le2t+\nu-\operatorname{rank}\langle\ ,\ \rangle_{\mathrm{CT}}$。特别地，**当 $t=1$ 时，三项 B2 若有解，$S_+$ 上的 Cassels–Tate 配对必须恒为零**。任何非零交错配对至少有秩 2，会把秩上界降至奇 $d$ 时的 2 或偶 $d$ 时的 1。这个判据不假设 $\Sha$ 有限。对偶 $d$，后续证明差式点已经强制配对恒零。对通过理想类检验的奇 $d$，显式 Kummer 基把待定计算缩减为一个条目。[配对与显式基](primary_reflection_b2.md#5-对偶-selmer-基与配对的作用范围) · [van Beek–Fisher 的式 (2) 与精确列](https://www.dpmms.cam.ac.uk/~taf1000/papers/ctp-3isog.pdf)。
 
 ## 5. 处处局部可解的精确见证
 

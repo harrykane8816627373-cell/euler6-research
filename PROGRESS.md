@@ -1,5 +1,12 @@
 # 研究进展
 
+## 2026-11-29 · 3 处的精确反射与偶 B2 的新约束
+
+- **已严格证明。** 两项六次幂之和的平方自由部分 $d$ 若为偶数，$\mathbb Q(\sqrt d)$ 与 $\mathbb Q(\sqrt{-3d})$ 的类群 3-秩必须相等。若 $d$ 为奇数且镜像 3-秩多一维，互素化后奇底数为 3-单位、偶底数被 3 整除。两条条件均适用于四、五项的配对。[证明](descent/primary_reflection_b2.md#2-两项和强制反射秩相等的情形)
+- **已严格证明。** 对偶 $d$ 的三项 B2，记 $b$ 被 7 整除、$c$ 为 7-单位。若 $v_3(c)<v_3(b)$，实类群 3-秩至少为 2。若两赋值相等，模 67 的指定比例也强制 3-秩至少为 2。赋值相等而 3-秩为 1 时，还得到充要于指定三次类关系的整数迹方程及迹的 2、3 赋值。[全局类关系与模 67 条件](descent/primary_reflection_b2.md#3-三项-b2-中偶-d-r_1-的全局类关系)
+- **已精确核验。** $D=75896439634$ 处处局部可解，通过带附加行的二同源矩阵，三个 Mordell 商的精确秩为 $2,2,3$，但实类群和镜像类群的 3-秩为 $1,2$，从而被新条件排除。旧 Eisenstein 筛也排除该参数。[类群与秩](computation/verify_primary_reflection_b2.gp) · [局部与模 67 表](computation/verify_primary_reflection_b2.py) · [Lean 模 67 表](formalization/PrimaryReflection67.lean)
+- **已确认有限制的路线。** 偶 $d$ 且 $t=1$ 时差式点已迫使 Cassels–Tate 配对为零，故该配对无法排除这支。奇 $d$ 且 $t=1$ 并通过理想类检验时，显式 Selmer 基把计算缩成一个配对条目，条目的取值尚未求出。[显式基与配对](descent/primary_reflection_b2.md#5-对偶-selmer-基与配对的作用范围)
+
 ## 2026-11-29 · 2 上方的理想类与精确三同源 Selmer 维数
 
 - **已严格证明。** 在本文适用的 $d$ 上，两个三同源 Selmer 维数恰为 $t,t+\nu$。奇 $d$ 时，$t$ 是实二次类群除去 2 上方素理想类后的 3-秩，$\nu=2$。偶 $d$ 时 $t$ 为原类群 3-秩，$\nu=1$。[局部至整体的证明](descent/dyadic_class_selmer.md)
