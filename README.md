@@ -5,9 +5,9 @@
 | 项数 | 当前结论 |
 |---:|---|
 | 2 | 无解，由三次 Fermat 定理推出。 |
-| 3 | 仅 B1、B2 可能，且本原解须有 $f/\gcd(f,a)>100000$。对应立方曲线若秩为 1，还须满足额外赋值及分圆支撑条件。全局存在性未定。 |
+| 3 | 仅 B1、B2 可能，且本原解须有 $f/\gcd(f,a)>100000$。B2 的差式和和式给出联合类群条件，可排除赋值方向和部分射线。全局存在性未定。 |
 | 4 | 固定首项后有完整整局部判据。本原解须有至少 3 对满足三个椭圆商各自秩至少 2。全局存在性未定。 |
-| 5 | 所有分支都具有两类分圆赋值条件。含任一特殊单位位置的每一对，其三个椭圆商均须秩至少 2，B5 因此覆盖十对中的九对。全局存在性未定。 |
+| 5 | 含任一特殊单位位置的配对，其三个椭圆商均须秩至少 2，B5 因此覆盖十对中的九对。B1、B2 的四个奇数配对另有类群与 Frobenius 条件。全局存在性未定。 |
 
 ## 证明、文献与代码
 
@@ -24,6 +24,7 @@
 - [三项方程分支与有界证书](theory/k3_branch_audit.md) · [四项方程的三项余数局部表](descent/three_sixth_local.md) · [第 5–11 轮附件复核](literature/rounds5_11_audit.md)
 - [三项方程的秩障碍](descent/k3_cubic_rank.md) · [三同源秩上界与处处局部见证](descent/cubic_rank_bounds.md)
 - [配对的三个椭圆商秩下界](descent/mordell_pair_rank.md) · [实二次域的类群与单位条件](descent/pair_quadratic_fields.md)
+- [统一的三同源类群秩上界与 B2 无分歧三次扩张](descent/scholz_mordell_rank_bound.md)
 - [开簇的 Brauer 群、Kummer 下降和整点区别](geometry/open_adelic_descent.md)
 - [一次独立复核后的文献说明](literature/literature_review.md)
 - [失败路线及后续研究的核心问题](failed_attempts/obstructed_routes.md) · [未证明的问题](conjectures/open_conjectures.md)
@@ -41,6 +42,8 @@ python -m pip install sympy==1.14.0
 gp -q -f computation/verify_cyclotomic_cubes.gp
 gp -q -f computation/verify_twist3_descent.gp
 gp -q -f computation/verify_mordell_pair_rank.gp
+gp -q -f computation/verify_scholz_mordell_bound.gp
+python computation/verify_scholz_mordell_bound.py
 python computation/verify_twist3_torsion.py
 python computation/verify_mordell_pair_rank.py
 python computation/verify_k3_cubic_rank.py
