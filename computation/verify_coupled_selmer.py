@@ -22,9 +22,12 @@ def eta(p):
     return int(sign % p == p - 1)
 
 
-def supported_selmer_matrix(d):
+def supported_selmer_matrix(d, *, factors=None):
     """Return the odd-prime rows for the allowed odd and even twists."""
-    factors = factorint(d)
+    if factors is None:
+        factors = factorint(d)
+    elif prod(p**e for p,e in factors.items()) != d:
+        raise ValueError("factored squarefree part does not equal d")
     if d <= 0 or d % 8 not in (1, 2) or any(e != 1 or (p != 2 and p % 4 != 1) for p, e in factors.items()):
         raise ValueError("d must be positive, squarefree, 1 or 2 modulo 8, with odd primes 1 modulo 4")
     primes = sorted(int(p) for p in factors if p % 12 == 1)

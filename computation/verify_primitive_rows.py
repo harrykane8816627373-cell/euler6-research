@@ -10,15 +10,19 @@ from sympy import factorint, isprime, primerange
 from verify_coupled_selmer import eta, legendre_symbol, squarefree_part, supported_selmer_matrix
 
 
-def lift_system(parameter):
+def lift_system(parameter, *, factorization=None):
     """Return the odd-prime matrix and extra prime-labelled rows for D."""
     if parameter <= 0:
         raise ValueError("D must be positive")
-    factorization = {int(p): e for p, e in factorint(parameter).items()}
+    if factorization is None:
+        factorization = {int(p): e for p, e in factorint(parameter).items()}
+    elif prod(p**e for p,e in factorization.items()) != parameter:
+        raise ValueError("factorization does not equal D")
     if factorization.get(2, 0) % 6 not in (0, 1):
         raise ValueError("D has an impossible 2-adic valuation for a two-term representation")
-    d = prod(p for p, exponent in factorization.items() if exponent % 2)
-    primes, matrix = supported_selmer_matrix(d)
+    odd_exponents = {p:1 for p, exponent in factorization.items() if exponent % 2}
+    d = prod(odd_exponents)
+    primes, matrix = supported_selmer_matrix(d,factors=odd_exponents)
     extra_rows = []
     if d % 8 == 2:
         extra_rows.append((2, [int(p % 8 == 5) for p in primes], 0))

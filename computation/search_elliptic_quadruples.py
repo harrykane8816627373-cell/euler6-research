@@ -27,6 +27,13 @@ class Pencil(NamedTuple):
     point: tuple[Fraction, Fraction]
 
 
+class Candidate(NamedTuple):
+    seed: tuple[int, int, int, int]
+    multiple: int
+    coordinates: tuple[int, int, int, int]
+    residual: int
+
+
 def pencil(f, a, r, s):
     mu = Fraction(f*f-a*a, r*r+s*s)
     lam = Fraction(r*r-s*s, 2*f*a)
@@ -199,20 +206,37 @@ def polynomial_seeds(bound):
     return rows,matches
 
 
-def run(path, count, ratio_bound):
-    start = perf_counter()
+def signed_polynomial_seeds(bound):
+    """Find polynomial cubic sections allowing a mixed-sign seed point."""
+    cubes = {n:n**3 for n in range(-bound,bound+1)}
+    targets = defaultdict(list)
+    for x in range(1,bound+1):
+        for z in range(1,bound+1):
+            targets[cubes[z]-2*cubes[x]].append((x,z))
+    rows, matches = 0, []
+    for i,j in combinations((n for n in cubes if n),2):
+        if i+j == 0:
+            continue
+        for x,z in targets.get(cubes[i]+cubes[j],()):
+            if gcd(i,j,x,z) != 1:
+                continue
+            rows += 1
+            value = 2*x*(2*cubes[x]+i*j*(i+j))
+            if value <= 0:
+                continue
+            root = isqrt(value)
+            if root**2 == value:
+                matches.append((i,j,x,z,root))
+    return rows,matches
+
+
+def residual_candidates(path, count, counts):
     local = list(local_tables())
     modular = [(p,allowed) for p,modulus,allowed in local
                if p==modulus and len(allowed)<p-1 and p>=11]
     inert = [int(p) for p in primerange(5,3000) if p%4==3]
-    # Ratios within each input row and every small reduced fraction suffice for this run.
-    ratios = sixth_ratios((),ratio_bound)
-    for _,terms in source_rows(path):
-        ratios.update(sixth_ratios(terms,ratio_bound))
-    ratio_sums = [(w, w.numerator**6 + w.denominator**6) for w in sorted(ratios)]
     indices = set(range(3,2*count+2,2))
     seen = set()
-    counts = Counter()
     for row in seeds(path):
         curve = pencil(*row)
         if curve.mu == curve.lam**2:
@@ -247,10 +271,21 @@ def run(path, count, ratio_bound):
             if any(D%p==0 and valuation(D,p)%6 for p in inert):
                 continue
             counts["inert valuation survivors"] += 1
-            result = sixth_pair(D,ratio_sums)
-            if result is not None:
-                print("Verified primitive counterexample:",certify_candidate(coords,result))
-                return counts
+            yield Candidate(row, i, coords, D)
+
+
+def run(path, count, ratio_bound):
+    start = perf_counter()
+    ratios = sixth_ratios((),ratio_bound)
+    for _,terms in source_rows(path):
+        ratios.update(sixth_ratios(terms,ratio_bound))
+    ratio_sums = [(w, w.numerator**6 + w.denominator**6) for w in sorted(ratios)]
+    counts = Counter()
+    for candidate in residual_candidates(path, count, counts):
+        result = sixth_pair(candidate.residual, ratio_sums)
+        if result is not None:
+            print("Verified primitive counterexample:",certify_candidate(candidate.coordinates,result))
+            return counts
     print(f"{len(ratios)} right-hand ratios; seconds={perf_counter()-start:.3f}")
     return counts
 
@@ -260,10 +295,15 @@ if __name__ == "__main__":
     parser.add_argument("--multiples",type=int,default=3,help="number of odd multiples after the seed")
     parser.add_argument("--ratio-bound",type=int,default=12)
     parser.add_argument("--polynomial-bound",type=int,default=700)
+    parser.add_argument("--signed-polynomial-bound",type=int,default=0)
     parser.add_argument("--seeds",type=Path,default=Path(__file__).with_name("data")/"seven_term_seeds.csv")
     args = parser.parse_args()
     if min(args.multiples,args.ratio_bound,args.polynomial_bound)<1:
         parser.error("positive bounds required")
+    if args.signed_polynomial_bound<0:
+        parser.error("signed polynomial bound must be nonnegative")
     verify_local_obstruction()
     print(dict(run(args.seeds,args.multiples,args.ratio_bound)))
     print("Polynomial cube seeds:",polynomial_seeds(args.polynomial_bound))
+    if args.signed_polynomial_bound:
+        print("Signed polynomial cube seeds:",signed_polynomial_seeds(args.signed_polynomial_bound))

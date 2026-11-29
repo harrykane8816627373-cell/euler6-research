@@ -13,7 +13,7 @@ from sympy import primerange
 
 from verify_eisenstein_lifts import lifting_classes
 from verify_k3_exact import checked_factorization, valuation
-from verify_primitive_rows import equations, lift_system, satisfies
+from verify_primitive_rows import equations, lift_system, solve_affine
 
 
 def source_rows(path):
@@ -42,11 +42,11 @@ def passes_small_primes(value, tables):
     return True
 
 
-def has_two_isogeny_class(D):
-    _, primes, matrix, extra = lift_system(D)
+def has_two_isogeny_class(D, *, factorization=None):
+    _, primes, matrix, extra = lift_system(D,factorization=factorization)
     rows, targets = equations(matrix, extra)
-    return any(any(bits) and satisfies(rows, targets, bits)
-               for bits in product(range(2), repeat=len(primes)))
+    solution = solve_affine(rows, targets, len(primes))
+    return solution is not None and (any(solution[0]) or bool(solution[1]))
 
 
 def certify_primes(primes, gp):
