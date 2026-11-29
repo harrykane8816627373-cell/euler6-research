@@ -33,31 +33,43 @@ def is_critical(q):
                for p,e,d,r in CRITICAL)
 
 
-def candidate_parameters(bound):
-    """Generate each of the eight choices of the two local q charts."""
-    moduli = [p**d for p,_,d,_ in CRITICAL]
+def reciprocal_parameters(bound, specs, scale):
+    """Enumerate numbers with congruences on either local reciprocal chart."""
+    moduli = [p**digits for p,_,digits,_ in specs]
+    scale_parts = {}
+    for p,_,_,_ in specs:
+        part = 1
+        while scale%(part*p)==0:
+            part *= p
+        scale_parts[p] = part
+    unit_at = prod(p for p,_,_,_ in specs)
     parameters = set()
-    for inverted in product((False,True),repeat=len(CRITICAL)):
-        num = prod(p**e for (p,e,_,_),flip in zip(CRITICAL,inverted) if not flip)
-        den = prod(p**(e+int(p in (2,3))) for (p,e,_,_),flip in zip(CRITICAL,inverted) if flip)
+    for inverted in product((False,True),repeat=len(specs)):
+        num = prod(p**e for (p,e,_,_),flip in zip(specs,inverted) if not flip)
+        den = prod(p**e*scale_parts[p] for (p,e,_,_),flip in zip(specs,inverted) if flip)
         rows = []
-        for (p,e,d,r),flip in zip(CRITICAL,inverted):
+        for (p,e,d,r),flip in zip(specs,inverted):
             m = p**d
             if flip:
-                extra = p if p in (2,3) else 1
-                rows.append((den//(extra*p**e))*pow((r*(6//extra)*num)%m,-1,m)%m)
+                extra = scale_parts[p]
+                rows.append((den//(extra*p**e))*pow((r*(scale//extra)*num)%m,-1,m)%m)
             else:
                 rows.append((r*den)*pow((num//p**e)%m,-1,m)%m)
         k, period = map(int,crt(moduli,rows))
         for v in range(1,bound+1):
-            if gcd(v,42)!=1:
+            if gcd(v,unit_at)!=1:
                 continue
             for u in range(k*v%period or period,bound+1,period):
                 if gcd(u,v)==1:
                     q = Fraction(num*u,den*v)
-                    assert is_critical(q)
-                    parameters.add(min(q,1/(6*q)))
+                    inv = 1/(scale*q)
+                    assert all(any(is_congruent(w,r*p**e,p**(e+d)) for w in (q,inv)) for p,e,d,r in specs)
+                    parameters.add(min(q,inv))
     return sorted(parameters,key=lambda q:(max(q.numerator,q.denominator),q))
+
+
+def candidate_parameters(bound):
+    return reciprocal_parameters(bound,CRITICAL,6)
 
 
 def invariants(q):
