@@ -88,3 +88,5 @@ $$
 取 $D=75896439634=2\cdot41\cdot97\cdot3089^2$，则 $d=7954$。实类群为 $\mathbb Z/6\mathbb Z\oplus\mathbb Z/2\mathbb Z$，镜像类群为 $(\mathbb Z/6\mathbb Z)^2\oplus\mathbb Z/2\mathbb Z$，所以 $(r_+,r_-)=(1,2)$。由第二节，$D$ 没有两个非零有理六次幂的表示。$D$ 处处局部可解，带附加行的二同源矩阵保留非平凡类 97，且 $M_D,M_{4D},M_{d^3}$ 的精确秩为 $2,2,3$。旧 Eisenstein 筛也排除这个参数。
 
 两个真实表示可校验反射条件。$730=1^6+3^6$ 是偶参数，$(r_+,r_-)=(1,1)$。$46657=1^6+6^6$ 是奇参数，$(r_+,r_-)=(0,1)$，且唯一偶底数被 3 整除。对另一个旧样本 $d=62281=5^6+6^6$，脚本从 2 上方的非平凡理想类构造范数为 1 的 $\gamma$，并检验它在 2 的两个分量上的赋值模 3 为 $1,2$。[无条件类群、椭圆曲线秩及代数恒等式的 PARI/GP 证书](../computation/verify_primary_reflection_b2.gp) · [局部与旧筛的 Python 证书](../computation/verify_primary_reflection_b2.py)。
+
+后续可在实、镜像类群 3-秩相等时指定须非零的素理想类，并用相同端点的三次符号约束四、五项的多个配对。[指定素理想与闭环条件](primary_pair_cycles.md)。

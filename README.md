@@ -7,7 +7,7 @@
 | 2 | 无解，由三次 Fermat 定理推出。 |
 | 3 | 仅 B1、B2 可能，且本原解须有 $f/\gcd(f,a)>100000$。B2 要求 Mordell 秩至少为 3、实二次类数被 3 整除。偶平方自由部分强制实类群与镜像类群 3-秩相等，奇平方自由部分强制 2 上方的理想类在类群里可被 3 整除。全局存在性未定。 |
 | 4 | 固定首项后有完整整局部判据。本原解须有至少 3 对满足三个椭圆商各自秩至少 2。偶平方自由部分的配对强制实类群与镜像类群 3-秩相等。全局存在性未定。 |
-| 5 | 所有不等配对的 Mordell 商 $M_{d^3}$ 均须秩至少 2。同 2-赋值的不等配对强制实二次类数被 3 整除，且实类群与镜像类群 3-秩相等。四个奇数配对各自要求 2 上方的实二次理想类在类群里可被 3 整除。全局存在性未定。 |
+| 5 | 所有不等配对的 Mordell 商 $M_{d^3}$ 均须秩至少 2。同 2-赋值的不等配对强制实二次类数被 3 整除，且实类群与镜像类群 3-秩相等。四个奇数配对各自要求 2 上方的实二次理想类在类群里可被 3 整除。共享 2、3、7 赋值的项还须服从跨二次域的闭环条件。全局存在性未定。 |
 
 ## 证明、文献与代码
 
@@ -29,6 +29,7 @@
 - [联合二同源、三同源和根数的秩障碍](descent/coupled_two_three_rank.md)
 - [2 上方的理想类、精确三同源 Selmer 维数及配对障碍](descent/dyadic_class_selmer.md)
 - [3 处的精确反射、偶配对类群限制与三项 B2 的模 67 联合筛选](descent/primary_reflection_b2.md)
+- [配对三次类的素理想条件与跨二次域的闭环相容性](descent/primary_pair_cycles.md)
 - [开簇的 Brauer 群、Kummer 下降和整点区别](geometry/open_adelic_descent.md)
 - [一次独立复核后的文献说明](literature/literature_review.md)
 - [失败路线及后续研究的核心问题](failed_attempts/obstructed_routes.md) · [未证明的问题](conjectures/open_conjectures.md)
@@ -51,6 +52,8 @@ gp -q -f computation/verify_cubic_frobenius_probes.gp
 gp -q -f computation/verify_coupled_two_three_rank.gp
 gp -q -f computation/verify_dyadic_class_selmer.gp
 gp -q -f computation/verify_primary_reflection_b2.gp
+gp -q -f computation/verify_primary_pair_cycles.gp
+python computation/verify_primary_pair_cycles.py
 python computation/verify_primary_reflection_b2.py
 python computation/verify_dyadic_class_selmer.py
 python computation/verify_coupled_two_three_rank.py
@@ -81,6 +84,7 @@ lean formalization/EisensteinLift19.lean
 lean formalization/CancelledPairs13.lean
 lean formalization/CubicFrobenius43.lean
 lean formalization/PrimaryReflection67.lean
+lean formalization/PrimaryPairCycles.lean
 ~~~
 
 第四轮带参数的命令接受 $f,a$，输出固定余数和阻碍本原整局部表示的素数。通过整局部筛选后，仍须判定是否存在全局整数表示。第三轮带参数的命令检查两项余数的旧矩阵和附加行。独立 Lean 文件使用 Lean 4.28.0 与自带 Std，核验有限余数和组合命题。第一轮证书另以三次 Fermat 定理为参数验证两项无解的归约。全局结论以各节证明为依据。

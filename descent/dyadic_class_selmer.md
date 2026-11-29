@@ -50,7 +50,7 @@ $$
 $$
 (\xi)=\mathfrak p_2\bar{\mathfrak p}_2^{-1}\mathfrak a^6,
 \qquad
-\mathfrak a=\bar{\mathfrak p}_2^{,j}\prod_{\substack{p\mid s\\p>2}}\mathfrak p_p^{v_p(s)},
+\mathfrak a=\bar{\mathfrak p}_2^{\,j}\prod_{\substack{p\mid s\\p>2}}\mathfrak p_p^{v_p(s)},
 \quad N\mathfrak a=s.
 $$
 在类群的加法记号下，$2[\mathfrak p_2]+6[\mathfrak a]=0$。模 3 得到 (1)。三次域的说法由 Hasse 对应得到。其正规闭包在 $K$ 上是无分歧循环三次扩张，而 (1) 等价于 2 在一切这类扩张中分裂。[Hasse 对应见 Belabas–Bhargava–Pomerance 引理 3.1](https://www.math.u-bordeaux.fr/~kbelabas/research/BBPnew23.pdf)。
