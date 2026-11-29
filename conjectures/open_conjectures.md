@@ -12,3 +12,4 @@
 10. 对奇 $d$、$t=1$ 且通过 [2 上方理想类检验](../descent/dyadic_class_selmer.md)的三项 B2 射线，显式 Selmer 基中唯一待定的 Cassels–Tate 配对条目能否统一计算？偶 $d$ 的对应配对恒零，可以继续研究两个和式类的联合分裂型、[相等 3-赋值的三次迹方程](../descent/primary_reflection_b2.md)和[共线时的平方等式](../descent/cubic_frobenius_probes.md#5-两个代数类共线时的精确归约)。
 11. 能否从五项方程的全局等式证明若干配对必满足[模 7 闭环检验](../descent/primary_pair_cycles.md#3-模-7-的闭环条件)的共同赋值与定号条件？能否用其它素数把不同赋值组的配对连接起来？
 12. [圆锥截面族](../geometry/constructive_conic_pencil.md)已经有[处处局部可提升的亏格 25 纤维](../geometry/adelic_conic_fibre.md)，两个秩零椭圆商均排除有理提升。能否找到处处局部可提升、两个商还都有非平凡有理像的候选，再求联合 Mordell–Weil 筛？对一般亏格 25 和相切亏格 5 的族，是否有可复用的高度界？
+13. 相切子族中，能否构造满足 Eisenstein 与高斯下降且右侧椭圆商秩至少为 2 的参数，使显式截面以外的一个点给出正的六次幂比值，并让左侧亏格 1 曲线取到相同平方类？高度不超过 1400 的相切参数已经全部排除。[双向提升与排除定理](../geometry/tangent_cover_descent.md)
