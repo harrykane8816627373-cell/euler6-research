@@ -23,6 +23,8 @@ $$
 
 Scholz 反射给出 $r_+\le r_-\le r_++1$。例如，若 $r_-=0$，则秩至多为 2，且当 $d\not\equiv1\bmod4$ 时至多为 1。[Scholz 原文](https://www.digizeitschriften.de/download/pdf/243919689_0166/log20.pdf) · [Cohen–Thorne §2](https://arxiv.org/pdf/1301.3563)。
 
+对 $3\nmid d$ 且 $d$ 为偶数或 $d\equiv1\bmod8$ 的情形，后续由[有限处的三同源像](dyadic_class_selmer.md)直接得到两个 Selmer 群的精确维数。
+
 **配对应用。** 若 $D=u^6+v^6$ 为奇整数且 $u,v\in\mathbb Q^\times$，则 $d=\operatorname{sf}(D)\equiv1\bmod8$。事实上，归一化为一奇一偶的互素整数对后，其和在模 8 为 1，奇平方因子不影响这个类。$M_{D^3}\simeq M_{d^3}$。若 $r_-=0$，由[配对秩下界](mordell_pair_rank.md)得秩恰为 2。此时 $\dim\mathcal S_+=2$、$\dim\mathcal S_-=0$，两个 Selmer 群都由有理点实现，因此 $\Sha(M_{-27d^3})[\hat\phi]=\Sha(M_{d^3})[\phi]=0$。此结论只涉及指定的同源核。它适用于四项和五项中含唯一奇数的每一对。
 
 ## 2. 由差式直接得到 B2 的三次类

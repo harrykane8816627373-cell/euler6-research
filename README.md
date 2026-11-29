@@ -5,9 +5,9 @@
 | 项数 | 当前结论 |
 |---:|---|
 | 2 | 无解，由三次 Fermat 定理推出。 |
-| 3 | 仅 B1、B2 可能，且本原解须有 $f/\gcd(f,a)>100000$。B2 的全部赋值构型都要求 $M_{d^3}$ 秩至少为 3，且相应实二次类数被 3 整除。全局存在性未定。 |
+| 3 | 仅 B1、B2 可能，且本原解须有 $f/\gcd(f,a)>100000$。B2 要求 Mordell 秩至少为 3、实二次类数被 3 整除，奇平方自由部分还要求 2 上方的理想类在类群里可被 3 整除。全局存在性未定。 |
 | 4 | 固定首项后有完整整局部判据。本原解须有至少 3 对满足三个椭圆商各自秩至少 2。全局存在性未定。 |
-| 5 | 所有不等配对的 Mordell 商 $M_{d^3}$ 均须秩至少 2。同 2-赋值的不等配对另强制实二次类数被 3 整除。B1、B2 的四个奇数配对还有类群与 Frobenius 条件。全局存在性未定。 |
+| 5 | 所有不等配对的 Mordell 商 $M_{d^3}$ 均须秩至少 2。同 2-赋值的不等配对强制实二次类数被 3 整除。四个奇数配对各自要求 2 上方的实二次理想类在类群里可被 3 整除。全局存在性未定。 |
 
 ## 证明、文献与代码
 
@@ -27,6 +27,7 @@
 - [统一的三同源类群秩上界与 B2 无分歧三次扩张](descent/scholz_mordell_rank_bound.md)
 - [模 43 等素数的三次分裂检验与共同类群条件](descent/cubic_frobenius_probes.md)
 - [联合二同源、三同源和根数的秩障碍](descent/coupled_two_three_rank.md)
+- [2 上方的理想类、精确三同源 Selmer 维数及配对障碍](descent/dyadic_class_selmer.md)
 - [开簇的 Brauer 群、Kummer 下降和整点区别](geometry/open_adelic_descent.md)
 - [一次独立复核后的文献说明](literature/literature_review.md)
 - [失败路线及后续研究的核心问题](failed_attempts/obstructed_routes.md) · [未证明的问题](conjectures/open_conjectures.md)
@@ -47,6 +48,8 @@ gp -q -f computation/verify_mordell_pair_rank.gp
 gp -q -f computation/verify_scholz_mordell_bound.gp
 gp -q -f computation/verify_cubic_frobenius_probes.gp
 gp -q -f computation/verify_coupled_two_three_rank.gp
+gp -q -f computation/verify_dyadic_class_selmer.gp
+python computation/verify_dyadic_class_selmer.py
 python computation/verify_coupled_two_three_rank.py
 python computation/verify_cubic_frobenius_probes.py
 python computation/verify_scholz_mordell_bound.py
