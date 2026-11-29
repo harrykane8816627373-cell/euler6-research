@@ -13,6 +13,8 @@
 
 - [基础约束、局部点及三项分支定理](theory/independent_round1.md)
 - [七个亏格 2 商、全 Jacobian 和双平方条件](geometry/quotient_catalogue.md)
+- [反例构造 · 圆锥截面、椭圆倍点与七项替换搜索](geometry/constructive_conic_pencil.md)
+- [处处可提升且无有理点的亏格 25 圆锥截面纤维](geometry/adelic_conic_fibre.md)
 - [五项的逐对全局约束、Selmer 类与逐处可解的反例纤维](descent/pair_isogeny.md)
 - [指定 Selmer 类的精确矩阵与无穷排除族](descent/selmer_matrix.md) · [共享素数的跨纤维约束](descent/shared_prime_coupling.md)
 - [旧矩阵之外的本原分解附加行](descent/primitive_factor_rows.md) · [模 2、3、7 的联合符号条件](descent/local_sign_patterns.md)
@@ -53,6 +55,10 @@ gp -q -f computation/verify_coupled_two_three_rank.gp
 gp -q -f computation/verify_dyadic_class_selmer.gp
 gp -q -f computation/verify_primary_reflection_b2.gp
 gp -q -f computation/verify_primary_pair_cycles.gp
+gp -q -f computation/verify_conic_pencil.gp
+gp -s 64000000 -q -f computation/verify_adelic_conic_fibre.gp
+python computation/search_conic_pencil.py --bound 45 --cube-multiples 24 --pencil-multiples 8 --skip-coarse-rejected
+python computation/search_seven_specializations.py --gp gp
 python computation/verify_primary_pair_cycles.py
 python computation/verify_primary_reflection_b2.py
 python computation/verify_dyadic_class_selmer.py

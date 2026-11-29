@@ -11,3 +11,4 @@
 9. [新的三椭圆商秩下界](../descent/mordell_pair_rank.md) 与[实二次域条件](../descent/pair_quadratic_fields.md) 同时作用于共享 2、3 或 7-单位的多组配对。能否利用六次幂总和给出这些配对的共同秩上界，或证明对应的基本单位与 3-挠类条件不能同时满足？
 10. 对奇 $d$、$t=1$ 且通过 [2 上方理想类检验](../descent/dyadic_class_selmer.md)的三项 B2 射线，显式 Selmer 基中唯一待定的 Cassels–Tate 配对条目能否统一计算？偶 $d$ 的对应配对恒零，可以继续研究两个和式类的联合分裂型、[相等 3-赋值的三次迹方程](../descent/primary_reflection_b2.md)和[共线时的平方等式](../descent/cubic_frobenius_probes.md#5-两个代数类共线时的精确归约)。
 11. 能否从五项方程的全局等式证明若干配对必满足[模 7 闭环检验](../descent/primary_pair_cycles.md#3-模-7-的闭环条件)的共同赋值与定号条件？能否用其它素数把不同赋值组的配对连接起来？
+12. [圆锥截面族](../geometry/constructive_conic_pencil.md)已经有[处处局部可提升的亏格 25 纤维](../geometry/adelic_conic_fibre.md)，两个秩零椭圆商均排除有理提升。能否找到处处局部可提升、两个商还都有非平凡有理像的候选，再求联合 Mordell–Weil 筛？对一般亏格 25 和相切亏格 5 的族，是否有可复用的高度界？
