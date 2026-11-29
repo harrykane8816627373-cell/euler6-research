@@ -17,6 +17,9 @@
 - [四坐标的椭圆构造、亏格 61 完整提升与两个扭转商](geometry/elliptic_quadruple_construction.md)
 - [573 个余数的完整局部与算术下降审计](descent/elliptic_residual_audit.md)
 - [联动比例的亏格 41 截面与带符号立方恒等式](geometry/linked_ratio_and_signed_section.md)
+- [双平方参数曲面、亏格 4 纤维与第一层联合筛](geometry/joint_cube_section.md)
+- [可控素因子支撑的余数构造](geometry/controlled_residual_pencils.md)
+- [双平方 Mordell–Weil 筛与 393 个余数的 GMP-ECM 分层](descent/mw_and_ecm_layers.md)
 - [相切子族的双向拼接、两个数域的下降与参数高度下界 1400](geometry/tangent_cover_descent.md)
 - [可提升椭圆点的秩下界、显式截面与模 31 的五对约束](geometry/tangent_mordell_sections.md)
 - [处处可提升且无有理点的亏格 25 圆锥截面纤维](geometry/adelic_conic_fibre.md)
@@ -65,6 +68,14 @@ gp -s 64000000 -q -f computation/verify_elliptic_quadruples.gp
 python computation/search_elliptic_quadruples.py --multiples 7 --polynomial-bound 700
 python computation/audit_elliptic_residuals.py --trial-bound 10000000 --full-bits 155
 gp -s 512000000 -q -f computation/verify_linked_and_cubic.gp
+gp -s 64000000 -q -f computation/verify_joint_geometry.gp
+python computation/verify_controlled_sections.py
+python computation/sieve_double_square_mw.py
+g++ -O3 -std=c++17 computation/find_signed_cube_sections.cpp -o find_signed_cube_sections
+./find_signed_cube_sections 3200 > signed_sections.txt
+python computation/search_joint_cube_sections.py signed_sections.txt
+python computation/audit_elliptic_residuals.py --cache candidates.json --trial-bound 10000000 --full-bits 155
+python computation/ecm_residual_layers.py --candidates candidates.json --factor-cache ecm_blocks.json --report ecm_results.csv
 g++ -O3 -std=c++17 computation/find_small_residuals.cpp -o find_small_residuals
 ./find_small_residuals 300 > small_residuals.txt
 python computation/analyze_small_residuals.py small_residuals.txt --ranks
