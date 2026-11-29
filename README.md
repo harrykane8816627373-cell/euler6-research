@@ -25,6 +25,7 @@
 - [三项方程的秩障碍](descent/k3_cubic_rank.md) · [三同源秩上界与处处局部见证](descent/cubic_rank_bounds.md)
 - [配对的三个椭圆商秩下界](descent/mordell_pair_rank.md) · [实二次域的类群与单位条件](descent/pair_quadratic_fields.md)
 - [统一的三同源类群秩上界与 B2 无分歧三次扩张](descent/scholz_mordell_rank_bound.md)
+- [模 43 等素数的三次分裂检验与共同类群条件](descent/cubic_frobenius_probes.md)
 - [开簇的 Brauer 群、Kummer 下降和整点区别](geometry/open_adelic_descent.md)
 - [一次独立复核后的文献说明](literature/literature_review.md)
 - [失败路线及后续研究的核心问题](failed_attempts/obstructed_routes.md) · [未证明的问题](conjectures/open_conjectures.md)
@@ -43,6 +44,8 @@ gp -q -f computation/verify_cyclotomic_cubes.gp
 gp -q -f computation/verify_twist3_descent.gp
 gp -q -f computation/verify_mordell_pair_rank.gp
 gp -q -f computation/verify_scholz_mordell_bound.gp
+gp -q -f computation/verify_cubic_frobenius_probes.gp
+python computation/verify_cubic_frobenius_probes.py
 python computation/verify_scholz_mordell_bound.py
 python computation/verify_twist3_torsion.py
 python computation/verify_mordell_pair_rank.py
@@ -67,6 +70,7 @@ lean formalization/Round3Local.lean
 lean formalization/Round4Local.lean
 lean formalization/EisensteinLift19.lean
 lean formalization/CancelledPairs13.lean
+lean formalization/CubicFrobenius43.lean
 ~~~
 
 第四轮带参数的命令接受 $f,a$，输出固定余数和阻碍本原整局部表示的素数。通过整局部筛选后，仍须判定是否存在全局整数表示。第三轮带参数的命令检查两项余数的旧矩阵和附加行。独立 Lean 文件使用 Lean 4.28.0 与自带 Std，核验有限余数和组合命题。第一轮证书另以三次 Fermat 定理为参数验证两项无解的归约。全局结论以各节证明为依据。
