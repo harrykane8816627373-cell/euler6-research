@@ -23,6 +23,7 @@
 - [高斯 K3 亏格 1 多截面与无穷多个处处局部可补全的第一层有理点](geometry/gaussian_multisections.md)
 - [右侧形式群、亏格 19 联动曲线与四个椭圆商](geometry/right_first_linked_norm.md)
 - [共享横坐标的亏格 3 商、六个全高度排除与统一立方类](geometry/gaussian_cube_quotient.md)
+- [显式 Mordell 种子、倒数椭圆商与三个未决比例](geometry/gaussian_mordell_anchor.md)
 - [双平方 Mordell–Weil 筛与 393 个余数的 GMP-ECM 分层](descent/mw_and_ecm_layers.md)
 - [相切子族的双向拼接、两个数域的下降与参数高度下界 1400](geometry/tangent_cover_descent.md)
 - [可提升椭圆点的秩下界、显式截面与模 31 的五对约束](geometry/tangent_mordell_sections.md)
