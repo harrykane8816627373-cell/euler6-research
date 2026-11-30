@@ -11,6 +11,9 @@
 
 ## 证明、文献与代码
 
+- [五项原方程的全分支 CRT 穷举](descent/crt_five_search.md)
+- [高斯多截面的右侧整数格与六次幂类匹配](geometry/gaussian_ratio_lattices.md)
+- [两端相消的六次多截面与 Hermite 铅笔](geometry/cc_hermite_pencil.md)
 - [基础约束、局部点及三项分支定理](theory/independent_round1.md)
 - [七个亏格 2 商、全 Jacobian 和双平方条件](geometry/quotient_catalogue.md)
 - [反例构造 · 圆锥截面、椭圆倍点与七项替换搜索](geometry/constructive_conic_pencil.md)

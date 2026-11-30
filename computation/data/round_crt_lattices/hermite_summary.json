@@ -1,0 +1,30 @@
+[
+  {
+    "ratio": [
+      2,
+      1
+    ],
+    "K": 9986,
+    "coefficient_radius": 2,
+    "distinct_primitive_endpoints": 25,
+    "endpoint_pairs_with_signs": 600,
+    "scales": "all nonzero rational scales",
+    "counts": {
+      "excluded_hermite_pencil": 600
+    }
+  },
+  {
+    "ratio": [
+      3,
+      1
+    ],
+    "K": 1083296,
+    "coefficient_radius": 2,
+    "distinct_primitive_endpoints": 25,
+    "endpoint_pairs_with_signs": 600,
+    "scales": "all nonzero rational scales",
+    "counts": {
+      "excluded_hermite_pencil": 600
+    }
+  }
+]
