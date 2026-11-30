@@ -1,0 +1,49 @@
+# 研究交接
+
+目标是找到 $a^6+b^6+c^6+d^6+e^6=f^6$ 的全正整数反例，或严格证明它不存在。五项问题仍未判定。两项无解由三次 Fermat 定理推出，三项和四项仍开放。其它范围见 [研究总览](README.md) 和 [逐轮证据](PROGRESS.md)。
+
+## 现在从哪里继续
+
+| 对象 | 已知范围 | 研究入口 |
+| --- | --- | --- |
+| 固定系数联动族 | $\lambda=1$ 时，$1\le j<i\le10$ 的 31 个既约比例已全高度排除 | [最终证书](geometry/gaussian_six_linear_descent.md) |
+| 可变系数的固定比例纤维 | $i:j=2:1$ 时，分子、分母均不超过 8 的 43 个既约正 $\lambda$ 已全高度排除。最后三个是 $7/8,7/2,7$ | [合并下降](geometry/lambda_cubic_closure.md) |
+| 六次多截面 | $g\le1$ 时，$\deg z=8+2c_0$，$c_0$ 为在 $t=0,\infty$ 首项相消的端点数。两个端点均无首项相消的有理参数分支已排除。505 个一端或两端相消的样本只覆盖明确的有限模板 | [分歧证明、重建与样本](geometry/lambda_degree_six.md) |
+| 高斯第一层和第二层两项余数 | 已有六个实际第一层有理种子，其余数可在每个完备域补全。共同的有理第二层尚未获得，13、109 处要保留分母相消 | [种子](geometry/gaussian_multisections.md#3-可独立检验的六个倍点) · [局部图](geometry/right_first_linked_norm.md#1-修订包复核) |
+| 573 个余数快照 | 连同 GMP-ECM 分层，共 217 个排除，356 个未决。记录的是该有限输入集 | [数据生成与分层](descent/mw_and_ecm_layers.md) |
+
+**优先构造六次多截面。** 在相消端点的六次数域 $\mathbb Q(\alpha)$（$\alpha^6=-K$）里改变原始元，使用它们的次数 6 最小多项式作为端点多项式。上轮模板只用 $s^6+K$ 和少量线性分式变换。对新端点先记录两条次数 24 多项式的模素数分解见证，再把幸存模板送入数域分解和线性重建。GP 可用 `minpoly(Mod(a+a^2,a^6+K),x)` 生成起点，仍要检查次数与互素性。椭圆底曲线的两个三倍纤维若给出非平凡三挠除子类，也尚未被有理参数的证明排除。[自定义模板接口](#自定义六次模板) · [分歧与立方类证明](geometry/lambda_degree_six.md)
+
+**并行设计不同的第二层入口。** 优先用可控素因子支撑的余数找全局平方类种子，保留同一个共享横坐标进入联合筛。若某条纤维严格秩为 2 但只得到一个生成方向，先找独立下降陪集或新的覆盖约简；已有方向同源回来仍是同一点的情况下，扩大倍点界只覆盖原子群。[可控余数族](geometry/controlled_residual_pencils.md) · [联合平方筛](descent/mw_and_ecm_layers.md)
+
+关键符号在不同文件里会复用。联动族取 $d=i^6+j^6$、$K=2d^2+24(ij)^6$、$k_0=3d$、$t=(f+a)/\lambda$、$Z=z/\lambda$、$\mu=1/\lambda$，其中 $(u,v)=(iz,jz)$。闭合证明里的 $D$ 是倒数 Mordell 曲线的常数，六次多截面里的 $D(t)$ 是有理函数。重新拼接代码时先按方程核对常数和挠点的坐标。[归一化](geometry/lambda_multisections.md#1-归一化与七个椭圆商)
+
+## 从新克隆复算
+
+从仓库根目录执行。已复跑的环境是 Python 3.12、SymPy 1.14.0、PARI/GP 2.17.4。若命令行里不是 `gp`，用 `--gp` 传入可执行文件路径。C++17、GMP-ECM 和 Lean 用于各自的历史工具。下面的主证书只需要 Python、SymPy 与 PARI/GP，Python 断言需启用。
+
+```sh
+python -m pip install -r computation/requirements.txt
+python computation/verify_lambda_cubic_closure.py --gp gp --full-grid --report lambda_grid_report.json
+gp -q -f -s 128000000 computation/search_lambda_degree_six.gp
+python computation/probe_degree_six_templates.py computation/examples/degree_six_templates.json --ratio 2 1 --gp gp
+```
+
+合并命令应返回 43 条 `excluded_all_coordinate_heights`。每条报告都带本次返回的证书方法，缺条会报错。七商的单独命令仍有用途，它保留秩区间和三条交给下一阶段的纤维，可重跑秩零边界模型。`verify_all.py` 是较早的证书入口，最新结果由上方命令复算。示例表和报告都是精确有理输入，丢弃生成缓存后可重新计算。[七商与边界命令](geometry/lambda_multisections.md#4-附件复核与实跑范围) · [较早命令目录](README.md#复现)
+
+### 自定义六次模板
+
+复制 [JSON 示例](computation/examples/degree_six_templates.json)，用 `--ratio I J` 指定互素正整数 $I>J$。`numerator`、`denominator` 按常数项起的顺序给出至多七个系数，接受整数和例如 `"2/3"` 的字符串。程序共同清分母；齐次化次数为 6，至少一个多项式必须达到该次数。字段 `numerator_cube`、`denominator_cube` 若给出，则必须是相应端点的非零次数至多 2 的三次幂底数，允许额外的有理常数乘子。省略该字段或写 `null` 表示该端点按首项相消分支处理，相应多项式须是不可约六次式。
+
+用 `--report PATH` 保存重跑所需的参数、系数、状态及时间。`excluded_modular` 报告首个排除素数和失败的四次根组（`quartic=1` 对应 $3k_0^2$，`2` 对应 $k_0^2/3$）。`--skip-modular` 可直跑精确数域阶段来复核筛选。`excluded_cubic_endpoints`、`excluded_number_field`、`excluded_norm_lift` 只适用于给定的有理模板。`invalid_template`、`timeout`、`error` 分别记录，三者任一出现会返回非零退出码。若得到 `integer_counterexample`，GP 与 Python 均会用任意精度复核正性和原六次式，并给出本原顺序 $(a,b,c,d,e,f)$。当前示例预期是一条模筛排除、一条立方端点排除。[模板工具](computation/probe_degree_six_templates.py) · [GP 数域重建](computation/search_lambda_degree_six.gp)
+
+## 可复用环节
+
+| 环节 | 可直接复用的工具 | 验收口径 |
+| --- | --- | --- |
+| 从有限域筛到精确群运算 | [双平方筛](computation/sieve_double_square_mw.py)、[正向与倒数 Mordell 提升](computation/search_lambda_lifts.py) | 输出系数盒、实际用到的非挠点、模筛后余量与精确提升数。保留 $O$ 和倒数图的合法 $x=0$ 约化 |
+| 立方类和六线性下降 | [三同源矩阵](computation/verify_k3_cubic_rank.py)、[Eisenstein 六次类](computation/verify_gaussian_six_linear.py) | 核对参数的平方自由或无立方条件、分母图、挠点纵坐标的缩放。保守上界与精确 Selmer 群分别记录 |
+| 大整数余数 | [互素块审计](computation/audit_elliptic_residuals.py)、[GMP-ECM 分层](computation/ecm_residual_layers.py) | 新因子先做整除与回乘验证；无因子证据时保留未知。分解不完整时仍可使用已经验证的支撑证书 |
+| 最终整数验收 | [精确候选验收](computation/search_elliptic_quadruples.py) 中的 `certify_candidate` | 先清分母并约本原，再逐项核对六次幂、全正和坐标次序 |
+
+每次接手先查 [失败路线](failed_attempts/obstructed_routes.md)，再记录新增的可行窗口、可复算的命令和仍然缺失的提升。把有限搜索的范围写进报告，避免后续重跑同一个系数盒或把有界阴性当作全高度排除。

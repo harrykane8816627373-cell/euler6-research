@@ -43,6 +43,7 @@ probe(i,j,h,e)={
 """
 
 QUOTIENTS = ("J0", "M_-C", "M_C^2", "M_-Ct", "M_Ct^2", "Ef", "Ea")
+LAMBDA_GRID = tuple(sorted({Fraction(p, q) for p in range(1, 9) for q in range(1, 9)}))
 
 
 def constants(i, j, lam):
@@ -59,23 +60,22 @@ def gp_rows(gp, body):
 
 
 def parameter_grid(gp, effort):
-    grid = sorted({Fraction(p, q) for p in range(1, 9) for q in range(1, 9)})
-    params = ','.join(map(str, grid))
+    params = ','.join(map(str, LAMBDA_GRID))
     program = f"foreach([{params}],h,print(probe(2,1,h,{effort})));"
     rows = gp_rows(gp, program)
-    assert len(rows) == len(grid) == 43
-    unresolved = []
-    for lam, (index, ranks, torsion) in zip(grid, rows):
+    assert len(rows) == len(LAMBDA_GRID) == 43
+    results = {}
+    for lam, (index, ranks, torsion) in zip(LAMBDA_GRID, rows):
+        row = {"rank_intervals": ranks}
         if index:
             assert ranks[-1] == [0, 0]
             assert all(len(P) == 1 or P[0][0] == 0 or P[1][0] == 0 for P in torsion)
-            print(f"lambda={lam}: {QUOTIENTS[index-1]} rank=0, torsion order={len(torsion)}")
+            row.update(method="seven_quotients", excluding_quotient=QUOTIENTS[index-1],
+                       torsion_order=len(torsion))
         elif lam == 1:
-            print("lambda=1: excluded by the prior fixed-coefficient certificate")
-        else:
-            print(f"lambda={lam}: unresolved, rank intervals={ranks}")
-            unresolved.append(lam)
-    return unresolved
+            row["method"] = "fixed_coefficient_certificate"
+        results[lam] = row
+    return results
 
 
 def boundary_ranks(gp, bound):
@@ -117,12 +117,24 @@ def main():
     parser.add_argument("--effort", type=int, default=2)
     parser.add_argument("--boundary-bound", type=int, default=10)
     args = parser.parse_args()
+    if not __debug__:
+        parser.error("certificate replay requires Python assertions to be enabled")
     if args.boundary_bound < 2:
         parser.error("--boundary-bound must be at least 2")
     start = perf_counter()
     identities()
-    unresolved = parameter_grid(args.gp, args.effort)
-    print(f"Excluded at all heights: {43-len(unresolved)}/43; unresolved: {unresolved}")
+    results = parameter_grid(args.gp, args.effort)
+    unresolved = []
+    for lam, row in results.items():
+        if row.get("method") == "seven_quotients":
+            print(f"lambda={lam}: {row['excluding_quotient']} rank=0, torsion order={row['torsion_order']}")
+        elif row.get("method") == "fixed_coefficient_certificate":
+            print("lambda=1: excluded by the prior fixed-coefficient certificate")
+        else:
+            unresolved.append(lam)
+            print(f"lambda={lam}: unresolved by seven quotients, rank intervals={row['rank_intervals']}")
+    print(f"Excluded at all heights by this run: {len(results)-len(unresolved)}/{len(results)}; "
+          f"remaining for the cubic certificate: {unresolved}")
     print(f"Grid and identities: {perf_counter()-start:.3f} s")
     boundary_ranks(args.gp, args.boundary_bound)
     print(f"Total: {perf_counter()-start:.3f} s")

@@ -1,6 +1,6 @@
 # 欧拉六次幂方程的算术几何研究
 
-研究正整数方程 $\sum_{i=1}^k x_i^6=f^6$，主问题为 $k=5$，另研究 $k=2,3,4$。本仓库保留来稿的研究目录和计算，并记录独立复核与后续研究。先读 [进展与结果分级](PROGRESS.md)。
+研究正整数方程 $\sum_{i=1}^k x_i^6=f^6$，主问题为 $k=5$，另研究 $k=2,3,4$。本仓库保留来稿的研究目录和计算，并记录独立复核与后续研究。继续研究先读 [研究交接与复算入口](RESEARCH_HANDOFF.md)，逐轮证据见 [进展](PROGRESS.md)。
 
 | 项数 | 当前结论 |
 |---:|---|
@@ -60,10 +60,18 @@
 
 ## 复现
 
-Python 3.12、SymPy 1.14.0、Lean 4.28.0 和 PARI/GP 2.17.4 已实跑。以下命令从仓库根目录执行。
+当前联动族的证书与构造工具可从仓库根目录运行。模板输入格式、失败状态和开放分支见 [研究交接](RESEARCH_HANDOFF.md)。
 
 ~~~sh
-python -m pip install sympy==1.14.0
+python -m pip install -r computation/requirements.txt
+python computation/verify_lambda_cubic_closure.py --gp gp --full-grid
+gp -q -f -s 128000000 computation/search_lambda_degree_six.gp
+python computation/probe_degree_six_templates.py computation/examples/degree_six_templates.json --ratio 2 1 --gp gp
+~~~
+
+以下为历史实验及基础证书目录。Python 3.12、SymPy 1.14.0、Lean 4.28.0 和 PARI/GP 2.17.4 已实跑。
+
+~~~sh
 gp -q -f computation/verify_cyclotomic_cubes.gp
 gp -q -f computation/verify_twist3_descent.gp
 gp -q -f computation/verify_mordell_pair_rank.gp

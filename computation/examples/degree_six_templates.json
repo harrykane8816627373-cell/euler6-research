@@ -1,0 +1,15 @@
+[
+  {
+    "name": "mixed-2-to-1",
+    "numerator": [1, 0, 3, 0, 3, 0, 1],
+    "denominator": [9986, 0, 0, 0, 0, 0, 1],
+    "numerator_cube": [1, 0, 1]
+  },
+  {
+    "name": "two-cubic-endpoints",
+    "numerator": [0, 0, 0, 0, 0, 0, 1],
+    "denominator": [1, 0, 3, 0, 3, 0, 1],
+    "numerator_cube": [0, 0, 1],
+    "denominator_cube": [1, 0, 1]
+  }
+]

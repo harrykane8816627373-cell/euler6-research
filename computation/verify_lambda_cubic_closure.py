@@ -6,6 +6,7 @@ import json
 from fractions import Fraction
 from itertools import product
 from math import prod
+from pathlib import Path
 from time import perf_counter
 
 from sympy import factorint
@@ -16,6 +17,7 @@ from search_seven_specializations import certify_primes
 from verify_gaussian_six_linear import (RAMIFIED, certify_progression, eisenstein_seeds,
                                         linear_allocations, positive_controls)
 from verify_k3_cubic_rank import cubic_rows
+from verify_lambda_multisections import LAMBDA_GRID, identities, parameter_grid
 
 
 LAMBDAS = (Fraction(7, 8), Fraction(7, 2), Fraction(7))
@@ -171,12 +173,9 @@ def controls():
     assert eta**2 == xi*(xi**2-3*D*xi+3*D**2)
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--gp", default="gp")
-    args = parser.parse_args()
-    start = perf_counter()
+def verify_cubic_fibres(gp):
     controls()
+    results = {}
     for lam in LAMBDAS:
         c = 27*65**2-Fraction(9986)/lam**6
         counts, shapes = allowed_t_classes(c)
@@ -188,19 +187,65 @@ def main():
         factors = {int(p): int(e) for p, e in factorint(D).items()}
         assert all(e == 1 for e in factors.values()) and prod(factors) == D
         assert G == Fraction(16, 49)**2
-        classes = cubic_classes(args.gp, lam, factors, D, c, H)
+        classes = cubic_classes(gp, lam, factors, D, c, H)
         print(f"lambda={lam}: t classes {counts} -> {shapes}; D={D}; 3-descent counts={classes}")
+        row = {"method": "cubic_descent", "parameter_D": str(D), "local_class_counts": counts,
+               "mordell_class_counts": classes}
         if lam != 7:
-            certify_twist(args.gp, D)
+            certify_twist(gp, D)
+            row["terminal_certificate"] = "rank_zero_twist"
             print("  Genus-four elliptic twist rank zero with torsion order two.")
         else:
             seed_counts, seeds = eisenstein_seeds(D, factors)
             support_counts, linear = linear_allocations(D, factors)
             assert seeds == [RAMIFIED] and linear == {(1, 864*D, 1, 1, 2, 1)}
             assert (support_counts, linear) == linear_allocations(D, factors, fast=False)
-            certify_progression(args.gp)
+            certify_progression(gp)
+            row.update(terminal_certificate="six_linear_factors", eisenstein_seed_counts=seed_counts,
+                       linear_allocation_counts=support_counts)
             print(f"  Eisenstein seeds={seed_counts}, linear allocations={support_counts}; rank-zero progression.")
+        results[lam] = row
+    return results
+
+
+def verify_combined_grid(gp, cubic):
+    identities()
+    ranks = parameter_grid(gp, effort=2)
+    assert set(ranks) == set(LAMBDA_GRID)
+    assert set(cubic) == set(LAMBDAS) <= set(ranks)
+    rows = []
+    for lam, result in ranks.items():
+        certificates = [result] if result.get("method") == "seven_quotients" else []
+        if lam in cubic:
+            certificates.append(cubic[lam])
+        if not certificates:
+            raise ArithmeticError(f"No all-height certificate returned for lambda={lam}")
+        rows.append({"lambda": str(lam), "status": "excluded_all_coordinate_heights",
+                     "certificates": certificates})
+    return rows
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--gp", default="gp")
+    parser.add_argument("--full-grid", action="store_true", help="combine this descent with the seven elliptic quotients")
+    parser.add_argument("--report", type=Path, help="write the verified full grid as JSON")
+    args = parser.parse_args()
+    if not __debug__:
+        parser.error("certificate replay requires Python assertions to be enabled")
+    if args.report and not args.full_grid:
+        parser.error("--report requires --full-grid")
+    start = perf_counter()
+    cubic = verify_cubic_fibres(args.gp)
     print(f"All three fibres excluded; {perf_counter()-start:.3f} s.")
+    if args.full_grid:
+        rows = verify_combined_grid(args.gp, cubic)
+        print(f"Combined certificates exclude all {len(rows)} linked fibres at all coordinate heights; "
+              f"{perf_counter()-start:.3f} s total.")
+        if args.report:
+            report = {"schema_version": 1, "linked_ratio": [2, 1], "max_lambda_numerator": 8,
+                      "max_lambda_denominator": 8, "fibres": rows}
+            args.report.write_text(json.dumps(report, indent=2)+"\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
