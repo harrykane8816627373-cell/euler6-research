@@ -1,0 +1,25 @@
+[
+  {
+    "name": "weighted_sextic_genus_one",
+    "equations": [
+      {"name": "r", "power": 2, "numerator": ["-1/2", "15/8", "1/2"]},
+      {"name": "s", "power": 2, "numerator": ["-1/2", "-15/8", "1/2"]},
+      {"name": "u", "power": 2, "numerator": ["-16/17", 0, "1/17"]},
+      {"name": "v", "power": 2, "numerator": ["-1/17", 0, "16/17"]}
+    ],
+    "specialize": ["33/4"]
+  },
+  {
+    "name": "constant_square_class_obstruction",
+    "equations": [
+      {"name": "x", "power": 2, "numerator": [0, 1]},
+      {"name": "y", "power": 2, "numerator": [0, 2]}
+    ]
+  },
+  {
+    "name": "mixed_inertia_at_infinity",
+    "equations": [
+      {"name": "x", "power": 6, "numerator": [0, -1, 1]}
+    ]
+  }
+]

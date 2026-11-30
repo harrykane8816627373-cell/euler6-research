@@ -1,0 +1,162 @@
+[
+  {
+    "name": "weighted_sextic_genus_one",
+    "geometric_degree": 8,
+    "genus_per_geometric_component": 1,
+    "ranks": {
+      "2": 3,
+      "3": 0
+    },
+    "branches": [
+      {
+        "factor": [
+          "-1/4",
+          "1"
+        ],
+        "degree": 1,
+        "inertia": 2
+      },
+      {
+        "factor": [
+          "-4",
+          "1"
+        ],
+        "degree": 1,
+        "inertia": 2
+      },
+      {
+        "factor": [
+          "1/4",
+          "1"
+        ],
+        "degree": 1,
+        "inertia": 2
+      },
+      {
+        "factor": [
+          "4",
+          "1"
+        ],
+        "degree": 1,
+        "inertia": 2
+      }
+    ],
+    "constant_relations": [
+      {
+        "power": 2,
+        "relation": {
+          "r": 1,
+          "s": 1,
+          "u": 1,
+          "v": 1
+        },
+        "constant": "4/289",
+        "is_rational_power": true
+      }
+    ],
+    "constant_obstruction": false,
+    "roots_over_Q_t": {},
+    "specializations": [
+      {
+        "t": "33/4",
+        "all_lift": true,
+        "equations": [
+          {
+            "name": "r",
+            "value": "49",
+            "root": "7"
+          },
+          {
+            "name": "s",
+            "value": "289/16",
+            "root": "17/4"
+          },
+          {
+            "name": "u",
+            "value": "49/16",
+            "root": "7/4"
+          },
+          {
+            "name": "v",
+            "value": "64",
+            "root": "8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "constant_square_class_obstruction",
+    "geometric_degree": 2,
+    "genus_per_geometric_component": 0,
+    "ranks": {
+      "2": 1,
+      "3": 0
+    },
+    "branches": [
+      {
+        "factor": [
+          "0",
+          "1"
+        ],
+        "degree": 1,
+        "inertia": 2
+      },
+      {
+        "place": "infinity",
+        "degree": 1,
+        "inertia": 2
+      }
+    ],
+    "constant_relations": [
+      {
+        "power": 2,
+        "relation": {
+          "x": 1,
+          "y": 1
+        },
+        "constant": "2",
+        "is_rational_power": false
+      }
+    ],
+    "constant_obstruction": true,
+    "roots_over_Q_t": {},
+    "specializations": []
+  },
+  {
+    "name": "mixed_inertia_at_infinity",
+    "geometric_degree": 6,
+    "genus_per_geometric_component": 2,
+    "ranks": {
+      "2": 1,
+      "3": 1
+    },
+    "branches": [
+      {
+        "factor": [
+          "-1",
+          "1"
+        ],
+        "degree": 1,
+        "inertia": 6
+      },
+      {
+        "factor": [
+          "0",
+          "1"
+        ],
+        "degree": 1,
+        "inertia": 6
+      },
+      {
+        "place": "infinity",
+        "degree": 1,
+        "inertia": 3
+      }
+    ],
+    "constant_relations": [],
+    "constant_obstruction": false,
+    "roots_over_Q_t": {},
+    "specializations": []
+  }
+]

@@ -9,5 +9,7 @@
 | [`join_residual_sixth_classes.py`](join_residual_sixth_classes.py) | 重建第一层余数并独立生成右侧比例。局部键匹配后用精确开方恢复有理缩放 | 档案和新倍点的有限比例盒。可复用余数生成函数和带分母正对照。[命令](../geometry/gaussian_ratio_lattices.md#匹配独立生成的比例与余数) |
 | [`search_projective_ratio_cover.py`](search_projective_ratio_cover.py) | 精确余数，输出惰性赋值证书或带逐项高度的格报告。可用 `--retry-from` 续算 | 普通有限斜率、无穷斜率及分母相消共同进入格。全高度排除和有限阴性有各自的状态。[证明和命令](../descent/projective_ratio_cover.md) |
 | [`sieve_cc_hermite.py`](sieve_cc_hermite.py) | 由六次数域中的原始元生成两端，对整体范数做插值与公因式检验 | 两端均相消且底曲线可有理参数化的六次多截面。对已给端点一次覆盖全部相对缩放。[证明和命令](../geometry/cc_hermite_pencil.md) |
+| [`power_lift_cover.py`](power_lift_cover.py) | 输入一元有理函数及平方、立方或六次幂要求，计算覆盖次数、亏格和常数幂类，并检验指定参数 | 可复用的 Kummer 覆盖诊断。有幂根时输出有理函数因子式。[示例输入](examples/power_lift_covers.json) · [复算](../geometry/automatic_sextic_lifts.md#工具与复算) |
+| [`verify_weighted_sextic_lift.py`](verify_weighted_sextic_lift.py) | 生成正加权族，核验非挠点，对无权缩放和剩余参数做精确搜索 | 四平方共享分支，包含 2、3、7 进证书及 $34/15$ 族的参数搜索。[证明和命令](../geometry/automatic_sextic_lifts.md) |
 
 验收反例始终使用 [`certify_candidate`](search_elliptic_quadruples.py)，清分母并约成 $(a,b,c,d,e,f)$ 的本原正整数，再用任意精度核对原式。若某计算只通过局部条件或命中预算，应在记录中保留它的实际状态。
