@@ -21,6 +21,7 @@
 - [可控素因子支撑的余数构造](geometry/controlled_residual_pencils.md)
 - [高斯范数族的处处局部构造与第一层 K3 曲面](geometry/adelic_gaussian_pencils.md)
 - [高斯 K3 亏格 1 多截面与无穷多个处处局部可补全的第一层有理点](geometry/gaussian_multisections.md)
+- [右侧形式群、亏格 19 联动曲线与四个椭圆商](geometry/right_first_linked_norm.md)
 - [双平方 Mordell–Weil 筛与 393 个余数的 GMP-ECM 分层](descent/mw_and_ecm_layers.md)
 - [相切子族的双向拼接、两个数域的下降与参数高度下界 1400](geometry/tangent_cover_descent.md)
 - [可提升椭圆点的秩下界、显式截面与模 31 的五对约束](geometry/tangent_mordell_sections.md)

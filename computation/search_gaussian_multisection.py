@@ -181,10 +181,15 @@ def check_local_lemma(curve):
         assert rational_reduction(D,p,modulus,allowed)
 
 
-def verify_certificates():
+def witness_seed():
     curve = Curve.from_c(-1,Fraction(423,1372))
     point = (Fraction(70043560575362113275,337561),
              Fraction(82301628894176097791550996480,196122941))
+    return curve,point
+
+
+def verify_certificates():
+    curve,point = witness_seed()
     x,y = point
     assert y*y==x*(x+curve.a)*(x+curve.b)
     assert (9*x+3*(curve.a+curve.b)).denominator>1  # Nagell–Lutz on the short integral model.
