@@ -1,0 +1,3586 @@
+{
+  "summary": {
+    "inputs": 163,
+    "scanned_from": 4001,
+    "height_cap": 1000000,
+    "trial_bound": 100000,
+    "max_lattices": 2048,
+    "row_budget": 120000,
+    "counts": {
+      "no_match_in_box": 160,
+      "budget_below_search_floor": 3
+    },
+    "tested_pairs": 1976454,
+    "exact_checks": 0
+  },
+  "rows": [
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        19373,
+        937,
+        19,
+        109,
+        7
+      ],
+      "necessary_minimum_height": 9646,
+      "tested_through": 1000000,
+      "tested_pairs": 588,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        34781,
+        10920,
+        8190,
+        24360
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        181,
+        43,
+        97,
+        19,
+        13
+      ],
+      "necessary_minimum_height": 1409,
+      "tested_through": 212329,
+      "tested_pairs": 18002,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        34781,
+        8190,
+        18480,
+        21252
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        277,
+        97,
+        19,
+        13,
+        7
+      ],
+      "necessary_minimum_height": 331,
+      "tested_through": 106399,
+      "tested_pairs": 16221,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        34781,
+        8190,
+        18480,
+        21252
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        6133,
+        97,
+        19,
+        109
+      ],
+      "necessary_minimum_height": 972,
+      "tested_through": 313416,
+      "tested_pairs": 19404,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        34781,
+        18480,
+        10920,
+        21252
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        389,
+        409,
+        19,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 1017,
+      "tested_through": 424506,
+      "tested_pairs": 16213,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        38191,
+        33726,
+        6216,
+        16506
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 576,
+      "lattice_primes": [
+        3637,
+        661,
+        101,
+        43,
+        19,
+        7
+      ],
+      "necessary_minimum_height": 36479,
+      "tested_through": 1000000,
+      "tested_pairs": 105,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        38191,
+        33726,
+        6216,
+        16506
+      ],
+      "multiple": 21
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        233,
+        19,
+        73,
+        61
+      ],
+      "necessary_minimum_height": 184,
+      "tested_through": 49336,
+      "tested_pairs": 19758,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        38191,
+        33726,
+        7266,
+        16506
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        137,
+        109,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 152,
+      "tested_through": 30123,
+      "tested_pairs": 17354,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        39779,
+        12516,
+        22008,
+        37506
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        29,
+        5,
+        19,
+        37,
+        73
+      ],
+      "necessary_minimum_height": 537,
+      "tested_through": 67292,
+      "tested_pairs": 15743,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        66029,
+        12264,
+        20916,
+        58758
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        89,
+        37,
+        73,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 184,
+      "tested_through": 31742,
+      "tested_pairs": 14284,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        67681,
+        65100,
+        32046,
+        35574
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        7477,
+        149,
+        277,
+        43,
+        29,
+        19,
+        7
+      ],
+      "necessary_minimum_height": 198514,
+      "tested_through": 1000000,
+      "tested_pairs": 9,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        70513,
+        13314,
+        21672,
+        26040
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        3793,
+        13,
+        43,
+        19,
+        31
+      ],
+      "necessary_minimum_height": 5780,
+      "tested_through": 981309,
+      "tested_pairs": 17406,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        70513,
+        26040,
+        13314,
+        21672
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        761,
+        29,
+        19,
+        61,
+        31
+      ],
+      "necessary_minimum_height": 2398,
+      "tested_through": 265687,
+      "tested_pairs": 18345,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        70513,
+        57246,
+        13314,
+        21672
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        521,
+        157,
+        73,
+        19,
+        43
+      ],
+      "necessary_minimum_height": 2916,
+      "tested_through": 434219,
+      "tested_pairs": 18337,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        78919,
+        13776,
+        26124,
+        38598
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        2969,
+        457,
+        229,
+        73,
+        19,
+        7
+      ],
+      "necessary_minimum_height": 77975,
+      "tested_through": 1000000,
+      "tested_pairs": 131,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        78919,
+        38598,
+        13776,
+        26124
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        881,
+        193,
+        19,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 2211,
+      "tested_through": 445288,
+      "tested_pairs": 17349,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        78919,
+        13776,
+        38598,
+        75978
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1920,
+      "lattice_primes": [
+        31393,
+        19,
+        73,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 1284,
+      "tested_through": 395118,
+      "tested_pairs": 14232,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        78919,
+        13776,
+        38598,
+        75978
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1200,
+      "lattice_primes": [
+        19,
+        73,
+        109
+      ],
+      "necessary_minimum_height": 16,
+      "tested_through": 0,
+      "tested_pairs": 0,
+      "exact_checks": 0,
+      "status": "budget_below_search_floor",
+      "seed": [
+        78919,
+        38598,
+        13776,
+        75978
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        43,
+        19,
+        13,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 52,
+      "tested_through": 47747,
+      "tested_pairs": 16527,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        97081,
+        37401,
+        31752,
+        69930
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        1093,
+        397,
+        113,
+        229,
+        19,
+        17
+      ],
+      "necessary_minimum_height": 62737,
+      "tested_through": 1000000,
+      "tested_pairs": 137,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        108805,
+        17178,
+        53676,
+        85512
+      ],
+      "multiple": 15
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        9397,
+        2161,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 5584,
+      "tested_through": 909235,
+      "tested_pairs": 18036,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        108805,
+        65856,
+        17178,
+        85512
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        81853,
+        19,
+        109,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 6676,
+      "tested_through": 845017,
+      "tested_pairs": 14424,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        108805,
+        65856,
+        53676,
+        85512
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        19,
+        73,
+        61,
+        7
+      ],
+      "necessary_minimum_height": 56,
+      "tested_through": 8308,
+      "tested_pairs": 12673,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        108805,
+        65856,
+        53676,
+        94038
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        181,
+        53,
+        43,
+        97,
+        29,
+        19,
+        7
+      ],
+      "necessary_minimum_height": 288843,
+      "tested_through": 1000000,
+      "tested_pairs": 3,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        123943,
+        66402,
+        12684,
+        73122
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        5,
+        19,
+        109,
+        73
+      ],
+      "necessary_minimum_height": 54,
+      "tested_through": 21218,
+      "tested_pairs": 15550,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        123943,
+        66402,
+        12684,
+        111783
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        4597,
+        19,
+        109,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 1594,
+      "tested_through": 199568,
+      "tested_pairs": 14430,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        125945,
+        85680,
+        41622,
+        62664
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        43,
+        19,
+        17,
+        37,
+        73
+      ],
+      "necessary_minimum_height": 579,
+      "tested_through": 67350,
+      "tested_pairs": 17820,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        125945,
+        85680,
+        41622,
+        62664
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        2729,
+        421,
+        13,
+        17,
+        37
+      ],
+      "necessary_minimum_height": 8623,
+      "tested_through": 1000000,
+      "tested_pairs": 1833,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        125945,
+        62664,
+        41622,
+        116382
+      ],
+      "multiple": 3
+    },
+    {
+      "lattices": 640,
+      "lattice_primes": [
+        9689,
+        53,
+        5,
+        19,
+        109,
+        7
+      ],
+      "necessary_minimum_height": 26085,
+      "tested_through": 1000000,
+      "tested_pairs": 518,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        125945,
+        85680,
+        41622,
+        87276
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        8161,
+        43,
+        5,
+        19,
+        37,
+        7
+      ],
+      "necessary_minimum_height": 5176,
+      "tested_through": 1000000,
+      "tested_pairs": 2675,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        125945,
+        85680,
+        87276,
+        116382
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 640,
+      "lattice_primes": [
+        61,
+        43,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 1,
+      "tested_through": 23436,
+      "tested_pairs": 11330,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        127195,
+        113442,
+        14616,
+        101346
+      ],
+      "multiple": 3
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        4177,
+        19,
+        37,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 351,
+      "tested_through": 157989,
+      "tested_pairs": 14074,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        130783,
+        29190,
+        72030,
+        83034
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        19,
+        37,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 53,
+      "tested_through": 9183,
+      "tested_pairs": 13464,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        130783,
+        29190,
+        72030,
+        83034
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        181,
+        43,
+        73,
+        19,
+        37
+      ],
+      "necessary_minimum_height": 1156,
+      "tested_through": 178909,
+      "tested_pairs": 18742,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        130783,
+        29190,
+        72030,
+        83034
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        73,
+        109,
+        7
+      ],
+      "necessary_minimum_height": 15,
+      "tested_through": 0,
+      "tested_pairs": 0,
+      "exact_checks": 0,
+      "status": "budget_below_search_floor",
+      "seed": [
+        141709,
+        79884,
+        52164,
+        112350
+      ],
+      "multiple": 3
+    },
+    {
+      "lattices": 1920,
+      "lattice_primes": [
+        61,
+        19,
+        109,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 95,
+      "tested_through": 21371,
+      "tested_pairs": 13773,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        141709,
+        114198,
+        75180,
+        112350
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        1201,
+        43,
+        19,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 1053,
+      "tested_through": 245484,
+      "tested_pairs": 16780,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        144175,
+        114772,
+        6048,
+        41370
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        43,
+        19,
+        61,
+        73
+      ],
+      "necessary_minimum_height": 93,
+      "tested_through": 16843,
+      "tested_pairs": 17736,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        144175,
+        114772,
+        41370,
+        131292
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        53,
+        43,
+        109,
+        37,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 215,
+      "tested_through": 136368,
+      "tested_pairs": 13449,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        145681,
+        56364,
+        56826,
+        134232
+      ],
+      "multiple": 3
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        6481,
+        281,
+        61,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 7994,
+      "tested_through": 1000000,
+      "tested_pairs": 1278,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        145681,
+        134232,
+        56364,
+        56826
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        35533,
+        337,
+        19,
+        109
+      ],
+      "necessary_minimum_height": 8938,
+      "tested_through": 1000000,
+      "tested_pairs": 10046,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        152041,
+        58674,
+        30996,
+        81690
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        653,
+        19,
+        37,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 1527,
+      "tested_through": 167399,
+      "tested_pairs": 16840,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        172129,
+        38052,
+        46158,
+        155568
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1920,
+      "lattice_primes": [
+        773,
+        19,
+        109,
+        37,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 3255,
+      "tested_through": 323322,
+      "tested_pairs": 13683,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        172129,
+        107436,
+        41664,
+        46158
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        19,
+        37,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 53,
+      "tested_through": 9183,
+      "tested_pairs": 13464,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        172129,
+        41664,
+        46158,
+        155568
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        20173,
+        43,
+        19,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 6242,
+      "tested_through": 1000000,
+      "tested_pairs": 16547,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        173905,
+        87486,
+        3486,
+        130326
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 576,
+      "lattice_primes": [
+        1733,
+        193,
+        19,
+        37,
+        7
+      ],
+      "necessary_minimum_height": 5856,
+      "tested_through": 636282,
+      "tested_pairs": 17319,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        173905,
+        130326,
+        3486,
+        93240
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        11953,
+        137,
+        19,
+        109,
+        7
+      ],
+      "necessary_minimum_height": 9619,
+      "tested_through": 1000000,
+      "tested_pairs": 6024,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        177125,
+        94458,
+        17892,
+        142674
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        5,
+        277,
+        241,
+        37,
+        7
+      ],
+      "necessary_minimum_height": 1131,
+      "tested_through": 414926,
+      "tested_pairs": 14727,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        177125,
+        94458,
+        127428,
+        142674
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1920,
+      "lattice_primes": [
+        953,
+        43,
+        19,
+        37,
+        73
+      ],
+      "necessary_minimum_height": 713,
+      "tested_through": 466100,
+      "tested_pairs": 18635,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        185659,
+        3528,
+        70644,
+        173670
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        293,
+        19,
+        73,
+        109
+      ],
+      "necessary_minimum_height": 269,
+      "tested_through": 59210,
+      "tested_pairs": 19286,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        185659,
+        173670,
+        3528,
+        117600
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        3137,
+        229,
+        19,
+        73,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 10805,
+      "tested_through": 1000000,
+      "tested_pairs": 6801,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        194395,
+        133560,
+        147756,
+        176778
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        48761,
+        97,
+        19,
+        109,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 33015,
+      "tested_through": 1000000,
+      "tested_pairs": 684,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        201133,
+        20034,
+        31962,
+        99918
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        19861,
+        61,
+        19,
+        17,
+        31
+      ],
+      "necessary_minimum_height": 121,
+      "tested_through": 732192,
+      "tested_pairs": 12675,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        204737,
+        47418,
+        47628,
+        98280
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        1097,
+        157,
+        19,
+        109,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 4571,
+      "tested_through": 847477,
+      "tested_pairs": 13704,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        204737,
+        204008,
+        47418,
+        59724
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        1657,
+        613,
+        337,
+        19,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 3046,
+      "tested_through": 1000000,
+      "tested_pairs": 1662,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        204737,
+        91560,
+        47418,
+        98280
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        181,
+        19,
+        109,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 256,
+      "tested_through": 32277,
+      "tested_pairs": 14018,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        204737,
+        98280,
+        47418,
+        91560
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        49537,
+        43,
+        19,
+        109,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 15679,
+      "tested_through": 1000000,
+      "tested_pairs": 1540,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        208289,
+        171444,
+        5754,
+        32592
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 768,
+      "lattice_primes": [
+        2273,
+        109,
+        5,
+        19,
+        13,
+        7
+      ],
+      "necessary_minimum_height": 12177,
+      "tested_through": 1000000,
+      "tested_pairs": 3440,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        208289,
+        32592,
+        171444,
+        195636
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 960,
+      "lattice_primes": [
+        11689,
+        43,
+        5,
+        109,
+        7
+      ],
+      "necessary_minimum_height": 1379,
+      "tested_through": 975077,
+      "tested_pairs": 14241,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        208289,
+        195636,
+        32592,
+        171444
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        3877,
+        277,
+        19,
+        109
+      ],
+      "necessary_minimum_height": 2206,
+      "tested_through": 419856,
+      "tested_pairs": 19576,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        210215,
+        3966,
+        35070,
+        145026
+      ],
+      "multiple": 3
+    },
+    {
+      "lattices": 1536,
+      "lattice_primes": [
+        2617,
+        61,
+        43,
+        19,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 1851,
+      "tested_through": 1000000,
+      "tested_pairs": 8104,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        212405,
+        98532,
+        83748,
+        191814
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 576,
+      "lattice_primes": [
+        3061,
+        43,
+        19,
+        37,
+        7
+      ],
+      "necessary_minimum_height": 1768,
+      "tested_through": 395899,
+      "tested_pairs": 16824,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        212405,
+        98532,
+        83748,
+        191814
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        53,
+        19,
+        37,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 624,
+      "tested_through": 47789,
+      "tested_pairs": 16470,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        212405,
+        176148,
+        98532,
+        191814
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1440,
+      "lattice_primes": [
+        19,
+        109,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 42,
+      "tested_through": 10507,
+      "tested_pairs": 14531,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        221959,
+        99225,
+        53592,
+        105504
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 960,
+      "lattice_primes": [
+        233,
+        181,
+        19,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 508,
+      "tested_through": 204218,
+      "tested_pairs": 17111,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        221959,
+        99225,
+        105504,
+        214788
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1440,
+      "lattice_primes": [
+        2417,
+        19,
+        109,
+        73
+      ],
+      "necessary_minimum_height": 675,
+      "tested_through": 194134,
+      "tested_pairs": 19622,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        227653,
+        4326,
+        14028,
+        26460
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        6961,
+        613,
+        19,
+        37,
+        7
+      ],
+      "necessary_minimum_height": 6244,
+      "tested_through": 1000000,
+      "tested_pairs": 10115,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        227653,
+        14028,
+        173691,
+        185304
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        1193,
+        1181,
+        19,
+        37,
+        61
+      ],
+      "necessary_minimum_height": 17304,
+      "tested_through": 1000000,
+      "tested_pairs": 2650,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        227653,
+        14028,
+        173691,
+        185304
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1536,
+      "lattice_primes": [
+        3557,
+        43,
+        19,
+        109,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 6555,
+      "tested_through": 1000000,
+      "tested_pairs": 10559,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        227653,
+        173691,
+        14028,
+        185304
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        101,
+        19,
+        109,
+        13,
+        7
+      ],
+      "necessary_minimum_height": 392,
+      "tested_through": 83233,
+      "tested_pairs": 16033,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        227959,
+        67158,
+        69258,
+        191058
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        43,
+        19,
+        13,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 52,
+      "tested_through": 47077,
+      "tested_pairs": 16180,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        227959,
+        69258,
+        67158,
+        191058
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 576,
+      "lattice_primes": [
+        661,
+        19,
+        109,
+        7
+      ],
+      "necessary_minimum_height": 225,
+      "tested_through": 39786,
+      "tested_pairs": 17701,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        234571,
+        220920,
+        107562,
+        190008
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 1536,
+      "lattice_primes": [
+        3517,
+        61,
+        43,
+        31,
+        7
+      ],
+      "necessary_minimum_height": 2233,
+      "tested_through": 599648,
+      "tested_pairs": 17164,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        236323,
+        95802,
+        86436,
+        176778
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        2069,
+        1033,
+        43,
+        97,
+        19,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 154528,
+      "tested_through": 1000000,
+      "tested_pairs": 29,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        239147,
+        134022,
+        70308,
+        76776
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 768,
+      "lattice_primes": [
+        43,
+        19,
+        13,
+        37,
+        7
+      ],
+      "necessary_minimum_height": 27,
+      "tested_through": 49209,
+      "tested_pairs": 17039,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        244537,
+        89544,
+        162078,
+        181230
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 1280,
+      "lattice_primes": [
+        53,
+        43,
+        19,
+        109,
+        13
+      ],
+      "necessary_minimum_height": 38,
+      "tested_through": 138903,
+      "tested_pairs": 18062,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        244537,
+        181230,
+        89544,
+        162078
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        269,
+        733,
+        97,
+        19,
+        37
+      ],
+      "necessary_minimum_height": 4300,
+      "tested_through": 1000000,
+      "tested_pairs": 17718,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        248743,
+        79548,
+        114282,
+        128226
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        2473,
+        19,
+        73,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 454,
+      "tested_through": 120453,
+      "tested_pairs": 14459,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        248743,
+        79548,
+        128226,
+        160356
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        3673,
+        2437,
+        613,
+        29,
+        19,
+        7
+      ],
+      "necessary_minimum_height": 202434,
+      "tested_through": 1000000,
+      "tested_pairs": 18,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        248743,
+        128226,
+        79548,
+        160356
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        5,
+        19,
+        37,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 172,
+      "tested_through": 33319,
+      "tested_pairs": 14221,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        248743,
+        114282,
+        128226,
+        158718
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        101,
+        19,
+        73,
+        61
+      ],
+      "necessary_minimum_height": 136,
+      "tested_through": 32284,
+      "tested_pairs": 19101,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        249031,
+        15225,
+        64806,
+        150276
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 576,
+      "lattice_primes": [
+        5861,
+        229,
+        43,
+        109,
+        19,
+        7
+      ],
+      "necessary_minimum_height": 46668,
+      "tested_through": 1000000,
+      "tested_pairs": 158,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        249031,
+        150276,
+        40656,
+        64806
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        821,
+        19,
+        73,
+        61
+      ],
+      "necessary_minimum_height": 468,
+      "tested_through": 91558,
+      "tested_pairs": 19386,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        249031,
+        64806,
+        51660,
+        150276
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        1801,
+        61,
+        73,
+        19,
+        7
+      ],
+      "necessary_minimum_height": 3373,
+      "tested_through": 510825,
+      "tested_pairs": 17352,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        268843,
+        88620,
+        60438,
+        251118
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 576,
+      "lattice_primes": [
+        43,
+        19,
+        17,
+        73,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 233,
+      "tested_through": 81765,
+      "tested_pairs": 14081,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        268843,
+        251118,
+        60438,
+        150486
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        6229,
+        1621,
+        19,
+        109
+      ],
+      "necessary_minimum_height": 6585,
+      "tested_through": 1000000,
+      "tested_pairs": 11798,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        270715,
+        249627,
+        378,
+        38808
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 1920,
+      "lattice_primes": [
+        541,
+        43,
+        73,
+        31
+      ],
+      "necessary_minimum_height": 175,
+      "tested_through": 50860,
+      "tested_pairs": 18615,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        279073,
+        244020,
+        44982,
+        188216
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        61,
+        19,
+        109,
+        37
+      ],
+      "necessary_minimum_height": 160,
+      "tested_through": 18995,
+      "tested_pairs": 17586,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        279073,
+        139167,
+        145698,
+        244020
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 1280,
+      "lattice_primes": [
+        281,
+        5,
+        19,
+        109,
+        31
+      ],
+      "necessary_minimum_height": 1728,
+      "tested_through": 413120,
+      "tested_pairs": 15686,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        279073,
+        244020,
+        145698,
+        233100
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        937,
+        5,
+        19,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 1034,
+      "tested_through": 167703,
+      "tested_pairs": 14934,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        283501,
+        137004,
+        9324,
+        47922
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 960,
+      "lattice_primes": [
+        7213,
+        19,
+        17,
+        109,
+        7
+      ],
+      "necessary_minimum_height": 3941,
+      "tested_through": 427632,
+      "tested_pairs": 16430,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        283501,
+        47922,
+        9324,
+        163842
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        20149,
+        313,
+        19,
+        13,
+        7
+      ],
+      "necessary_minimum_height": 7991,
+      "tested_through": 1000000,
+      "tested_pairs": 6127,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        289549,
+        234486,
+        185430,
+        229005
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        20341,
+        2293,
+        61,
+        13
+      ],
+      "necessary_minimum_height": 35511,
+      "tested_through": 1000000,
+      "tested_pairs": 224,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        289549,
+        220584,
+        214410,
+        234486
+      ],
+      "multiple": 9
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        2053,
+        277,
+        19,
+        109
+      ],
+      "necessary_minimum_height": 1869,
+      "tested_through": 305985,
+      "tested_pairs": 19715,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        294955,
+        238014,
+        37611,
+        121464
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 576,
+      "lattice_primes": [
+        433,
+        229,
+        43,
+        41,
+        19,
+        7
+      ],
+      "necessary_minimum_height": 4455,
+      "tested_through": 1000000,
+      "tested_pairs": 5891,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        296917,
+        25242,
+        35532,
+        89880
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        389,
+        43,
+        19,
+        73,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 1448,
+      "tested_through": 380779,
+      "tested_pairs": 13905,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        296917,
+        144102,
+        25242,
+        200088
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        541,
+        43,
+        19,
+        61,
+        7
+      ],
+      "necessary_minimum_height": 589,
+      "tested_through": 148784,
+      "tested_pairs": 16356,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        296917,
+        144102,
+        25242,
+        200088
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 576,
+      "lattice_primes": [
+        5077,
+        19,
+        109,
+        7
+      ],
+      "necessary_minimum_height": 200,
+      "tested_through": 108887,
+      "tested_pairs": 17281,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        296917,
+        200088,
+        25242,
+        144102
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 960,
+      "lattice_primes": [
+        14449,
+        43,
+        19,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 5311,
+      "tested_through": 786903,
+      "tested_pairs": 16841,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        296917,
+        200088,
+        25242,
+        144102
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        109,
+        19,
+        73,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 245,
+      "tested_through": 25127,
+      "tested_pairs": 13739,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        297329,
+        48888,
+        67410,
+        253806
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1440,
+      "lattice_primes": [
+        2389,
+        19,
+        37,
+        73
+      ],
+      "necessary_minimum_height": 675,
+      "tested_through": 89797,
+      "tested_pairs": 18356,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        297329,
+        114828,
+        67410,
+        198156
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 1920,
+      "lattice_primes": [
+        19,
+        37,
+        73,
+        31
+      ],
+      "necessary_minimum_height": 27,
+      "tested_through": 8945,
+      "tested_pairs": 14582,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        297329,
+        114828,
+        67410,
+        198156
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 960,
+      "lattice_primes": [
+        197,
+        19,
+        37,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 1285,
+      "tested_through": 1000000,
+      "tested_pairs": 11409,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        297329,
+        114828,
+        67410,
+        198156
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        953,
+        349,
+        41,
+        19,
+        109,
+        7
+      ],
+      "necessary_minimum_height": 29772,
+      "tested_through": 1000000,
+      "tested_pairs": 1387,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        297329,
+        198156,
+        67410,
+        114828
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        641,
+        41,
+        19,
+        109,
+        31
+      ],
+      "necessary_minimum_height": 1181,
+      "tested_through": 389955,
+      "tested_pairs": 18547,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        297329,
+        198156,
+        67410,
+        114828
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1920,
+      "lattice_primes": [
+        19,
+        109,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 44,
+      "tested_through": 8439,
+      "tested_pairs": 12562,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        297329,
+        198156,
+        67410,
+        253806
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        12409,
+        43,
+        41,
+        19,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 13870,
+      "tested_through": 1000000,
+      "tested_pairs": 1338,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        305825,
+        244062,
+        96810,
+        131544
+      ],
+      "multiple": 3
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        43,
+        19,
+        109,
+        37,
+        7
+      ],
+      "necessary_minimum_height": 284,
+      "tested_through": 54494,
+      "tested_pairs": 17740,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        305825,
+        244062,
+        131544,
+        207228
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        23293,
+        109,
+        19,
+        17,
+        37,
+        7
+      ],
+      "necessary_minimum_height": 6492,
+      "tested_through": 1000000,
+      "tested_pairs": 1790,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        307553,
+        47082,
+        150738,
+        250866
+      ],
+      "multiple": 3
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        41269,
+        541,
+        19,
+        73
+      ],
+      "necessary_minimum_height": 3510,
+      "tested_through": 1000000,
+      "tested_pairs": 7969,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        319799,
+        92064,
+        106848,
+        242256
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        4177,
+        709,
+        43,
+        19,
+        37
+      ],
+      "necessary_minimum_height": 12830,
+      "tested_through": 1000000,
+      "tested_pairs": 2687,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        319799,
+        262647,
+        95172,
+        106848
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 648,
+      "lattice_primes": [
+        19,
+        109,
+        61
+      ],
+      "necessary_minimum_height": 48,
+      "tested_through": 5570,
+      "tested_pairs": 9712,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        319799,
+        268446,
+        106848,
+        262647
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        1297,
+        197,
+        61,
+        19,
+        43
+      ],
+      "necessary_minimum_height": 1788,
+      "tested_through": 689364,
+      "tested_pairs": 17728,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        322523,
+        265722,
+        71988,
+        129528
+      ],
+      "multiple": 21
+    },
+    {
+      "lattices": 576,
+      "lattice_primes": [
+        1597,
+        229,
+        13,
+        7
+      ],
+      "necessary_minimum_height": 136,
+      "tested_through": 127575,
+      "tested_pairs": 16946,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        322979,
+        95844,
+        165984,
+        263844
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        1873,
+        53,
+        109,
+        31
+      ],
+      "necessary_minimum_height": 1094,
+      "tested_through": 140941,
+      "tested_pairs": 19627,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        322979,
+        95844,
+        263844,
+        273756
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        13693,
+        6793,
+        13,
+        31
+      ],
+      "necessary_minimum_height": 22809,
+      "tested_through": 1000000,
+      "tested_pairs": 981,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        322979,
+        95844,
+        263844,
+        273756
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        1901,
+        2269,
+        241,
+        13,
+        7
+      ],
+      "necessary_minimum_height": 25516,
+      "tested_through": 1000000,
+      "tested_pairs": 764,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        322979,
+        137571,
+        165984,
+        263844
+      ],
+      "multiple": 9
+    },
+    {
+      "lattices": 1920,
+      "lattice_primes": [
+        157,
+        43,
+        19,
+        17,
+        109,
+        7
+      ],
+      "necessary_minimum_height": 1394,
+      "tested_through": 290920,
+      "tested_pairs": 15625,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        324641,
+        71610,
+        204792,
+        253512
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1536,
+      "lattice_primes": [
+        5261,
+        61,
+        97,
+        19,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 11888,
+      "tested_through": 1000000,
+      "tested_pairs": 1923,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        324641,
+        204792,
+        71610,
+        253512
+      ],
+      "multiple": 21
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        43,
+        61,
+        109,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 220,
+      "tested_through": 28030,
+      "tested_pairs": 14133,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        327947,
+        72324,
+        5208,
+        309708
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        31393,
+        281,
+        43,
+        109,
+        7
+      ],
+      "necessary_minimum_height": 51949,
+      "tested_through": 1000000,
+      "tested_pairs": 785,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        327947,
+        72324,
+        5208,
+        309708
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        43,
+        19,
+        61,
+        73
+      ],
+      "necessary_minimum_height": 173,
+      "tested_through": 16921,
+      "tested_pairs": 17900,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        327947,
+        72324,
+        184254,
+        309708
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1920,
+      "lattice_primes": [
+        293,
+        19,
+        109,
+        37,
+        7
+      ],
+      "necessary_minimum_height": 763,
+      "tested_through": 127773,
+      "tested_pairs": 16817,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        328889,
+        71400,
+        217770,
+        321300
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1280,
+      "lattice_primes": [
+        33533,
+        43,
+        19,
+        109,
+        31
+      ],
+      "necessary_minimum_height": 15298,
+      "tested_through": 1000000,
+      "tested_pairs": 2700,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        328889,
+        217770,
+        176295,
+        321300
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 1024,
+      "lattice_primes": [
+        557,
+        61,
+        43,
+        17,
+        13,
+        7
+      ],
+      "necessary_minimum_height": 6696,
+      "tested_through": 1000000,
+      "tested_pairs": 6328,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        330485,
+        11172,
+        59787,
+        132300
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        1381,
+        17,
+        73,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 694,
+      "tested_through": 85548,
+      "tested_pairs": 14625,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        337075,
+        26460,
+        7602,
+        64638
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        137,
+        17,
+        109,
+        61
+      ],
+      "necessary_minimum_height": 352,
+      "tested_through": 35005,
+      "tested_pairs": 18870,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        337075,
+        26460,
+        7602,
+        64638
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        277,
+        17,
+        37,
+        73
+      ],
+      "necessary_minimum_height": 215,
+      "tested_through": 31977,
+      "tested_pairs": 18831,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        337075,
+        26460,
+        64638,
+        230874
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        17,
+        37,
+        109,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 77,
+      "tested_through": 13835,
+      "tested_pairs": 12655,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        337075,
+        26460,
+        64638,
+        230874
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        17,
+        37,
+        73,
+        31
+      ],
+      "necessary_minimum_height": 55,
+      "tested_through": 9158,
+      "tested_pairs": 14788,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        337075,
+        230874,
+        26460,
+        64638
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        2729,
+        43,
+        37,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 2993,
+      "tested_through": 510075,
+      "tested_pairs": 16856,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        340783,
+        153930,
+        59052,
+        123774
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        7321,
+        61,
+        41,
+        109
+      ],
+      "necessary_minimum_height": 1733,
+      "tested_through": 691260,
+      "tested_pairs": 19667,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        340783,
+        123774,
+        59052,
+        206640
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        52249,
+        137,
+        61,
+        19,
+        31
+      ],
+      "necessary_minimum_height": 22781,
+      "tested_through": 1000000,
+      "tested_pairs": 1292,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        340939,
+        53592,
+        77238,
+        306656
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        773,
+        19,
+        73,
+        31,
+        7
+      ],
+      "necessary_minimum_height": 459,
+      "tested_through": 144429,
+      "tested_pairs": 16603,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        340939,
+        306656,
+        53592,
+        77238
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        433,
+        13,
+        41,
+        97,
+        29,
+        19
+      ],
+      "necessary_minimum_height": 3870,
+      "tested_through": 1000000,
+      "tested_pairs": 2767,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        340939,
+        104706,
+        77238,
+        297612
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 576,
+      "lattice_primes": [
+        13,
+        97,
+        29,
+        19,
+        17,
+        7
+      ],
+      "necessary_minimum_height": 1234,
+      "tested_through": 361715,
+      "tested_pairs": 14687,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        340939,
+        104706,
+        77238,
+        297612
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 576,
+      "lattice_primes": [
+        1621,
+        43,
+        29,
+        37,
+        7
+      ],
+      "necessary_minimum_height": 1783,
+      "tested_through": 365614,
+      "tested_pairs": 18094,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        343745,
+        279552,
+        39396,
+        177996
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        19,
+        73,
+        61,
+        7
+      ],
+      "necessary_minimum_height": 41,
+      "tested_through": 8501,
+      "tested_pairs": 13392,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        345451,
+        50568,
+        185850,
+        336042
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        41,
+        19,
+        73,
+        43
+      ],
+      "necessary_minimum_height": 15,
+      "tested_through": 13713,
+      "tested_pairs": 16444,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        345451,
+        123592,
+        185850,
+        336042
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        157,
+        19,
+        73,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 103,
+      "tested_through": 30620,
+      "tested_pairs": 14264,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        347507,
+        215558,
+        19992,
+        104706
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        9661,
+        19,
+        73,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 640,
+      "tested_through": 235423,
+      "tested_pairs": 14006,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        347507,
+        104706,
+        227178,
+        331464
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        4973,
+        19,
+        73,
+        109
+      ],
+      "necessary_minimum_height": 1667,
+      "tested_through": 243256,
+      "tested_pairs": 19188,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        347507,
+        215558,
+        227178,
+        331464
+      ],
+      "multiple": 7
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        3121,
+        17,
+        37,
+        73
+      ],
+      "necessary_minimum_height": 349,
+      "tested_through": 106637,
+      "tested_pairs": 18890,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        347755,
+        128282,
+        82866,
+        154602
+      ],
+      "multiple": 3
+    },
+    {
+      "lattices": 864,
+      "lattice_primes": [
+        29,
+        19,
+        109,
+        37,
+        7
+      ],
+      "necessary_minimum_height": 155,
+      "tested_through": 42862,
+      "tested_pairs": 15851,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        354449,
+        160692,
+        243936,
+        319872
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1536,
+      "lattice_primes": [
+        52561,
+        61,
+        29,
+        19,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 26205,
+      "tested_through": 1000000,
+      "tested_pairs": 672,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        355745,
+        116718,
+        100422,
+        346164
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1440,
+      "lattice_primes": [
+        2137,
+        109,
+        37
+      ],
+      "necessary_minimum_height": 226,
+      "tested_through": 34336,
+      "tested_pairs": 19890,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        363301,
+        5040,
+        16170,
+        36540
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 1440,
+      "lattice_primes": [
+        86357,
+        19,
+        109,
+        73
+      ],
+      "necessary_minimum_height": 2827,
+      "tested_through": 1000000,
+      "tested_pairs": 14416,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        363301,
+        5040,
+        189882,
+        362054
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        30197,
+        19,
+        73,
+        61
+      ],
+      "necessary_minimum_height": 4131,
+      "tested_through": 553722,
+      "tested_pairs": 19625,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        365221,
+        283626,
+        282576,
+        319914
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 768,
+      "lattice_primes": [
+        593,
+        457,
+        43,
+        19,
+        13,
+        7
+      ],
+      "necessary_minimum_height": 8082,
+      "tested_through": 1000000,
+      "tested_pairs": 2112,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        365963,
+        274386,
+        66570,
+        80892
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        89,
+        19,
+        13,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 524,
+      "tested_through": 64041,
+      "tested_pairs": 16138,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        365963,
+        100884,
+        80892,
+        340998
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        137,
+        19,
+        13,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 546,
+      "tested_through": 79177,
+      "tested_pairs": 15988,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        365963,
+        100884,
+        274386,
+        340998
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1080,
+      "lattice_primes": [
+        19,
+        61,
+        109
+      ],
+      "necessary_minimum_height": 16,
+      "tested_through": 0,
+      "tested_pairs": 0,
+      "exact_checks": 0,
+      "status": "budget_below_search_floor",
+      "seed": [
+        366511,
+        45423,
+        34230,
+        191436
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1296,
+      "lattice_primes": [
+        4909,
+        613,
+        19,
+        61
+      ],
+      "necessary_minimum_height": 2655,
+      "tested_through": 528837,
+      "tested_pairs": 19625,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        366511,
+        45423,
+        34230,
+        191436
+      ],
+      "multiple": 19
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        43,
+        19,
+        37,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 242,
+      "tested_through": 44464,
+      "tested_pairs": 17422,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        366511,
+        34230,
+        45423,
+        363720
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 720,
+      "lattice_primes": [
+        241,
+        19,
+        109,
+        7
+      ],
+      "necessary_minimum_height": 90,
+      "tested_through": 20225,
+      "tested_pairs": 16113,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        366511,
+        45423,
+        34230,
+        363720
+      ],
+      "multiple": 11
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        36913,
+        109,
+        5,
+        61,
+        19,
+        7
+      ],
+      "necessary_minimum_height": 20916,
+      "tested_through": 1000000,
+      "tested_pairs": 431,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        366511,
+        191436,
+        34230,
+        363720
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 1944,
+      "lattice_primes": [
+        109,
+        73,
+        61
+      ],
+      "necessary_minimum_height": 20,
+      "tested_through": 6266,
+      "tested_pairs": 12121,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        366511,
+        363720,
+        136164,
+        162624
+      ],
+      "multiple": 13
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        4561,
+        173,
+        19,
+        17,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 13947,
+      "tested_through": 1000000,
+      "tested_pairs": 2087,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        367261,
+        60396,
+        69132,
+        355698
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 1152,
+      "lattice_primes": [
+        61,
+        43,
+        19,
+        73,
+        7
+      ],
+      "necessary_minimum_height": 52,
+      "tested_through": 99386,
+      "tested_pairs": 15844,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        367261,
+        60396,
+        69132,
+        355698
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 640,
+      "lattice_primes": [
+        61,
+        19,
+        109,
+        7
+      ],
+      "necessary_minimum_height": 1,
+      "tested_through": 19946,
+      "tested_pairs": 11477,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        368539,
+        4578,
+        39396,
+        103362
+      ],
+      "multiple": 23
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        13,
+        19,
+        73,
+        7,
+        5
+      ],
+      "necessary_minimum_height": 95,
+      "tested_through": 31346,
+      "tested_pairs": 13265,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        368539,
+        39396,
+        4578,
+        103362
+      ],
+      "multiple": 17
+    },
+    {
+      "lattices": 1728,
+      "lattice_primes": [
+        8089,
+        1549,
+        13,
+        29,
+        19,
+        7
+      ],
+      "necessary_minimum_height": 47691,
+      "tested_through": 1000000,
+      "tested_pairs": 47,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        368539,
+        181083,
+        39396,
+        103362
+      ],
+      "multiple": 5
+    },
+    {
+      "lattices": 1536,
+      "lattice_primes": [
+        7129,
+        89,
+        29,
+        13,
+        31
+      ],
+      "necessary_minimum_height": 5716,
+      "tested_through": 1000000,
+      "tested_pairs": 13614,
+      "exact_checks": 0,
+      "status": "no_match_in_box",
+      "seed": [
+        370745,
+        2394,
+        51744,
+        361158
+      ],
+      "multiple": 9
+    }
+  ]
+}

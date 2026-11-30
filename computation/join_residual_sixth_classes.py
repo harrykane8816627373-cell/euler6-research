@@ -37,7 +37,7 @@ def lookup(root, value):
     return root["items"]
 
 
-def run(height, index_count):
+def select_residuals(index_count):
     marked = candidate_ids()
     left = {}
     seed_source = DATA/"seven_term_seeds.csv"
@@ -53,6 +53,11 @@ def run(height, index_count):
                 left[identifier] = candidate
     if not marked <= left.keys():
         raise ArithmeticError("regeneration did not cover all marked input rows")
+    return left, marked
+
+
+def run(height, index_count):
+    left, marked = select_residuals(index_count)
     root = {}
     for identifier, candidate in left.items():
         insert(root, identifier, candidate.residual)

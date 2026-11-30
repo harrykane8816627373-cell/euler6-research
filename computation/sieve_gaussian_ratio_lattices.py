@@ -50,7 +50,16 @@ def determinant(a, b):
 
 
 def reduce_basis(modulus, root):
-    a, b = (modulus, 0), (root, 1)
+    a, b = gauss_reduce((modulus, 0), (root, 1))
+    if any((x - root*y) % modulus for x, y in (a, b)):
+        raise ArithmeticError("basis does not certify the expected congruence lattice")
+    return a, b
+
+
+def gauss_reduce(a, b):
+    modulus = abs(determinant(a, b))
+    if modulus == 0:
+        raise ValueError("Gauss reduction requires a rank-two basis")
     while True:
         if dot(a, a) > dot(b, b):
             a, b = b, a
@@ -62,8 +71,8 @@ def reduce_basis(modulus, root):
         b = (b[0] - shift*a[0], b[1] - shift*a[1])
     if determinant(a, b) < 0:
         b = (-b[0], -b[1])
-    if determinant(a, b) != modulus or any((x - root*y) % modulus for x, y in (a, b)):
-        raise ArithmeticError("basis does not certify the expected congruence lattice")
+    if determinant(a, b) != modulus:
+        raise ArithmeticError("Gauss reduction changed the lattice determinant")
     if dot(a, a) > dot(b, b) or 2*abs(dot(a, b)) > dot(a, a):
         raise ArithmeticError("basis is not Gauss reduced")
     return a, b
