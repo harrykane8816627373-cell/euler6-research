@@ -26,6 +26,7 @@
 - [显式 Mordell 种子、倒数椭圆商与三个未决比例](geometry/gaussian_mordell_anchor.md)
 - [亏格 4 的四个椭圆因子、外部覆盖搜索与两个未决比例](geometry/gaussian_genus_four_split.md)
 - [Eisenstein 下降封闭全部 31 个低高度联动比例](geometry/gaussian_six_linear_descent.md)
+- [可变平方和系数的七个椭圆商、三重多截面障碍与联合构造筛](geometry/lambda_multisections.md)
 - [双平方 Mordell–Weil 筛与 393 个余数的 GMP-ECM 分层](descent/mw_and_ecm_layers.md)
 - [相切子族的双向拼接、两个数域的下降与参数高度下界 1400](geometry/tangent_cover_descent.md)
 - [可提升椭圆点的秩下界、显式截面与模 31 的五对约束](geometry/tangent_mordell_sections.md)
