@@ -1,0 +1,389 @@
+{
+  "csv_rows": 58203,
+  "distinct_residuals": 58195,
+  "all_local_rows": 25819,
+  "all_local_residuals": 25814,
+  "local_first_failure_counts_through_400": {
+    "107": 510,
+    "131": 409,
+    "211": 250,
+    "223": 5504,
+    "227": 251,
+    "239": 263,
+    "251": 241,
+    "263": 204,
+    "271": 194,
+    "283": 198,
+    "307": 167,
+    "311": 180,
+    "331": 150,
+    "347": 168,
+    "359": 165,
+    "367": 124,
+    "379": 139,
+    "383": 152
+  },
+  "local_first_failures_at_larger_primes": 23115,
+  "descent": {
+    "additional_primes": 8,
+    "original_extra_primes": 306,
+    "support": 25500
+  },
+  "after_original_prime_sieve": [
+    {
+      "row": [
+        1343,
+        798,
+        882,
+        1302,
+        266995057784527297
+      ],
+      "factors": {
+        "266995057784527297": 1
+      },
+      "stage": "additional_primes",
+      "classes": [
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              266995057784527297,
+              1
+            ]
+          ],
+          "seed": [
+            -243382887,
+            -593463248
+          ],
+          "extra_prime": 31
+        },
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              266995057784527297,
+              -1
+            ]
+          ],
+          "seed": [
+            -593463248,
+            -243382887
+          ],
+          "extra_prime": 31
+        }
+      ]
+    },
+    {
+      "row": [
+        935,
+        126,
+        294,
+        798,
+        409257258216902929
+      ],
+      "factors": {
+        "409257258216902929": 1
+      },
+      "stage": "additional_primes",
+      "classes": [
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              409257258216902929,
+              1
+            ]
+          ],
+          "seed": [
+            535787505,
+            708298192
+          ],
+          "extra_prime": 29
+        },
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              409257258216902929,
+              -1
+            ]
+          ],
+          "seed": [
+            708298192,
+            535787505
+          ],
+          "extra_prime": 29
+        }
+      ]
+    },
+    {
+      "row": [
+        1055,
+        84,
+        210,
+        210,
+        1378670923221859009
+      ],
+      "factors": {
+        "1378670923221859009": 1
+      },
+      "stage": "additional_primes",
+      "classes": [
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              1378670923221859009,
+              1
+            ]
+          ],
+          "seed": [
+            -283337775,
+            -1289911328
+          ],
+          "extra_prime": 23
+        },
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              1378670923221859009,
+              -1
+            ]
+          ],
+          "seed": [
+            -1289911328,
+            -283337775
+          ],
+          "extra_prime": 23
+        }
+      ]
+    },
+    {
+      "row": [
+        1133,
+        126,
+        168,
+        924,
+        1492964103725374393
+      ],
+      "factors": {
+        "1492964103725374393": 1
+      },
+      "stage": "additional_primes",
+      "classes": [
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              1492964103725374393,
+              1
+            ]
+          ],
+          "seed": [
+            1258441129,
+            76763736
+          ],
+          "extra_prime": 31
+        },
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              1492964103725374393,
+              -1
+            ]
+          ],
+          "seed": [
+            76763736,
+            1258441129
+          ],
+          "extra_prime": 31
+        }
+      ]
+    },
+    {
+      "row": [
+        1357,
+        84,
+        294,
+        1176,
+        3598475489864350201
+      ],
+      "factors": {
+        "3598475489864350201": 1
+      },
+      "stage": "additional_primes",
+      "classes": [
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              3598475489864350201,
+              1
+            ]
+          ],
+          "seed": [
+            -470037239,
+            1617756120
+          ],
+          "extra_prime": 31
+        },
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              3598475489864350201,
+              -1
+            ]
+          ],
+          "seed": [
+            1617756120,
+            -470037239
+          ],
+          "extra_prime": 31
+        }
+      ]
+    },
+    {
+      "row": [
+        1447,
+        294,
+        294,
+        294,
+        9177396964851724561
+      ],
+      "factors": {
+        "9177396964851724561": 1
+      },
+      "stage": "additional_primes",
+      "classes": [
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              9177396964851724561,
+              1
+            ]
+          ],
+          "seed": [
+            1209848725,
+            -2237538744
+          ],
+          "extra_prime": 31
+        },
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              9177396964851724561,
+              -1
+            ]
+          ],
+          "seed": [
+            -2237538744,
+            1209848725
+          ],
+          "extra_prime": 31
+        }
+      ]
+    },
+    {
+      "row": [
+        1469,
+        462,
+        714,
+        798,
+        9648731085796025497
+      ],
+      "factors": {
+        "725149": 1,
+        "13305860017453": 1
+      },
+      "stage": "additional_primes",
+      "classes": [
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              725149,
+              1
+            ],
+            [
+              13305860017453,
+              -1
+            ]
+          ],
+          "seed": [
+            3318175288,
+            479674377
+          ],
+          "extra_prime": 43
+        },
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              725149,
+              -1
+            ],
+            [
+              13305860017453,
+              1
+            ]
+          ],
+          "seed": [
+            479674377,
+            3318175288
+          ],
+          "extra_prime": 43
+        }
+      ]
+    },
+    {
+      "row": [
+        1525,
+        210,
+        420,
+        462,
+        12562917444298083241
+      ],
+      "factors": {
+        "12562917444298083241": 1
+      },
+      "stage": "additional_primes",
+      "classes": [
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              12562917444298083241,
+              1
+            ]
+          ],
+          "seed": [
+            2153049760,
+            4090857309
+          ],
+          "extra_prime": 37
+        },
+        {
+          "linear": 1,
+          "oriented_support": [
+            [
+              12562917444298083241,
+              -1
+            ]
+          ],
+          "seed": [
+            4090857309,
+            2153049760
+          ],
+          "extra_prime": 37
+        }
+      ]
+    }
+  ],
+  "positive_integer_cube_sums": [],
+  "canonical_csv_sha256": "77d8a3c113e03ef29437531c463b3f6736c0d2ad6ec2318a5dfedb47832071ab"
+}

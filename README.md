@@ -22,6 +22,7 @@
 - [局部优先的无权恒等式与真正的部分共享分支](geometry/local_first_partial_branch.md)
 - [非比例立方配对、完整局部提升与全局种子](geometry/unpaired_cubic_chart.md)
 - [勾股分支的全高度排除、平方类和配对椭圆商](geometry/pythagorean_collision_descent.md)
+- [任意三项的归一化下界、范数扭转及平方权曲面的截面限制](geometry/norm_absorption_and_joint_residuals.md)
 - [基础约束、局部点及三项分支定理](theory/independent_round1.md)
 - [七个亏格 2 商、全 Jacobian 和双平方条件](geometry/quotient_catalogue.md)
 - [反例构造 · 圆锥截面、椭圆倍点与七项替换搜索](geometry/constructive_conic_pencil.md)
