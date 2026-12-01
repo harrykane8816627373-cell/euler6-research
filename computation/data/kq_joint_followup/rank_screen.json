@@ -1,0 +1,7474 @@
+{
+  "fibers": 62,
+  "closed": 2,
+  "status_counts": {
+    "not_rank_tested": 247,
+    "rank_interval": 4,
+    "computation_error": 58,
+    "timeout": 241,
+    "closed": 2
+  },
+  "timeout_per_model": 6,
+  "stack": 128000000,
+  "rows": [
+    {
+      "a": 420,
+      "b": 1189,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 104652895590918263435714027180324256968,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 17756683191771761902899234173353845842,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 61545027259144962232607766656373266884,
+          "result": [
+            "rank_interval",
+            1,
+            2,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 30193963588396669395907912432264073284,
+          "result": [
+            "rank_interval",
+            1,
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -25351185140001539300207026350597144242,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -73301831920169970599014172956215063368,
+          "result": [
+            "rank_interval",
+            1,
+            0,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 144775368476573691729602961223104490568,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 11122170469443014627170512508533707521,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -49749121586499629972034713035640909768,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 3276,
+      "b": 3293,
+      "closed": true,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 3971985947596158857754361072870480113783752,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 47128262051450629968491059328417795858,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 3958304105812137555015121470517594191841348,
+          "result": [
+            "rank_interval",
+            1,
+            0,
+            2,
+            2,
+            0
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 47291160456350105683665398564093047492,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -13634713521969852109271111293557504146546,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -13729132944477652844923267751450014989896,
+          "result": [
+            "closed",
+            1,
+            0,
+            0,
+            2,
+            [
+              [
+                0
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "a": 1932,
+      "b": 4565,
+      "closed": true,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 1283391599597242167131154741210191257906461896,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 182122287843786721688343720419127606645201746,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 799930934891056569021583960586482622812433092,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 292192993323829037862912396404211968928308548,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -301338376862398876421227060204581028448827058,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -775653658030014635972483177027920604022337352,
+          "result": [
+            "closed",
+            1,
+            0,
+            0,
+            2,
+            [
+              [
+                0
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "a": 4200,
+      "b": 4841,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 5363759073842788881495688777792836372835261448,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 43286912375881474664080780311984312366975362,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 4881907884122589088600639797195580894459470724,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 47559391644789525506462488893217479892110724,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -438564277344318318230968200285271166008815362,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -529410581364989318401511469490472958267901448,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 17773374427113083081478686387641238913802621448,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 368323103450486137493575015455206833193947681,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -17089917075632203369526834324932670100541448,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 5460,
+      "b": 7381,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 858225679525854143651217441406090708509644249288,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 27118348557483593643856575008938292304366192722,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 705668598017438666083829539003517704802869314244,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 32981010043173522117019758190433203445195115844,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -125438732950931883923531327393634711402408742322,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -185538091551588999684407660593006207151970050888,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 2320919460266027128641192846439531973601842287688,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 65235235692340196458476568874943557228850893761,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -23450645942759713892652732725979644563315692488,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 4788,
+      "b": 17365,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 8248951131540271516637570515075669516671731574629576,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 1634005341492277794724949628285351853004894154713426,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 4577598491075782890670448266615975146222016257440452,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 2944519978526537060367721116517053529728658951896388,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -2037347298972210831242172620174342517444821162475698,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -6615872618991025686334843364976747900178374269085512,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 10161004768414288237713102585766530515108780379859016,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 929051484408206075185775867503276088553131615232193,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -5242058548137037062571085952926806706895059188731848,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 9576,
+      "b": 16393,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 9012802999675711207909542582437013609796929931782152,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 713565396310267593832743813212526161963368635440258,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 6476817127410258811102762433156763936320818964367748,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 992960619053556396175018124466646630033086820053892,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -1822420475955184802974036336067723511512742331974146,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -3528946491319008792981798273746896303509197787468296,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 18617586605820296032514904388356161699232306529574408,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 783859343187170000055708803511494369581632982453153,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -1117580890973155209369097245016481872278872738454536,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 8568,
+      "b": 22625,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 251297703896390210446134174698164224813095446883167496,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 40134969346342308594215919284575770063355234304823746,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 150869492507917164415526110453801051563591125123647492,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 66851326103311140122677081365552414220421723375583748,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -60293242042130737436392144959787403186149087454696258,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -167279537491784186153285145609915587469926045135103752,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 362305001863145707916535861976054593509768150675804936,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 26161077586760899787463707519254988267688843251141953,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -106865427027875326113844648323906576628265956283040008,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 23940,
+      "b": 24341,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 318061115188351059288633853426894648055460509082383048,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 38571680472464280387073269153805382502669040094162,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 314558523047413046407088837493879605069557565716413124,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 39001174048339387129026072208686037732904189286724,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -3464020460465548601157942663861237603400274325875762,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -3541593314986352268674042005223729023635847555256648,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 1244378010347789991223723579320073469864629165562149448,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 20100169281458588222331743464507398567443522289852481,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -1717974303500426967811212219522620920940596770248,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 14532,
+      "b": 28165,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 4997463809785292532643385873555987553209708147909047496,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 523945727293197560379538102624329793681193784034315346,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 3379316779865146800573781183210868480232102601213668292,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 774831121497842372382319005129924137666659161308449348,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -1094201302626948171690066587720789279296411762661063858,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -2392978151417988104451923695475043210644264708003828552,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 9140461908952794515534858381960316803742763354210417736,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 461902622575205039818456848064439422740873303494554753,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -1003541576818579248011123610022377375941861509096536008,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 15036,
+      "b": 30277,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 11303770512154876625170906804294688949232332178473557192,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 1271109443411166810146587607305601900911757540912897618,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 7513212579059440446032395984923594649197808858924115908,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 1912408213258818644651365322072532446672198418904753732,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -2519448489684269368991923212065492399122765778636543666,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -5702966146354254823789876141443626746706721738454195016,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 19975056357500684308161891091432409000300172321150288968,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 1062921041156820715560048934108644730996190869807984513,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -2565195079390607338019110859067722183041763511967424456,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 5124,
+      "b": 33293,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 16461070676504021151227997170614425790015140229519633352,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 3831328351139262504063182138080652616066213257267671058,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 8519548985228663580395251848019351129191728175713972548,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 7402711913781464701952716924965357581778428486099249092,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -4110193340136095066769563184514422044757198796537989746,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -15344233605056822272785462247560432242601840539904909896,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 17637422580370274054502754654019716337738117516703931208,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 1987831517597552714000841213635928627038561298089033953,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -14285534250568808791558139147538819862848860915326312136,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 756,
+      "b": 35717,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 34551333763322598423554109501359208531621407161554857672,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 8626230274201154816838269986422969567874356071292201938,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 17287273947531820280080071297421618553981880304655269828,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 17240876857033638850644435606186442984035974838769631812,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -8637829541589623326635768217514620409765170785607385906,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -34504936672824416994118473810124032961675501695669219656,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 34597777623768787813777212319627992576866838076191535688,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 4316016902259188463604536456967702593331056803576504833,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -34458586331329936135224662479053893664646475069909719496,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 27972,
+      "b": 30245,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 14498312916858675739342277604342759429640326638791028936,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 37212198039495791512311210205503701216397091474549586,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 13763796687289359194975918364779719535310045617165957572,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 39198057320837741720975377667121503528398865959884868,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -697304031529820752854048029357536193113883930150521778,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -773714286890154286087334617230161397858679887584956232,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 52265970623038153768487481341688733368784646748061743176,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 954501700234301876589350763848307551718687907898499073,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -7943437125367800834656669846471209248007097941341128,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 21924,
+      "b": 38293,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 231032520275203045862033329747435507701065051595028772552,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 19265888528329473452515879907960032391090517425253621458,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 164316354452809738558535218955505963416498605913339914948,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 27088276129686066512636739323537783418942656191173972292,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -47450277294063833850982230883969511893475928256435236146,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -93804441952079373816134850115467327703509101872862829896,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 467464308634983618830211952286145806092090710627618715208,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 20302310139205151229885511241431427212785884591743225153,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -31289550405426372240483437662311004111408555063681403336,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 23436,
+      "b": 44173,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 1150459340763873794680192079078862810799899028753967246792,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 114106359169151821569439410543377888408126994146831984018,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 788140797563683431337154764215364610046943526595018794308,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 166562531913723114953690396529210571373016302273147195332,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -248212184031038541773597904320120312344828508012116468466,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -528881075113913478296727711392708772125971804432095647816,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 2159714454130579558254227439580977190808460074331609303368,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 104958775992361704561057486904473223932866927074128930913,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -209824690978285173537003943943330731859557232505260845256,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 17556,
+      "b": 51917,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 4846161110505853717652049361035094653775259148321433635272,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 850295502064211560334730949616712759805970180799625569938,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 2816218009199407757264837548985905654924533218411253397828,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 1463192473409774292001253727452766157395768210544129641412,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -1179647599242234400052480862432476239044755749110554667506,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -3493135574716220252388465539501955156246494140454309878856,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 6546281639828693428849426746213717663519109877202794921288,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 521206042826379623127532181283565613126359580548483969633,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -2451587885382250926666091111344213590359192118978016285896,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 8820,
+      "b": 59701,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 18052531689081357357885666488513165382982489003692292497608,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 4225545714679992758237239906176083958939430454983031250002,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 9318586537094055062233490145351877199084652456801648043204,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 8185983744881390458323389376520920386638839158779224225604,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -4508399437307309537414936436985204224958406091907613204402,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -16919928896868692753975565719682208570536675705669868680008,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 19240748399146982099274214833466691896504985459576139355208,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 2185778786621878131991327013012210872094947794335135073601,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -15841752120805590800344597881379345710797634815184771902408,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 14616,
+      "b": 67337,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 85060466543935226317940056768467251314398605873501550127112,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 18430013756692934423971183381603980897542682318839407111298,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 45466709857363474279320891032030686806150154196450666649988,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 34479415235311051159086950177683824810066233460825677874052,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -21163742929878817614647982354832583610705769358211476365826,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -74073171921882803197706115914120389318314685137876561351176,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 97211867709938626658691634708792412781777539352956761136648,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 9945852404113626844727885792661727539544580688211131967393,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -64197605914472466940463067184319375650094204567945083051016,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 14952,
+      "b": 70505,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 146395800257768018835510152073296579539169448522711469329416,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 31928889216011863189763352955784427305844161307153204680066,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 78027274691395914733451050425537453659749386868161360198532,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 59905402394313116104687127302392452702675424925815667615108,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -36439636350360240912295748691974698573575900347396904450818,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -128273927960685220206746228950151578582095486580365776745992,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 166350553364142695284621206934251020344693946083057822990856,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 17166858013653327440141023813965509882579058443942327879713,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -111906052713205011659695097386432101587325054474649851740168,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 17472,
+      "b": 73505,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 252884168310347873588083853101048608779659111419430834940936,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 53228900231768229821141147790696520578682561231018443811586,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 136863712505411509911562103986077755560431167592087249581572,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 98351461602014939191699029343531842057587618998294739940868,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -62791555573168133855380601324274332640545382596325141547778,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -214371917406951302868220778458502695276815562825638325300232,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 296288627728973504224726010647213691679543139983048432135176,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 29203505357331198528519039472471956503529667140316822515073,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -180490245480986837482231526211341285915620231069105184517128,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 33852,
+      "b": 70685,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 282657763550251194187824658442796043687059276566955541084616,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 33775861840695637730898676896332560436805883899178061464466,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 184948963691316791055555786358674221911194425687165086398532,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 51619697560498005953448819444463613215130186359922235059908,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -63932938018238765401370195187789261339058966980612393221618,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -149328497419432409085717691528585434990995037239712689745992,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 484064102692312102616742364683539842288541834826210772707656,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 26999141310605225204596396873211342417378394612916764426913,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -71375342879209472890200570192524211113297209842976694381768,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 54684,
+      "b": 68237,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 351011556966224298821066206037693085341782440391943179859912,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 6436182208891640209963040905464567117670778040976279988498,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 303480784428200394876348891091005152962219042304149881893188,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 7444208839508448557134066248603768429973669365910786342852,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -41094590329132263734754274041223365261892620046817017978226,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -54974981377532352501851381195291700809537067453704084309576,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 1049544776396272524566378468199127150801305689029331455659848,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 25374158646484790707682349202061549134457469240352954010593,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -4032106522467233388684101372556805249211565299738025417416,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 7980,
+      "b": 81029,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 669165404923986339325492822484084766571525636360721899350728,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 162482257762202313780116896486149223931407816839768013955282,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 339426863336249535395116669276516458280006726565939078477764,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 320326755341983380752860532925027081986916535738351330628164,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -167256283825534490150259256721419084360111092955014806917682,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -650065296929720184683236686132595390278435445533134151501128,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 688682318042860180979429650220389495679582534443697086240328,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 82451918865856657750545594288542509803122567618366003178241,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -631377990319124267890974545755511432222034875594333266691528,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 15960,
+      "b": 80441,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 695982679780274427543083270953755269859816795580295449520648,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 154427716049512557913940162870544816617979125798224088290562,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 368142755963044619368467834405915496834513582333575276769924,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 291949288441998140302630226198538109660860422634292348091524,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -173412207767717250260675273677294956407324087448496084460162,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -619789212259227948477245662746377882686163635881012520842248,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 778922192781309476431170242914482161708757979540316769239048,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 82235743252468898501270558356258322034123776966331748147681,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -550086289569942329554760253311973172171525187344273039203848,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 55860,
+      "b": 71621,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 622137274659124478055521357259027703546753702595418062704328,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 14030286725520830518332120913510374022680057184430245398482,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 528709418288009866337934019298866842103314827445154265549764,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 16509568477833891230629585968203075326961859351722416119364,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -79397569645593781199255217046650487420758817965833551756082,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -109937424848948502948216923928363936770400734501986213273928,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 1797247394569664340554715209008865418730224037917282855174728,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 45754668719254561312733642574211977519822152318587767248641,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -9917127009252242849189860218770805217127208669168682883528,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 3612,
+      "b": 90565,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 2453115431208706618996325725146232944849736433515503513931976,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 610358132754746170564117793251631714420900688287062112191826,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 1229481926426984751746742854246952497630735375323818606733252,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 1217812903013275049718823975226376748272014270163232149163588,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -613275372026975696685465077647648732798100369904622795006898,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -2441446407794996916968406846125657195491015328354917056362312,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 2464826217600036220245111106397215059330540021676783246905416,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 305910114937731470997795785704493133771296985116901285643393,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -2429819081034115516618824727898980135404454327504680147887048,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 67872,
+      "b": 79265,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 2038486020382685692239988936856640817500334831429713026608136,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 19425009537586325574451517552391886493609387704843238793986,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 1839494537177574467941316606833885686403530339771192172973572,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 21526353891176319165880389247732028369216110891462327217668,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -179566473667524898724220812470363244603195103953677614840578,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -220517837096287543464552719270487159466020602549983180852232,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 6639712254040198276868383177454089767201340943270058232531976,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 141187741092435827231533853507945498560397214623731012966273,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -8405377414359974365715486781360567502426892746476353694728,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 75012,
+      "b": 95245,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 19112786409505933311687023221685723631908341222535988522437576,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 401416686291128264784849903597519565946797215241370559838226,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 16342914321070443301845153149038892028470576775438960821014852,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 469450627688994866489677994102042792026556706257799734069188,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -2368455402144361745057020169049312037490967231855657141584498,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -3239322716124484876331548066748874395464321153354827435491912,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 55897835675704326227152531919958319963918438174333214717721416,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 1397006820351901136751160705527162376710791398493175997370593,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -272135765591466406819312362018092904319037964065716696923848,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 5712,
+      "b": 127385,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 147377246027393595362168016108508052191529637515474225590157576,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 36622624432209581284206515209306028070496857766186192546511426,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 73910644560369226552970378767870540130799511237031288539256452,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 73025226112134778097229882262439345524605246292650502248480388,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -36843977034814787524991122131331483990233268512256744504389698,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -146491827579159146906427519603076857585335372571093439299381512,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 148266670102217756111917026546156224562264970899098176139467016,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 18366817100409546391787220981974056861054063130410479055596193,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -145610406719700787252093468212533269816433554105857238807875848,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 27132,
+      "b": 126005,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 156318413969425671734151005023260834044953329226344596521668296,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 33947564318405531239822644950362565908815446739056059222708946,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 83471798314487935450892420619649829109293674245140310824196292,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 63573919809238910699053576830426892397377592196448703467124548,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -38899051336532205043435939453248439026844208242148226474763058,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -136420535464176646982312161234037897333037247177652989164596552,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 178290987911822921629825924665605560329797864011968337397732936,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 18296184339600144919778947891081170711124411025249849105391553,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -118505421963333517836923727520257305954248581829570576977662408,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 87108,
+      "b": 112565,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 140742495399182718213485413806501829991596186849989613780870856,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 3353562980395157699569009667370887090990726584401140183530706,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 119017191665077296810173118077448412220051889151711032325411012,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 3965719706001335763300417071153087868623793663231709501833028,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -18371740753710263703743286061682530680553571113877441271929138,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -25691023440106757166612712800206505640168091361510290957292872,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 402581803645468132425719328063063526157993272151334364213927496,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 10402094927455592211256132912919270976985267388218744046135233,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -2448626902424712254925629615128803110532268315322277273209288,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 60648,
+      "b": 123265,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 231532452288144558684794142388396697161388153807374745776996616,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 26458249111510262276107022116741228045950180633319502884342466,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 153264046784783287247193864809864321553501340176712030889430532,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 39969865265535993404766705027576756509990979494921520107771908,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -51810156391851009161493255461791147561936632997343212003223618,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -118238270768897264842366982606109132117877793125584234995337992,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 405815561571729112342802437392292695966258828717475275544827656,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 21860670191065113970447570312156614329954121683309936298270913,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -54046464616102924514638731643342113856163195446408068893717768,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 97944,
+      "b": 120217,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 313697480110554005549953548790764321815157250236173130082942472,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 4997612443135917462519861584627126864876439930537082478977538,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 274102803322115806717102298995588042033716176048681790099383428,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 5719527166376830418686324970722079362199891965102027481812612,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -34597064345302281370331388210549152916564634256954257504581506,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -45314203954815029251537574765898359143640966152593367465371656,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 958022955907254101387083643140155556468606167166910130379207688,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 22438230254085564675093195222291417559924888524297906096769633,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -2887658892963651824665853544379809989293808138259780011340296,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 9240,
+      "b": 148081,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 905022421280460574447685023165782140422132572350086899260148488,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 223625618188089499402739924951320316778096096030139988232371522,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 455148885236246742929441261612156466811346283391820697315459844,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 444659330161547562592718046061188571699071504191266232771677444,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -226247917856124332115503836602305356832690192928126213712317122,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -894532866205761394110961807614814245309857793149532434716366088,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 915603869520489643255749700039404439914624361854777934412570888,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 112472205467888873034915426923787274108249397843726208373532161,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -884134847893832252759912484439473019683901632644504978157223688,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 110040,
+      "b": 134849,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 1244410692108355657846634127995923224873690778569842209271712008,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 19545367116932369735008571417978813613657768199281535256798402,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 1088454083330485310583539083553887273859097587388307552364505604,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 22345879531335931709463895142303483091270436105414982406067204,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -136411241660937977528086473024057137400935422982253121650408002,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -178302488309206278972558939584339434105863627286949639313273608,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 3808171366678189332221810442119320545832648657624217722856390408,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 88919573776097621051199566723766416186222150366049490536561601,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -11202049657614247897821294897298677910450671624533788597075208,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 15960,
+      "b": 158801,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 2152065253698732532547765773745777792127949458489447309457862408,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 521917190600034924963940070899169913451063985492925889645416002,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 1092254019941327079856233459642474825935657162900961447947500804,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 1028332082731752407870220809134640530692077388100388622685382404,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -537894043157370527727592243204133052741228310095559971864945602,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -2088143316489157860561753123237943496884369683688874484195744008,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 2217439907135826208514564865753367092777715411221605904330220808,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 265013035636743149569344931061482580563269946386145112103350401,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -2025659568526869931625122952941882468964053610429850932159865608,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 68628,
+      "b": 151805,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 2533187206351854098069975259468561845151228192855383357599931336,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 329997950183023700194633118194950914555881806569454062494899986,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 1618886060379712090685005467329882800745038043208383725777186372,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 516371476649752382132212440156476993308462673191544322273104068,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -584303195789118307190336673943728129850308343077545569327844978,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -1430672622621894389517182232295156037714652822838543954095849032,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 4138331458362375133978675173544618683578918800523352625797365576,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 247741239310859280474197343235232367679117563480870456980986273,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -745494105866914727750317287846104315010323466488361039112816328,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 79800,
+      "b": 149201,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 2565431490557659395613933481765560580901677669558508401441683208,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 250209130563917317813113412988021572479811961135466224872180802,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 1764248376173858607437213407636478879105247521550269483409081604,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 363834475600203506796914181259331791099652984600787610256121604,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -550973983819883470363606661141060129316618186872772693160420802,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -1165017589984004294973634255388413492896083132609026528288723208,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 4853097569415900548294426985981674999154517338709987160994643208,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 233153067533853980661722983572123379612360050135470933108150401,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -454501380145144755935203073085240874479364093861285541535763208,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 113316,
+      "b": 139037,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 1796631343071521468656181019449324248645967834068096436463175112,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 1182201496097519368174911517876120305639790738036389842,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 1570207580798697708367931352464437116802258640609601997826846788,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 1352674823181321024586516090219659006300402607605213508,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -197888292088866655810091336153257544514027655373580154314154226,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -259074044151925696030357395582174376264756596127345204445410376,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 5489277154839324210231360065244718289152923940944087374050770248,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 128481586701465447792908650939468664056920276887215102556786593,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -681893308335206625646418289374154802642447478275294664,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        }
+      ]
+    },
+    {
+      "a": 67704,
+      "b": 155353,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 3201228014763376431263371710349718242231236472453219681233268232,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 438030084190599873929975707451466457959087712095245652523608578,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 2017068322483611035285574730829614127120611660994287020495425668,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 695184273725315035716658746391558373238232738277836330051709572,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -746129608089165522047821272068637657151537099363687008214233986,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -1879343966005080431694455725911662488348857549736768990789552136,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 5083754857577782052951013835043905879876298246522400049124766728,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 317535748798028553934864214766336295661255876386874292001426273,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -1028616758138860647146732155760367661116580104730362710112403976,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 136752,
+      "b": 137425,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 105289111296901298362994681628935568923998201043892295137796616,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 1124096481504060406591268746295054169048714622307968692866,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 104945083507980786640992764493498119121647214873381675450025732,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 1127781460486765773360985591091306113869009873854540738308,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -342903692439007661595325866691154748181937455888311719078018,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -345155570380998487775278121028541108464855180384474228509192,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 418408719262167115917589754507227857493861109669973454923790856,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 6602141679205143553173122484372756877028941014017298085394113,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -14739915930821467078867379185007779281181006186288181768,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 11508,
+      "b": 168725,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 4347996411248966635121547519636125576185944717090884851102074056,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 1071916791655638038761822375563087426948258761656654588048340306,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 2189133200372413563370436805738213242724540032893173838358140612,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 2129011776205919125965383191936886505151224734936410021476297028,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -1086946419220915032989288338334824906513145922541056424695593138,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -4287874987082472197716493905834798838612629419134121034220230472,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 4408747124605994121524593869613553344845576441408469654650189896,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 539741962395714927052377589091932775924910883514062867832644033,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -4228379938201124348814243265495196312811863893119021733711826888,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 84252,
+      "b": 160165,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 5869823585492913441052121211223505703627163199524076681962915016,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 592426108216594665155944908755161743569227368562321624453302866,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 4005034926509932483721178033124928903689337309646970319978363332,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 868266271450933975988852539529114570288066766059177545964503108,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -1272362550766386292174998269343415056368598521314784737531248818,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -2733054930433914933319795717627691370225892655936283907949054792,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 10930689502974184766184719055126055389282955153328742329788458056,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 537679907245426773398244808053199817115815990966272536869498113,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -1103360652937357243331630523095811306875357589987423686044800968,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 128436,
+      "b": 150173,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 4367138468073388201265422828771152017374674475831173889873742792,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 42211398585535860873137867609565400817090608232200965062432018,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 3937786604732756750562206764507245281396130273355936637894282308,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 46813868057886533251135494620593521679929666674530267558811332,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -387140464755095589830078196654341335161453594243036286917028466,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -476165731398517983954351558884500257658473869149767519538271816,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 14202584559910644642928514271411615784938706716451601403909015368,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 302706512466994136576235899228478267189571771561308838088250913,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -18409877889402689511990508044112483451356233769317209985517256,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 117852,
+      "b": 163285,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 11494493294663693011853153335464190468966131902178567202820476616,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 415108021808767646889173141299926692084176249552356854684128466,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 9310126939575337014490563645065315965271498650976537940493518532,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 512501752576493901718850082498735921628731239891914915968707908,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -1769258333279588350473416549098947811610457001649672407642829618,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -2696868107664849899081439772897610425323364491093944178295665992,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 30163474425182994656068588383865472614644166597307462131402755656,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 886960087645533931933412069272612555893093524579531961319758913,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -389574923070905019318707764795236918178219961358232245138317768,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 48720,
+      "b": 186089,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 18382060975150036775129803097659323097452169240625768479998754568,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 3727250426740421375718168497111557498604787749689905073652898242,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 10104709670898391031780866014441145354121644385869008670031287684,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 6780456524279823224943880845214288529509717963728921738808606084,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -4550100877511224367630768586106620244725737105066854736314568642,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -15057807828531468968292817928432466272840242818485681548776072968,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 22218435173548666656600389713338100437583629123208615734866876168,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 2089991800230094108963913814130736835643275753694465626798426721,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -12212824390157607396902849392410924123619720856156066660622831368,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 36708,
+      "b": 189205,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 19813236084330984148476065225313129784919155606930757861425184456,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 4419517569532893067819601128583878536708670347783337333467217106,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 10455621805894204821575877188919681313360370122177442489865724612,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 8374915104010401488442981633672224719126846554992246052518754628,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -4938096708903886259080586907809569934850115136969978038092242738,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -17732529382447180815343169670065673190685632039745561424078214472,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 22070100387961274249981161124440445514041019940829857807093927496,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 2346610341673635310238702180961175185975299227917269955343962433,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -15821590137910033682493522020353384729672704828835634876206150088,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 146832,
+      "b": 162745,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 9881523546111163440741504096543729754748723807809184301662047496,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 43170354339200842043528657220490826603865008585561994841038146,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 9228385832534022531356105430238224944914633721716601448543554692,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 46225730115538343823382386726727765103021360259941102989014148,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -609967359237940067341870009085013983230225077507020858277454658,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -699363443692679253208781053032232574937111446352523956107506952,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 34473673893184329856056941684612843846737634576838322361064400136,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 661305436862740168371892821848497645605364703385106766110597153,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -12221503105350007119414918024947753996625406697516432591904008,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 36876,
+      "b": 190957,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 22098473609108440176798218885411132408356173973553789881323217352,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 4934518607871464977526180528467360226015440982050353486855271058,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 11655996449463699611229409355934043639247050637229677763737972548,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 9355298768533799519723726896182953033247715899346590824371313092,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -5507958551773275588042629001009728543093682354273758630729973746,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -19797775928178540085292536425660041802356839235670702941956557896,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 24592151590761696092747121419697260384613473131823676532031995208,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 2618515596080436266380672206941948388169563325576530801454985953,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -17683120642649338168790185470862371228929099669184949350064168136,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 65268,
+      "b": 189005,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 26721998906581800427233678001828565317760823801085261760673981896,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 4615423266348596025908705557803671844369001528032358739084102546,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 15616444644106676901023109026286844100153166099417170260649863492,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 7897657775985703240476394451051467193659021098135001919020561348,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -6490130996126527500301863417738049373238656173635732760940015858,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -19003212038460826766686963426593188411266678799803093419044679752,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 36505254591920597602884982434195178907658039703125749998839390536,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 2857825684065164199620040089276359608064218912555522198732416353,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -13128938038548428858270755572991181397160078280410572719745835208,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 134064,
+      "b": 171377,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 21950477070581735841004868434962122305376690759974699424034921992,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 484481881904134269073862812380332628861815770790078288913887618,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 18689402333650828321064244497092459647986356741039896042384155908,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 569018112510802813145667836198577457516795775940151771779894532,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -2776592855026773250866761125489330028528518248144725092736878466,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -3830092849441710333086291774068240114907129794874955153430660616,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 63651237914496220280789933486412518477831353971580683798589109768,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 1611285620001465385880697513064397651267738784678103411091598913,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -338144922426674176287220095272979314619920020600293931464027656,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 111636,
+      "b": 180373,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 30884861146495443705451782464233269859346058803349975642768341192,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 2069968004895785828193226681317001841069044958796565077561896018,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 22889195169924477286025620521859499829443137787834817086200346308,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 2793050342499459969651141254129474234564552131847282500215697732,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -5925697971675180591232935261056768188833876056718593479006098866,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -10788716319070426389077303196503244264467473147362441056783692616,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 67853988792997186779170741043210926562437046924464894428776989768,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 2604598591597866880908067853796032132738345746919526043722002113,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -2892329350414696565831658291249889573982028692202869690615206856,
+          "result": [
+            "timeout"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 149520,
+      "b": 169801,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 17948700843239399732702662796809953607029442317524278159439635208,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 117559809786671607832631827310262051942108486864809315298206402,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 16496101154044507978298863474971454277131955118886641367416240004,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 127911791843720348555137157669779947318845050971733630252310404,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -1335039879408220146571167494528237277955378711772827476725188802,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -1580511481038612102958936479508279277216332249609370422275705608,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 60644245098545151326910783921772867996706305628455255562764204808,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 1220575770267375739728849954769889555265360910445853036357208801,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -41407928228194962890021321438071581506946256427697259816416008,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 43680,
+      "b": 204721,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 52700557295148096521162852442374976652719624618332979828124254728,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 11474560666896791135487232780097380486958045480563294961225009282,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 28109588589900897707549230170919903532369531455530222730609301764,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 21512792331642555023289853591608602072341928566634232958733564164,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -13116408038350407678126389491357692633392047682239462136289943682,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -46103761036889753836903475863063675192692021729436990056248517128,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 59972722206201960117691362718248843595909935093163042377277432328,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 6175269895752365647379145519089915740338227896735623117773298241,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -40152926658983055551210483246044886341535532344283751990034219528,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 145068,
+      "b": 198125,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 118868800527497620004387397165305890244203498060685913154383703496,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 3976786298289284619227362541326619971087755843408069400287609746,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 97126771706988835131030530290306718658110712638118082501787719492,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 4866998139894110941370007003912763653946253274695006052279351748,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -17765242522219500254129504333672551615005029579159761252308374258,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -26609026960402895814726873878911935240039038697262836704875335752,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 317446116739077339507604103826536668172422732235833284997917380936,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 9092364217993782238694641940263614092765158547371796866203689953,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -3560847366419305288570577850344574731433989725147746607966968008,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 3864,
+      "b": 233273,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 207969545207980581832629423559956026712238903390379845889451907592,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 51949604669847516501509625792889086563274393404448738851500329218,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 104027563040414755527091919004656900525508674520401341266257445508,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 103856471699959349405779314060282492445071066405345911542164352132,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -51992377497718309804027878762410039623455835465529765771694132866,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -207798453867525175711316818615581618631801295275324416165358814216,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 208140742170785782892256160968987443608211356219486301978253250568,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 25985499942219109846496640135971102834002512416606516378425670113,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -207627468120447331617078753069573623527186692003588690762656091656,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 183540,
+      "b": 197189,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 81230868121184435821572885779784414820099639663496830958323988168,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 176589088737303830937564788406501831483703623027978078844927442,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 77443456738873284867023282794695641144213984452391035480849183684,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 185225267348632549810312605810801215291683829074656111085385284,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -3610822293573847123612038196682271844401951588077817398629877042,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -3972636649659783504359915590899574891177339040180451588560189768,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 295330537781197750973644978392053477199248131457252872328877226568,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 5325219048177763707870800085667749356954811168979830159180261121,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -34544714445314875490991269617197535231920824186712128961831368,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 27384,
+      "b": 238337,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 284985619122525290943421333675436304664546846267651155927166159112,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 68470880416796292526783480417111219392589576592343994995410479298,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 145295904943402267129421748427203898793674030160799700078878057988,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 134299836289578499997990963189921738224492627606713180669439746052,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -71218833762326731287216104831121186478283239514507460852877621826,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -273989550468701523811990548438154144095365443713564636517727847176,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 296308284724302143368822574384330849261563162585168956904001744648,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 34935948099451675922213242632099403047494518123825987027805875393,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -263315823491128829884829931091242075327612204057476742696117067016,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 82488,
+      "b": 234025,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 353105252736986031560113354043335915702227027135794243890007251976,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 60016268198587018426443232249856668872740093678751513153298468226,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 207530325120336307484122305872013431262562560114229710180419096452,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 102115483789198548491527960990228766252358821054669341536210585988,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -85558659418062705649547815921465815566924373342813020556289687298,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -247690411405848272567519009161551250692023288076233875245798741512,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 487886662809094407338297959802190462782552747085666758496517636616,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 37549729008927144007977022700305447899640644700751757445987874593,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -168396862362446120260338914961488389518474909503671313531648471048,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 107352,
+      "b": 235345,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 493625880714470782150572051063719519568143488934739361734349655816,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 63495832734880463781308371619844696402088130222161275074949670466,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 316585810799623276444667544216905738687296536125478062382817283332,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 99003762285771368359658647672349840342179615517533490064427202308,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -113544237179967041924596135226969084478758822587100024276582702018,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -276043832200618874065563154519163621223026568326794789415959574792,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 812166294478624938080285635959746616834150854153512152424938325256,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 48104357057193103513508450348930196299448128578845884446894326913,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -142031718203563618313401104210020575760365941181488859957910127368,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    },
+    {
+      "a": 143136,
+      "b": 226273,
+      "closed": false,
+      "tested": [
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": 484225025543333672482770560168860874123976679975209679696199107592,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 30244054329518409745403246823922153636700955754167692343160617218,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            0,
+            2
+          ],
+          "constant": 363208795308521683828781192702351465115229104776887577067375573508,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 40320961852823889526476157833128946342052930022462675176832752132,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            0,
+            1
+          ],
+          "constant": -90772175905293578908586120642587255372046619444154410285662916866,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "coordinate",
+          "order": [
+            2,
+            1,
+            0
+          ],
+          "constant": -161337192087635878180465525299638355350800505220784777805656286216,
+          "result": [
+            "timeout"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            1,
+            2,
+            0
+          ],
+          "constant": 1089746477612912419680780288239056838972729941330932667126850626568,
+          "result": [
+            "not_rank_tested",
+            -1
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            2,
+            1
+          ],
+          "constant": 40347638601935596916452255341781201842173574074749653593865962113,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        },
+        {
+          "map": "reciprocal",
+          "order": [
+            0,
+            1,
+            2
+          ],
+          "constant": -40307630093221919124291644036827170821407897073179931334688539656,
+          "result": [
+            "computation_error",
+            1,
+            "e_STACK"
+          ]
+        }
+      ]
+    }
+  ]
+}

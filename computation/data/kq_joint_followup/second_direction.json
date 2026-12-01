@@ -1,0 +1,136 @@
+{
+  "a": 420,
+  "b": 1189,
+  "pari_rank_readout": [
+    2,
+    4,
+    0,
+    1
+  ],
+  "exact_rank": 2,
+  "three_isogeny_image_upper_dimensions": [
+    3,
+    0
+  ],
+  "class_prime_order": [
+    2,
+    17,
+    769,
+    1609,
+    103913,
+    1501921
+  ],
+  "classes_outside_known_span": 18,
+  "coordinate_height": 10000000,
+  "tested_models": [
+    {
+      "class_exponents": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "coefficients": [
+        3076,
+        102130628,
+        167196017
+      ],
+      "roots": 3,
+      "coprime_or_noncoprime_exact_cube_tests": 3588603,
+      "hits": []
+    },
+    {
+      "class_exponents": [
+        2,
+        2,
+        2,
+        0,
+        1,
+        0
+      ],
+      "coefficients": [
+        26146,
+        103913,
+        2416590889
+      ],
+      "roots": 9,
+      "coprime_or_noncoprime_exact_cube_tests": 744856,
+      "hits": []
+    },
+    {
+      "class_exponents": [
+        1,
+        1,
+        1,
+        0,
+        2,
+        0
+      ],
+      "coefficients": [
+        103913,
+        26146,
+        2416590889
+      ],
+      "roots": 9,
+      "coprime_or_noncoprime_exact_cube_tests": 744856,
+      "hits": []
+    },
+    {
+      "class_exponents": [
+        2,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "coefficients": [
+        1182722,
+        16175497433,
+        156069116873
+      ],
+      "roots": 3,
+      "coprime_or_noncoprime_exact_cube_tests": 3843,
+      "hits": []
+    },
+    {
+      "class_exponents": [
+        0,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "coefficients": [
+        102130628,
+        3076,
+        167196017
+      ],
+      "roots": 3,
+      "coprime_or_noncoprime_exact_cube_tests": 3588603,
+      "hits": []
+    },
+    {
+      "class_exponents": [
+        1,
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "coefficients": [
+        16175497433,
+        1182722,
+        156069116873
+      ],
+      "roots": 3,
+      "coprime_or_noncoprime_exact_cube_tests": 3843,
+      "hits": []
+    }
+  ],
+  "independent_points": []
+}

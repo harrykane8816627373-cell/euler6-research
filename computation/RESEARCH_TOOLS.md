@@ -18,5 +18,7 @@
 | [`search_joint_residuals.cpp`](search_joint_residuals.cpp) 与 [`verify_joint_residuals.py`](verify_joint_residuals.py) | 枚举归一化三项，通过全部局部检验后做 Eisenstein 六次幂类下降，保留有分母图 | 两个余项高度任意。以 $F\le2800$ 盒验证，末级失败记录到具体素数。[复算命令](../geometry/seeded_joint_elliptic_lifts.md#5-复算) |
 | [`verify_norm_absorption_followup.py`](verify_norm_absorption_followup.py) | 枚举等范数碰撞、验证平方权和带符号种子、符号核验九个差六次幂商并调用 GP 取秩界 | 分开记录无扭转证书、全扭转固定余数排除和有界搜索。[复算](../geometry/norm_absorption_and_joint_residuals.md#5-复算) |
 | [`search_seeded_joint_lifts.py`](search_seeded_joint_lifts.py) 与 [`verify_joint_elliptic_lifts.py`](verify_joint_elliptic_lifts.py) | 从实际椭圆种子生成处处局部可解的余数，用格匹配右侧比例，或用三个商的同一有理参数直接恢复六次根 | 第一层巨大坐标可以用倍点精确保存。覆盖带分母正对照、二商部分提升对照与秩零对照。[证明、输入及复算](../geometry/seeded_joint_elliptic_lifts.md) |
+| [`verify_equal_leg_cubic_seeds.py`](verify_equal_leg_cubic_seeds.py) 与 [`verify_kq_rank_queue.py`](verify_kq_rank_queue.py) | 认证对角六次纤维的完整局部性，生成有理立方点并执行九商秩与挠群筛 | 秩零、未计算、栈错误和超时分别记录。[模型及证明](../geometry/kq_moving_base_and_cubic_seeds.md) |
+| [`search_kq_moving_base.py`](search_kq_moving_base.py) 与 [`search_kq_second_direction.py`](search_kq_second_direction.py) | 用椭圆奇倍生成非等主项完整基点，用立方类与二维格寻找第二自由方向 | 保留新尺度的坏素数及 Jacobi 证书。记录定向搜索的模型和坐标高度。[复算](../geometry/kq_moving_base_and_cubic_seeds.md#5-下一步与复算) |
 
 验收反例始终使用 [`certify_candidate`](search_elliptic_quadruples.py)，清分母并约成 $(a,b,c,d,e,f)$ 的本原正整数，再用任意精度核对原式。若某计算只通过局部条件或命中预算，应在记录中保留它的实际状态。
