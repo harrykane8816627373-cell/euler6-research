@@ -1,5 +1,13 @@
 # 研究进展
 
+## 2026-12-01 · 签名切线全高度排除与对偶独立方向
+
+- **所有后继切线均排除。** 第四倍的共同分母 $D$ 非平方，其奇赋值好的素数在乘以 $-2$ 时保持。故第四倍及以后两个立方底数都不能是平方。新增 54 条纤维的处处局部性及正立方种子均复核。[切线与形式群证明](geometry/kq_signed_tangent_and_dual_direction.md)
+- **部分提升实跑。** 71 条纤维的循环指标扩至 $|n|\le10^7$，保留零与极点图的精确平方条件，仍只有两个不同符号的边界点。另在不施加最终 2、3、7 进平方条件时保留全部分母图，142 个格模型无新增正部分提升。[两种搜索证书](computation/data/kq_joint_followup/signed_tangent_round.json)
+- **锁定两条覆盖。** $134904/243697$ 的唯一目标类独立复核，搜至齐次高度 $3\times10^{14}$。$706860/731341$ 的新非零对偶覆盖区分秩 1 与秩 2，搜至 $3\times10^{15}$。两个覆盖均未找到点，九商筛无新增全高度排除。[覆盖方程、范围与秩限制](geometry/kq_signed_tangent_and_dual_direction.md#4-两条明确的独立方向)
+
+运行 `python computation/search_kq_dual_direction.py computation/data/kq_joint_followup/signed_tangent_fibres.json --height 3000000000000000 --json covers.json` 重建两条覆盖证书。[全部复算命令](geometry/kq_signed_tangent_and_dual_direction.md#5-复算)
+
 ## 2026-12-01 · 奇倍的差平方赋值与第三倍分块下降
 
 - **任意奇倍的指标筛。** 对 $\ell\mid(q^2-p^2)$，原轨道和平移轨道的尺度右端赋值分别为 $v_\ell(q^2-p^2)+v_\ell(n+\varepsilon)$ 和 $v_\ell(q^2-p^2)+v_\ell(n-\varepsilon)$。代入上一轮参数窗，可在计算椭圆点前排除已通过原 2、3 进初筛的 830189 个组合。另证原轨道的固定因子 $K$ 可整除消去。[一般证明和精确对照](geometry/kq_third_and_difference_valuations.md)
