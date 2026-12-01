@@ -13,5 +13,6 @@
 | [`verify_weighted_sextic_lift.py`](verify_weighted_sextic_lift.py) | 生成正加权族，核验非挠点，对无权缩放和剩余参数做精确搜索 | 四平方共享分支，包含 2、3、7 进证书及 $34/15$ 族的参数搜索。[证明和命令](../geometry/automatic_sextic_lifts.md) |
 | [`verify_cross_prime_components.py`](verify_cross_prime_components.py) | 满二挠保守下降、良约化挠群界、小倍点和形式参数 | 验证闭合证书，并对另一条高斯秩一曲线给出跨素数全群条件。[证明和命令](../geometry/weighted_family_closure.md) |
 | [`search_partial_branch.py`](search_partial_branch.py) | 先筛 2、3、7 的单位范数、系数平方类和圆锥，再构造无权立方恒等式 | 生成新的部分共享分支形状，最终平方筛保留有限与倒数齐次图。[证明和命令](../geometry/local_first_partial_branch.md) |
+| [`verify_unpaired_cubic_chart.py`](verify_unpaired_cubic_chart.py) | 从平方起始项和可选的立方种子构造无权恒等式，输出配对和、分支、局部平方类及椭圆种子证书 | 对两个线性样本支持指定正参数高度和 Mordell 子群倍点范围。插值构造保留同一曲线的有理边界和正的部分提升。[证明和命令](../geometry/unpaired_cubic_chart.md) |
 
 验收反例始终使用 [`certify_candidate`](search_elliptic_quadruples.py)，清分母并约成 $(a,b,c,d,e,f)$ 的本原正整数，再用任意精度核对原式。若某计算只通过局部条件或命中预算，应在记录中保留它的实际状态。

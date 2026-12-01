@@ -1,0 +1,803 @@
+{
+  "distinct": {
+    "boundary_roots": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "numerators": [
+      [
+        72,
+        -75360
+      ],
+      [
+        72,
+        120240
+      ],
+      [
+        288,
+        -27600
+      ],
+      [
+        648,
+        299760
+      ],
+      [
+        1152,
+        -306000
+      ]
+    ],
+    "denominator": [
+      72,
+      42000
+    ],
+    "pair_sum_minors": [
+      168998400,
+      844992000,
+      -506995200
+    ],
+    "cover": {
+      "geometric_degree": 32,
+      "genus_per_geometric_component": 129,
+      "ranks": {
+        "2": 5,
+        "3": 0
+      },
+      "branches": [
+        {
+          "factor": [
+            "0",
+            "1"
+          ],
+          "degree": 1,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "-3/3140",
+            "0",
+            "0",
+            "1"
+          ],
+          "degree": 3,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "-6/575",
+            "0",
+            "0",
+            "1"
+          ],
+          "degree": 3,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "-8/2125",
+            "0",
+            "0",
+            "1"
+          ],
+          "degree": 3,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "1/1670",
+            "0",
+            "0",
+            "1"
+          ],
+          "degree": 3,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "27/12490",
+            "0",
+            "0",
+            "1"
+          ],
+          "degree": 3,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "3/1750",
+            "0",
+            "0",
+            "1"
+          ],
+          "degree": 3,
+          "inertia": 2
+        },
+        {
+          "place": "infinity",
+          "degree": 1,
+          "inertia": 2
+        }
+      ],
+      "constant_relations": [],
+      "constant_obstruction": false,
+      "roots_over_Q_t": {}
+    },
+    "local": {
+      "real_q": "1/100",
+      "finite_examples": {
+        "2": {
+          "q": 65536,
+          "square_tests": {
+            "a": {
+              "valuation": 0,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "b": {
+              "valuation": 16,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "c": {
+              "valuation": 18,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "d": {
+              "valuation": 16,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "e": {
+              "valuation": 20,
+              "unit": 1,
+              "square_nonzero": true
+            }
+          }
+        },
+        "3": {
+          "q": 59049,
+          "square_tests": {
+            "a": {
+              "valuation": 0,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "b": {
+              "valuation": 10,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "c": {
+              "valuation": 10,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "d": {
+              "valuation": 12,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "e": {
+              "valuation": 10,
+              "unit": 1,
+              "square_nonzero": true
+            }
+          }
+        },
+        "7": {
+          "q": 49,
+          "square_tests": {
+            "a": {
+              "valuation": 0,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "b": {
+              "valuation": 2,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "c": {
+              "valuation": 2,
+              "unit": 4,
+              "square_nonzero": true
+            },
+            "d": {
+              "valuation": 2,
+              "unit": 2,
+              "square_nonzero": true
+            },
+            "e": {
+              "valuation": 2,
+              "unit": 2,
+              "square_nonzero": true
+            }
+          }
+        }
+      }
+    },
+    "height_search": {
+      "height": 10000,
+      "positive_t_upper_bound": "3/3140",
+      "positive_parameters": 2993874,
+      "exact_square_prefix_counts": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "e": 0
+      },
+      "primitive_solutions": []
+    },
+    "elliptic_quotient": {
+      "point": [
+        "20",
+        "180"
+      ],
+      "twice_x_on_short_integral_model": "9697/16",
+      "four_times_t": "1065869569641/2267986957892030",
+      "four_times_is_rational_cube": false
+    }
+  },
+  "collision": {
+    "boundary_roots": [
+      5,
+      3,
+      4,
+      5
+    ],
+    "numerators": [
+      [
+        72,
+        -392496
+      ],
+      [
+        1800,
+        0
+      ],
+      [
+        648,
+        -5552664
+      ],
+      [
+        1152,
+        5552664
+      ],
+      [
+        1800,
+        0
+      ]
+    ],
+    "denominator": [
+      72,
+      473304
+    ],
+    "pair_sum_minors": [
+      -29984385600,
+      29984385600,
+      0
+    ],
+    "cover": {
+      "geometric_degree": 16,
+      "genus_per_geometric_component": 41,
+      "ranks": {
+        "2": 4,
+        "3": 0
+      },
+      "branches": [
+        {
+          "factor": [
+            "0",
+            "1"
+          ],
+          "degree": 1,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "-27/231361",
+            "0",
+            "0",
+            "1"
+          ],
+          "degree": 3,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "-3/16354",
+            "0",
+            "0",
+            "1"
+          ],
+          "degree": 3,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "3/19721",
+            "0",
+            "0",
+            "1"
+          ],
+          "degree": 3,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "48/231361",
+            "0",
+            "0",
+            "1"
+          ],
+          "degree": 3,
+          "inertia": 2
+        },
+        {
+          "place": "infinity",
+          "degree": 1,
+          "inertia": 2
+        }
+      ],
+      "constant_relations": [
+        {
+          "power": 2,
+          "relation": {
+            "b": 1,
+            "e": 1
+          },
+          "constant": "5625/388917841",
+          "is_rational_power": true
+        }
+      ],
+      "constant_obstruction": false,
+      "roots_over_Q_t": {}
+    },
+    "local": {
+      "real_q": "1/100",
+      "finite_examples": {
+        "2": {
+          "q": 65536,
+          "square_tests": {
+            "a": {
+              "valuation": 0,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "b": {
+              "valuation": 16,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "c": {
+              "valuation": 16,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "d": {
+              "valuation": 20,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "e": {
+              "valuation": 16,
+              "unit": 1,
+              "square_nonzero": true
+            }
+          }
+        },
+        "3": {
+          "q": 59049,
+          "square_tests": {
+            "a": {
+              "valuation": 0,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "b": {
+              "valuation": 10,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "c": {
+              "valuation": 12,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "d": {
+              "valuation": 10,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "e": {
+              "valuation": 10,
+              "unit": 1,
+              "square_nonzero": true
+            }
+          }
+        },
+        "7": {
+          "q": 49,
+          "square_tests": {
+            "a": {
+              "valuation": 0,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            "b": {
+              "valuation": 2,
+              "unit": 4,
+              "square_nonzero": true
+            },
+            "c": {
+              "valuation": 2,
+              "unit": 2,
+              "square_nonzero": true
+            },
+            "d": {
+              "valuation": 2,
+              "unit": 2,
+              "square_nonzero": true
+            },
+            "e": {
+              "valuation": 2,
+              "unit": 4,
+              "square_nonzero": true
+            }
+          }
+        }
+      }
+    },
+    "height_search": {
+      "height": 10000,
+      "positive_t_upper_bound": "27/231361",
+      "positive_parameters": 1485466,
+      "exact_square_prefix_counts": {
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "e": 0
+      },
+      "primitive_solutions": []
+    },
+    "mordell_quotient": {
+      "curve_constant": 4792203,
+      "point": [
+        "1117",
+        "37396"
+      ],
+      "twice_x": "1513904714713/5593843264",
+      "seed_q": "9/1117",
+      "seed_b_and_e": "16755/37396",
+      "multiples_through": 60,
+      "positive_multiples": 26,
+      "first_joint_2_3_7_and_real": {
+        "multiple": 52,
+        "q_height_bits": 27743,
+        "remaining_coordinates": [
+          "a",
+          "c",
+          "d"
+        ],
+        "square_tests": {
+          "2": [
+            {
+              "valuation": 0,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            {
+              "valuation": 8,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            {
+              "valuation": 12,
+              "unit": 1,
+              "square_nonzero": true
+            }
+          ],
+          "3": [
+            {
+              "valuation": 0,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            {
+              "valuation": 4,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            {
+              "valuation": 2,
+              "unit": 1,
+              "square_nonzero": true
+            }
+          ],
+          "7": [
+            {
+              "valuation": 0,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            {
+              "valuation": 2,
+              "unit": 1,
+              "square_nonzero": true
+            },
+            {
+              "valuation": 2,
+              "unit": 1,
+              "square_nonzero": true
+            }
+          ]
+        },
+        "additional_prime_11": [
+          {
+            "valuation": 0,
+            "unit": 4,
+            "square_nonzero": true
+          },
+          {
+            "valuation": -2,
+            "unit": 7,
+            "square_nonzero": false
+          },
+          {
+            "valuation": -2,
+            "unit": 4,
+            "square_nonzero": true
+          }
+        ]
+      },
+      "primitive_solutions": []
+    },
+    "ratio_quotient": {
+      "cover": {
+        "geometric_degree": 8,
+        "genus_per_geometric_component": 3,
+        "ranks": {
+          "2": 3,
+          "3": 0
+        },
+        "branches": [
+          {
+            "factor": [
+              "-27/231361",
+              "1"
+            ],
+            "degree": 1,
+            "inertia": 2
+          },
+          {
+            "factor": [
+              "-3/16354",
+              "1"
+            ],
+            "degree": 1,
+            "inertia": 2
+          },
+          {
+            "factor": [
+              "3/19721",
+              "1"
+            ],
+            "degree": 1,
+            "inertia": 2
+          },
+          {
+            "factor": [
+              "48/231361",
+              "1"
+            ],
+            "degree": 1,
+            "inertia": 2
+          },
+          {
+            "place": "infinity",
+            "degree": 1,
+            "inertia": 2
+          }
+        ],
+        "constant_relations": [],
+        "constant_obstruction": false,
+        "roots_over_Q_t": {}
+      },
+      "elliptic_factors": {
+        "a_c_over_b": {
+          "model": [
+            "-64975",
+            "1042567500",
+            "0"
+          ],
+          "point": [
+            "63750",
+            "7841250"
+          ],
+          "multiple": 3,
+          "short_x_denominator": 49688401
+        },
+        "a_d_over_b": {
+          "model": [
+            "30125",
+            "-214646250",
+            "0"
+          ],
+          "point": [
+            "13125",
+            "2152500"
+          ],
+          "multiple": 2,
+          "short_x_denominator": 64
+        },
+        "a_c_d_over_b_squared": {
+          "model": [
+            "791018125",
+            "-532435523435156250",
+            "67477209712057564453125000"
+          ],
+          "point": [
+            "457406250",
+            "9226798875000"
+          ],
+          "multiple": 2,
+          "short_x_denominator": 64
+        }
+      }
+    }
+  },
+  "interpolated": {
+    "input_pair_at_q_one": [
+      "1",
+      "-1",
+      "110220/170053",
+      "229539/170053",
+      "13748/170053",
+      "109501/170053"
+    ],
+    "boundary_leading_coefficients": [
+      1,
+      4,
+      9,
+      16
+    ],
+    "pair_sum_minors": [
+      "-40838152320/170053",
+      "363294720/13081",
+      "6632959104/170053"
+    ],
+    "cover": {
+      "geometric_degree": 32,
+      "genus_per_geometric_component": 297,
+      "ranks": {
+        "2": 5,
+        "3": 0
+      },
+      "branches": [
+        {
+          "factor": [
+            "0",
+            "1"
+          ],
+          "degree": 1,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "-86754068427/46076210507240",
+            "0",
+            "0",
+            "-5060653991575/4607621050724",
+            "73496185745333/23038105253620",
+            "-35622132712427/11519052626810",
+            "1"
+          ],
+          "degree": 6,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "86754068427/79696674212782",
+            "0",
+            "0",
+            "-45401295810130/39848337106391",
+            "130218078287986/39848337106391",
+            "-124695239782823/39848337106391",
+            "1"
+          ],
+          "degree": 6,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "-28918022809/312304633309",
+            "76638295669/1249218533236",
+            "0",
+            "16627863115175/1873827799854",
+            "-24616589651914/936913899927",
+            "25331323269086/936913899927",
+            "-19920155306509/1873827799854",
+            "1"
+          ],
+          "degree": 7,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "-86754068427/19385758242178",
+            "1332202174173/310172131874848",
+            "0",
+            "184352395407375/155086065937424",
+            "-176311042398673/38771516484356",
+            "63294470135785/9692879121089",
+            "-646903865860187/155086065937424",
+            "1"
+          ],
+          "degree": 7,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "260262205281/102298339613894",
+            "-257924316637/102298339613894",
+            "0",
+            "180593052442205/153447509420841",
+            "-692838227275181/153447509420841",
+            "997540540710586/153447509420841",
+            "-638734833954595/153447509420841",
+            "1"
+          ],
+          "degree": 7,
+          "inertia": 2
+        },
+        {
+          "factor": [
+            "86754068427/97817227496446",
+            "-30524343447/97817227496446",
+            "0",
+            "72439647136545/48908613748223",
+            "-264083946303619/48908613748223",
+            "359906311175572/48908613748223",
+            "-217161267963809/48908613748223",
+            "1"
+          ],
+          "degree": 7,
+          "inertia": 2
+        }
+      ],
+      "constant_relations": [],
+      "constant_obstruction": false,
+      "roots_over_Q_t": {}
+    },
+    "global_partial_seed": {
+      "q": 1,
+      "radicands": {
+        "a": "225/961",
+        "b": "636/961",
+        "c": "807/961",
+        "d": "196/961",
+        "e": "441/961"
+      },
+      "rational_square_roots": {
+        "a": "15/31",
+        "d": "14/31",
+        "e": "21/31"
+      },
+      "remaining_at_2": {
+        "b": {
+          "valuation": 2,
+          "unit": 7,
+          "square_nonzero": false
+        },
+        "c": {
+          "valuation": 0,
+          "unit": 7,
+          "square_nonzero": false
+        }
+      }
+    }
+  }
+}

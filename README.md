@@ -20,6 +20,7 @@
 - [加权六次幂恒等式、共享分支与自动幂次提升](geometry/automatic_sextic_lifts.md)
 - [70 个加权族闭合与另一条曲线上的跨素数分量筛](geometry/weighted_family_closure.md)
 - [局部优先的无权恒等式与真正的部分共享分支](geometry/local_first_partial_branch.md)
+- [非比例立方配对、完整局部提升与全局种子](geometry/unpaired_cubic_chart.md)
 - [基础约束、局部点及三项分支定理](theory/independent_round1.md)
 - [七个亏格 2 商、全 Jacobian 和双平方条件](geometry/quotient_catalogue.md)
 - [反例构造 · 圆锥截面、椭圆倍点与七项替换搜索](geometry/constructive_conic_pencil.md)
