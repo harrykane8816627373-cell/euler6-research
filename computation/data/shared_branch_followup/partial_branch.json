@@ -1,0 +1,83 @@
+{
+  "height": 640,
+  "square_height": 65,
+  "seed_height": 350,
+  "partial_control": {
+    "parameters": [
+      "23/32",
+      "1/2",
+      "253/6144"
+    ],
+    "genus": 13,
+    "common_factor": "t-1",
+    "norm_at_2": false,
+    "polynomials": [
+      "4669*t**2/6144 - 253*t/3072 - 4163/6144",
+      "4163*t**2/6144 + 253*t/3072 - 4669/6144",
+      "12409*t**2/24576 + 12167*t/12288 - 12167/24576",
+      "12167*t**2/24576 - 12167*t/12288 - 12409/24576"
+    ]
+  },
+  "paired": {
+    "counts": {
+      "positive_parameter_triples": 12219198,
+      "passed_norm_at_2_3_7": 3025357,
+      "h_local_square": 84127,
+      "conic_local_survivors": 84127,
+      "h_square": 2,
+      "conic_seed": 2,
+      "tested_identities": 176,
+      "2_excluded": 176,
+      "3_excluded": 176,
+      "7_excluded": 176,
+      "coefficient_unit_survivors": 7379
+    },
+    "parameter_cases": [
+      {
+        "a": "5/14",
+        "c": "4/7",
+        "h": "7/4",
+        "conic_seed": [
+          "0",
+          "1/2"
+        ],
+        "seed_method": "bounded_denominator",
+        "coefficient_obstructions": [
+          {
+            "prime": 3,
+            "valuations": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "a": "1/86",
+        "c": "25/43",
+        "h": "2881/230",
+        "conic_seed": [
+          "368/129",
+          "23/645"
+        ],
+        "seed_method": "quadratic_norm",
+        "coefficient_obstructions": [
+          {
+            "prime": 3,
+            "valuations": [
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "survivors": []
+  },
+  "partial": {
+    "counts": {
+      "passed_norm_at_2_3_7": 5222784
+    },
+    "identities": []
+  }
+}

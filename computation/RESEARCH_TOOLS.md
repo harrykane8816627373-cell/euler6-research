@@ -11,5 +11,7 @@
 | [`sieve_cc_hermite.py`](sieve_cc_hermite.py) | 由六次数域中的原始元生成两端，对整体范数做插值与公因式检验 | 两端均相消且底曲线可有理参数化的六次多截面。对已给端点一次覆盖全部相对缩放。[证明和命令](../geometry/cc_hermite_pencil.md) |
 | [`power_lift_cover.py`](power_lift_cover.py) | 输入一元有理函数及平方、立方或六次幂要求，计算覆盖次数、亏格和常数幂类，并检验指定参数 | 可复用的 Kummer 覆盖诊断。有幂根时输出有理函数因子式。[示例输入](examples/power_lift_covers.json) · [复算](../geometry/automatic_sextic_lifts.md#工具与复算) |
 | [`verify_weighted_sextic_lift.py`](verify_weighted_sextic_lift.py) | 生成正加权族，核验非挠点，对无权缩放和剩余参数做精确搜索 | 四平方共享分支，包含 2、3、7 进证书及 $34/15$ 族的参数搜索。[证明和命令](../geometry/automatic_sextic_lifts.md) |
+| [`verify_cross_prime_components.py`](verify_cross_prime_components.py) | 满二挠保守下降、良约化挠群界、小倍点和形式参数 | 验证闭合证书，并对另一条高斯秩一曲线给出跨素数全群条件。[证明和命令](../geometry/weighted_family_closure.md) |
+| [`search_partial_branch.py`](search_partial_branch.py) | 先筛 2、3、7 的单位范数、系数平方类和圆锥，再构造无权立方恒等式 | 生成新的部分共享分支形状，最终平方筛保留有限与倒数齐次图。[证明和命令](../geometry/local_first_partial_branch.md) |
 
 验收反例始终使用 [`certify_candidate`](search_elliptic_quadruples.py)，清分母并约成 $(a,b,c,d,e,f)$ 的本原正整数，再用任意精度核对原式。若某计算只通过局部条件或命中预算，应在记录中保留它的实际状态。

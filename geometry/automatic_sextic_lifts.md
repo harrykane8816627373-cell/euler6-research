@@ -1,5 +1,7 @@
 # 自动平方提升、加权六次幂恒等式与共享分支
 
+后续已用 2 进形式群与 7 进分量群排除最后一个 $z=34/15$ 族的任意高度补全。70 个固定平方类加权族的结论已经归档。[全高度证书](weighted_family_closure.md)
+
 沿用[四坐标构造](elliptic_quadruple_construction.md)，取 $a=1$、$f=t$、$T=t^2$，令 $k=\mu\lambda$。四个待平方的函数为
 
 $$
@@ -76,4 +78,4 @@ python computation/power_lift_cover.py --selftest computation/examples/power_lif
 python computation/verify_weighted_sextic_lift.py --slope-height 48 --parameter-height 500 --scale-height 40 --target-height 100000000 --report weighted_sextic_lift.json
 ```
 
-下一步可用剩余族的右侧椭圆商，对两个 7 进圆盘建立 Mordell–Weil 筛。需要核对秩上界、已用生成元和饱和程度，才能把子群阴性提升为全有理点结论。
+这两个 7 进圆盘后来由全群分量矛盾排除。[闭合证明与另一条曲线上的推广](weighted_family_closure.md)

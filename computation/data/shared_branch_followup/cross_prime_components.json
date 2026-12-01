@@ -1,0 +1,240 @@
+{
+  "attachment_curve": {
+    "roots": [
+      0,
+      50625,
+      1336336
+    ],
+    "descent": [
+      {
+        "place": "real",
+        "retained": 256
+      },
+      {
+        "place": 2,
+        "retained": 96,
+        "depth": 7,
+        "local_classes": 12
+      },
+      {
+        "place": 3,
+        "retained": 64,
+        "depth": 5,
+        "local_classes": 4
+      },
+      {
+        "place": 5,
+        "retained": 32,
+        "depth": 5,
+        "local_classes": 4
+      },
+      {
+        "place": 7,
+        "retained": 16,
+        "depth": 3,
+        "local_classes": 4
+      },
+      {
+        "place": 17,
+        "retained": 8,
+        "depth": 5,
+        "local_classes": 4
+      },
+      {
+        "place": 19,
+        "retained": 8,
+        "depth": 2,
+        "local_classes": 4
+      },
+      {
+        "place": 1381,
+        "retained": 8,
+        "depth": 2,
+        "local_classes": 4
+      }
+    ],
+    "retained": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        26239,
+        26239
+      ],
+      [
+        1,
+        -26239,
+        -26239
+      ],
+      [
+        85,
+        48335,
+        164339
+      ],
+      [
+        85,
+        -48335,
+        -164339
+      ],
+      [
+        85,
+        665,
+        2261
+      ],
+      [
+        85,
+        -665,
+        -2261
+      ]
+    ],
+    "good_counts": {
+      "11": 16,
+      "31": 40
+    },
+    "formal_level_2": 2,
+    "double_mod7": [
+      1,
+      0
+    ]
+  },
+  "other_gaussian_curve": {
+    "roots": [
+      0,
+      158014484835507,
+      190348541162163
+    ],
+    "descent": [
+      {
+        "place": "real",
+        "retained": 4096
+      },
+      {
+        "place": 2,
+        "retained": 1536,
+        "depth": 12,
+        "local_classes": 12
+      },
+      {
+        "place": 3,
+        "retained": 384,
+        "depth": 6,
+        "local_classes": 4
+      },
+      {
+        "place": 7,
+        "retained": 192,
+        "depth": 7,
+        "local_classes": 4
+      },
+      {
+        "place": 17,
+        "retained": 96,
+        "depth": 2,
+        "local_classes": 4
+      },
+      {
+        "place": 37,
+        "retained": 64,
+        "depth": 3,
+        "local_classes": 4
+      },
+      {
+        "place": 47,
+        "retained": 32,
+        "depth": 3,
+        "local_classes": 4
+      },
+      {
+        "place": 151,
+        "retained": 16,
+        "depth": 3,
+        "local_classes": 4
+      },
+      {
+        "place": 179,
+        "retained": 8,
+        "depth": 2,
+        "local_classes": 4
+      },
+      {
+        "place": 433,
+        "retained": 8,
+        "depth": 3,
+        "local_classes": 4
+      }
+    ],
+    "retained": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1003163524339,
+        -866,
+        -4633549766
+      ],
+      [
+        7049945968969,
+        -3,
+        -21149837906907
+      ],
+      [
+        1317619,
+        2598,
+        18258
+      ],
+      [
+        3,
+        -2,
+        -6
+      ],
+      [
+        3009490573017,
+        433,
+        6950324649
+      ],
+      [
+        21149837906907,
+        6,
+        14099891937938
+      ],
+      [
+        3952857,
+        -1299,
+        -3043
+      ]
+    ],
+    "good_counts": {
+      "5": 4,
+      "13": 20
+    },
+    "formal_level_2": 6,
+    "formal_level_7": 1,
+    "rank": 1,
+    "free_index_prime_to": [
+      2,
+      7
+    ],
+    "necessary_at_2": {
+      "w_min_exponent": 7,
+      "r_exponent": 3,
+      "s_exponent": 3
+    },
+    "necessary_at_7": {
+      "w_exponent": 3,
+      "coefficient_over_49_mod7": [
+        1,
+        6
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "curve": {
+    "A": 1336336,
+    "B": 50625
+  },
+  "rank_upper_bound": 1,
+  "rank_lower_bound": 1,
+  "torsion_order": 4,
+  "descent_classes": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      26239,
+      26239
+    ],
+    [
+      1,
+      -26239,
+      -26239
+    ],
+    [
+      85,
+      164339,
+      48335
+    ],
+    [
+      85,
+      -164339,
+      -48335
+    ],
+    [
+      85,
+      2261,
+      665
+    ],
+    [
+      85,
+      -2261,
+      -665
+    ]
+  ],
+  "good_reduction_counts": {
+    "11": 16,
+    "31": 40
+  },
+  "Q": [
+    "34000",
+    "27132000"
+  ],
+  "P_2Q": [
+    "216237025/144",
+    "1037084021225/1728"
+  ],
+  "Q_odd_index": true,
+  "P_formal_parameter_v2": 2,
+  "P_reduction_mod7": [
+    1,
+    0
+  ],
+  "v7_discriminant": 4,
+  "v7_c4": 0,
+  "allowed_t_mod7": [
+    3,
+    4
+  ],
+  "allowed_P_x_mod7": 2,
+  "conclusion": "no positive unweighted rational completion of the z=34/15 fixed squareclass family at any height"
+}
