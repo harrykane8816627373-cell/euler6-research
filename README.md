@@ -38,6 +38,7 @@
 - [双平方参数曲面、亏格 4 纤维与第一层联合筛](geometry/joint_cube_section.md)
 - [可控素因子支撑的余数构造](geometry/controlled_residual_pencils.md)
 - [高斯范数族的处处局部构造与第一层 K3 曲面](geometry/adelic_gaussian_pencils.md)
+- [高斯 K3 换斜率的五个正有理种子和右侧联合筛](geometry/gaussian_switched_slopes.md)
 - [高斯 K3 亏格 1 多截面与无穷多个处处局部可补全的第一层有理点](geometry/gaussian_multisections.md)
 - [右侧形式群、亏格 19 联动曲线与四个椭圆商](geometry/right_first_linked_norm.md)
 - [共享横坐标的亏格 3 商、六个全高度排除与统一立方类](geometry/gaussian_cube_quotient.md)
