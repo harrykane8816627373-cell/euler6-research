@@ -1,0 +1,308 @@
+{
+  "split_prime_bound": 200000000,
+  "witnesses": [
+    {
+      "indices": [
+        9702,
+        3,
+        31
+      ],
+      "recorded_valuations": [
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          337,
+          1,
+          214
+        ],
+        [
+          4801,
+          1,
+          1708
+        ]
+      ],
+      "squareclass_tests": [
+        {
+          "factor": "U",
+          "classes_within_prime_bound": [
+            5,
+            1685,
+            24005,
+            8089685
+          ],
+          "excluded": [
+            {
+              "squareclass": 5,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1685,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 24005,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 8089685,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        },
+        {
+          "factor": "V",
+          "classes_within_prime_bound": [
+            1,
+            337,
+            4801,
+            1617937
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 5,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 337,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 4801,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1617937,
+              "prime": 4801,
+              "required": [
+                1,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        }
+      ],
+      "requires_new_5_mod_12_prime_in_U": true,
+      "requires_new_1_mod_12_prime_in_V": true
+    },
+    {
+      "indices": [
+        10206,
+        27,
+        7
+      ],
+      "recorded_valuations": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          17,
+          2,
+          11
+        ],
+        [
+          4023337,
+          1,
+          8839
+        ]
+      ],
+      "squareclass_tests": [
+        {
+          "factor": "U",
+          "classes_within_prime_bound": [
+            5,
+            20116685
+          ],
+          "excluded": [
+            {
+              "squareclass": 5,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 20116685,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        },
+        {
+          "factor": "V",
+          "classes_within_prime_bound": [
+            1,
+            4023337
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 4023337,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        }
+      ],
+      "requires_new_5_mod_12_prime_in_U": true,
+      "requires_new_1_mod_12_prime_in_V": true
+    }
+  ],
+  "independent_rank_control": {
+    "d": 1617937,
+    "rank_bounds": [
+      0,
+      0
+    ],
+    "cassels_pairing_dimension": 2,
+    "torsion": [
+      2,
+      [
+        2
+      ],
+      [
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "good_reduction_counts": {
+      "5": 4,
+      "7": 8,
+      "11": 16,
+      "13": 16,
+      "19": 24
+    }
+  }
+}

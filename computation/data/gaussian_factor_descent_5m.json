@@ -1,0 +1,2928 @@
+{
+  "split_prime_bound": 5000000,
+  "witnesses": [
+    {
+      "indices": [
+        2142,
+        27,
+        7
+      ],
+      "recorded_valuations": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          17,
+          2,
+          9
+        ],
+        [
+          1429,
+          1,
+          464
+        ],
+        [
+          2137,
+          1,
+          206
+        ],
+        [
+          10321,
+          1,
+          4869
+        ],
+        [
+          121553,
+          1,
+          29417
+        ]
+      ],
+      "squareclass_tests": [
+        {
+          "factor": "U",
+          "classes_within_prime_bound": [
+            121553,
+            173699237,
+            259758761,
+            1254548513,
+            371195269469,
+            1792749825077,
+            2680970172281,
+            3831106376189549
+          ],
+          "excluded": [
+            {
+              "squareclass": 121553,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 173699237,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 259758761,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1254548513,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 371195269469,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1792749825077,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 2680970172281,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 3831106376189549,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        },
+        {
+          "factor": "V",
+          "classes_within_prime_bound": [
+            1,
+            1429,
+            2137,
+            10321,
+            3053773,
+            14748709,
+            22055977,
+            31517991133
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1429,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 2137,
+              "prime": 1429,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 10321,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 3053773,
+              "prime": 10321,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 14748709,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 22055977,
+              "prime": 7,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 31517991133,
+              "prime": 7,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        }
+      ],
+      "requires_new_5_mod_12_prime_in_U": true,
+      "requires_new_1_mod_12_prime_in_V": true
+    },
+    {
+      "indices": [
+        6174,
+        3,
+        13
+      ],
+      "recorded_valuations": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          101,
+          1,
+          6
+        ],
+        [
+          1049,
+          1,
+          801
+        ],
+        [
+          3793,
+          1,
+          2964
+        ],
+        [
+          50021,
+          1,
+          31425
+        ]
+      ],
+      "squareclass_tests": [
+        {
+          "factor": "U",
+          "classes_within_prime_bound": [
+            26498374645,
+            100508335028485
+          ],
+          "excluded": [
+            {
+              "squareclass": 26498374645,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 100508335028485,
+              "prime": 7,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        },
+        {
+          "factor": "V",
+          "classes_within_prime_bound": [
+            1,
+            3793
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 5,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 3793,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        }
+      ],
+      "requires_new_5_mod_12_prime_in_U": false,
+      "requires_new_1_mod_12_prime_in_V": true
+    },
+    {
+      "indices": [
+        6174,
+        3,
+        31
+      ],
+      "recorded_valuations": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          229,
+          1,
+          63
+        ],
+        [
+          881,
+          1,
+          872
+        ],
+        [
+          1097,
+          1,
+          632
+        ],
+        [
+          6073,
+          1,
+          4757
+        ],
+        [
+          14437,
+          1,
+          6522
+        ]
+      ],
+      "squareclass_tests": [
+        {
+          "factor": "U",
+          "classes_within_prime_bound": [
+            966457,
+            221318653,
+            5869293361,
+            13952739709,
+            1344068179669,
+            3195177393361,
+            84734988252757,
+            19404312309881353
+          ],
+          "excluded": [
+            {
+              "squareclass": 966457,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 221318653,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 5869293361,
+              "prime": 67,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 13952739709,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1344068179669,
+              "prime": 7,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 3195177393361,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 84734988252757,
+              "prime": 5,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 19404312309881353,
+              "prime": 5,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        },
+        {
+          "factor": "V",
+          "classes_within_prime_bound": [
+            1,
+            229,
+            6073,
+            14437,
+            1390717,
+            3306073,
+            87675901,
+            20077781329
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 5,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 229,
+              "prime": 5,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 6073,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 14437,
+              "prime": 7,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1390717,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 3306073,
+              "prime": 229,
+              "required": [
+                1,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 87675901,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 20077781329,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        }
+      ],
+      "requires_new_5_mod_12_prime_in_U": false,
+      "requires_new_1_mod_12_prime_in_V": true
+    },
+    {
+      "indices": [
+        6678,
+        27,
+        7
+      ],
+      "recorded_valuations": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          17,
+          2,
+          1
+        ],
+        [
+          281,
+          1,
+          280
+        ],
+        [
+          613,
+          1,
+          290
+        ],
+        [
+          6397,
+          1,
+          3638
+        ],
+        [
+          12073,
+          1,
+          6299
+        ],
+        [
+          260573,
+          1,
+          181107
+        ]
+      ],
+      "squareclass_tests": [
+        {
+          "factor": "U",
+          "classes_within_prime_bound": [
+            73221013,
+            44884480969,
+            468394820161,
+            883997289949,
+            287126024758693,
+            541890338738737,
+            5654930663803753,
+            3466472496911700589
+          ],
+          "excluded": [
+            {
+              "squareclass": 73221013,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 44884480969,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 468394820161,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 883997289949,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 287126024758693,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 541890338738737,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 5654930663803753,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 3466472496911700589,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        },
+        {
+          "factor": "V",
+          "classes_within_prime_bound": [
+            1,
+            613,
+            6397,
+            12073,
+            3921361,
+            7400749,
+            77230981,
+            47342591353
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 613,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 6397,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 12073,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 3921361,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 7400749,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 77230981,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 47342591353,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        }
+      ],
+      "requires_new_5_mod_12_prime_in_U": false,
+      "requires_new_1_mod_12_prime_in_V": true
+    },
+    {
+      "indices": [
+        9198,
+        27,
+        7
+      ],
+      "recorded_valuations": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          17,
+          2,
+          10
+        ],
+        [
+          281,
+          1,
+          51
+        ],
+        [
+          23869,
+          1,
+          17118
+        ],
+        [
+          28309,
+          1,
+          139
+        ]
+      ],
+      "squareclass_tests": [
+        {
+          "factor": "U",
+          "classes_within_prime_bound": [
+            281,
+            6707189,
+            7954829,
+            189873813401
+          ],
+          "excluded": [
+            {
+              "squareclass": 281,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 6707189,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 7954829,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 189873813401,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        },
+        {
+          "factor": "V",
+          "classes_within_prime_bound": [
+            1,
+            23869,
+            28309,
+            675707521
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 23869,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 28309,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 675707521,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        }
+      ],
+      "requires_new_5_mod_12_prime_in_U": true,
+      "requires_new_1_mod_12_prime_in_V": true
+    },
+    {
+      "indices": [
+        9702,
+        3,
+        31
+      ],
+      "recorded_valuations": [
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          337,
+          1,
+          214
+        ],
+        [
+          4801,
+          1,
+          1708
+        ]
+      ],
+      "squareclass_tests": [
+        {
+          "factor": "U",
+          "classes_within_prime_bound": [
+            5,
+            1685,
+            24005,
+            8089685
+          ],
+          "excluded": [
+            {
+              "squareclass": 5,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1685,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 24005,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 8089685,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        },
+        {
+          "factor": "V",
+          "classes_within_prime_bound": [
+            1,
+            337,
+            4801,
+            1617937
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 5,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 337,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 4801,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1617937,
+              "prime": 4801,
+              "required": [
+                1,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        }
+      ],
+      "requires_new_5_mod_12_prime_in_U": true,
+      "requires_new_1_mod_12_prime_in_V": true
+    },
+    {
+      "indices": [
+        9702,
+        27,
+        13
+      ],
+      "recorded_valuations": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          17,
+          2,
+          13
+        ],
+        [
+          577,
+          1,
+          319
+        ],
+        [
+          1433,
+          1,
+          1307
+        ],
+        [
+          31489,
+          1,
+          3991
+        ]
+      ],
+      "squareclass_tests": [
+        {
+          "factor": "U",
+          "classes_within_prime_bound": [
+            1433,
+            826841,
+            45123737,
+            26036396249
+          ],
+          "excluded": [
+            {
+              "squareclass": 1433,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 826841,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 45123737,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 26036396249,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        },
+        {
+          "factor": "V",
+          "classes_within_prime_bound": [
+            1,
+            577,
+            31489,
+            18169153
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 577,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 31489,
+              "prime": 5,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 18169153,
+              "prime": 1433,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        }
+      ],
+      "requires_new_5_mod_12_prime_in_U": true,
+      "requires_new_1_mod_12_prime_in_V": true
+    },
+    {
+      "indices": [
+        10206,
+        27,
+        7
+      ],
+      "recorded_valuations": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          17,
+          2,
+          11
+        ],
+        [
+          4023337,
+          1,
+          8839
+        ]
+      ],
+      "squareclass_tests": [
+        {
+          "factor": "U",
+          "classes_within_prime_bound": [
+            5,
+            20116685
+          ],
+          "excluded": [
+            {
+              "squareclass": 5,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 20116685,
+              "prime": 3,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        },
+        {
+          "factor": "V",
+          "classes_within_prime_bound": [
+            1,
+            4023337
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 4023337,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        }
+      ],
+      "requires_new_5_mod_12_prime_in_U": true,
+      "requires_new_1_mod_12_prime_in_V": true
+    },
+    {
+      "indices": [
+        11466,
+        27,
+        11
+      ],
+      "recorded_valuations": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          17,
+          2,
+          13
+        ],
+        [
+          557,
+          1,
+          44
+        ],
+        [
+          701,
+          1,
+          65
+        ],
+        [
+          821,
+          1,
+          187
+        ],
+        [
+          12401,
+          1,
+          6960
+        ]
+      ],
+      "squareclass_tests": [
+        {
+          "factor": "U",
+          "classes_within_prime_bound": [
+            3975329007997
+          ],
+          "excluded": [
+            {
+              "squareclass": 3975329007997,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        },
+        {
+          "factor": "V",
+          "classes_within_prime_bound": [
+            1
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        }
+      ],
+      "requires_new_5_mod_12_prime_in_U": false,
+      "requires_new_1_mod_12_prime_in_V": true
+    },
+    {
+      "indices": [
+        13734,
+        27,
+        7
+      ],
+      "recorded_valuations": [
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          17,
+          2,
+          13
+        ],
+        [
+          1453,
+          1,
+          23
+        ]
+      ],
+      "squareclass_tests": [
+        {
+          "factor": "U",
+          "classes_within_prime_bound": [
+            1,
+            1453
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1453,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        },
+        {
+          "factor": "V",
+          "classes_within_prime_bound": [
+            1,
+            1453
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1453,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        }
+      ],
+      "requires_new_5_mod_12_prime_in_U": false,
+      "requires_new_1_mod_12_prime_in_V": true
+    },
+    {
+      "indices": [
+        18018,
+        27,
+        7
+      ],
+      "recorded_valuations": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          17,
+          2,
+          13
+        ],
+        [
+          757,
+          1,
+          622
+        ],
+        [
+          1193,
+          1,
+          735
+        ],
+        [
+          1249,
+          1,
+          715
+        ],
+        [
+          3449,
+          1,
+          733
+        ],
+        [
+          13477,
+          1,
+          4873
+        ],
+        [
+          29789,
+          1,
+          1800
+        ],
+        [
+          203989,
+          1,
+          114550
+        ],
+        [
+          1740241,
+          1,
+          907784
+        ],
+        [
+          3637589,
+          1,
+          112379
+        ]
+      ],
+      "squareclass_tests": [
+        {
+          "factor": "U",
+          "classes_within_prime_bound": [
+            445864803309333697,
+            337519656105165608629,
+            556885139333357787553,
+            6008919954199890234469,
+            90951515362267671517333,
+            421562050475351845177621,
+            775912211175838182200977,
+            4548752405329316907493033,
+            7505141022795662902851781,
+            68850297129236627338621081,
+            113598442687472321725148917,
+            587365543860109503926139589,
+            969114351758621889569020273,
+            1225753572537281409039096841,
+            5681391754256316817458798217,
+            10456968870016771181522567029,
+            85994021114416547545937730169,
+            158277556045548054948995097253,
+            733619564281276770403748346661,
+            927895454410722026642596308637,
+            1530966212099064479889831954409,
+            7915925434602695784412583240953,
+            13060754118650947205721686219221,
+            119816109926479877596389288620521,
+            197688667500889520631294876468997,
+            1158941422558991811276602789487613,
+            2133106622825851136547606925678681,
+            9886990867818767034731316467950297,
+            149650321298173367117890221487030729,
+            1614761713479169310366538442738761517,
+            2664250171909488069547961050172672569,
+            2016837380135482468647806514980713134733
+          ],
+          "excluded": [
+            {
+              "squareclass": 445864803309333697,
+              "prime": 5,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 337519656105165608629,
+              "prime": 757,
+              "required": [
+                1,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 556885139333357787553,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 6008919954199890234469,
+              "prime": 1193,
+              "required": [
+                1,
+                1
+              ],
+              "allowed": [
+                [
+                  1,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 90951515362267671517333,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 421562050475351845177621,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 775912211175838182200977,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 4548752405329316907493033,
+              "prime": 5,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 7505141022795662902851781,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 68850297129236627338621081,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 113598442687472321725148917,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 587365543860109503926139589,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 969114351758621889569020273,
+              "prime": 5,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1225753572537281409039096841,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 5681391754256316817458798217,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 10456968870016771181522567029,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 85994021114416547545937730169,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 158277556045548054948995097253,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 733619564281276770403748346661,
+              "prime": 757,
+              "required": [
+                1,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 927895454410722026642596308637,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1530966212099064479889831954409,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 7915925434602695784412583240953,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 13060754118650947205721686219221,
+              "prime": 1193,
+              "required": [
+                1,
+                1
+              ],
+              "allowed": [
+                [
+                  1,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 119816109926479877596389288620521,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 197688667500889520631294876468997,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1158941422558991811276602789487613,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 2133106622825851136547606925678681,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 9886990867818767034731316467950297,
+              "prime": 5,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 149650321298173367117890221487030729,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1614761713479169310366538442738761517,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 2664250171909488069547961050172672569,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 2016837380135482468647806514980713134733,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        },
+        {
+          "factor": "V",
+          "classes_within_prime_bound": [
+            1,
+            757,
+            1249,
+            13477,
+            203989,
+            945493,
+            1740241,
+            10202089,
+            16832773,
+            154419673,
+            254782261,
+            1317362437,
+            2173561009,
+            2749159753,
+            12742409161,
+            23453227957,
+            192870171577,
+            354990021349,
+            1645385683813,
+            2081113933021,
+            3433700531497,
+            17754093563449,
+            29293081718293,
+            268727446161193,
+            443382536664901,
+            2599311302343229,
+            4784200517720473,
+            22174862860747801,
+            335640580255330057,
+            3621639791914398061,
+            5975466446632870777,
+            4523428100101083178189
+          ],
+          "excluded": [
+            {
+              "squareclass": 1,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 757,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1249,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 13477,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 203989,
+              "prime": 5,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 945493,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1740241,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 10202089,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 16832773,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 154419673,
+              "prime": 1193,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 254782261,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1317362437,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 2173561009,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 2749159753,
+              "prime": 757,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 12742409161,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 23453227957,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 192870171577,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 354990021349,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 1645385683813,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 2081113933021,
+              "prime": 5,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 3433700531497,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 17754093563449,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 29293081718293,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 268727446161193,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 443382536664901,
+              "prime": 5,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 2599311302343229,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 4784200517720473,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 22174862860747801,
+              "prime": 17,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 335640580255330057,
+              "prime": 1193,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            {
+              "squareclass": 3621639791914398061,
+              "prime": 19,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 5975466446632870777,
+              "prime": 757,
+              "required": [
+                0,
+                -1
+              ],
+              "allowed": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "squareclass": 4523428100101083178189,
+              "prime": 5,
+              "required": [
+                0,
+                1
+              ],
+              "allowed": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            }
+          ],
+          "remaining": [],
+          "requires_odd_exponent_prime_beyond_bound": true
+        }
+      ],
+      "requires_new_5_mod_12_prime_in_U": false,
+      "requires_new_1_mod_12_prime_in_V": true
+    }
+  ]
+}

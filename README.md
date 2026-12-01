@@ -38,6 +38,7 @@
 - [双平方参数曲面、亏格 4 纤维与第一层联合筛](geometry/joint_cube_section.md)
 - [可控素因子支撑的余数构造](geometry/controlled_residual_pencils.md)
 - [高斯范数族的处处局部构造与第一层 K3 曲面](geometry/adelic_gaussian_pencils.md)
+- [右侧因子平方类下降与射影比例格](geometry/gaussian_projective_and_factor_descent.md)
 - [迭代高斯截面与 13 进整表示的构造](geometry/gaussian_iterated_charts.md)
 - [批量分裂素数赋值、两个新高斯种子和并行比例格](geometry/gaussian_split_valuation_lattices.md)
 - [高斯 K3 换斜率的五个正有理种子和右侧联合筛](geometry/gaussian_switched_slopes.md)

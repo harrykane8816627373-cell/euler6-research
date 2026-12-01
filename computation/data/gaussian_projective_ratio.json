@@ -1,0 +1,85 @@
+{
+  "workers": 12,
+  "max_bases": 450000,
+  "split_prime_bound": 200000000,
+  "witnesses": [
+    {
+      "indices": [
+        9702,
+        3,
+        31
+      ],
+      "height": 3000000000,
+      "forced_modulus": 1011210625,
+      "forced_lattice_count": 216,
+      "projective_primes_and_line_counts": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          31,
+          12
+        ]
+      ],
+      "lattice_count": 124416,
+      "active_lattices": 124416,
+      "geometric_vectors": 22381139237,
+      "finite_table_passes": 0,
+      "primitive_finite_table_survivors": [],
+      "exact_signature_survivors": [],
+      "unreadable_signature_primes": []
+    },
+    {
+      "indices": [
+        10206,
+        27,
+        7
+      ],
+      "height": 300000000000,
+      "forced_modulus": 12354159175625,
+      "forced_lattice_count": 648,
+      "projective_primes_and_line_counts": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          31,
+          12
+        ]
+      ],
+      "lattice_count": 124416,
+      "active_lattices": 124416,
+      "geometric_vectors": 18319393419,
+      "finite_table_passes": 0,
+      "primitive_finite_table_survivors": [],
+      "exact_signature_survivors": [],
+      "unreadable_signature_primes": []
+    }
+  ]
+}

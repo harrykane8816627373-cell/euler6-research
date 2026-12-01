@@ -1,0 +1,62 @@
+{
+  "prime_bound": 200000000,
+  "batch_size": 48,
+  "witnesses": [
+    {
+      "indices": [
+        9702,
+        3,
+        31
+      ],
+      "opposite": true,
+      "tested_split_primes": 5538820,
+      "flagged_for_padic_readout": 33,
+      "nonzero_valuation_mod_6": [
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          337,
+          1,
+          214
+        ],
+        [
+          4801,
+          1,
+          1708
+        ]
+      ],
+      "unresolved_primes": []
+    },
+    {
+      "indices": [
+        10206,
+        27,
+        7
+      ],
+      "opposite": true,
+      "tested_split_primes": 5538820,
+      "flagged_for_padic_readout": 29,
+      "nonzero_valuation_mod_6": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          17,
+          2,
+          11
+        ],
+        [
+          4023337,
+          1,
+          8839
+        ]
+      ],
+      "unresolved_primes": []
+    }
+  ]
+}
