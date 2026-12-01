@@ -86,7 +86,7 @@ def residual(A, s, t):
     return delta*(25*delta*delta/27+3*(1+A*(s+t))-s*t/2)
 
 
-def local_data(old, P, j, k, p, modulus, cached=None):
+def local_data(old, P, j, k, p, modulus, cached=None, *, opposite=False):
     if cached is None:
         cached = {}
     for precision in PRECISIONS:
@@ -95,8 +95,12 @@ def local_data(old, P, j, k, p, modulus, cached=None):
             if key not in cached:
                 cached[key] = old_width_squared(old, P, j, p, precision)
             s = cached[key]
-            t = moved_width_squared(old.A0, old.h**2, s, k)
-            D = residual(old.A0, s, t)
+            A, h2 = old.A0, old.h**2
+            if opposite:
+                F2 = 1+A*(h2+s)
+                A, h2, s = -A, h2/F2, s/F2
+            t = moved_width_squared(A, h2, s, k)
+            D = residual(A, s, t)
             v = D.valuation()
             if p**(D.cutoff-v) >= modulus:
                 return v, D.unit*p**(v % 6) % modulus, s, t
@@ -109,9 +113,10 @@ def nodal_polynomial(h, A, k):
     return sum(comb(k, j)*(-A*h*h)**((j-1)//2) for j in range(1, k+1, 2))
 
 
-def exceptional_support(old, P, j, k):
+def exceptional_support(old, P, j, k, *, opposite=False):
     """Factor only fixed small data and a gcd, even when the new slope is huge."""
-    polynomial = nodal_polynomial(old.h, old.A0, k)
+    A = -old.A0/old.M if opposite else old.A0
+    polynomial = nodal_polynomial(old.h, A, k)
     if not polynomial:
         raise ArithmeticError("the nodal polynomial vanishes")
     numerator = abs(polynomial.numerator)
@@ -140,20 +145,21 @@ def relevant_tables(support):
             yield p, p, None  # handled by valuation alone
 
 
-def complete_local_certificate(old, P, j, k):
-    shared, support = exceptional_support(old, P, j, k)
+def complete_local_certificate(old, P, j, k, *, opposite=False):
+    shared, support = exceptional_support(old, P, j, k, opposite=opposite)
     rows = {}
     for p, m, allowed in relevant_tables(support):
-        v, u, _, _ = local_data(old, P, j, k, p, m)
+        v, u, _, _ = local_data(old, P, j, k, p, m, opposite=opposite)
         rows[p] = [v % 6, u]
         if not (v % 6 == 0 if allowed is None else u in allowed):
             raise LocalObstruction(f"local obstruction at {p}")
     return shared, support, rows
 
 
-def point_certificate(old, P, j, k):
-    _, _, s, t = local_data(old, P, j, k, 7, 7)
-    # At 7, M_new is a unit and x(seed)=M_new^2/h_old^2 has negative valuation.
+def point_certificate(old, P, j, k, *, opposite=False):
+    _, _, s, t = local_data(old, P, j, k, 7, 7, opposite=opposite)
+    # At 7, M_new is a unit and the seed width has positive valuation.
+    # In the opposite chart F is a unit here because the moved slope is small.
     if not (old.h.numerator % 7 == 0 and s.valuation() > 0):
         raise ArithmeticError("the new seed was not certified non-torsion")
     difference = (s-t).valuation()
@@ -268,7 +274,7 @@ def exact_controls():
             assert not (x_multiple(B(seed[0]), B(a2), B(a4), k)-x).unit
 
 
-def scan(old, P, count, max_k):
+def scan(old, P, count, max_k, *, start=2, opposite=False):
     """Sieve even j and odd k; retain anything unresolved separately."""
     counts = [0]*4
     unresolved = []
@@ -276,12 +282,12 @@ def scan(old, P, count, max_k):
     critical_order = {7: 0, 3: 1, 2: 2}
     tables = sorted(relevant_tables(()), key=lambda row: critical_order.get(row[0], row[0]))
     rejected = []
-    for j in range(2, 2*count+1, 2):
+    for j in range(start, start+2*count, 2):
         cached = {}
         for k in range(3, max_k+1, 2):
             try:
                 for stage, (p, m, allowed) in enumerate(tables):
-                    _, u, _, _ = local_data(old, P, j, k, p, m, cached)
+                    _, u, _, _ = local_data(old, P, j, k, p, m, cached, opposite=opposite)
                     if u not in allowed:
                         break
                     if stage < 3:
@@ -289,8 +295,8 @@ def scan(old, P, count, max_k):
                 else:
                     counts[3] += 1
                     try:
-                        complete_local_certificate(old, P, j, k)
-                        point_certificate(old, P, j, k)
+                        complete_local_certificate(old, P, j, k, opposite=opposite)
+                        point_certificate(old, P, j, k, opposite=opposite)
                     except LocalObstruction as err:
                         rejected.append([j, k, str(err)])
                     except ArithmeticError as err:
