@@ -1,0 +1,3108 @@
+{
+  "first_bound": 800,
+  "second_bound": 4000,
+  "status_counts": {
+    "closed_mod3": 43,
+    "unresolved": 17,
+    "closed_dual": 2
+  },
+  "rows": [
+    {
+      "a": 420,
+      "b": 1189,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 151,
+      "elliptic_size": 171,
+      "sextic_image": [
+        null,
+        [
+          0,
+          75
+        ],
+        [
+          1,
+          103
+        ],
+        [
+          22,
+          56
+        ],
+        [
+          25,
+          67
+        ],
+        [
+          29,
+          56
+        ],
+        [
+          32,
+          103
+        ],
+        [
+          42,
+          102
+        ],
+        [
+          45,
+          67
+        ],
+        [
+          81,
+          67
+        ],
+        [
+          100,
+          56
+        ],
+        [
+          118,
+          103
+        ],
+        [
+          124,
+          102
+        ],
+        [
+          136,
+          102
+        ]
+      ],
+      "seed": [
+        28,
+        104
+      ],
+      "coset_size": 19,
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            2,
+            2,
+            1,
+            2
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 6
+        }
+      ]
+    },
+    {
+      "a": 3276,
+      "b": 3293,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          8
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "seed": [
+        6,
+        7
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 1932,
+      "b": 4565,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "seed": [
+        6,
+        10
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 4200,
+      "b": 4841,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        337,
+        449,
+        641,
+        9041,
+        95713,
+        130769
+      ],
+      "global_class_count_upper": 78,
+      "classes_mod_torsion": 26,
+      "small_class_lists_mod_torsion": null,
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 78
+        }
+      ]
+    },
+    {
+      "a": 5460,
+      "b": 7381,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "seed": [
+        6,
+        10
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 4788,
+      "b": 17365,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        17,
+        257,
+        1249,
+        12577,
+        16361,
+        22153,
+        1217921
+      ],
+      "global_class_count_upper": 108,
+      "classes_mod_torsion": 36,
+      "small_class_lists_mod_torsion": null,
+      "deep_steps": [
+        {
+          "prime": 109,
+          "log_basis": {
+            "1": 0,
+            "63": 1,
+            "45": 2
+          },
+          "row": [
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            1,
+            0
+          ],
+          "admissible": [
+            0,
+            2
+          ],
+          "classes_remaining": 162
+        },
+        {
+          "prime": 199,
+          "log_basis": {
+            "1": 0,
+            "106": 1,
+            "92": 2
+          },
+          "row": [
+            1,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            2
+          ],
+          "admissible": [
+            0,
+            2
+          ],
+          "classes_remaining": 108
+        }
+      ]
+    },
+    {
+      "a": 9576,
+      "b": 16393,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "closed_mod3",
+      "prime": 103,
+      "elliptic_size": 117,
+      "sextic_image": [
+        null,
+        [
+          0,
+          21
+        ],
+        [
+          8,
+          52
+        ],
+        [
+          36,
+          52
+        ],
+        [
+          59,
+          52
+        ],
+        [
+          60,
+          48
+        ],
+        [
+          64,
+          48
+        ],
+        [
+          82,
+          48
+        ]
+      ],
+      "seed": [
+        99,
+        45
+      ],
+      "coset_size": 13,
+      "deep_steps": []
+    },
+    {
+      "a": 8568,
+      "b": 22625,
+      "descent_dimensions": [
+        7,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "seed": [
+        10,
+        2
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 23940,
+      "b": 24341,
+      "descent_dimensions": [
+        7,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "closed_mod3",
+      "prime": 151,
+      "elliptic_size": 171,
+      "sextic_image": [
+        null,
+        [
+          0,
+          137
+        ],
+        [
+          5,
+          64
+        ],
+        [
+          9,
+          64
+        ],
+        [
+          20,
+          58
+        ],
+        [
+          36,
+          58
+        ],
+        [
+          55,
+          138
+        ],
+        [
+          84,
+          15
+        ],
+        [
+          95,
+          58
+        ],
+        [
+          97,
+          15
+        ],
+        [
+          99,
+          138
+        ],
+        [
+          121,
+          15
+        ],
+        [
+          137,
+          64
+        ],
+        [
+          148,
+          138
+        ]
+      ],
+      "seed": [
+        53,
+        6
+      ],
+      "coset_size": 19,
+      "deep_steps": []
+    },
+    {
+      "a": 14532,
+      "b": 28165,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 43,
+      "elliptic_size": 36,
+      "sextic_image": [
+        null,
+        [
+          0,
+          22
+        ]
+      ],
+      "seed": [
+        32,
+        23
+      ],
+      "coset_size": 4,
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            2,
+            2,
+            0
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 78
+        }
+      ]
+    },
+    {
+      "a": 15036,
+      "b": 30277,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        113,
+        401,
+        4297,
+        15241,
+        239641,
+        1368859321
+      ],
+      "global_class_count_upper": 3,
+      "classes_mod_torsion": 1,
+      "small_class_lists_mod_torsion": [
+        [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1
+        ]
+      ],
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            2,
+            0
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 6
+        },
+        {
+          "prime": 127,
+          "log_basis": {
+            "1": 0,
+            "107": 1,
+            "19": 2
+          },
+          "row": [
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "admissible": [
+            1,
+            2
+          ],
+          "classes_remaining": 3
+        }
+      ]
+    },
+    {
+      "a": 5124,
+      "b": 33293,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          8
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "seed": [
+        6,
+        7
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 756,
+      "b": 35717,
+      "descent_dimensions": [
+        4,
+        1
+      ],
+      "status": "closed_dual",
+      "dual_split_primes": [
+        73,
+        241,
+        72577,
+        1275989857
+      ],
+      "dual_class_candidates": [],
+      "dual_steps": [
+        {
+          "prime": 5,
+          "omega": null,
+          "row": [
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          "admissible": [
+            0
+          ],
+          "classes_remaining": 3
+        },
+        {
+          "prime": 11,
+          "omega": null,
+          "row": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "admissible": [
+            1,
+            2
+          ],
+          "classes_remaining": 2
+        },
+        {
+          "prime": 17,
+          "omega": null,
+          "row": [
+            0,
+            0,
+            0,
+            2,
+            1
+          ],
+          "admissible": [
+            0
+          ],
+          "classes_remaining": 0
+        }
+      ]
+    },
+    {
+      "a": 27972,
+      "b": 30245,
+      "descent_dimensions": [
+        7,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "closed_mod3",
+      "prime": 151,
+      "elliptic_size": 171,
+      "sextic_image": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          147
+        ],
+        [
+          56,
+          64
+        ],
+        [
+          56,
+          87
+        ],
+        [
+          79,
+          74
+        ],
+        [
+          79,
+          77
+        ],
+        [
+          111,
+          74
+        ],
+        [
+          111,
+          77
+        ],
+        [
+          112,
+          74
+        ],
+        [
+          112,
+          77
+        ],
+        [
+          115,
+          64
+        ],
+        [
+          115,
+          87
+        ],
+        [
+          131,
+          64
+        ],
+        [
+          131,
+          87
+        ]
+      ],
+      "seed": [
+        116,
+        5
+      ],
+      "coset_size": 19,
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 729
+        }
+      ]
+    },
+    {
+      "a": 21924,
+      "b": 38293,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "seed": [
+        10,
+        2
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 23436,
+      "b": 44173,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        17,
+        41,
+        89,
+        97,
+        233,
+        23497,
+        129793,
+        2225876977
+      ],
+      "global_class_count_upper": 81,
+      "classes_mod_torsion": 27,
+      "small_class_lists_mod_torsion": null,
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 81
+        }
+      ]
+    },
+    {
+      "a": 17556,
+      "b": 51917,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 103,
+      "elliptic_size": 117,
+      "sextic_image": [
+        null,
+        [
+          0,
+          67
+        ],
+        [
+          2,
+          58
+        ],
+        [
+          9,
+          58
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          72,
+          6
+        ],
+        [
+          92,
+          58
+        ]
+      ],
+      "seed": [
+        102,
+        70
+      ],
+      "coset_size": 13,
+      "deep_steps": []
+    },
+    {
+      "a": 8820,
+      "b": 59701,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          8
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "seed": [
+        6,
+        7
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 14616,
+      "b": 67337,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          10
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "seed": [
+        7,
+        6
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 14952,
+      "b": 70505,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          10
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "seed": [
+        7,
+        6
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 17472,
+      "b": 73505,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "seed": [
+        8,
+        8
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 33852,
+      "b": 70685,
+      "descent_dimensions": [
+        7,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "seed": [
+        2,
+        10
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 54684,
+      "b": 68237,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        17,
+        41,
+        457,
+        577,
+        13553,
+        26449,
+        122921,
+        13460521
+      ],
+      "global_class_count_upper": 36,
+      "classes_mod_torsion": 12,
+      "small_class_lists_mod_torsion": null,
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            2,
+            0,
+            2,
+            2
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 81
+        },
+        {
+          "prime": 109,
+          "log_basis": {
+            "1": 0,
+            "63": 1,
+            "45": 2
+          },
+          "row": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            0
+          ],
+          "admissible": [
+            0,
+            1
+          ],
+          "classes_remaining": 54
+        },
+        {
+          "prime": 199,
+          "log_basis": {
+            "1": 0,
+            "106": 1,
+            "92": 2
+          },
+          "row": [
+            1,
+            0,
+            2,
+            0,
+            2,
+            2,
+            0,
+            0,
+            2
+          ],
+          "admissible": [
+            1,
+            2
+          ],
+          "classes_remaining": 36
+        }
+      ]
+    },
+    {
+      "a": 7980,
+      "b": 81029,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 307,
+      "elliptic_size": 324,
+      "sextic_image": [
+        [
+          20,
+          144
+        ],
+        [
+          20,
+          163
+        ],
+        [
+          33,
+          144
+        ],
+        [
+          33,
+          163
+        ],
+        [
+          126,
+          128
+        ],
+        [
+          126,
+          179
+        ],
+        [
+          157,
+          0
+        ],
+        [
+          188,
+          128
+        ],
+        [
+          188,
+          179
+        ],
+        [
+          213,
+          0
+        ],
+        [
+          244,
+          0
+        ],
+        [
+          254,
+          144
+        ],
+        [
+          254,
+          163
+        ],
+        [
+          300,
+          128
+        ],
+        [
+          300,
+          179
+        ]
+      ],
+      "seed": [
+        190,
+        48
+      ],
+      "coset_size": 36,
+      "deep_steps": [
+        {
+          "prime": 199,
+          "log_basis": {
+            "1": 0,
+            "106": 1,
+            "92": 2
+          },
+          "row": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "admissible": [
+            0,
+            1
+          ],
+          "classes_remaining": 12
+        }
+      ]
+    },
+    {
+      "a": 15960,
+      "b": 80441,
+      "descent_dimensions": [
+        7,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "seed": [
+        10,
+        2
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 55860,
+      "b": 71621,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "seed": [
+        10,
+        6
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 3612,
+      "b": 90565,
+      "descent_dimensions": [
+        7,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 151,
+      "elliptic_size": 171,
+      "sextic_image": [
+        [
+          0,
+          66
+        ],
+        [
+          0,
+          85
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          138
+        ],
+        [
+          71,
+          13
+        ],
+        [
+          71,
+          138
+        ],
+        [
+          73,
+          13
+        ],
+        [
+          73,
+          138
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          79,
+          150
+        ],
+        [
+          111,
+          1
+        ],
+        [
+          111,
+          150
+        ],
+        [
+          112,
+          1
+        ],
+        [
+          112,
+          150
+        ]
+      ],
+      "seed": [
+        81,
+        144
+      ],
+      "coset_size": 19,
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            1,
+            2,
+            0,
+            0,
+            1,
+            1,
+            2
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 726
+        },
+        {
+          "prime": 109,
+          "log_basis": {
+            "1": 0,
+            "63": 1,
+            "45": 2
+          },
+          "row": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "admissible": [
+            0,
+            1
+          ],
+          "classes_remaining": 486
+        },
+        {
+          "prime": 127,
+          "log_basis": {
+            "1": 0,
+            "107": 1,
+            "19": 2
+          },
+          "row": [
+            0,
+            2,
+            2,
+            0,
+            1,
+            2,
+            2,
+            1,
+            2
+          ],
+          "admissible": [
+            1,
+            2
+          ],
+          "classes_remaining": 324
+        }
+      ]
+    },
+    {
+      "a": 67872,
+      "b": 79265,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 151,
+      "elliptic_size": 171,
+      "sextic_image": [
+        null,
+        [
+          0,
+          141
+        ],
+        [
+          10,
+          63
+        ],
+        [
+          18,
+          63
+        ],
+        [
+          42,
+          97
+        ],
+        [
+          74,
+          77
+        ],
+        [
+          78,
+          132
+        ],
+        [
+          80,
+          132
+        ],
+        [
+          103,
+          77
+        ],
+        [
+          123,
+          63
+        ],
+        [
+          124,
+          97
+        ],
+        [
+          125,
+          77
+        ],
+        [
+          136,
+          97
+        ],
+        [
+          144,
+          132
+        ]
+      ],
+      "seed": [
+        119,
+        117
+      ],
+      "coset_size": 19,
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 78
+        }
+      ]
+    },
+    {
+      "a": 75012,
+      "b": 95245,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 43,
+      "elliptic_size": 36,
+      "sextic_image": [
+        null,
+        [
+          0,
+          39
+        ]
+      ],
+      "seed": [
+        37,
+        31
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 5712,
+      "b": 127385,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          10
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "seed": [
+        7,
+        6
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 27132,
+      "b": 126005,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "seed": [
+        7,
+        7
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 87108,
+      "b": 112565,
+      "descent_dimensions": [
+        7,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "seed": [
+        10,
+        2
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 60648,
+      "b": 123265,
+      "descent_dimensions": [
+        4,
+        1
+      ],
+      "status": "closed_dual",
+      "dual_split_primes": [
+        1129,
+        3673,
+        62617,
+        4637449,
+        19973977
+      ],
+      "dual_class_candidates": [],
+      "dual_steps": [
+        {
+          "prime": 5,
+          "omega": null,
+          "row": [
+            2,
+            1,
+            1,
+            0,
+            2,
+            0
+          ],
+          "admissible": [
+            0
+          ],
+          "classes_remaining": 1
+        },
+        {
+          "prime": 11,
+          "omega": null,
+          "row": [
+            1,
+            1,
+            0,
+            2,
+            2,
+            2
+          ],
+          "admissible": [
+            1,
+            2
+          ],
+          "classes_remaining": 0
+        }
+      ]
+    },
+    {
+      "a": 97944,
+      "b": 120217,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        17,
+        41,
+        73,
+        313,
+        22273,
+        263680009,
+        33638181361
+      ],
+      "global_class_count_upper": 3,
+      "classes_mod_torsion": 1,
+      "small_class_lists_mod_torsion": [
+        [
+          0,
+          0,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2
+        ]
+      ],
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            2,
+            0
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 6
+        },
+        {
+          "prime": 163,
+          "log_basis": {
+            "1": 0,
+            "104": 1,
+            "58": 2
+          },
+          "row": [
+            1,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            2
+          ],
+          "admissible": [
+            1,
+            2
+          ],
+          "classes_remaining": 3
+        }
+      ]
+    },
+    {
+      "a": 9240,
+      "b": 148081,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        17,
+        138841,
+        157321,
+        1292392433,
+        22098737761
+      ],
+      "global_class_count_upper": 6,
+      "classes_mod_torsion": 2,
+      "small_class_lists_mod_torsion": [
+        [
+          0,
+          1,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          2,
+          2,
+          2
+        ]
+      ],
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 6
+        },
+        {
+          "prime": 271,
+          "log_basis": {
+            "1": 0,
+            "242": 1,
+            "28": 2
+          },
+          "row": [
+            1,
+            2,
+            2,
+            0,
+            1,
+            0
+          ],
+          "admissible": [
+            0,
+            2
+          ],
+          "classes_remaining": 6
+        }
+      ]
+    },
+    {
+      "a": 110040,
+      "b": 134849,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "seed": [
+        6,
+        10
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 15960,
+      "b": 158801,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        17,
+        193,
+        142841,
+        174761,
+        131321857,
+        1513364753
+      ],
+      "global_class_count_upper": 234,
+      "classes_mod_torsion": 78,
+      "small_class_lists_mod_torsion": null,
+      "deep_steps": []
+    },
+    {
+      "a": 68628,
+      "b": 151805,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        17,
+        137,
+        1609,
+        5449,
+        83177,
+        5957857,
+        1494097601
+      ],
+      "global_class_count_upper": 156,
+      "classes_mod_torsion": 52,
+      "small_class_lists_mod_torsion": null,
+      "deep_steps": [
+        {
+          "prime": 163,
+          "log_basis": {
+            "1": 0,
+            "104": 1,
+            "58": 2
+          },
+          "row": [
+            1,
+            0,
+            1,
+            0,
+            2,
+            1,
+            1,
+            0
+          ],
+          "admissible": [
+            0,
+            2
+          ],
+          "classes_remaining": 156
+        }
+      ]
+    },
+    {
+      "a": 79800,
+      "b": 149201,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        73,
+        89,
+        937,
+        3137,
+        69401,
+        37350073,
+        285898409
+      ],
+      "global_class_count_upper": 234,
+      "classes_mod_torsion": 78,
+      "small_class_lists_mod_torsion": null,
+      "deep_steps": []
+    },
+    {
+      "a": 113316,
+      "b": 139037,
+      "descent_dimensions": [
+        8,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 151,
+      "elliptic_size": 171,
+      "sextic_image": [
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          129
+        ],
+        [
+          15,
+          50
+        ],
+        [
+          15,
+          101
+        ],
+        [
+          27,
+          50
+        ],
+        [
+          27,
+          101
+        ],
+        [
+          30,
+          46
+        ],
+        [
+          30,
+          105
+        ],
+        [
+          54,
+          46
+        ],
+        [
+          54,
+          105
+        ],
+        [
+          67,
+          46
+        ],
+        [
+          67,
+          105
+        ],
+        [
+          109,
+          50
+        ],
+        [
+          109,
+          101
+        ]
+      ],
+      "seed": [
+        64,
+        103
+      ],
+      "coset_size": 19,
+      "deep_steps": []
+    },
+    {
+      "a": 67704,
+      "b": 155353,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          10
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "seed": [
+        2,
+        8
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 136752,
+      "b": 137425,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        17,
+        673,
+        1129,
+        1889,
+        26393,
+        274177,
+        1660952081
+      ],
+      "global_class_count_upper": 36,
+      "classes_mod_torsion": 12,
+      "small_class_lists_mod_torsion": null,
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 78
+        },
+        {
+          "prime": 109,
+          "log_basis": {
+            "1": 0,
+            "63": 1,
+            "45": 2
+          },
+          "row": [
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "admissible": [
+            0,
+            2
+          ],
+          "classes_remaining": 54
+        },
+        {
+          "prime": 199,
+          "log_basis": {
+            "1": 0,
+            "106": 1,
+            "92": 2
+          },
+          "row": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            2
+          ],
+          "admissible": [
+            0,
+            2
+          ],
+          "classes_remaining": 36
+        }
+      ]
+    },
+    {
+      "a": 11508,
+      "b": 168725,
+      "descent_dimensions": [
+        7,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          8
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "seed": [
+        6,
+        7
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 84252,
+      "b": 160165,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          10
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "seed": [
+        7,
+        6
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 128436,
+      "b": 150173,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        17,
+        21737,
+        278609,
+        1811754881,
+        55543542121
+      ],
+      "global_class_count_upper": 78,
+      "classes_mod_torsion": 26,
+      "small_class_lists_mod_torsion": null,
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 78
+        }
+      ]
+    },
+    {
+      "a": 117852,
+      "b": 163285,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        41,
+        6857,
+        45433,
+        33606538177,
+        54440179033
+      ],
+      "global_class_count_upper": 6,
+      "classes_mod_torsion": 2,
+      "small_class_lists_mod_torsion": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          1
+        ]
+      ],
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 6
+        }
+      ]
+    },
+    {
+      "a": 48720,
+      "b": 186089,
+      "descent_dimensions": [
+        7,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "seed": [
+        10,
+        2
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 36708,
+      "b": 189205,
+      "descent_dimensions": [
+        7,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        17,
+        41,
+        73,
+        97,
+        137,
+        2089,
+        34841,
+        1104833,
+        889567577
+      ],
+      "global_class_count_upper": 1452,
+      "classes_mod_torsion": 484,
+      "small_class_lists_mod_torsion": null,
+      "deep_steps": [
+        {
+          "prime": 109,
+          "log_basis": {
+            "1": 0,
+            "63": 1,
+            "45": 2
+          },
+          "row": [
+            0,
+            0,
+            0,
+            2,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "admissible": [
+            0,
+            2
+          ],
+          "classes_remaining": 1452
+        }
+      ]
+    },
+    {
+      "a": 146832,
+      "b": 162745,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "seed": [
+        6,
+        10
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 36876,
+      "b": 190957,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "seed": [
+        8,
+        8
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 65268,
+      "b": 189005,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        17,
+        89,
+        2857,
+        123737,
+        2602512569,
+        37852845937
+      ],
+      "global_class_count_upper": 27,
+      "classes_mod_torsion": 9,
+      "small_class_lists_mod_torsion": null,
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            2,
+            0,
+            2,
+            1,
+            2
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 81
+        },
+        {
+          "prime": 109,
+          "log_basis": {
+            "1": 0,
+            "63": 1,
+            "45": 2
+          },
+          "row": [
+            0,
+            0,
+            1,
+            0,
+            2,
+            2,
+            1
+          ],
+          "admissible": [
+            0,
+            1
+          ],
+          "classes_remaining": 54
+        },
+        {
+          "prime": 199,
+          "log_basis": {
+            "1": 0,
+            "106": 1,
+            "92": 2
+          },
+          "row": [
+            1,
+            0,
+            1,
+            1,
+            2,
+            0,
+            1
+          ],
+          "admissible": [
+            0,
+            2
+          ],
+          "classes_remaining": 27
+        }
+      ]
+    },
+    {
+      "a": 134064,
+      "b": 171377,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "seed": [
+        8,
+        8
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 111636,
+      "b": 180373,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          10
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "seed": [
+        7,
+        6
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 149520,
+      "b": 169801,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          10
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "seed": [
+        7,
+        6
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 43680,
+      "b": 204721,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          10
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "seed": [
+        2,
+        8
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 145068,
+      "b": 198125,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 103,
+      "elliptic_size": 117,
+      "sextic_image": [
+        null,
+        [
+          0,
+          65
+        ],
+        [
+          19,
+          75
+        ],
+        [
+          30,
+          4
+        ],
+        [
+          32,
+          4
+        ],
+        [
+          34,
+          75
+        ],
+        [
+          41,
+          4
+        ],
+        [
+          50,
+          75
+        ]
+      ],
+      "seed": [
+        78,
+        62
+      ],
+      "coset_size": 13,
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 78
+        }
+      ]
+    },
+    {
+      "a": 3864,
+      "b": 233273,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        17,
+        4993,
+        229409,
+        237137,
+        641441,
+        54423757777
+      ],
+      "global_class_count_upper": 51,
+      "classes_mod_torsion": 17,
+      "small_class_lists_mod_torsion": null,
+      "deep_steps": [
+        {
+          "prime": 19,
+          "log_basis": {
+            "1": 0,
+            "7": 1,
+            "11": 2
+          },
+          "row": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          "admissible": [
+            1
+          ],
+          "classes_remaining": 78
+        },
+        {
+          "prime": 307,
+          "log_basis": {
+            "1": 0,
+            "289": 1,
+            "17": 2
+          },
+          "row": [
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "admissible": [
+            1,
+            2
+          ],
+          "classes_remaining": 51
+        }
+      ]
+    },
+    {
+      "a": 183540,
+      "b": 197189,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "unresolved",
+      "descent_primes": [
+        2,
+        17,
+        11617,
+        13649,
+        26993,
+        121441,
+        380729,
+        9146713
+      ],
+      "global_class_count_upper": 234,
+      "classes_mod_torsion": 78,
+      "small_class_lists_mod_torsion": null,
+      "deep_steps": []
+    },
+    {
+      "a": 27384,
+      "b": 238337,
+      "descent_dimensions": [
+        3,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "seed": [
+        7,
+        7
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 82488,
+      "b": 234025,
+      "descent_dimensions": [
+        7,
+        0
+      ],
+      "known_span_removed_at_3": 9,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          10
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "seed": [
+        2,
+        8
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 107352,
+      "b": 235345,
+      "descent_dimensions": [
+        7,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          8
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "seed": [
+        8,
+        2
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    },
+    {
+      "a": 143136,
+      "b": 226273,
+      "descent_dimensions": [
+        5,
+        0
+      ],
+      "known_span_removed_at_3": 0,
+      "status": "closed_mod3",
+      "prime": 11,
+      "elliptic_size": 12,
+      "sextic_image": [
+        null,
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "seed": [
+        8,
+        8
+      ],
+      "coset_size": 4,
+      "deep_steps": []
+    }
+  ]
+}

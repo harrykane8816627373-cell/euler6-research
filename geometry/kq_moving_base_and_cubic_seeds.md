@@ -124,7 +124,7 @@ $$
 
 ## 5. 下一步与复算
 
-优先保留已严格秩 2 的小等主项纤维，目标是找到第二个独立点，再做全群的 3 进共同检查。变主项构造已解决真基点的生成，下一层需要在选倍或选初始比例时先筛新尺度系数的局部支持。当前没有全局的正五项反例。
+后续已用模 151 的全群陪集排除已严格秩 2 的小等主项纤维。剩余 17 条的次序见新证书。变主项构造已解决真基点的生成，下一层需要在选倍或选初始比例时先筛新尺度系数的局部支持。[后续的全群证书](kq_three_coset_sieve.md)
 
 ~~~sh
 python computation/verify_equal_leg_cubic_seeds.py --archive /path/to/euler6_kq_joint_followup.zip --json equal_leg.json

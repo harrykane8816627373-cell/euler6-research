@@ -16,6 +16,31 @@ from verify_equal_leg_cubic_seeds import factors
 from verify_k3_cubic_rank import cubic_rows, rank_mod3
 
 
+def minimize_diagonal_model(primes, norm_exponents, exponents):
+    """Clear cubes in eta^2*u^3+v^3=eta*N*z^3, retaining the variable scales."""
+    eta = prod(p**k for p, k in zip(primes, exponents))
+    norm = prod(p**k for p, k in zip(primes, norm_exponents))
+    exponent_rows = (tuple(2*r for r in exponents), (0,)*len(primes),
+                     tuple(a+b for a, b in zip(exponents, norm_exponents)))
+    powers = tuple((1, p, p*p) for p in primes)
+    choice = None
+    for common in product(range(3), repeat=len(primes)):
+        coefficients = tuple(prod(table[(k+a) % 3] for table, k, a in zip(powers, row, common))
+                             for row in exponent_rows)
+        key = max(coefficients), sum(coefficients), coefficients
+        if choice is None or key < choice[0]:
+            choice = key, common
+    coefficients, common = choice[0][2], choice[1]
+    multiplier = prod(p**k for p, k in zip(primes, common))
+    scales = []
+    for coefficient, raw in zip(coefficients, (eta*eta, 1, eta*norm)):
+        quotient, remainder = divmod(multiplier*raw, coefficient)
+        cubert, exact = integer_nthroot(quotient, 3)
+        assert not remainder and exact
+        scales.append(int(cubert))
+    return coefficients, eta, scales
+
+
 def class_models(U, V, W):
     N = U*V*W
     support = factors(N)
@@ -32,25 +57,7 @@ def class_models(U, V, W):
     for exponents in product(range(3), repeat=len(primes)):
         if exponents in known or any(sum(a*b for a, b in zip(row, exponents)) % 3 for row in rows):
             continue
-        eta = prod(p**k for p, k in zip(primes, exponents))
-        raw = (eta*eta, 1, eta*N)
-        choice = None
-        for common in product(range(3), repeat=len(primes)):
-            c = tuple(prod(p**((k+a) % 3) for p, k, a in zip(primes, w, common))
-                      for w in (tuple(2*r for r in exponents), (0,)*len(primes),
-                                tuple(r+1 for r in exponents)))
-            key = max(c), sum(c), c
-            if choice is None or key < choice[0]:
-                choice = key, common
-        coefficients, common = choice[0][2], choice[1]
-        multiplier = prod(p**k for p, k in zip(primes, common))
-        scales = []
-        for c, v in zip(coefficients, raw):
-            assert multiplier*v % c == 0
-            cubert, exact = integer_nthroot(multiplier*v//c, 3)
-            assert exact
-            scales.append(int(cubert))
-        solutions[exponents] = (coefficients, eta, scales)
+        solutions[exponents] = minimize_diagonal_model(primes, (1,)*len(primes), exponents)
     assert len(solutions)+len(known) == 3**dimensions[0]
     return N, dimensions, primes, solutions
 
