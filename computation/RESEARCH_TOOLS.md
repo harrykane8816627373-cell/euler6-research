@@ -9,6 +9,7 @@
 | [`search_gaussian_switched_slopes.py`](search_gaussian_switched_slopes.py) | 以两层倍点指标生成新斜率，用结点多项式和模最大公因子认证完整局部性，再检验右侧比例格 | 高斯 K3 的可变斜率截面，含模 $p^7$ 的分母相消分支。[证明和命令](../geometry/gaussian_switched_slopes.md) |
 | [`search_gaussian_opposite_chart.py`](search_gaussian_opposite_chart.py) | 将固定项换成 $a=1$，分段搜索两层倍点指标并给出完整局部证书 | 高斯 K3 新斜率，复用换斜率结点证明。[推导和复算](../geometry/gaussian_split_valuation_lattices.md#1-换归一化构造新截面) |
 | [`scan_gaussian_split_valuations.py`](scan_gaussian_split_valuations.py) 与 [`search_gaussian_valuation_lattices.py`](search_gaussian_valuation_lattices.py) | 用素数乘积模数读非零赋值，转换为 Hensel 比例格并并行枚举 | 支持两种高斯归一化。输出整数高度、格数、实际遍历和未决素数。[批量模算与比例格](../geometry/gaussian_split_valuation_lattices.md) |
+| [`search_gaussian_iterated_charts.py`](search_gaussian_iterated_charts.py) 与 [`scan_gaussian_iterated_valuations.py`](scan_gaussian_iterated_valuations.py) | 两次换截面，按需切换归一化。使用结点参数与除法多项式模余式计算完整惰性支撑 | 可认证附件同图种子、新整 13 图及分裂素数赋值。输出可接已有比例格工具。[证明与复算](../geometry/gaussian_iterated_charts.md) |
 | [`join_residual_sixth_classes.py`](join_residual_sixth_classes.py) | 重建第一层余数并独立生成右侧比例。局部键匹配后用精确开方恢复有理缩放 | 档案和新倍点的有限比例盒。可复用余数生成函数和带分母正对照。[命令](../geometry/gaussian_ratio_lattices.md#匹配独立生成的比例与余数) |
 | [`search_projective_ratio_cover.py`](search_projective_ratio_cover.py) | 精确余数，输出惰性赋值证书或带逐项高度的格报告。可用 `--retry-from` 续算 | 普通有限斜率、无穷斜率及分母相消共同进入格。全高度排除和有限阴性有各自的状态。[证明和命令](../descent/projective_ratio_cover.md) |
 | [`sieve_cc_hermite.py`](sieve_cc_hermite.py) | 由六次数域中的原始元生成两端，对整体范数做插值与公因式检验 | 两端均相消且底曲线可有理参数化的六次多截面。对已给端点一次覆盖全部相对缩放。[证明和命令](../geometry/cc_hermite_pencil.md) |

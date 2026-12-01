@@ -40,27 +40,49 @@ def signature(old, P, j, k, p, opposite):
     return v, u//p**(v % 6) % p**digits
 
 
-def constraints(row, max_lattices):
-    old, P = witness_seed()
-    j, k = row["indices"]
+def row_signature(old, P, row, p):
+    indices = row["indices"]
     opposite = row["opposite"]
+    if len(indices)==2:
+        return signature(old,P,*indices,p,opposite)
+    from search_gaussian_iterated_charts import local_values
+    digits = 3 if p==2 else 2 if p==3 else 1
+    v,u,*_ = local_values(old,P,*indices,opposite,p,p**(digits+5))
+    return v,u//p**(v%6)%p**digits
+
+
+def refined_valuation_roots(p, exponent, unit):
+    """Keep the next digit of the unit class and every deeper branch."""
+    modulus, roots = lifted_roots(p,exponent)
+    allowed = {unit*pow(z,6,p)%p for z in range(p)}
+    branches = []
+    for r in roots:
+        base = (r**6+1)//modulus
+        inverse = pow(6*r**5,-1,p)
+        branches.extend(r+modulus*((a-base)*inverse%p) for a in sorted(allowed))
+    return modulus*p,branches
+
+
+def constraints(row, max_lattices, refine_small=False):
+    old, P = witness_seed()
     candidates = {}
     targets = {}
     all_exponents = {}
     for p, v, u in row["nonzero_valuation_mod_6"]:
         if p % 4 != 1 or not isprime(p) or not v % 6:
             raise ValueError(f"invalid split-prime record for {p}")
-        actual = signature(old, P, j, k, p, opposite)
+        actual = row_signature(old,P,row,p)
         if actual != (v, u):
             raise ArithmeticError(f"valuation certificate disagreed at {p}")
         all_exponents[p] = v % 6
         targets[p] = (v % 6, unit_class(u,p))
-        candidates[p] = lifted_roots(p, v % 6)
+        candidates[p] = (refined_valuation_roots(p,v%6,u) if refine_small and p<100
+                         else lifted_roots(p,v%6))
 
     for p in SPLIT_GAPS:
         if p in candidates:
             continue
-        v, u = signature(old, P, j, k, p, opposite)
+        v, u = row_signature(old,P,row,p)
         if v % 6:
             all_exponents[p] = v % 6
             candidates[p] = lifted_roots(p, v % 6)
@@ -91,11 +113,9 @@ def combined_roots(selected):
     return modulus, (sum(roots) % modulus for roots in product(*scaled))
 
 
-def search(row, max_lattices, budget, explicit_height):
+def search(row, max_lattices, budget, explicit_height, refine_small=False):
     old, P = witness_seed()
-    j, k = row["indices"]
-    opposite = row["opposite"]
-    chosen, split_targets, all_exponents = constraints(row, max_lattices)
+    chosen, split_targets, all_exponents = constraints(row,max_lattices,refine_small)
     count = prod(len(roots) for _, roots in chosen.values())
     modulus, roots = combined_roots(chosen)
     height = explicit_height or isqrt(modulus*budget//count)
@@ -107,7 +127,7 @@ def search(row, max_lattices, budget, explicit_height):
             targets[p] = split_targets[p]
             continue
         try:
-            v, u = signature(old, P, j, k, p, opposite)
+            v, u = row_signature(old,P,row,p)
         except InsufficientPrecision:
             continue
         targets[p] = (v % 6, unit_class(u,p))
@@ -132,7 +152,7 @@ def search(row, max_lattices, budget, explicit_height):
             if all(integer_signature(S,p) == key for p,key in targets.items()):
                 survivors.append([u,v])
     assert leaves == count
-    return {"indices": [j,k], "opposite": opposite, "all_cancellation_exponents": all_exponents,
+    return {"indices": row["indices"], "opposite": row["opposite"], "all_cancellation_exponents": all_exponents,
             "lattice_primes": {p: [q,len(rs)] for p,(q,rs) in chosen.items()},
             "lattices": leaves, "modulus": modulus, "minimum_squared_length": shortest,
             "height_floor": isqrt((shortest-1)//2)+1, "height": height, "active_lattices": active,
@@ -152,6 +172,12 @@ def controls():
     q, rs = lifted_roots(p, 6)
     assert r*pow(s,-1,q) % q in rs
     assert integer_signature(S,5) == integer_signature(S//5**6,5)
+    for p,e,unit in ((5,2,3),(13,3,11),(61,1,39)):
+        modulus,roots=refined_valuation_roots(p,e,unit)
+        coarse,_=lifted_roots(p,e)
+        allowed={unit*pow(z,6,p)%p for z in range(p)}
+        expected={r for r in range(modulus) if (r**6+1)%coarse==0 and (r**6+1)//coarse%p in allowed}
+        assert len(roots)==len(expected) and set(roots)==expected
     chosen = {p: lifted_roots(p,1) for p in (5,13)}
     modulus, roots = combined_roots(chosen)
     roots = list(roots)
@@ -168,6 +194,7 @@ def main():
     parser.add_argument("--max-lattices", type=int, default=750_000)
     parser.add_argument("--ratio-budget", type=int, default=8_000_000,
                         help="set height to sqrt(budget * determinant / number of lattices)")
+    parser.add_argument("--refine-small",action="store_true",help="use one extra digit for nonzero valuations at p<100")
     parser.add_argument("--height", type=int, default=0, help="override height for every witness")
     parser.add_argument("--workers", type=int, default=7)
     parser.add_argument("--json", type=Path)
@@ -178,11 +205,13 @@ def main():
     source = json.loads(args.valuations.read_text(encoding="utf-8"))
     rows = source["witnesses"]
     with ProcessPoolExecutor(max_workers=min(args.workers,len(rows))) as pool:
-        jobs = [pool.submit(search, row, args.max_lattices, args.ratio_budget, args.height)
+        jobs = [pool.submit(search, row, args.max_lattices, args.ratio_budget, args.height,args.refine_small)
                 for row in rows]
         result = [job.result() for job in jobs]
     report = {"split_prime_bound": source["prime_bound"], "max_lattices": args.max_lattices,
               "ratio_budget": args.ratio_budget, "height_override": args.height, "witnesses": result}
+    if args.refine_small:
+        report["refined_small_valuations"]=True
     document = json.dumps(report,indent=2)+"\n"
     if args.json:
         args.json.write_text(document,encoding="utf-8")

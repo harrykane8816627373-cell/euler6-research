@@ -1,0 +1,449 @@
+{
+  "prime_bound": 5000000,
+  "batch_size": 48,
+  "witnesses": [
+    {
+      "indices": [
+        2142,
+        27,
+        7
+      ],
+      "opposite": true,
+      "tested_split_primes": 174193,
+      "flagged_for_padic_readout": 29,
+      "nonzero_valuation_mod_6": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          17,
+          2,
+          9
+        ],
+        [
+          1429,
+          1,
+          464
+        ],
+        [
+          2137,
+          1,
+          206
+        ],
+        [
+          10321,
+          1,
+          4869
+        ],
+        [
+          121553,
+          1,
+          29417
+        ]
+      ],
+      "unresolved_primes": []
+    },
+    {
+      "indices": [
+        6174,
+        3,
+        13
+      ],
+      "opposite": true,
+      "tested_split_primes": 174193,
+      "flagged_for_padic_readout": 23,
+      "nonzero_valuation_mod_6": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          101,
+          1,
+          6
+        ],
+        [
+          1049,
+          1,
+          801
+        ],
+        [
+          3793,
+          1,
+          2964
+        ],
+        [
+          50021,
+          1,
+          31425
+        ]
+      ],
+      "unresolved_primes": []
+    },
+    {
+      "indices": [
+        6174,
+        3,
+        31
+      ],
+      "opposite": true,
+      "tested_split_primes": 174193,
+      "flagged_for_padic_readout": 24,
+      "nonzero_valuation_mod_6": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          229,
+          1,
+          63
+        ],
+        [
+          881,
+          1,
+          872
+        ],
+        [
+          1097,
+          1,
+          632
+        ],
+        [
+          6073,
+          1,
+          4757
+        ],
+        [
+          14437,
+          1,
+          6522
+        ]
+      ],
+      "unresolved_primes": []
+    },
+    {
+      "indices": [
+        6678,
+        27,
+        7
+      ],
+      "opposite": true,
+      "tested_split_primes": 174193,
+      "flagged_for_padic_readout": 32,
+      "nonzero_valuation_mod_6": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          17,
+          2,
+          1
+        ],
+        [
+          281,
+          1,
+          280
+        ],
+        [
+          613,
+          1,
+          290
+        ],
+        [
+          6397,
+          1,
+          3638
+        ],
+        [
+          12073,
+          1,
+          6299
+        ],
+        [
+          260573,
+          1,
+          181107
+        ]
+      ],
+      "unresolved_primes": []
+    },
+    {
+      "indices": [
+        9198,
+        27,
+        7
+      ],
+      "opposite": true,
+      "tested_split_primes": 174193,
+      "flagged_for_padic_readout": 22,
+      "nonzero_valuation_mod_6": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          17,
+          2,
+          10
+        ],
+        [
+          281,
+          1,
+          51
+        ],
+        [
+          23869,
+          1,
+          17118
+        ],
+        [
+          28309,
+          1,
+          139
+        ]
+      ],
+      "unresolved_primes": []
+    },
+    {
+      "indices": [
+        9702,
+        3,
+        31
+      ],
+      "opposite": true,
+      "tested_split_primes": 174193,
+      "flagged_for_padic_readout": 26,
+      "nonzero_valuation_mod_6": [
+        [
+          5,
+          3,
+          3
+        ],
+        [
+          337,
+          1,
+          214
+        ],
+        [
+          4801,
+          1,
+          1708
+        ]
+      ],
+      "unresolved_primes": []
+    },
+    {
+      "indices": [
+        9702,
+        27,
+        13
+      ],
+      "opposite": true,
+      "tested_split_primes": 174193,
+      "flagged_for_padic_readout": 28,
+      "nonzero_valuation_mod_6": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          17,
+          2,
+          13
+        ],
+        [
+          577,
+          1,
+          319
+        ],
+        [
+          1433,
+          1,
+          1307
+        ],
+        [
+          31489,
+          1,
+          3991
+        ]
+      ],
+      "unresolved_primes": []
+    },
+    {
+      "indices": [
+        10206,
+        27,
+        7
+      ],
+      "opposite": true,
+      "tested_split_primes": 174193,
+      "flagged_for_padic_readout": 24,
+      "nonzero_valuation_mod_6": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          17,
+          2,
+          11
+        ],
+        [
+          4023337,
+          1,
+          8839
+        ]
+      ],
+      "unresolved_primes": []
+    },
+    {
+      "indices": [
+        11466,
+        27,
+        11
+      ],
+      "opposite": true,
+      "tested_split_primes": 174193,
+      "flagged_for_padic_readout": 35,
+      "nonzero_valuation_mod_6": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          17,
+          2,
+          13
+        ],
+        [
+          557,
+          1,
+          44
+        ],
+        [
+          701,
+          1,
+          65
+        ],
+        [
+          821,
+          1,
+          187
+        ],
+        [
+          12401,
+          1,
+          6960
+        ]
+      ],
+      "unresolved_primes": []
+    },
+    {
+      "indices": [
+        13734,
+        27,
+        7
+      ],
+      "opposite": true,
+      "tested_split_primes": 174193,
+      "flagged_for_padic_readout": 32,
+      "nonzero_valuation_mod_6": [
+        [
+          5,
+          4,
+          3
+        ],
+        [
+          17,
+          2,
+          13
+        ],
+        [
+          1453,
+          1,
+          23
+        ]
+      ],
+      "unresolved_primes": []
+    },
+    {
+      "indices": [
+        18018,
+        27,
+        7
+      ],
+      "opposite": true,
+      "tested_split_primes": 174193,
+      "flagged_for_padic_readout": 40,
+      "nonzero_valuation_mod_6": [
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          17,
+          2,
+          13
+        ],
+        [
+          757,
+          1,
+          622
+        ],
+        [
+          1193,
+          1,
+          735
+        ],
+        [
+          1249,
+          1,
+          715
+        ],
+        [
+          3449,
+          1,
+          733
+        ],
+        [
+          13477,
+          1,
+          4873
+        ],
+        [
+          29789,
+          1,
+          1800
+        ],
+        [
+          203989,
+          1,
+          114550
+        ],
+        [
+          1740241,
+          1,
+          907784
+        ],
+        [
+          3637589,
+          1,
+          112379
+        ]
+      ],
+      "unresolved_primes": []
+    }
+  ]
+}
