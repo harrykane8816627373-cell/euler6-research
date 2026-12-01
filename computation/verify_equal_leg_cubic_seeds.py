@@ -41,7 +41,11 @@ def sixths(prime):
 
 def diagonal_local(coefficients, prime):
     """Exact Q_p decision, including nonintegral affine points."""
-    v_u = [valuation_unit(c, prime) for c in coefficients]
+    return diagonal_local_from_units([valuation_unit(c, prime) for c in coefficients], prime)
+
+
+def diagonal_local_from_units(v_u, prime):
+    """Use coefficient valuations and units modulo p, 8 at 2 or 9 at 3."""
     residues = [v % 6 for v, _ in v_u]
     for level in sorted(set(residues)):
         group = [u for (v, u) in v_u if v % 6 == level]

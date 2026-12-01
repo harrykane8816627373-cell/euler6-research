@@ -1,5 +1,13 @@
 # 研究进展
 
+## 2026-12-01 · 可动主项的互反指标筛与二挠点平移
+
+- **互反已前置。** 在椭圆倍点指标上计算三个 Jacobi 条件和两项 Eisenstein 条件，记录可重用的同余类。776 样本与附件的精确互反结果逐项相符。原轨道实扫 410200 个组合，全部在展开前排除，包括曾需展开 70814 位分母的模 661 障碍。[证明、精度与复算](geometry/kq_reciprocal_index_sieve.md)
+- **新增可动主项轨道。** 二挠点平移交换 $a$ 和主项比，保留公共基平方。已把该轨道的 2、3 进必要条件写成 $n^2-1$ 的赋值同余，由 1104 个精确有理实例交叉核验。[平移及指标条件](geometry/kq_reciprocal_index_sieve.md#3-平移支及直接的-23-进指标条件)
+- **双向双轨道实跑。** 勾股生成元至 300、奇倍至 151，共 5495100 个候选组合，全部在展开有理坐标前排除。固定局部检查后的 2572 个指标均得到同余证书，三次符号对前置二次条件补充排除 570 个。没有获得处处局部可解的非等主项尺度。[阶段计数](computation/data/kq_joint_followup/reciprocal_indices.json)
+
+运行 `python computation/search_kq_reciprocal_indices.py computation/data/kq_joint_followup/equal_leg.json --json indices.json` 可复算小盒。[扩大范围的命令](geometry/kq_reciprocal_index_sieve.md#5-实跑与复算)
+
 ## 2026-12-01 · 全群三倍点陪集与 Eisenstein 跨素数排除
 
 - **新增 43 条全高度排除。** 原先的 62 条等主项局部纤维累计排除 45 条，剩 17 条。严格秩 2 的 $420/1189$ 在模 151 的三倍点陪集筛中结案。对偶下降仍有一维上界的两条，用惰性素数上的同一个 Eisenstein 类同时排除。[全群证明和数据](geometry/kq_three_coset_sieve.md)
