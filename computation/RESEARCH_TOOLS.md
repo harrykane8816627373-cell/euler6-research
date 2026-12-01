@@ -14,5 +14,6 @@
 | [`verify_cross_prime_components.py`](verify_cross_prime_components.py) | 满二挠保守下降、良约化挠群界、小倍点和形式参数 | 验证闭合证书，并对另一条高斯秩一曲线给出跨素数全群条件。[证明和命令](../geometry/weighted_family_closure.md) |
 | [`search_partial_branch.py`](search_partial_branch.py) | 先筛 2、3、7 的单位范数、系数平方类和圆锥，再构造无权立方恒等式 | 生成新的部分共享分支形状，最终平方筛保留有限与倒数齐次图。[证明和命令](../geometry/local_first_partial_branch.md) |
 | [`verify_unpaired_cubic_chart.py`](verify_unpaired_cubic_chart.py) | 从平方起始项和可选的立方种子构造无权恒等式，输出配对和、分支、局部平方类及椭圆种子证书 | 对两个线性样本支持指定正参数高度和 Mordell 子群倍点范围。插值构造保留同一曲线的有理边界和正的部分提升。[证明和命令](../geometry/unpaired_cubic_chart.md) |
+| [`verify_pythagorean_collision.gp`](verify_pythagorean_collision.gp) | 构造勾股模型的基本商、平方类、互易商和配对椭圆商，给出无条件秩上下界与零秩挠点 | 可检查单个模型或勾股参数盒，也能精确搜索 $e=kb$ 改型中的两个单平方商。[证明和命令](../geometry/pythagorean_collision_descent.md) |
 
 验收反例始终使用 [`certify_candidate`](search_elliptic_quadruples.py)，清分母并约成 $(a,b,c,d,e,f)$ 的本原正整数，再用任意精度核对原式。若某计算只通过局部条件或命中预算，应在记录中保留它的实际状态。
