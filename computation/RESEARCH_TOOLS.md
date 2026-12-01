@@ -22,5 +22,6 @@
 | [`search_kq_moving_base.py`](search_kq_moving_base.py) 与 [`search_kq_second_direction.py`](search_kq_second_direction.py) | 用椭圆奇倍生成非等主项完整基点，用立方类与二维格寻找第二自由方向 | 保留新尺度的坏素数及 Jacobi 证书。记录定向搜索的模型和坐标高度。[复算](../geometry/kq_moving_base_and_cubic_seeds.md#5-下一步与复算) |
 | [`verify_kq_three_cosets.py`](verify_kq_three_cosets.py) 与 [`search_kq_filtered_thirds.py`](search_kq_filtered_thirds.py) | 对等主项六次曲线做全群三倍点陪集筛、Eisenstein 跨素数类筛，并对剩余三分点覆盖做格搜索 | 保留分母图、逐素数约束、待定立方类和坐标高度。[证明、证书及复算](../geometry/kq_three_coset_sieve.md) |
 | [`search_kq_reciprocal_indices.py`](search_kq_reciprocal_indices.py) 与 [`kq_local_points.py`](kq_local_points.py) | 在原轨道、二挠点平移及两种勾股取向上，先筛倍点指标，再展开基点 | 模板包含固定坏素数的精度区间、Jacobi 和 Eisenstein 符号、组合周期与坐标展开后的完整局部复核。[证明和命令](../geometry/kq_reciprocal_index_sieve.md) |
+| [`search_kq_third_parameters.cpp`](search_kq_third_parameters.cpp) 与 [`verify_kq_third_parameters.py`](verify_kq_third_parameters.py) | 用齐次低次式筛第三倍参数，再对分块做完整赋值和互反检验 | 通用搜索另可启用差平方指标筛和固定系数 Lucas 筛。[证明与命令](../geometry/kq_third_and_difference_valuations.md) |
 
 验收反例始终使用 [`certify_candidate`](search_elliptic_quadruples.py)，清分母并约成 $(a,b,c,d,e,f)$ 的本原正整数，再用任意精度核对原式。若某计算只通过局部条件或命中预算，应在记录中保留它的实际状态。

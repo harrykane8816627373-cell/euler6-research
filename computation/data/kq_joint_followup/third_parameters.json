@@ -1,0 +1,7246 @@
+{
+  "generator_height": 32767,
+  "primitive_after_direction_theorem": 45063383,
+  "branches": {
+    "original": {
+      "elementary": 10675664,
+      "difference_factor_support": 1536619,
+      "finite_filter": 522
+    },
+    "translated": {
+      "elementary": 664334,
+      "difference_factor_support": 96613,
+      "finite_filter": 83
+    }
+  },
+  "smaller_completed_window": {
+    "generator_height": 25000,
+    "primitive_after_direction_theorem": 26229550,
+    "certified_final_candidates": 9
+  },
+  "raw_cubic_resultants": [
+    6912,
+    -6912
+  ],
+  "independent_table_controls": {
+    "comparisons": 4972,
+    "safe_rejections": 1566,
+    "locally_soluble_controls": 2931
+  },
+  "exact_verification": {
+    "extra_prime_bound": 100000,
+    "trial_factor_bound": 100000,
+    "counts": {
+      "outside_positive_chart": 113,
+      "fixed_prime_failure": 335,
+      "small_local_failure": 141,
+      "reciprocity_failure": 16
+    },
+    "rows": [
+      {
+        "i": 399,
+        "j": 68,
+        "tau": [
+          54264,
+          154577
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 1463,
+        "j": 120,
+        "tau": [
+          351120,
+          2125969
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 809
+      },
+      {
+        "i": 1533,
+        "j": 38,
+        "tau": [
+          116508,
+          2348645
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 2375,
+        "j": 168,
+        "tau": [
+          798000,
+          5612401
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2039449201
+      },
+      {
+        "i": 3045,
+        "j": 418,
+        "tau": [
+          2545620,
+          9097301
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2617
+      },
+      {
+        "i": 3079,
+        "j": 666,
+        "tau": [
+          4101228,
+          9036685
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 3521,
+        "j": 570,
+        "tau": [
+          4013940,
+          12072541
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 3591,
+        "j": 628,
+        "tau": [
+          4510296,
+          12500897
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 4039,
+        "j": 722,
+        "tau": [
+          5832316,
+          15792237
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 4081,
+        "j": 342,
+        "tau": [
+          2791404,
+          16537597
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2267600561
+      },
+      {
+        "i": 4123,
+        "j": 402,
+        "tau": [
+          3314892,
+          16837525
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 641
+      },
+      {
+        "i": 4123,
+        "j": 540,
+        "tau": [
+          4452840,
+          16707529
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 433
+      },
+      {
+        "i": 4123,
+        "j": 600,
+        "tau": [
+          4947600,
+          16639129
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3449
+      },
+      {
+        "i": 4161,
+        "j": 140,
+        "tau": [
+          1165080,
+          17294321
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 35257
+      },
+      {
+        "i": 4161,
+        "j": 742,
+        "tau": [
+          6174924,
+          16763357
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 4389,
+        "j": 818,
+        "tau": [
+          7180404,
+          18594197
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 4635,
+        "j": 134,
+        "tau": [
+          1242180,
+          21465269
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 4781,
+        "j": 456,
+        "tau": [
+          4360272,
+          22650025
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 4851,
+        "j": 874,
+        "tau": [
+          8479548,
+          22768325
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 5035,
+        "j": 546,
+        "tau": [
+          5498220,
+          25053109
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 673
+      },
+      {
+        "i": 5073,
+        "j": 28,
+        "tau": [
+          284088,
+          25734545
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3929
+      },
+      {
+        "i": 5187,
+        "j": 430,
+        "tau": [
+          4460820,
+          26720069
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 5561,
+        "j": 2286,
+        "tau": [
+          25424892,
+          25698925
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 5663,
+        "j": 1690,
+        "tau": [
+          19140940,
+          29213469
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 5719,
+        "j": 24,
+        "tau": [
+          274512,
+          32706385
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 177953
+      },
+      {
+        "i": 5719,
+        "j": 534,
+        "tau": [
+          6107892,
+          32421805
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 245977
+      },
+      {
+        "i": 5879,
+        "j": 1406,
+        "tau": [
+          16531748,
+          32585805
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 6139,
+        "j": 228,
+        "tau": [
+          2799384,
+          37635337
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 151
+      },
+      {
+        "i": 6293,
+        "j": 342,
+        "tau": [
+          4304412,
+          39484885
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 577
+      },
+      {
+        "i": 6447,
+        "j": 1102,
+        "tau": [
+          14209188,
+          40349405
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 6545,
+        "j": 912,
+        "tau": [
+          11938080,
+          42005281
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 271830241
+      },
+      {
+        "i": 6653,
+        "j": 798,
+        "tau": [
+          10618188,
+          43625605
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 977
+      },
+      {
+        "i": 6657,
+        "j": 1178,
+        "tau": [
+          15683892,
+          42927965
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 6783,
+        "j": 394,
+        "tau": [
+          5345004,
+          45853853
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2159713970465641
+      },
+      {
+        "i": 6783,
+        "j": 554,
+        "tau": [
+          7515564,
+          45702173
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1971084473
+      },
+      {
+        "i": 6783,
+        "j": 704,
+        "tau": [
+          9550464,
+          45513473
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 9286969
+      },
+      {
+        "i": 6867,
+        "j": 1178,
+        "tau": [
+          16178652,
+          45768005
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 7125,
+        "j": 1232,
+        "tau": [
+          17556000,
+          49247801
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 7315,
+        "j": 48,
+        "tau": [
+          702240,
+          53506921
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1009
+      },
+      {
+        "i": 7515,
+        "j": 2926,
+        "tau": [
+          43977780,
+          47913749
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 7539,
+        "j": 988,
+        "tau": [
+          14897064,
+          55860377
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 409
+      },
+      {
+        "i": 7543,
+        "j": 294,
+        "tau": [
+          4435284,
+          56810413
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 409
+      },
+      {
+        "i": 7581,
+        "j": 526,
+        "tau": [
+          7975212,
+          57194885
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 16233337
+      },
+      {
+        "i": 7735,
+        "j": 114,
+        "tau": [
+          1763580,
+          59817229
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 87308682742601
+      },
+      {
+        "i": 7743,
+        "j": 532,
+        "tau": [
+          8238552,
+          59671025
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 11957969
+      },
+      {
+        "i": 7877,
+        "j": 2630,
+        "tau": [
+          41433020,
+          55130229
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 8113,
+        "j": 1110,
+        "tau": [
+          18010860,
+          64588669
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 33809
+      },
+      {
+        "i": 8127,
+        "j": 38,
+        "tau": [
+          617652,
+          66046685
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 4057
+      },
+      {
+        "i": 8165,
+        "j": 798,
+        "tau": [
+          13031340,
+          66030421
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3257
+      },
+      {
+        "i": 8341,
+        "j": 1218,
+        "tau": [
+          20318676,
+          68088757
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 21977
+      },
+      {
+        "i": 8379,
+        "j": 68,
+        "tau": [
+          1139544,
+          70203017
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 37
+      },
+      {
+        "i": 8397,
+        "j": 266,
+        "tau": [
+          4467204,
+          70438853
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 60961705489
+      },
+      {
+        "i": 8607,
+        "j": 280,
+        "tau": [
+          4819920,
+          74002049
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 16369
+      },
+      {
+        "i": 8867,
+        "j": 3458,
+        "tau": [
+          61324172,
+          66665925
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 8909,
+        "j": 798,
+        "tau": [
+          14218764,
+          78733477
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 4049
+      },
+      {
+        "i": 9087,
+        "j": 266,
+        "tau": [
+          4834284,
+          82502813
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            -1,
+            -1
+          ],
+          "cubic": [
+            0,
+            0
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": -1,
+          "F+": -1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": -1,
+          "H+": -1
+        },
+        "split_cubic": {
+          "F-": 1,
+          "F+": 2,
+          "G-": 2,
+          "G+": 1
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 9093,
+        "j": 1178,
+        "tau": [
+          21423108,
+          81294965
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 6761
+      },
+      {
+        "i": 9345,
+        "j": 836,
+        "tau": [
+          15624840,
+          86630129
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 22643202551297
+      },
+      {
+        "i": 9367,
+        "j": 1302,
+        "tau": [
+          24391668,
+          86045485
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1033
+      },
+      {
+        "i": 9405,
+        "j": 1036,
+        "tau": [
+          19487160,
+          87380729
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2094809
+      },
+      {
+        "i": 9443,
+        "j": 1062,
+        "tau": [
+          20056932,
+          88042405
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 21337095961
+      },
+      {
+        "i": 9443,
+        "j": 1656,
+        "tau": [
+          31275216,
+          86427913
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 9555,
+        "j": 1178,
+        "tau": [
+          22511580,
+          89910341
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 414857580689
+      },
+      {
+        "i": 9633,
+        "j": 1834,
+        "tau": [
+          35333844,
+          89431133
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 9709,
+        "j": 558,
+        "tau": [
+          10835244,
+          93953317
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            -1,
+            -1
+          ],
+          "cubic": [
+            0,
+            0
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": -1,
+          "F+": -1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": -1,
+          "H+": -1
+        },
+        "split_cubic": {
+          "F-": 1,
+          "F+": 2,
+          "G-": 2,
+          "G+": 1
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 9861,
+        "j": 308,
+        "tau": [
+          6074376,
+          97144457
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 809
+      },
+      {
+        "i": 9975,
+        "j": 1772,
+        "tau": [
+          35351400,
+          96360641
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 10013,
+        "j": 252,
+        "tau": [
+          5046552,
+          100196665
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 617
+      },
+      {
+        "i": 10073,
+        "j": 1026,
+        "tau": [
+          20669796,
+          100412653
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 5113
+      },
+      {
+        "i": 10191,
+        "j": 532,
+        "tau": [
+          10843224,
+          103573457
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 10786248748287937
+      },
+      {
+        "i": 10255,
+        "j": 456,
+        "tau": [
+          9352560,
+          104957089
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 10177
+      },
+      {
+        "i": 10267,
+        "j": 3850,
+        "tau": [
+          79055900,
+          90588789
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 10423,
+        "j": 486,
+        "tau": [
+          10131156,
+          108402733
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 10507,
+        "j": 1950,
+        "tau": [
+          40977300,
+          106594549
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 10695,
+        "j": 1862,
+        "tau": [
+          39828180,
+          110915981
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 10743,
+        "j": 1064,
+        "tau": [
+          22861104,
+          114279953
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 13944713
+      },
+      {
+        "i": 10755,
+        "j": 3286,
+        "tau": [
+          70681860,
+          104872229
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 10829,
+        "j": 362,
+        "tau": [
+          7840196,
+          117136197
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 10887,
+        "j": 238,
+        "tau": [
+          5182212,
+          118470125
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 10933,
+        "j": 790,
+        "tau": [
+          17274140,
+          118906389
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 11067,
+        "j": 1102,
+        "tau": [
+          24391668,
+          121264085
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 617
+      },
+      {
+        "i": 11305,
+        "j": 1968,
+        "tau": [
+          44496480,
+          123930001
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 11343,
+        "j": 994,
+        "tau": [
+          22549884,
+          127675613
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 11969
+      },
+      {
+        "i": 11403,
+        "j": 782,
+        "tau": [
+          17834292,
+          129416885
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 11571,
+        "j": 856,
+        "tau": [
+          19809552,
+          133155305
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3257161
+      },
+      {
+        "i": 11571,
+        "j": 1724,
+        "tau": [
+          39896808,
+          130915865
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 32537
+      },
+      {
+        "i": 11571,
+        "j": 1922,
+        "tau": [
+          44478924,
+          130193957
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 11577,
+        "j": 1064,
+        "tau": [
+          24635856,
+          132894833
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 5365206433
+      },
+      {
+        "i": 11583,
+        "j": 1330,
+        "tau": [
+          30810780,
+          132396989
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2790209
+      },
+      {
+        "i": 11613,
+        "j": 1178,
+        "tau": [
+          27360228,
+          133474085
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 443649326943737
+      },
+      {
+        "i": 11647,
+        "j": 1176,
+        "tau": [
+          27393744,
+          134269633
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 130873
+      },
+      {
+        "i": 11685,
+        "j": 952,
+        "tau": [
+          22248240,
+          135632921
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 521
+      },
+      {
+        "i": 11799,
+        "j": 602,
+        "tau": [
+          14205996,
+          138853997
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 403287367649
+      },
+      {
+        "i": 11837,
+        "j": 954,
+        "tau": [
+          22584996,
+          139204453
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 32491671337
+      },
+      {
+        "i": 11907,
+        "j": 1634,
+        "tau": [
+          38912076,
+          139106693
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 11949,
+        "j": 836,
+        "tau": [
+          19978728,
+          142079705
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 20386217359136017
+      },
+      {
+        "i": 11999,
+        "j": 3962,
+        "tau": [
+          95080076,
+          128278557
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 12117,
+        "j": 1444,
+        "tau": [
+          34993896,
+          144736553
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 15213041
+      },
+      {
+        "i": 12369,
+        "j": 830,
+        "tau": [
+          20532540,
+          152303261
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 51193
+      },
+      {
+        "i": 12369,
+        "j": 1678,
+        "tau": [
+          41510364,
+          150176477
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 150377
+      },
+      {
+        "i": 12369,
+        "j": 1796,
+        "tau": [
+          44429448,
+          149766545
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 6977
+      },
+      {
+        "i": 12369,
+        "j": 2122,
+        "tau": [
+          52494036,
+          148489277
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 12457,
+        "j": 1152,
+        "tau": [
+          28700928,
+          153849745
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 12525,
+        "j": 2128,
+        "tau": [
+          53306400,
+          152347241
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 12819,
+        "j": 1064,
+        "tau": [
+          27278832,
+          163194665
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 562537
+      },
+      {
+        "i": 12861,
+        "j": 266,
+        "tau": [
+          6842052,
+          165334565
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1753664843377
+      },
+      {
+        "i": 13091,
+        "j": 2478,
+        "tau": [
+          64878996,
+          165233797
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 13113,
+        "j": 266,
+        "tau": [
+          6976116,
+          171880013
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 43
+      },
+      {
+        "i": 13113,
+        "j": 1330,
+        "tau": [
+          34880580,
+          170181869
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 29570195966901361
+      },
+      {
+        "i": 13167,
+        "j": 422,
+        "tau": [
+          11112948,
+          173191805
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 43389378114289
+      },
+      {
+        "i": 13251,
+        "j": 2014,
+        "tau": [
+          53375028,
+          171532805
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 593
+      },
+      {
+        "i": 13315,
+        "j": 2394,
+        "tau": [
+          63752220,
+          171557989
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 13431,
+        "j": 532,
+        "tau": [
+          14290584,
+          180108737
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 673
+      },
+      {
+        "i": 13433,
+        "j": 1668,
+        "tau": [
+          44812488,
+          177663265
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 13547,
+        "j": 126,
+        "tau": [
+          3413844,
+          183505333
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 4518233
+      },
+      {
+        "i": 13547,
+        "j": 1554,
+        "tau": [
+          42104076,
+          181106293
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 345937
+      },
+      {
+        "i": 13547,
+        "j": 1974,
+        "tau": [
+          53483556,
+          179624533
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 457
+      },
+      {
+        "i": 13573,
+        "j": 2736,
+        "tau": [
+          74271456,
+          176740633
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 13653,
+        "j": 2128,
+        "tau": [
+          58107168,
+          181876025
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 13671,
+        "j": 304,
+        "tau": [
+          8311968,
+          186803825
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 457
+      },
+      {
+        "i": 13699,
+        "j": 246,
+        "tau": [
+          6739908,
+          187602085
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 35217255476271457
+      },
+      {
+        "i": 13699,
+        "j": 2460,
+        "tau": [
+          67399080,
+          181611001
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 13717,
+        "j": 2394,
+        "tau": [
+          65676996,
+          182424853
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 13927,
+        "j": 2268,
+        "tau": [
+          63172872,
+          188817505
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 13965,
+        "j": 754,
+        "tau": [
+          21059220,
+          194452709
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 5801
+      },
+      {
+        "i": 13965,
+        "j": 2036,
+        "tau": [
+          56865480,
+          190875929
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3089
+      },
+      {
+        "i": 14049,
+        "j": 1900,
+        "tau": [
+          53386200,
+          193764401
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 17
+      },
+      {
+        "i": 14069,
+        "j": 2394,
+        "tau": [
+          67362372,
+          192205525
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 14105,
+        "j": 342,
+        "tau": [
+          9647820,
+          198834061
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2089
+      },
+      {
+        "i": 14193,
+        "j": 1078,
+        "tau": [
+          30600108,
+          200279165
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1033
+      },
+      {
+        "i": 14193,
+        "j": 2534,
+        "tau": [
+          71930124,
+          195020093
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 14267,
+        "j": 1596,
+        "tau": [
+          45540264,
+          201000073
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 613969
+      },
+      {
+        "i": 14363,
+        "j": 666,
+        "tau": [
+          19131516,
+          205852213
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 14459,
+        "j": 2058,
+        "tau": [
+          59513244,
+          204827317
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 809
+      },
+      {
+        "i": 14497,
+        "j": 402,
+        "tau": [
+          11655588,
+          210001405
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 7993
+      },
+      {
+        "i": 14497,
+        "j": 2448,
+        "tau": [
+          70977312,
+          204170305
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 14693,
+        "j": 228,
+        "tau": [
+          6700008,
+          215832265
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 6473
+      },
+      {
+        "i": 14725,
+        "j": 2814,
+        "tau": [
+          82872300,
+          208907029
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 14763,
+        "j": 2186,
+        "tau": [
+          64543836,
+          213167573
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 206422393
+      },
+      {
+        "i": 14805,
+        "j": 1748,
+        "tau": [
+          51758280,
+          216132521
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 457
+      },
+      {
+        "i": 14973,
+        "j": 2090,
+        "tau": [
+          62587140,
+          219822629
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 673
+      },
+      {
+        "i": 15029,
+        "j": 186,
+        "tau": [
+          5590788,
+          225836245
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 51017638010930497
+      },
+      {
+        "i": 15067,
+        "j": 168,
+        "tau": [
+          5062512,
+          226986265
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 15225,
+        "j": 304,
+        "tau": [
+          9256800,
+          231708209
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            1,
+            1
+          ],
+          "cubic": [
+            1,
+            1
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": 1,
+          "F+": 1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": -1,
+          "H+": -1
+        },
+        "split_cubic": {
+          "F-": 1,
+          "F+": 2,
+          "G-": 1,
+          "G+": 2
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 15327,
+        "j": 602,
+        "tau": [
+          18453708,
+          234554525
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 15345,
+        "j": 1064,
+        "tau": [
+          32654160,
+          234336929
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 809
+      },
+      {
+        "i": 15395,
+        "j": 798,
+        "tau": [
+          24570420,
+          236369221
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2113
+      },
+      {
+        "i": 15409,
+        "j": 5850,
+        "tau": [
+          180285300,
+          203214781
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 15523,
+        "j": 70,
+        "tau": [
+          2173220,
+          240958629
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 15561,
+        "j": 944,
+        "tau": [
+          29379168,
+          241253585
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 4289
+      },
+      {
+        "i": 15561,
+        "j": 2680,
+        "tau": [
+          83406960,
+          234962321
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 15675,
+        "j": 2884,
+        "tau": [
+          90413400,
+          237388169
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 15827,
+        "j": 300,
+        "tau": [
+          9496200,
+          250403929
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 449
+      },
+      {
+        "i": 15827,
+        "j": 2976,
+        "tau": [
+          94202304,
+          241637353
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 15841,
+        "j": 684,
+        "tau": [
+          21670488,
+          250469425
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 83537
+      },
+      {
+        "i": 16023,
+        "j": 2356,
+        "tau": [
+          75500376,
+          251185793
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 50929
+      },
+      {
+        "i": 16059,
+        "j": 2128,
+        "tau": [
+          68347104,
+          253363097
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            1,
+            1
+          ],
+          "cubic": [
+            1,
+            0
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": 1,
+          "F+": 1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": 1,
+          "H+": 1
+        },
+        "split_cubic": {
+          "F-": 0,
+          "F+": 1,
+          "G-": 0,
+          "G+": 0
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 16107,
+        "j": 190,
+        "tau": [
+          6120660,
+          259399349
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 769
+      },
+      {
+        "i": 16117,
+        "j": 5002,
+        "tau": [
+          161234468,
+          234737685
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 16185,
+        "j": 1862,
+        "tau": [
+          60272940,
+          258487181
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2417
+      },
+      {
+        "i": 16207,
+        "j": 394,
+        "tau": [
+          12771116,
+          262511613
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 16261,
+        "j": 5146,
+        "tau": [
+          167358212,
+          237938805
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 16359,
+        "j": 1304,
+        "tau": [
+          42664272,
+          265916465
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2281
+      },
+      {
+        "i": 16397,
+        "j": 2142,
+        "tau": [
+          70244748,
+          264273445
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 45569
+      },
+      {
+        "i": 16445,
+        "j": 2774,
+        "tau": [
+          91236860,
+          262742949
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 16585,
+        "j": 3192,
+        "tau": [
+          105878640,
+          264873361
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 16587,
+        "j": 1652,
+        "tau": [
+          54803448,
+          272399465
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1049
+      },
+      {
+        "i": 16611,
+        "j": 1976,
+        "tau": [
+          65646672,
+          272020745
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2113
+      },
+      {
+        "i": 16663,
+        "j": 1092,
+        "tau": [
+          36391992,
+          276463105
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 977
+      },
+      {
+        "i": 16693,
+        "j": 6734,
+        "tau": [
+          224821324,
+          233309493
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 16819,
+        "j": 6190,
+        "tau": [
+          208219220,
+          244562661
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 16877,
+        "j": 570,
+        "tau": [
+          19239780,
+          284508229
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 44249
+      },
+      {
+        "i": 16891,
+        "j": 2838,
+        "tau": [
+          95873316,
+          277251637
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 16895,
+        "j": 794,
+        "tau": [
+          26829260,
+          284810589
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 16909,
+        "j": 3192,
+        "tau": [
+          107947056,
+          275725417
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 16919,
+        "j": 1254,
+        "tau": [
+          42432852,
+          284680045
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 16949,
+        "j": 322,
+        "tau": [
+          10915156,
+          287164917
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 17005,
+        "j": 714,
+        "tau": [
+          24283140,
+          288660229
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2039501542694201
+      },
+      {
+        "i": 17043,
+        "j": 1834,
+        "tau": [
+          62513724,
+          287100293
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2513302681
+      },
+      {
+        "i": 17081,
+        "j": 1386,
+        "tau": [
+          47348532,
+          289839565
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3884813361049
+      },
+      {
+        "i": 17081,
+        "j": 3150,
+        "tau": [
+          107610300,
+          281838061
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 17143,
+        "j": 2964,
+        "tau": [
+          101623704,
+          285097153
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 17157,
+        "j": 1126,
+        "tau": [
+          38637564,
+          293094773
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 11273
+      },
+      {
+        "i": 17157,
+        "j": 1612,
+        "tau": [
+          55314168,
+          291764105
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 918793
+      },
+      {
+        "i": 17157,
+        "j": 2126,
+        "tau": [
+          72951564,
+          289842773
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 17297,
+        "j": 228,
+        "tau": [
+          7887432,
+          299134225
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 128559121568809
+      },
+      {
+        "i": 17391,
+        "j": 266,
+        "tau": [
+          9252012,
+          302376125
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 4177
+      },
+      {
+        "i": 17461,
+        "j": 2058,
+        "tau": [
+          71869476,
+          300651157
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 593
+      },
+      {
+        "i": 17477,
+        "j": 798,
+        "tau": [
+          27893292,
+          304808725
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 17489,
+        "j": 798,
+        "tau": [
+          27912444,
+          305228317
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 32993
+      },
+      {
+        "i": 17575,
+        "j": 2688,
+        "tau": [
+          94483200,
+          301655281
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            -1,
+            -1
+          ],
+          "cubic": [
+            0,
+            0
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": -1,
+          "F+": -1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": -1,
+          "H+": -1
+        },
+        "split_cubic": {
+          "F-": 2,
+          "F+": 1,
+          "G-": 1,
+          "G+": 2
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 17577,
+        "j": 3382,
+        "tau": [
+          118890828,
+          297513005
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 17689,
+        "j": 726,
+        "tau": [
+          25684428,
+          312373645
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 433
+      },
+      {
+        "i": 17689,
+        "j": 2046,
+        "tau": [
+          72383388,
+          308714605
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1201
+      },
+      {
+        "i": 17847,
+        "j": 1862,
+        "tau": [
+          66462228,
+          315048365
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 4657
+      },
+      {
+        "i": 17955,
+        "j": 2108,
+        "tau": [
+          75698280,
+          317938361
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3089
+      },
+      {
+        "i": 18069,
+        "j": 938,
+        "tau": [
+          33897444,
+          325608917
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 18069,
+        "j": 1904,
+        "tau": [
+          68806752,
+          322863545
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 43
+      },
+      {
+        "i": 18123,
+        "j": 1178,
+        "tau": [
+          42697788,
+          327055445
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 481633
+      },
+      {
+        "i": 18137,
+        "j": 456,
+        "tau": [
+          16540944,
+          328742833
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 769
+      },
+      {
+        "i": 18137,
+        "j": 3078,
+        "tau": [
+          111651372,
+          319476685
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 18221,
+        "j": 666,
+        "tau": [
+          24270372,
+          331561285
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1193
+      },
+      {
+        "i": 18221,
+        "j": 2472,
+        "tau": [
+          90084624,
+          325894057
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 18259,
+        "j": 3454,
+        "tau": [
+          126133172,
+          321460965
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 18259,
+        "j": 6370,
+        "tau": [
+          232619660,
+          292814181
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 18263,
+        "j": 3534,
+        "tau": [
+          129082884,
+          321048013
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 18347,
+        "j": 1140,
+        "tau": [
+          41831160,
+          335312809
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 28869781049
+      },
+      {
+        "i": 18373,
+        "j": 2604,
+        "tau": [
+          95686584,
+          330786313
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 796409
+      },
+      {
+        "i": 18395,
+        "j": 2736,
+        "tau": [
+          100657440,
+          330890329
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 18403,
+        "j": 342,
+        "tau": [
+          12587652,
+          338553445
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3217
+      },
+      {
+        "i": 18411,
+        "j": 2254,
+        "tau": [
+          82996788,
+          333884405
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 18487,
+        "j": 960,
+        "tau": [
+          35495040,
+          340847569
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 409
+      },
+      {
+        "i": 18501,
+        "j": 1444,
+        "tau": [
+          53430888,
+          340201865
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 18529,
+        "j": 6194,
+        "tau": [
+          229537252,
+          304958205
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 18543,
+        "j": 3496,
+        "tau": [
+          129652656,
+          331620833
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 18569,
+        "j": 6118,
+        "tau": [
+          227210284,
+          307377837
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 18753,
+        "j": 530,
+        "tau": [
+          19878180,
+          351394109
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2617
+      },
+      {
+        "i": 18837,
+        "j": 2356,
+        "tau": [
+          88759944,
+          349281833
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1497193
+      },
+      {
+        "i": 18909,
+        "j": 3458,
+        "tau": [
+          130774644,
+          345592517
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 19005,
+        "j": 2356,
+        "tau": [
+          89551560,
+          355639289
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 184441
+      },
+      {
+        "i": 19019,
+        "j": 348,
+        "tau": [
+          13237224,
+          361601257
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 26161
+      },
+      {
+        "i": 19019,
+        "j": 1746,
+        "tau": [
+          66414348,
+          358673845
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 13034120081
+      },
+      {
+        "i": 19113,
+        "j": 1064,
+        "tau": [
+          40672464,
+          364174673
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 673
+      },
+      {
+        "i": 19131,
+        "j": 380,
+        "tau": [
+          14539560,
+          365850761
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 19247,
+        "j": 2604,
+        "tau": [
+          100238376,
+          363666193
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 9396713
+      },
+      {
+        "i": 19285,
+        "j": 2106,
+        "tau": [
+          81228420,
+          367475989
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 641
+      },
+      {
+        "i": 19331,
+        "j": 2250,
+        "tau": [
+          86989500,
+          368625061
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 19509,
+        "j": 418,
+        "tau": [
+          16309524,
+          380426357
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 60700465627457
+      },
+      {
+        "i": 19551,
+        "j": 386,
+        "tau": [
+          15093372,
+          382092605
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            1,
+            1
+          ],
+          "cubic": [
+            0,
+            2
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": 1,
+          "F+": 1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": -1,
+          "H+": -1
+        },
+        "split_cubic": {
+          "F-": 2,
+          "F+": 2,
+          "G-": 2,
+          "G+": 1
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 19551,
+        "j": 2776,
+        "tau": [
+          108547152,
+          374535425
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 14009
+      },
+      {
+        "i": 19665,
+        "j": 5518,
+        "tau": [
+          217022940,
+          356263901
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 19721,
+        "j": 798,
+        "tau": [
+          31474716,
+          388281037
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 20417521613201
+      },
+      {
+        "i": 19725,
+        "j": 1862,
+        "tau": [
+          73455900,
+          385608581
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 151391862363238561
+      },
+      {
+        "i": 19817,
+        "j": 2046,
+        "tau": [
+          81091164,
+          388527373
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 52233737
+      },
+      {
+        "i": 19817,
+        "j": 2082,
+        "tau": [
+          82517988,
+          388378765
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 41257
+      },
+      {
+        "i": 19817,
+        "j": 2406,
+        "tau": [
+          95359404,
+          386924653
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 13841
+      },
+      {
+        "i": 19817,
+        "j": 2754,
+        "tau": [
+          109152036,
+          385128973
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 6977
+      },
+      {
+        "i": 19871,
+        "j": 2394,
+        "tau": [
+          95142348,
+          389125405
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 5641
+      },
+      {
+        "i": 19905,
+        "j": 1862,
+        "tau": [
+          74126220,
+          392741981
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 43889
+      },
+      {
+        "i": 20007,
+        "j": 3010,
+        "tau": [
+          120442140,
+          391219949
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 20055,
+        "j": 1178,
+        "tau": [
+          47249580,
+          400815341
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 10539097
+      },
+      {
+        "i": 20079,
+        "j": 1862,
+        "tau": [
+          74774196,
+          399699197
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 769
+      },
+      {
+        "i": 20083,
+        "j": 348,
+        "tau": [
+          13977768,
+          403205785
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3617
+      },
+      {
+        "i": 20083,
+        "j": 3852,
+        "tau": [
+          154719432,
+          388488985
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 20119,
+        "j": 3192,
+        "tau": [
+          128439696,
+          394585297
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 20159,
+        "j": 378,
+        "tau": [
+          15240204,
+          406242397
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 339673
+      },
+      {
+        "i": 20349,
+        "j": 2834,
+        "tau": [
+          115338132,
+          406050245
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 20349,
+        "j": 3236,
+        "tau": [
+          131698728,
+          403610105
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 20349,
+        "j": 3286,
+        "tau": [
+          133733628,
+          403284005
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 20349,
+        "j": 7622,
+        "tau": [
+          310200156,
+          355986917
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 20391,
+        "j": 646,
+        "tau": [
+          26345172,
+          415375565
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 409
+      },
+      {
+        "i": 20419,
+        "j": 8170,
+        "tau": [
+          333646460,
+          350186661
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 20501,
+        "j": 3582,
+        "tau": [
+          146869164,
+          407460277
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 20577,
+        "j": 2702,
+        "tau": [
+          111198108,
+          416112125
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 110203417
+      },
+      {
+        "i": 20615,
+        "j": 516,
+        "tau": [
+          21274680,
+          424711969
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            1,
+            1
+          ],
+          "cubic": [
+            2,
+            2
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": 1,
+          "F+": 1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": 1,
+          "H+": 1
+        },
+        "split_cubic": {
+          "F-": 2,
+          "F+": 1,
+          "G-": 2,
+          "G+": 1
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 20615,
+        "j": 792,
+        "tau": [
+          32654160,
+          424350961
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 297656297
+      },
+      {
+        "i": 20615,
+        "j": 876,
+        "tau": [
+          36117480,
+          424210849
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 18553
+      },
+      {
+        "i": 20615,
+        "j": 1014,
+        "tau": [
+          41807220,
+          423950029
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 4405062168565001
+      },
+      {
+        "i": 20615,
+        "j": 1044,
+        "tau": [
+          43044120,
+          423888289
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 183386874084496321
+      },
+      {
+        "i": 20615,
+        "j": 1068,
+        "tau": [
+          44033640,
+          423837601
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 899881
+      },
+      {
+        "i": 20615,
+        "j": 3258,
+        "tau": [
+          134327340,
+          414363661
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 20653,
+        "j": 2898,
+        "tau": [
+          119704788,
+          418148005
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 21313
+      },
+      {
+        "i": 20707,
+        "j": 798,
+        "tau": [
+          33048372,
+          428143045
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 20783,
+        "j": 1368,
+        "tau": [
+          56862288,
+          430061665
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2297
+      },
+      {
+        "i": 20799,
+        "j": 4870,
+        "tau": [
+          202582260,
+          408881501
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 20805,
+        "j": 2548,
+        "tau": [
+          106022280,
+          426355721
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 881
+      },
+      {
+        "i": 20823,
+        "j": 2128,
+        "tau": [
+          88622688,
+          429068945
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 20881,
+        "j": 1740,
+        "tau": [
+          72665880,
+          432988561
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 36433
+      },
+      {
+        "i": 20895,
+        "j": 1178,
+        "tau": [
+          49228620,
+          435213341
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 37
+      },
+      {
+        "i": 20909,
+        "j": 1140,
+        "tau": [
+          47672520,
+          435886681
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 641
+      },
+      {
+        "i": 20937,
+        "j": 2090,
+        "tau": [
+          87516660,
+          433989869
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 43609
+      },
+      {
+        "i": 20941,
+        "j": 1726,
+        "tau": [
+          72288332,
+          435546405
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 21113,
+        "j": 3990,
+        "tau": [
+          168481740,
+          429838669
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 21123,
+        "j": 1810,
+        "tau": [
+          76465260,
+          442905029
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 21137,
+        "j": 2394,
+        "tau": [
+          101203956,
+          441041533
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 4241
+      },
+      {
+        "i": 21413,
+        "j": 3894,
+        "tau": [
+          166764444,
+          443353333
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 21413,
+        "j": 4056,
+        "tau": [
+          173702256,
+          442065433
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 21429,
+        "j": 532,
+        "tau": [
+          22800456,
+          458919017
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3121
+      },
+      {
+        "i": 21465,
+        "j": 3724,
+        "tau": [
+          159871320,
+          446878049
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 21483,
+        "j": 152,
+        "tau": [
+          6530832,
+          461496185
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 433
+      },
+      {
+        "i": 21489,
+        "j": 1750,
+        "tau": [
+          75211500,
+          458714621
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 21497,
+        "j": 3420,
+        "tau": [
+          147039480,
+          450424609
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 21527,
+        "j": 2604,
+        "tau": [
+          112112616,
+          456630913
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3313
+      },
+      {
+        "i": 21567,
+        "j": 874,
+        "tau": [
+          37699116,
+          464371613
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 995513
+      },
+      {
+        "i": 21729,
+        "j": 1330,
+        "tau": [
+          57799140,
+          470380541
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3926130088033
+      },
+      {
+        "i": 21745,
+        "j": 3192,
+        "tau": [
+          138820080,
+          462656161
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1249
+      },
+      {
+        "i": 21793,
+        "j": 168,
+        "tau": [
+          7322448,
+          474906625
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 48857
+      },
+      {
+        "i": 21793,
+        "j": 1134,
+        "tau": [
+          49426524,
+          473648893
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 32537
+      },
+      {
+        "i": 21793,
+        "j": 4200,
+        "tau": [
+          183061200,
+          457294849
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 21805,
+        "j": 3534,
+        "tau": [
+          154117740,
+          462968869
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 21831,
+        "j": 1834,
+        "tau": [
+          80076108,
+          473229005
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2801
+      },
+      {
+        "i": 21945,
+        "j": 1796,
+        "tau": [
+          78826440,
+          478357409
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 375673
+      },
+      {
+        "i": 21945,
+        "j": 2668,
+        "tau": [
+          117098520,
+          474464801
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 17
+      },
+      {
+        "i": 21973,
+        "j": 2280,
+        "tau": [
+          100196880,
+          477614329
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 22021,
+        "j": 588,
+        "tau": [
+          25896696,
+          484578697
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 235151833018076017
+      },
+      {
+        "i": 22071,
+        "j": 2432,
+        "tau": [
+          107353344,
+          481214417
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 769
+      },
+      {
+        "i": 22097,
+        "j": 5150,
+        "tau": [
+          227599100,
+          461754909
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 22145,
+        "j": 3192,
+        "tau": [
+          141373680,
+          480212161
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 19336969
+      },
+      {
+        "i": 22173,
+        "j": 1204,
+        "tau": [
+          53392584,
+          490192313
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 16657
+      },
+      {
+        "i": 22211,
+        "j": 3792,
+        "tau": [
+          168448224,
+          478949257
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 22211,
+        "j": 7146,
+        "tau": [
+          317439612,
+          442263205
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 22287,
+        "j": 4312,
+        "tau": [
+          192203088,
+          478117025
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 22289,
+        "j": 2394,
+        "tau": [
+          106719732,
+          491068285
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 18187678673
+      },
+      {
+        "i": 22515,
+        "j": 56,
+        "tau": [
+          2521680,
+          506922089
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3889
+      },
+      {
+        "i": 22561,
+        "j": 6262,
+        "tau": [
+          282553964,
+          469786077
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 22569,
+        "j": 3458,
+        "tau": [
+          156087204,
+          497401997
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 119562889
+      },
+      {
+        "i": 22711,
+        "j": 798,
+        "tau": [
+          36246756,
+          515152717
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 67389986540993
+      },
+      {
+        "i": 22723,
+        "j": 9178,
+        "tau": [
+          417103388,
+          432099045
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 22743,
+        "j": 2636,
+        "tau": [
+          119901096,
+          510295553
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 17
+      },
+      {
+        "i": 22743,
+        "j": 3256,
+        "tau": [
+          148102416,
+          506642513
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 109
+      },
+      {
+        "i": 22743,
+        "j": 4306,
+        "tau": [
+          195862716,
+          498702413
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 22743,
+        "j": 4436,
+        "tau": [
+          201775896,
+          497565953
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 22781,
+        "j": 1134,
+        "tau": [
+          51667308,
+          517688005
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 95369
+      },
+      {
+        "i": 22785,
+        "j": 3382,
+        "tau": [
+          154117740,
+          507718301
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 4049
+      },
+      {
+        "i": 22857,
+        "j": 1736,
+        "tau": [
+          79359504,
+          519428753
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 32257
+      },
+      {
+        "i": 22887,
+        "j": 1862,
+        "tau": [
+          85231188,
+          520347725
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 881
+      },
+      {
+        "i": 22933,
+        "j": 294,
+        "tau": [
+          13484604,
+          525836053
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2259913
+      },
+      {
+        "i": 22971,
+        "j": 854,
+        "tau": [
+          39234468,
+          526937525
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 113522782940401
+      },
+      {
+        "i": 22971,
+        "j": 2884,
+        "tau": [
+          132496728,
+          519349385
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 13788289
+      },
+      {
+        "i": 22971,
+        "j": 3220,
+        "tau": [
+          147933240,
+          517298441
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1601
+      },
+      {
+        "i": 22971,
+        "j": 3682,
+        "tau": [
+          169158444,
+          514109717
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 23031,
+        "j": 1330,
+        "tau": [
+          61262460,
+          528658061
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 23470121
+      },
+      {
+        "i": 23047,
+        "j": 4494,
+        "tau": [
+          207146436,
+          510968173
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 23161,
+        "j": 1134,
+        "tau": [
+          52529148,
+          535145965
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 309937
+      },
+      {
+        "i": 23177,
+        "j": 1026,
+        "tau": [
+          47559204,
+          536120653
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 65497
+      },
+      {
+        "i": 23191,
+        "j": 3762,
+        "tau": [
+          174489084,
+          523669837
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 23199,
+        "j": 280,
+        "tau": [
+          12991440,
+          538115201
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            1,
+            1
+          ],
+          "cubic": [
+            2,
+            2
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": 1,
+          "F+": 1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": -1,
+          "H+": -1
+        },
+        "split_cubic": {
+          "F-": 0,
+          "F+": 0,
+          "G-": 1,
+          "G+": 2
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 23199,
+        "j": 3472,
+        "tau": [
+          161093856,
+          526138817
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 4236185593
+      },
+      {
+        "i": 23219,
+        "j": 4104,
+        "tau": [
+          190581552,
+          522279145
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 23237,
+        "j": 2184,
+        "tau": [
+          101499216,
+          535188313
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 23261,
+        "j": 4560,
+        "tau": [
+          212140320,
+          520280521
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 23343,
+        "j": 1330,
+        "tau": [
+          62092380,
+          543126749
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 17
+      },
+      {
+        "i": 23503,
+        "j": 3906,
+        "tau": [
+          183605436,
+          537134173
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 23541,
+        "j": 1816,
+        "tau": [
+          85500912,
+          550880825
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 854660699449
+      },
+      {
+        "i": 23541,
+        "j": 2054,
+        "tau": [
+          96706428,
+          549959765
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 809
+      },
+      {
+        "i": 23553,
+        "j": 5878,
+        "tau": [
+          276889068,
+          520192925
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 23591,
+        "j": 3990,
+        "tau": [
+          188256180,
+          540615181
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 23667,
+        "j": 1178,
+        "tau": [
+          55759452,
+          558739205
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 37
+      },
+      {
+        "i": 23695,
+        "j": 3382,
+        "tau": [
+          160272980,
+          550015101
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 23715,
+        "j": 1862,
+        "tau": [
+          88314660,
+          558934181
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 23731,
+        "j": 2604,
+        "tau": [
+          123591048,
+          556379545
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 7369
+      },
+      {
+        "i": 23765,
+        "j": 3534,
+        "tau": [
+          167971020,
+          552286069
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 742537
+      },
+      {
+        "i": 23803,
+        "j": 798,
+        "tau": [
+          37989588,
+          565946005
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 193
+      },
+      {
+        "i": 23807,
+        "j": 3768,
+        "tau": [
+          179409552,
+          552575425
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 23807,
+        "j": 6262,
+        "tau": [
+          298158868,
+          527560605
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 23845,
+        "j": 3654,
+        "tau": [
+          174259260,
+          555232309
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 521
+      },
+      {
+        "i": 23861,
+        "j": 3094,
+        "tau": [
+          147651868,
+          559774485
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 23913,
+        "j": 6832,
+        "tau": [
+          326747232,
+          525155345
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 23921,
+        "j": 7110,
+        "tau": [
+          340156620,
+          521662141
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 23999,
+        "j": 798,
+        "tau": [
+          38302404,
+          575315197
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2833
+      },
+      {
+        "i": 24045,
+        "j": 2356,
+        "tau": [
+          113300040,
+          572611289
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 436841
+      },
+      {
+        "i": 24069,
+        "j": 4522,
+        "tau": [
+          217680036,
+          558868277
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 24073,
+        "j": 1560,
+        "tau": [
+          75107760,
+          577075729
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 937
+      },
+      {
+        "i": 24149,
+        "j": 2646,
+        "tau": [
+          127796508,
+          576172885
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 5689
+      },
+      {
+        "i": 24157,
+        "j": 1824,
+        "tau": [
+          88124736,
+          580233673
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1488241
+      },
+      {
+        "i": 24241,
+        "j": 1254,
+        "tau": [
+          60796428,
+          586053565
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 641
+      },
+      {
+        "i": 24263,
+        "j": 3822,
+        "tau": [
+          185466372,
+          574085485
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 24263,
+        "j": 3906,
+        "tau": [
+          189542556,
+          573436333
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 24283,
+        "j": 1254,
+        "tau": [
+          60901764,
+          588091573
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 17
+      },
+      {
+        "i": 24297,
+        "j": 4294,
+        "tau": [
+          208662636,
+          571905773
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 24311,
+        "j": 1938,
+        "tau": [
+          94229436,
+          587268877
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 193057
+      },
+      {
+        "i": 24339,
+        "j": 998,
+        "tau": [
+          48580644,
+          591390917
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 44449
+      },
+      {
+        "i": 24339,
+        "j": 4234,
+        "tau": [
+          206102652,
+          574460165
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 24395,
+        "j": 3534,
+        "tau": [
+          172423860,
+          582626869
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 492769
+      },
+      {
+        "i": 24415,
+        "j": 1554,
+        "tau": [
+          75881820,
+          593677309
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1913
+      },
+      {
+        "i": 24491,
+        "j": 1006,
+        "tau": [
+          49275892,
+          598797045
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 24567,
+        "j": 2366,
+        "tau": [
+          116251044,
+          597939533
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2017
+      },
+      {
+        "i": 24567,
+        "j": 4774,
+        "tau": [
+          234565716,
+          580746413
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 24605,
+        "j": 3714,
+        "tau": [
+          182765940,
+          591612229
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 366706723914390241
+      },
+      {
+        "i": 24607,
+        "j": 1596,
+        "tau": [
+          78545544,
+          602957233
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 256033
+      },
+      {
+        "i": 24633,
+        "j": 3154,
+        "tau": [
+          155384964,
+          596836973
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 38993
+      },
+      {
+        "i": 24655,
+        "j": 1596,
+        "tau": [
+          78698760,
+          605321809
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3137
+      },
+      {
+        "i": 24681,
+        "j": 4340,
+        "tau": [
+          214231080,
+          590316161
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 24703,
+        "j": 2090,
+        "tau": [
+          103258540,
+          605870109
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 24757,
+        "j": 1806,
+        "tau": [
+          89422284,
+          609647413
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 38569
+      },
+      {
+        "i": 24777,
+        "j": 532,
+        "tau": [
+          26362728,
+          613616705
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 601
+      },
+      {
+        "i": 24795,
+        "j": 1078,
+        "tau": [
+          53458020,
+          613629941
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 51817
+      },
+      {
+        "i": 24947,
+        "j": 756,
+        "tau": [
+          37719864,
+          621781273
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 409
+      },
+      {
+        "i": 24967,
+        "j": 798,
+        "tau": [
+          39847332,
+          622714285
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 8929
+      },
+      {
+        "i": 24991,
+        "j": 2394,
+        "tau": [
+          119656908,
+          618818845
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            -1,
+            -1
+          ],
+          "cubic": [
+            1,
+            1
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": -1,
+          "F+": -1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": 1,
+          "H+": 1
+        },
+        "split_cubic": {
+          "F-": 1,
+          "F+": 2,
+          "G-": 1,
+          "G+": 2
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 25007,
+        "j": 1596,
+        "tau": [
+          79822344,
+          622802833
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            1,
+            1
+          ],
+          "cubic": [
+            0,
+            1
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": 1,
+          "F+": 1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": 1,
+          "H+": 1
+        },
+        "split_cubic": {
+          "F-": 0,
+          "F+": 2,
+          "G-": 2,
+          "G+": 1
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 25017,
+        "j": 4256,
+        "tau": [
+          212944704,
+          607736753
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 25117,
+        "j": 1596,
+        "tau": [
+          80173464,
+          628316473
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 521
+      },
+      {
+        "i": 25137,
+        "j": 620,
+        "tau": [
+          31169880,
+          631484369
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 449
+      },
+      {
+        "i": 25179,
+        "j": 3002,
+        "tau": [
+          151174716,
+          624970037
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 601
+      },
+      {
+        "i": 25207,
+        "j": 3876,
+        "tau": [
+          195404664,
+          620369473
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 25267,
+        "j": 3990,
+        "tau": [
+          201630660,
+          622501189
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 25305,
+        "j": 1178,
+        "tau": [
+          59618580,
+          638955341
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 569
+      },
+      {
+        "i": 25327,
+        "j": 546,
+        "tau": [
+          27657084,
+          641158813
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 593
+      },
+      {
+        "i": 25327,
+        "j": 4704,
+        "tau": [
+          238276416,
+          619329313
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 25403,
+        "j": 4950,
+        "tau": [
+          251489700,
+          620809909
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 25459,
+        "j": 2964,
+        "tau": [
+          150920952,
+          639375385
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 376969
+      },
+      {
+        "i": 25669,
+        "j": 1632,
+        "tau": [
+          83783616,
+          656234137
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3313
+      },
+      {
+        "i": 25709,
+        "j": 1596,
+        "tau": [
+          82063128,
+          658405465
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            1,
+            1
+          ],
+          "cubic": [
+            0,
+            0
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": 1,
+          "F+": 1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": 1,
+          "H+": 1
+        },
+        "split_cubic": {
+          "F-": 1,
+          "F+": 2,
+          "G-": 2,
+          "G+": 1
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 25821,
+        "j": 4858,
+        "tau": [
+          250876836,
+          643123877
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 25823,
+        "j": 2280,
+        "tau": [
+          117752880,
+          661628929
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 62401
+      },
+      {
+        "i": 25867,
+        "j": 6498,
+        "tau": [
+          336167532,
+          626877685
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 25995,
+        "j": 2128,
+        "tau": [
+          110634720,
+          671211641
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 26025,
+        "j": 1064,
+        "tau": [
+          55381200,
+          676168529
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 7561
+      },
+      {
+        "i": 26049,
+        "j": 4466,
+        "tau": [
+          232669668,
+          658605245
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 26061,
+        "j": 2356,
+        "tau": [
+          122799432,
+          673624985
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 159857
+      },
+      {
+        "i": 26133,
+        "j": 2128,
+        "tau": [
+          111222048,
+          678405305
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 433
+      },
+      {
+        "i": 26145,
+        "j": 3268,
+        "tau": [
+          170883720,
+          672881201
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 449
+      },
+      {
+        "i": 26187,
+        "j": 1786,
+        "tau": [
+          93539964,
+          682569173
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 593
+      },
+      {
+        "i": 26201,
+        "j": 2706,
+        "tau": [
+          141799812,
+          679169965
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 501486214724571913
+      },
+      {
+        "i": 26201,
+        "j": 3246,
+        "tau": [
+          170096892,
+          675955885
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 127
+      },
+      {
+        "i": 26201,
+        "j": 4278,
+        "tau": [
+          224175756,
+          668191117
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 26259,
+        "j": 4256,
+        "tau": [
+          223516608,
+          671421545
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 26307,
+        "j": 2926,
+        "tau": [
+          153948564,
+          683496773
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 26329,
+        "j": 4788,
+        "tau": [
+          252126504,
+          670291297
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 26341,
+        "j": 2850,
+        "tau": [
+          150143700,
+          685725781
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 18433
+      },
+      {
+        "i": 26377,
+        "j": 8170,
+        "tau": [
+          431000180,
+          628997229
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 26383,
+        "j": 456,
+        "tau": [
+          24061296,
+          695854753
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 41697433
+      },
+      {
+        "i": 26467,
+        "j": 186,
+        "tau": [
+          9845724,
+          700467493
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 222309538721
+      },
+      {
+        "i": 26467,
+        "j": 3084,
+        "tau": [
+          163248456,
+          690991033
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1873
+      },
+      {
+        "i": 26489,
+        "j": 2394,
+        "tau": [
+          126829332,
+          695935885
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 433
+      },
+      {
+        "i": 26505,
+        "j": 1442,
+        "tau": [
+          76440420,
+          700435661
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 12033881
+      },
+      {
+        "i": 26593,
+        "j": 3534,
+        "tau": [
+          187959324,
+          694698493
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            1,
+            1
+          ],
+          "cubic": [
+            1,
+            2
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": 1,
+          "F+": 1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": 1,
+          "H+": 1
+        },
+        "split_cubic": {
+          "F-": 2,
+          "F+": 0,
+          "G-": 2,
+          "G+": 1
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 26607,
+        "j": 3040,
+        "tau": [
+          161770560,
+          698690849
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3257
+      },
+      {
+        "i": 26691,
+        "j": 190,
+        "tau": [
+          10142580,
+          712373381
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1213673
+      },
+      {
+        "i": 26691,
+        "j": 608,
+        "tau": [
+          32456256,
+          712039817
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 9241
+      },
+      {
+        "i": 26695,
+        "j": 2772,
+        "tau": [
+          147997080,
+          704939041
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 11257
+      },
+      {
+        "i": 26733,
+        "j": 2944,
+        "tau": [
+          157403904,
+          705986153
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 457
+      },
+      {
+        "i": 26809,
+        "j": 3654,
+        "tau": [
+          195920172,
+          705370765
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 9257
+      },
+      {
+        "i": 26831,
+        "j": 7774,
+        "tau": [
+          417168388,
+          659467485
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 26901,
+        "j": 3002,
+        "tau": [
+          161513604,
+          714651797
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 110407097
+      },
+      {
+        "i": 26943,
+        "j": 2356,
+        "tau": [
+          126955416,
+          720374513
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 5801
+      },
+      {
+        "i": 26999,
+        "j": 2322,
+        "tau": [
+          125383356,
+          723554317
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 93241
+      },
+      {
+        "i": 27027,
+        "j": 3572,
+        "tau": [
+          193080888,
+          717699545
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 54601
+      },
+      {
+        "i": 27043,
+        "j": 3192,
+        "tau": [
+          172642512,
+          721134985
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 7817
+      },
+      {
+        "i": 27081,
+        "j": 3724,
+        "tau": [
+          201699288,
+          719512385
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 37
+      },
+      {
+        "i": 27097,
+        "j": 3762,
+        "tau": [
+          203877828,
+          720094765
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 409
+      },
+      {
+        "i": 27227,
+        "j": 1470,
+        "tau": [
+          80047380,
+          739148629
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 17
+      },
+      {
+        "i": 27265,
+        "j": 5094,
+        "tau": [
+          277775820,
+          717431389
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 27321,
+        "j": 2432,
+        "tau": [
+          132889344,
+          740522417
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 60521
+      },
+      {
+        "i": 27379,
+        "j": 5124,
+        "tau": [
+          280579992,
+          723354265
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 27421,
+        "j": 4898,
+        "tau": [
+          268616116,
+          727920837
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 27435,
+        "j": 2128,
+        "tau": [
+          116763360,
+          748150841
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2609
+      },
+      {
+        "i": 27493,
+        "j": 2604,
+        "tau": [
+          143183544,
+          749084233
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 593
+      },
+      {
+        "i": 27531,
+        "j": 188,
+        "tau": [
+          10351656,
+          757920617
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 69497
+      },
+      {
+        "i": 27531,
+        "j": 1366,
+        "tau": [
+          75214692,
+          756090005
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 582986595446209753
+      },
+      {
+        "i": 27531,
+        "j": 3470,
+        "tau": [
+          191065140,
+          745915061
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 22003354673
+      },
+      {
+        "i": 27531,
+        "j": 3908,
+        "tau": [
+          215182296,
+          742683497
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 257161
+      },
+      {
+        "i": 27683,
+        "j": 8118,
+        "tau": [
+          449461188,
+          700446565
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 27749,
+        "j": 10478,
+        "tau": [
+          581508044,
+          660218517
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 27755,
+        "j": 5814,
+        "tau": [
+          322735140,
+          736537429
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 27759,
+        "j": 868,
+        "tau": [
+          48189624,
+          769808657
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            1,
+            1
+          ],
+          "cubic": [
+            1,
+            0
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": 1,
+          "F+": 1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": 1,
+          "H+": 1
+        },
+        "split_cubic": {
+          "F-": 0,
+          "F+": 1,
+          "G-": 0,
+          "G+": 0
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 27769,
+        "j": 1824,
+        "tau": [
+          101301312,
+          767790385
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 68035697
+      },
+      {
+        "i": 27835,
+        "j": 1082,
+        "tau": [
+          60234940,
+          773616501
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 27923,
+        "j": 3534,
+        "tau": [
+          197359764,
+          767204773
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 359017
+      },
+      {
+        "i": 27987,
+        "j": 2282,
+        "tau": [
+          127732668,
+          778064645
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 28073,
+        "j": 10906,
+        "tau": [
+          612328276,
+          669152493
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 28077,
+        "j": 3952,
+        "tau": [
+          221920608,
+          772699625
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 28101,
+        "j": 2828,
+        "tau": [
+          158939256,
+          781668617
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 18713
+      },
+      {
+        "i": 28105,
+        "j": 4446,
+        "tau": [
+          249909660,
+          770124109
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 28117,
+        "j": 3990,
+        "tau": [
+          224373660,
+          774645589
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 10530433
+      },
+      {
+        "i": 28179,
+        "j": 2128,
+        "tau": [
+          119929824,
+          789527657
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1009
+      },
+      {
+        "i": 28287,
+        "j": 9386,
+        "tau": [
+          531003564,
+          712057373
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 28329,
+        "j": 4456,
+        "tau": [
+          252468048,
+          782676305
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 28329,
+        "j": 5246,
+        "tau": [
+          297227868,
+          775011725
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 28329,
+        "j": 5518,
+        "tau": [
+          312638844,
+          772083917
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 28389,
+        "j": 532,
+        "tau": [
+          30205896,
+          805652297
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 6977
+      },
+      {
+        "i": 28511,
+        "j": 684,
+        "tau": [
+          39003048,
+          812409265
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 17
+      },
+      {
+        "i": 28511,
+        "j": 4218,
+        "tau": [
+          240518796,
+          795085597
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            1,
+            1
+          ],
+          "cubic": [
+            0,
+            1
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": 1,
+          "F+": 1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": 1,
+          "H+": 1
+        },
+        "split_cubic": {
+          "F-": 2,
+          "F+": 0,
+          "G-": 0,
+          "G+": 0
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 28519,
+        "j": 1344,
+        "tau": [
+          76659072,
+          811527025
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 235673
+      },
+      {
+        "i": 28595,
+        "j": 2608,
+        "tau": [
+          149151520,
+          810872361
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 28595,
+        "j": 3786,
+        "tau": [
+          216521340,
+          803340229
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 212068289
+      },
+      {
+        "i": 28595,
+        "j": 5196,
+        "tau": [
+          297159240,
+          790675609
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 28595,
+        "j": 5514,
+        "tau": [
+          315345660,
+          787269829
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 28861,
+        "j": 192,
+        "tau": [
+          11082624,
+          832920457
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 693817899966451537
+      },
+      {
+        "i": 28861,
+        "j": 606,
+        "tau": [
+          34979532,
+          832590085
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 37
+      },
+      {
+        "i": 28861,
+        "j": 702,
+        "tau": [
+          40520844,
+          832464517
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3313
+      },
+      {
+        "i": 28861,
+        "j": 3072,
+        "tau": [
+          177321984,
+          823520137
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 693906959049346897
+      },
+      {
+        "i": 28861,
+        "j": 3678,
+        "tau": [
+          212301516,
+          819429637
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 30313
+      },
+      {
+        "i": 28861,
+        "j": 4498,
+        "tau": [
+          259633556,
+          812725317
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 28931,
+        "j": 5358,
+        "tau": [
+          310024596,
+          808294597
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 28959,
+        "j": 3914,
+        "tau": [
+          226691052,
+          823304285
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 17
+      },
+      {
+        "i": 29029,
+        "j": 3534,
+        "tau": [
+          205176972,
+          830193685
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 409
+      },
+      {
+        "i": 29051,
+        "j": 378,
+        "tau": [
+          21962556,
+          843817717
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 199
+      },
+      {
+        "i": 29127,
+        "j": 992,
+        "tau": [
+          57787968,
+          847398065
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1777
+      },
+      {
+        "i": 29127,
+        "j": 1798,
+        "tau": [
+          104740692,
+          845149325
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 43696633
+      },
+      {
+        "i": 29127,
+        "j": 2306,
+        "tau": [
+          134333724,
+          843064493
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 4129
+      },
+      {
+        "i": 29127,
+        "j": 5158,
+        "tau": [
+          300474132,
+          821777165
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 29127,
+        "j": 5452,
+        "tau": [
+          317600808,
+          818657825
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 29127,
+        "j": 5716,
+        "tau": [
+          332979864,
+          815709473
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 29197,
+        "j": 4332,
+        "tau": [
+          252962808,
+          833698585
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 13697
+      },
+      {
+        "i": 29211,
+        "j": 4408,
+        "tau": [
+          257524176,
+          833852057
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1873
+      },
+      {
+        "i": 29223,
+        "j": 11114,
+        "tau": [
+          649568844,
+          730462733
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 29337,
+        "j": 4864,
+        "tau": [
+          285390336,
+          837001073
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 29393,
+        "j": 3186,
+        "tau": [
+          187292196,
+          853797853
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 43
+      },
+      {
+        "i": 29419,
+        "j": 3598,
+        "tau": [
+          211699124,
+          852531957
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 29421,
+        "j": 5434,
+        "tau": [
+          319747428,
+          836066885
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 29469,
+        "j": 1526,
+        "tau": [
+          89939388,
+          866093285
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 29469,
+        "j": 3038,
+        "tau": [
+          179053644,
+          859192517
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 26778321961
+      },
+      {
+        "i": 29545,
+        "j": 3906,
+        "tau": [
+          230805540,
+          857650189
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 449
+      },
+      {
+        "i": 29583,
+        "j": 3850,
+        "tau": [
+          227789100,
+          860331389
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 766114035938074321
+      },
+      {
+        "i": 29601,
+        "j": 266,
+        "tau": [
+          15747732,
+          876148445
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 18713
+      },
+      {
+        "i": 29621,
+        "j": 4116,
+        "tau": [
+          243840072,
+          860462185
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 31033
+      },
+      {
+        "i": 29673,
+        "j": 1634,
+        "tau": [
+          96971364,
+          877816973
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 5449
+      },
+      {
+        "i": 29729,
+        "j": 4104,
+        "tau": [
+          244015632,
+          866970625
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 147617
+      },
+      {
+        "i": 29735,
+        "j": 3906,
+        "tau": [
+          232289820,
+          868913389
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 641
+      },
+      {
+        "i": 29757,
+        "j": 2356,
+        "tau": [
+          140214984,
+          879928313
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 21401
+      },
+      {
+        "i": 29799,
+        "j": 4712,
+        "tau": [
+          280825776,
+          865777457
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 29815,
+        "j": 1596,
+        "tau": [
+          95169480,
+          886387009
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            1,
+            1
+          ],
+          "cubic": [
+            2,
+            0
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": 1,
+          "F+": 1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": -1,
+          "H+": -1
+        },
+        "split_cubic": {
+          "F-": 2,
+          "F+": 0,
+          "G-": 1,
+          "G+": 2
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 29841,
+        "j": 3154,
+        "tau": [
+          188237028,
+          880537565
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1083073
+      },
+      {
+        "i": 29853,
+        "j": 4522,
+        "tau": [
+          269990532,
+          870753125
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 409
+      },
+      {
+        "i": 29925,
+        "j": 2624,
+        "tau": [
+          157046400,
+          888620249
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 29925,
+        "j": 4574,
+        "tau": [
+          273753900,
+          874584149
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 809
+      },
+      {
+        "i": 29925,
+        "j": 4912,
+        "tau": [
+          293983200,
+          871377881
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 29963,
+        "j": 4620,
+        "tau": [
+          276858120,
+          876436969
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 921442597849775761
+      },
+      {
+        "i": 30039,
+        "j": 4130,
+        "tau": [
+          248122140,
+          885284621
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 372578977
+      },
+      {
+        "i": 30039,
+        "j": 5264,
+        "tau": [
+          316250592,
+          874631825
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 30043,
+        "j": 4788,
+        "tau": [
+          287691768,
+          879656905
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 30069,
+        "j": 3070,
+        "tau": [
+          184623660,
+          894719861
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 30107,
+        "j": 5700,
+        "tau": [
+          343219800,
+          873941449
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 30163,
+        "j": 4902,
+        "tau": [
+          295718052,
+          885776965
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 30177,
+        "j": 4940,
+        "tau": [
+          298148760,
+          886247729
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 30191,
+        "j": 2934,
+        "tau": [
+          177160788,
+          902888125
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1217
+      },
+      {
+        "i": 30229,
+        "j": 1134,
+        "tau": [
+          68559372,
+          912506485
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 7321
+      },
+      {
+        "i": 30237,
+        "j": 266,
+        "tau": [
+          16086084,
+          914205413
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 122332931100209
+      },
+      {
+        "i": 30261,
+        "j": 380,
+        "tau": [
+          22998360,
+          915583721
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 27817
+      },
+      {
+        "i": 30267,
+        "j": 3626,
+        "tau": [
+          219496284,
+          902943413
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 881
+      },
+      {
+        "i": 30267,
+        "j": 5642,
+        "tau": [
+          341532828,
+          884259125
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 30271,
+        "j": 2394,
+        "tau": [
+          144937548,
+          910602205
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 491851681
+      },
+      {
+        "i": 30317,
+        "j": 228,
+        "tau": [
+          13824552,
+          919068505
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 235814729
+      },
+      {
+        "i": 30317,
+        "j": 2280,
+        "tau": [
+          138245520,
+          913922089
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 58924969
+      },
+      {
+        "i": 30387,
+        "j": 5890,
+        "tau": [
+          357958860,
+          888677669
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 30401,
+        "j": 3534,
+        "tau": [
+          214874268,
+          911731645
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 6761
+      },
+      {
+        "i": 30411,
+        "j": 5054,
+        "tau": [
+          307394388,
+          899286005
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 30457,
+        "j": 4644,
+        "tau": [
+          282884616,
+          906062113
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 17
+      },
+      {
+        "i": 30473,
+        "j": 1596,
+        "tau": [
+          97269816,
+          926056513
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2161
+      },
+      {
+        "i": 30473,
+        "j": 2394,
+        "tau": [
+          145904724,
+          922872493
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 569
+      },
+      {
+        "i": 30513,
+        "j": 3040,
+        "tau": [
+          185519040,
+          921801569
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1043024377
+      },
+      {
+        "i": 30563,
+        "j": 2934,
+        "tau": [
+          179343684,
+          925488613
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 30591,
+        "j": 4522,
+        "tau": [
+          276665004,
+          915360797
+        ],
+        "translated": false,
+        "whole_norm_symbols": {
+          "quadratic": [
+            1,
+            1,
+            1
+          ],
+          "cubic": [
+            1,
+            0
+          ],
+          "fixed_prime_failure": null
+        },
+        "split_quadratic": {
+          "F-": 1,
+          "F+": 1,
+          "G-": 1,
+          "G+": 1,
+          "q-p": 1,
+          "q+p": 1,
+          "H-": 1,
+          "H+": 1
+        },
+        "split_cubic": {
+          "F-": 2,
+          "F+": 2,
+          "G-": 1,
+          "G+": 2
+        },
+        "status": "reciprocity_failure"
+      },
+      {
+        "i": 30597,
+        "j": 2888,
+        "tau": [
+          176728272,
+          927835865
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 876495833442351217
+      },
+      {
+        "i": 30597,
+        "j": 4484,
+        "tau": [
+          274393896,
+          916070153
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 12577
+      },
+      {
+        "i": 30639,
+        "j": 152,
+        "tau": [
+          9314256,
+          938725217
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 881248410714113857
+      },
+      {
+        "i": 30719,
+        "j": 4214,
+        "tau": [
+          258899732,
+          925899165
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 30723,
+        "j": 3376,
+        "tau": [
+          207441696,
+          932505353
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 409
+      },
+      {
+        "i": 30799,
+        "j": 1512,
+        "tau": [
+          93136176,
+          946292257
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 899806209298105537
+      },
+      {
+        "i": 30815,
+        "j": 4788,
+        "tau": [
+          295084440,
+          926639281
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 30849,
+        "j": 3800,
+        "tau": [
+          234452400,
+          937220801
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 130681
+      },
+      {
+        "i": 30879,
+        "j": 2854,
+        "tau": [
+          176257332,
+          945367325
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 30939,
+        "j": 3458,
+        "tau": [
+          213974124,
+          945263957
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 43
+      },
+      {
+        "i": 30989,
+        "j": 2502,
+        "tau": [
+          155068956,
+          954058117
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 30989,
+        "j": 3504,
+        "tau": [
+          217170912,
+          948040105
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 4013215337
+      },
+      {
+        "i": 30995,
+        "j": 798,
+        "tau": [
+          49468020,
+          960053221
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 769
+      },
+      {
+        "i": 31031,
+        "j": 9234,
+        "tau": [
+          573080508,
+          877656205
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 31065,
+        "j": 3514,
+        "tau": [
+          218324820,
+          952686029
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 17
+      },
+      {
+        "i": 31103,
+        "j": 3024,
+        "tau": [
+          188110944,
+          958252033
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2464016257
+      },
+      {
+        "i": 31103,
+        "j": 3612,
+        "tau": [
+          224688072,
+          954350065
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 830041
+      },
+      {
+        "i": 31125,
+        "j": 3458,
+        "tau": [
+          215260500,
+          956807861
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 5209
+      },
+      {
+        "i": 31141,
+        "j": 714,
+        "tau": [
+          44469348,
+          969252085
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 132001
+      },
+      {
+        "i": 31155,
+        "j": 4256,
+        "tau": [
+          265191360,
+          952520489
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2665750721
+      },
+      {
+        "i": 31213,
+        "j": 5016,
+        "tau": [
+          313128816,
+          949091113
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 31217,
+        "j": 966,
+        "tau": [
+          60311244,
+          973567933
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 66169
+      },
+      {
+        "i": 31217,
+        "j": 5292,
+        "tau": [
+          330400728,
+          946495825
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 31217,
+        "j": 5502,
+        "tau": [
+          343511868,
+          944229085
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 31227,
+        "j": 4712,
+        "tau": [
+          294283248,
+          952922585
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 3793
+      },
+      {
+        "i": 31289,
+        "j": 1596,
+        "tau": [
+          99874488,
+          976454305
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 71444169361
+      },
+      {
+        "i": 31293,
+        "j": 3668,
+        "tau": [
+          229565448,
+          965797625
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 19841
+      },
+      {
+        "i": 31297,
+        "j": 4902,
+        "tau": [
+          306835788,
+          955472605
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 31341,
+        "j": 2660,
+        "tau": [
+          166734120,
+          975182681
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 775971601
+      },
+      {
+        "i": 31433,
+        "j": 4788,
+        "tau": [
+          301002408,
+          965108545
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 601
+      },
+      {
+        "i": 31445,
+        "j": 2604,
+        "tau": [
+          163765560,
+          982007209
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 280729
+      },
+      {
+        "i": 31483,
+        "j": 1302,
+        "tau": [
+          81981732,
+          989484085
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 32758561489
+      },
+      {
+        "i": 31493,
+        "j": 228,
+        "tau": [
+          14360808,
+          991757065
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 266004073
+      },
+      {
+        "i": 31493,
+        "j": 3534,
+        "tau": [
+          222592524,
+          979319893
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1753
+      },
+      {
+        "i": 31521,
+        "j": 682,
+        "tau": [
+          42994644,
+          993108317
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 5209
+      },
+      {
+        "i": 31521,
+        "j": 3530,
+        "tau": [
+          222538260,
+          981112541
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 266942009664353
+      },
+      {
+        "i": 31521,
+        "j": 5744,
+        "tau": [
+          362113248,
+          960579905
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 31535,
+        "j": 4104,
+        "tau": [
+          258839280,
+          977613409
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 15313
+      },
+      {
+        "i": 31615,
+        "j": 12674,
+        "tau": [
+          801377020,
+          838877949
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 31647,
+        "j": 2356,
+        "tau": [
+          149120664,
+          995981873
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 133033
+      },
+      {
+        "i": 31673,
+        "j": 3528,
+        "tau": [
+          223484688,
+          990732145
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 15361
+      },
+      {
+        "i": 31815,
+        "j": 1672,
+        "tau": [
+          106389360,
+          1009398641
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1488737
+      },
+      {
+        "i": 31863,
+        "j": 1666,
+        "tau": [
+          106167516,
+          1012475213
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 4073
+      },
+      {
+        "i": 31863,
+        "j": 3248,
+        "tau": [
+          206982048,
+          1004701265
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 46993
+      },
+      {
+        "i": 31899,
+        "j": 2204,
+        "tau": [
+          140610792,
+          1012688585
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 433
+      },
+      {
+        "i": 31939,
+        "j": 1050,
+        "tau": [
+          67071900,
+          1018997221
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 31939,
+        "j": 1176,
+        "tau": [
+          75120528,
+          1018716745
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 18121
+      },
+      {
+        "i": 31961,
+        "j": 798,
+        "tau": [
+          51009756,
+          1020868717
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 6217
+      },
+      {
+        "i": 32053,
+        "j": 138,
+        "tau": [
+          8846628,
+          1027375765
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 11790113
+      },
+      {
+        "i": 32067,
+        "j": 608,
+        "tau": [
+          38993472,
+          1027922825
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 617
+      },
+      {
+        "i": 32119,
+        "j": 9776,
+        "tau": [
+          627990688,
+          936059985
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 32179,
+        "j": 3306,
+        "tau": [
+          212767548,
+          1024558405
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1009
+      },
+      {
+        "i": 32205,
+        "j": 5474,
+        "tau": [
+          352580340,
+          1007197349
+        ],
+        "translated": false,
+        "status": "outside_positive_chart"
+      },
+      {
+        "i": 32243,
+        "j": 2646,
+        "tau": [
+          170629956,
+          1032609733
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 151
+      },
+      {
+        "i": 32281,
+        "j": 1726,
+        "tau": [
+          111434012,
+          1039083885
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 32319,
+        "j": 1690,
+        "tau": [
+          109238220,
+          1041661661
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 32319,
+        "j": 3130,
+        "tau": [
+          202316940,
+          1034720861
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1777
+      },
+      {
+        "i": 32319,
+        "j": 4496,
+        "tau": [
+          290612448,
+          1024303745
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 95561
+      },
+      {
+        "i": 32319,
+        "j": 12410,
+        "tau": [
+          802157580,
+          890509661
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 32325,
+        "j": 532,
+        "tau": [
+          34393800,
+          1044622601
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 449
+      },
+      {
+        "i": 32499,
+        "j": 11998,
+        "tau": [
+          779846004,
+          912232997
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 7
+      },
+      {
+        "i": 32509,
+        "j": 3612,
+        "tau": [
+          234845016,
+          1043788537
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 11516191760233201
+      },
+      {
+        "i": 32585,
+        "j": 3114,
+        "tau": [
+          202939380,
+          1052085229
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 32585,
+        "j": 3618,
+        "tau": [
+          235785060,
+          1048692301
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 31
+      },
+      {
+        "i": 32589,
+        "j": 2926,
+        "tau": [
+          190710828,
+          1053481445
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 1277137
+      },
+      {
+        "i": 32623,
+        "j": 4494,
+        "tau": [
+          293215524,
+          1044064093
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 216462905657
+      },
+      {
+        "i": 32637,
+        "j": 4256,
+        "tau": [
+          277806144,
+          1047060233
+        ],
+        "translated": false,
+        "status": "small_local_failure",
+        "prime": 17
+      },
+      {
+        "i": 32661,
+        "j": 10234,
+        "tau": [
+          668505348,
+          962006165
+        ],
+        "translated": true,
+        "status": "small_local_failure",
+        "prime": 5
+      },
+      {
+        "i": 32697,
+        "j": 3002,
+        "tau": [
+          196312788,
+          1060081805
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 2763169
+      },
+      {
+        "i": 32737,
+        "j": 2604,
+        "tau": [
+          170494296,
+          1064930353
+        ],
+        "translated": false,
+        "status": "fixed_prime_failure",
+        "prime": 112153
+      }
+    ]
+  },
+  "direct_witnesses": {
+    "bound": 5000000,
+    "witnesses": [
+      {
+        "tau": [
+          79822344,
+          622802833
+        ],
+        "p": 587,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 241,
+        "sixth_test": 586
+      },
+      {
+        "tau": [
+          240518796,
+          795085597
+        ],
+        "p": 619,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 248,
+        "sixth_test": 618
+      },
+      {
+        "tau": [
+          12991440,
+          538115201
+        ],
+        "p": 643,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 141,
+        "sixth_test": 177
+      },
+      {
+        "tau": [
+          48189624,
+          769808657
+        ],
+        "p": 643,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 529,
+        "sixth_test": 465
+      },
+      {
+        "tau": [
+          276665004,
+          915360797
+        ],
+        "p": 811,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 79,
+        "sixth_test": 131
+      },
+      {
+        "tau": [
+          94483200,
+          301655281
+        ],
+        "p": 919,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 196,
+        "sixth_test": 866
+      },
+      {
+        "tau": [
+          119656908,
+          618818845
+        ],
+        "p": 919,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 211,
+        "sixth_test": 52
+      },
+      {
+        "tau": [
+          15093372,
+          382092605
+        ],
+        "p": 1783,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 292,
+        "sixth_test": 1590
+      },
+      {
+        "tau": [
+          95169480,
+          886387009
+        ],
+        "p": 2269,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 1149,
+        "sixth_test": 2187
+      },
+      {
+        "tau": [
+          21274680,
+          424711969
+        ],
+        "p": 3373,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 2344,
+        "sixth_test": 3372
+      },
+      {
+        "tau": [
+          10835244,
+          93953317
+        ],
+        "p": 4663,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 3625,
+        "sixth_test": 2093
+      },
+      {
+        "tau": [
+          82063128,
+          658405465
+        ],
+        "p": 6361,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 4087,
+        "sixth_test": 1858
+      },
+      {
+        "tau": [
+          187959324,
+          694698493
+        ],
+        "p": 8731,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 4019,
+        "sixth_test": 5073
+      },
+      {
+        "tau": [
+          4834284,
+          82502813
+        ],
+        "p": 21757,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 14163,
+        "sixth_test": 21610
+      },
+      {
+        "tau": [
+          68347104,
+          253363097
+        ],
+        "p": 51193,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 40150,
+        "sixth_test": 42969
+      },
+      {
+        "tau": [
+          9256800,
+          231708209
+        ],
+        "p": 234539,
+        "valuation": [
+          0,
+          0,
+          1
+        ],
+        "minus_ratio": 55726,
+        "sixth_test": 234538
+      }
+    ],
+    "remaining_symbol_only": []
+  }
+}

@@ -1,5 +1,14 @@
 # 研究进展
 
+## 2026-12-01 · 奇倍的差平方赋值与第三倍分块下降
+
+- **任意奇倍的指标筛。** 对 $\ell\mid(q^2-p^2)$，原轨道和平移轨道的尺度右端赋值分别为 $v_\ell(q^2-p^2)+v_\ell(n+\varepsilon)$ 和 $v_\ell(q^2-p^2)+v_\ell(n-\varepsilon)$。代入上一轮参数窗，可在计算椭圆点前排除已通过原 2、3 进初筛的 830189 个组合。另证原轨道的固定因子 $K$ 可整除消去。[一般证明和精确对照](geometry/kq_third_and_difference_valuations.md)
+- **第三倍实跑。** 勾股生成元至 32767，测试统一方向限制内的 45063383 对参数。有限域预筛后 605 个进入精确复核，最后 16 个都找到明确的坏素数。一个通过旧整块互反检验的参数由新细分三次符号排除。两条第三倍轨道在这个参数窗内没有处处局部可解的新尺度。[逐项证书](computation/data/kq_joint_followup/third_parameters.json)
+- **固定坏素数的 Lucas 递推。** 用 $-3+2\sqrt2$ 的整迹在 $\ell\mid UV$ 处复算原轨道及平移轨道，无需局部椭圆加法。10676 项原始射影约化对照一致，含 31 个极点图。[递推与复算](geometry/kq_third_and_difference_valuations.md#5-固定系数坏素数上的-lucas-约化)
+- **通用窗口扩大。** 两种初始方向和两轨道在勾股生成元至 500、奇倍至 301 共筛 30459000 个组合，差平方条件提前排除 4623504 个。最后 11 个通过互反的指标仍有明确局部障碍，无一进入有理展开。[通用窗口证书](computation/data/kq_joint_followup/difference_indices.json)
+
+运行 `g++ -std=c++17 -O3 computation/search_kq_third_parameters.cpp -o third_parameters` 构建参数筛。[完整复算命令](geometry/kq_third_and_difference_valuations.md#4-第三倍实跑与复算)
+
 ## 2026-12-01 · 可动主项的互反指标筛与二挠点平移
 
 - **互反已前置。** 在椭圆倍点指标上计算三个 Jacobi 条件和两项 Eisenstein 条件，记录可重用的同余类。776 样本与附件的精确互反结果逐项相符。原轨道实扫 410200 个组合，全部在展开前排除，包括曾需展开 70814 位分母的模 661 障碍。[证明、精度与复算](geometry/kq_reciprocal_index_sieve.md)

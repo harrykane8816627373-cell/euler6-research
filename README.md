@@ -27,6 +27,7 @@
 - [可动非等主项基点、等主项立方种子和 3 进提升障碍](geometry/kq_moving_base_and_cubic_seeds.md)
 - [等主项全群三倍点陪集、跨素数立方类及未决纤维](geometry/kq_three_coset_sieve.md)
 - [可动非等主项的互反指标筛与二挠点平移](geometry/kq_reciprocal_index_sieve.md)
+- [奇倍差平方赋值、Lucas 递推与第三倍分块下降](geometry/kq_third_and_difference_valuations.md)
 - [基础约束、局部点及三项分支定理](theory/independent_round1.md)
 - [七个亏格 2 商、全 Jacobian 和双平方条件](geometry/quotient_catalogue.md)
 - [反例构造 · 圆锥截面、椭圆倍点与七项替换搜索](geometry/constructive_conic_pencil.md)

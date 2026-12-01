@@ -415,6 +415,71 @@ def translated_initial_indices(tau, indices, counts):
     return keep
 
 
+def difference_bad_primes(tau):
+    p, q = tau.numerator, tau.denominator
+    support = Counter(factors(p-q))+Counter(factors(p+q))
+    return sorted((ell, e) for ell, e in support.items() if ell > 3 and ell % 4 == 3)
+
+
+def difference_index_failure(n, translated, bad_primes):
+    epsilon = 1 if n % 4 == 1 else -1
+    index = n-epsilon if translated else n+epsilon
+    return next((ell for ell, e in bad_primes
+                 if (e+valuation_unit(index, ell)[0]) % 6), None)
+
+
+def lucas_trace(n, ell):
+    """Trace of (-3+2*sqrt(2))**n, using doubling identities."""
+    a, b = 2, -6 % ell
+    for bit in bin(n)[2:]:
+        even = (a*a-2) % ell
+        odd = (a*b+6) % ell
+        if bit == "0":
+            a, b = even, odd
+        else:
+            a, b = odd, (b*b-2) % ell
+    return a
+
+
+def lucas_projective_a_square(n, ell, divides_U, translated):
+    h = (lucas_trace(n, ell)-2) % ell
+    a, b = (4, h) if divides_U else (h, 4)
+    if translated:
+        a, b = (-a, a+b) if divides_U else (-(a+b), b)
+    return a % ell, b % ell
+
+
+def lucas_fixed_test(source, n, ell, translated):
+    if ell <= 3 or ell not in source.A_factors:
+        return None
+    units = [valuation_unit(co, ell) for co in source.scale]
+    assert sum(bool(e) for e, _ in units) == 1
+    a, b = lucas_projective_a_square(n, ell, bool(units[0][0]), translated)
+    last = 1 if b == 0 else (pow(a*pow(b, -1, ell), 3, ell)-1) % ell
+    if not last:
+        return None
+    return diagonal_local_from_units([*units, (0, last)], ell)
+
+
+def translated_k_a_square(tau, n, ell):
+    t = pow(tau.numerator*pow(tau.denominator, -1, ell), 2, ell)
+    z = (1+2*t)*pow(3, -1, ell) % ell
+    h = pow(z, n, ell)
+    return t*(h-1)**2 % ell, (h+1)**2 % ell
+
+
+def translated_k_fixed_test(source, n, ell, translated):
+    if not translated or ell <= 3 or ell not in source.bad or ell in source.A_factors:
+        return None
+    units = [valuation_unit(co, ell) for co in source.scale]
+    assert units[0][0] == units[1][0] > 0
+    a, b = translated_k_a_square(source.tau, n, ell)
+    last = 1 if b == 0 else (pow(a*pow(b, -1, ell), 3, ell)-1) % ell
+    if not last:
+        return None
+    return diagonal_local_from_units([*units, (0, last)], ell)
+
+
 def check_archive(path, source):
     prefix = "euler6_kq_cubic_reciprocity/"
     with ZipFile(path) as archive:
@@ -441,6 +506,7 @@ def run(source, args):
     expanded_primes = tuple(map(int, primerange(401, args.extra_prime+1)))
     early_failures, status, fixed_failures = Counter(), Counter(), Counter()
     initial_failures, translated_failures = Counter(), Counter()
+    difference_failures, lucas_failures, translated_k_failures = Counter(), Counter(), Counter()
     rows = []
     profile_reuses = 0
     branches = (False, True) if args.include_translated else (False,)
@@ -450,16 +516,43 @@ def run(source, args):
             initial_failures[2 if tau.numerator % 2 else 3] += len(window)
             if not args.include_translated:
                 continue
-        basis = orbit(tau)
+        basis = None
+        difference_support = difference_bad_primes(tau) if args.difference_sieve else ()
         for translated in branches:
             if tau.numerator % 12 and not translated:
                 continue
             subset = translated_initial_indices(tau, window, translated_failures) if translated else list(window)
+            if difference_support:
+                kept = []
+                for n in subset:
+                    failure = difference_index_failure(n, translated, difference_support)
+                    if failure:
+                        difference_failures[failure] += 1
+                    else:
+                        kept.append(n)
+                subset = kept
+            if not subset:
+                continue
+            if basis is None:
+                basis = orbit(tau)
             indices = finite_indices(basis, subset, early_failures, 400, translated)
             memo = {}
             for n in indices:
-                failure = local_failure(basis, n, (p for p in basis.bad if p > 3 or translated),
-                                        args.precision, translated)
+                primes = [p for p in basis.bad if p > 3 or translated]
+                if args.lucas_sieve:
+                    tests = [(p, lucas_fixed_test(basis, n, p, translated)) for p in primes]
+                    failure = next((p for p, test in tests if test is False), None)
+                    if failure:
+                        lucas_failures[failure] += 1
+                        continue
+                    primes = [p for p, test in tests if test is None]
+                    tests = [(p, translated_k_fixed_test(basis, n, p, translated)) for p in primes]
+                    failure = next((p for p, test in tests if test is False), None)
+                    if failure:
+                        translated_k_failures[failure] += 1
+                        continue
+                    primes = [p for p, test in tests if test is None]
+                failure = local_failure(basis, n, primes, args.precision, translated)
                 if failure:
                     fixed_failures[failure] += 1
                     continue
@@ -482,7 +575,7 @@ def run(source, args):
                 rows.append({"tau": str(tau), "n": n, "translated": translated,
                              "reciprocity": r} | outcome)
                 status[outcome["status"]] += 1
-    return {"initial_ratio_count": len(ratios), "generator_height": args.height,
+    result = {"initial_ratio_count": len(ratios), "generator_height": args.height,
             "includes_reversed_ratios": args.include_reversed, "includes_torsion_translate": args.include_translated,
             "odd_multiple_bound": args.multiple,
             "extra_prime_bound": args.extra_prime, "precision_digit_cap": args.precision,
@@ -494,6 +587,12 @@ def run(source, args):
             "first_finite_field_failures": dict(sorted(early_failures.items())),
             "first_fixed_prime_failures": dict(sorted(fixed_failures.items())),
             "after_finite_fields": dict(status), "rows": rows}
+    if args.difference_sieve:
+        result["difference_index_failures"] = dict(sorted(difference_failures.items()))
+    if args.lucas_sieve:
+        result["lucas_index_failures"] = dict(sorted(lucas_failures.items()))
+        result["translated_k_index_failures"] = dict(sorted(translated_k_failures.items()))
+    return result
 
 
 def main():
@@ -503,6 +602,8 @@ def main():
     parser.add_argument("--height", type=int, default=18)
     parser.add_argument("--include-reversed", action="store_true")
     parser.add_argument("--include-translated", action="store_true")
+    parser.add_argument("--difference-sieve", action="store_true")
+    parser.add_argument("--lucas-sieve", action="store_true")
     parser.add_argument("--multiple", type=int, default=19)
     parser.add_argument("--precision", type=int, default=256)
     parser.add_argument("--extra-prime", type=int, default=10000)
