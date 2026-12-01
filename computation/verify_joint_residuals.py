@@ -70,6 +70,7 @@ def factor_in_gp(values, executable):
     for start in range(0, len(values), 500):
         batch = values[start:start+500]
         code.append(f"ns={batch};for(i=1,#ns,f=factor(ns[i]);"
+                    "for(j=1,matsize(f)[1],if(f[j,1]>=2^64 && !isprime(f[j,1]),error(\"uncertified factor\")));"
                     "print([ns[i],vector(matsize(f)[1],j,[f[j,1],f[j,2]])]));")
     code.append("quit")
     result = subprocess.run([executable, "-q", "-f", "-s", "128000000"], check=True,
@@ -102,7 +103,7 @@ def checked_rows(path):
         rows = [tuple(map(int, row)) for row in csv.reader(stream)]
     assert rows and len(rows) == len(set(rows))
     for f, a, b, c, n in rows:
-        assert 1 <= a <= b <= c < f <= 1600 and n == f**6-a**6-b**6-c**6 > 0
+        assert 1 <= a <= b <= c < f <= 4000 and n == f**6-a**6-b**6-c**6 > 0
         assert gcd(f, 42) == 1
         assert all(sum(x % p != 0 for x in (a, b, c)) <= 1 for p in (2, 3, 7))
     return rows
@@ -140,7 +141,9 @@ def report(path, zip_path, gp):
     else:
         all_factors = {n: {int(p): int(e) for p, e in factorint(n).items()} for n in values}
     for n, factors in all_factors.items():
-        assert all(1 < p < 2**64 and e > 0 and isprime(p) for p, e in factors.items())
+        if not gp and any(p >= 2**64 for p in factors):
+            raise ValueError("use --gp for a proven factorization above the 64-bit primality range")
+        assert all(1 < p and e > 0 and isprime(p) for p, e in factors.items())
         assert prod(p**e for p, e in factors.items()) == n
 
     failures = {n: local_failure(n, all_factors[n]) for n in values}

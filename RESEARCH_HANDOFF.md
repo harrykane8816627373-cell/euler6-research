@@ -19,10 +19,11 @@
 | 新无权局部优先恒等式 | 有一个恰共享一处分支的亏格 13 模板，在 2 处排除。新参数盒及各齐次图范围已记录 | [部分分支与复算](geometry/local_first_partial_branch.md) |
 | 非比例无权立方配对 | 亏格 129、41 和 297 的完整提升处处有非零局部点。插值模型有三项精确平方的正全局种子。原亏格 41 的 $e=b$ 分支只有八个有理边界点 | [模型和种子](geometry/unpaired_cubic_chart.md) · [完整有理点证明](geometry/pythagorean_collision_descent.md) |
 | 勾股共享平方分支 | $u\le10$ 的 44 个有序模型全部全高度排除。$e=kb$ 改型在 $k=2$ 时有亏格 53 处处局部样本，160 个改型只做了单项平方的有界搜索 | [平方类、配对商与改型](geometry/pythagorean_collision_descent.md) |
-| 三坐标归一化余数 | 任取三项有 $f/\gcd(f,a_i,a_j,a_k)>1600$。25814 个处处局部余数已全高度排除，两种子另有秩零证书 | [证明及可重跑的剩余筛](geometry/norm_absorption_and_joint_residuals.md) |
+| 三坐标归一化余数 | 任取三项有 $f/\gcd(f,a_i,a_j,a_k)>2800$。1600 以内的 25814 个和新盒的 209240 个处处局部余数已全高度排除 | [首段证明](geometry/norm_absorption_and_joint_residuals.md) · [扩展证书](geometry/seeded_joint_elliptic_lifts.md#3-普通参数盒与可承受的多商筛) |
 | 权数吸收与平方权曲面 | 等范数直接平方类匹配全高度排除。35 个固定差六次幂余数已排除所有扭转。两个实际平方权种子的固定曲面无非边界有理截面，有理图至少亏格 4 | [规范边界扭转、秩与截面](geometry/norm_absorption_and_joint_residuals.md) |
+| 新高斯真种子 | 30 个精确正有理第一层点，全部处处有非零右侧局部点。比例高度至 $3\cdot10^{11}$ 均无共同键，全部仍全局未判定 | [顺序和证书](geometry/seeded_joint_elliptic_lifts.md#2-生成并保留-30-个尚未全局判定的真种子) |
 
-**把三坐标余数筛用于新一层种子。** 跳过已关闭的 1600 以内的归一化盒与两个带符号种子的固定余数，保留有理分母的 Eisenstein 图。扩展首三项时先用局部余数和完整因子证书，再核对存活分配。在平方权曲面上可改变 $(A,B)$，或保留现有种子并找带代数基的多截面。[余数筛与截面限制](geometry/norm_absorption_and_joint_residuals.md)
+**优先发展有真种子的独立两边。** 左侧筛到所有完备域可解，再用已知必要的右侧比例高度决定顺序。普通三坐标盒已有 2800 的全高度排除证书，宜用作对照。选取算得动且尚存的余数后，先做秩零剪枝，再对三个商匹配同一个有理 $T$。匹配后直接恢复两根，并验算本原原式。[三商映射和恢复](geometry/seeded_joint_elliptic_lifts.md)
 
 **从非等值的共享分支继续。** 在 $e=kb$ 的图保留 $k,q$ 独立变化，先构造非边界的有理平方种子，再匹配另外的比值条件。原亏格 41 的第 52 倍仍可作为实数及 2、3、7 的联合正对照和 11 进负对照。新工具可先检查其他 $e=b$ 模型的平方类及秩零配对商。[新参数图和复算](geometry/pythagorean_collision_descent.md#6-改成非等值的平方比例)
 
