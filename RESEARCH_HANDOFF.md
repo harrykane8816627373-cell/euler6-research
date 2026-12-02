@@ -19,6 +19,7 @@
 | 正立方生成的真实双六次右侧 | $7708^3+3441^3=57^6+88^6$。尺度与 6 互素时，固定该比例的 $F\le2000000$ 已排除。另两个单平方余数由双数环全高度排除 | [双数环与左侧匹配](descent/joint_gaussian_eisenstein_cubes.md) |
 | 两项勾股的立方类 | 勾股乘积的立方自由部分至少有三个不同素因子。独立约分后最大底数至 10000 的后三项全部排除 | [五块支撑与逆向生成](geometry/pythagorean_cube_class_complements.md) |
 | 两环相位的双向生成 | 左侧 793 个独立候选，反推两环的区间外支撑。右侧先用 13、16 生成再匹配同一左记录，完整键无吻合 | [算法、参数与证书](geometry/bidirectional_norm_phase_generation.md) |
+| 固定高斯相位与左侧支撑 | 奇倍至 23 的输入窗中，剩余 76 组固定配对在任意右侧高度均已排除。另关闭一个交叉奇倍轨道。继续构造可预置左侧两条线性块的六次类 | [射影表、指标周期和 CRT](geometry/projective_gaussian_feedback.md) |
 | 573 个余数快照 | 连同 GMP-ECM 分层，共 217 个排除，356 个未决。记录的是该有限输入集 | [数据生成与分层](descent/mw_and_ecm_layers.md) |
 | 原五项的直接搜索 | $1\le f\le250000$，五个整除分支全部穷举，零命中 | [覆盖与复算](descent/crt_five_search.md) |
 | 高斯多截面的六个余数 | 右侧既约比例高度 $H\le4\cdot10^{12}$ 全部排除。$71442P$ 还须满足 $H\ge86301782088055$ | [分母相消化为整数格](geometry/gaussian_ratio_lattices.md) |
