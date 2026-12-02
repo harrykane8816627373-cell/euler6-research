@@ -1,0 +1,6608 @@
+{
+  "inverse_windows": [
+    {
+      "base": 2,
+      "height": [
+        1,
+        320
+      ],
+      "relax_extra_local_cube": false,
+      "counts": {
+        "shapes": 424631,
+        "factor_pairs": 5503048,
+        "after_extra_local": 235,
+        "exact_cube_tests": 0
+      },
+      "hits": []
+    },
+    {
+      "base": 6,
+      "height": [
+        1,
+        130
+      ],
+      "counts": {
+        "shapes": 116312,
+        "factor_pairs": 2506324,
+        "after_extra_local": 4241,
+        "exact_cube_tests": 11
+      },
+      "hits": [],
+      "relax_extra_local_cube": false
+    },
+    {
+      "base": 6,
+      "height": [
+        1,
+        145
+      ],
+      "relax_extra_local_cube": true,
+      "counts": {
+        "shapes": 176239,
+        "factor_pairs": 3951798,
+        "after_extra_local": 3951798,
+        "exact_cube_tests": 3600
+      },
+      "hits": [
+        {
+          "F": 1039,
+          "shape": [
+            21,
+            30,
+            112,
+            126
+          ],
+          "Y": 989552305,
+          "failed_at_2_3_7": [
+            7
+          ],
+          "first_other_tested_bad_prime": 5,
+          "factor_pair": [
+            1055587312,
+            66035007
+          ],
+          "D": 5976141592681,
+          "already_known": false
+        },
+        {
+          "F": 1273,
+          "shape": [
+            28,
+            28,
+            133,
+            139
+          ],
+          "Y": 1913348969,
+          "failed_at_2_3_7": [
+            7
+          ],
+          "first_other_tested_bad_prime": 19,
+          "factor_pair": [
+            74792224,
+            1988141193
+          ],
+          "D": 12748414047538,
+          "already_known": false
+        }
+      ]
+    },
+    {
+      "base": 14,
+      "height": [
+        1,
+        110
+      ],
+      "counts": {
+        "shapes": 580464,
+        "factor_pairs": 12556006,
+        "after_extra_local": 303263,
+        "exact_cube_tests": 816
+      },
+      "hits": [],
+      "relax_extra_local_cube": false
+    },
+    {
+      "base": 14,
+      "height": [
+        1,
+        110
+      ],
+      "relax_extra_local_cube": true,
+      "counts": {
+        "shapes": 580464,
+        "factor_pairs": 12556006,
+        "after_extra_local": 12556006,
+        "exact_cube_tests": 39547
+      },
+      "hits": [
+        {
+          "F": 989,
+          "shape": [
+            35,
+            36,
+            42,
+            54
+          ],
+          "Y": 823123995,
+          "failed_at_2_3_7": [
+            3
+          ],
+          "first_other_tested_bad_prime": 5,
+          "factor_pair": [
+            895242832,
+            72118837
+          ],
+          "D": 34298991001,
+          "already_known": false
+        },
+        {
+          "F": 1049,
+          "shape": [
+            14,
+            33,
+            57,
+            66
+          ],
+          "Y": 664900809,
+          "failed_at_2_3_7": [
+            3
+          ],
+          "first_other_tested_bad_prime": 31,
+          "factor_pair": [
+            244709920,
+            909610729
+          ],
+          "D": 118249394770,
+          "already_known": false
+        },
+        {
+          "F": 1199,
+          "shape": [
+            3,
+            27,
+            49,
+            81
+          ],
+          "Y": 858711951,
+          "failed_at_2_3_7": [
+            3
+          ],
+          "first_other_tested_bad_prime": 13,
+          "factor_pair": [
+            432485824,
+            1291197775
+          ],
+          "D": 296658244900,
+          "already_known": false
+        },
+        {
+          "F": 2099,
+          "shape": [
+            9,
+            41,
+            87,
+            96
+          ],
+          "Y": 8736520437,
+          "failed_at_2_3_7": [
+            3
+          ],
+          "first_other_tested_bad_prime": 19,
+          "factor_pair": [
+            8992148368,
+            255627931
+          ],
+          "D": 1221134626387,
+          "already_known": false
+        }
+      ]
+    },
+    {
+      "base": 14,
+      "height": [
+        111,
+        140
+      ],
+      "counts": {
+        "shapes": 933339,
+        "factor_pairs": 22021888,
+        "after_extra_local": 564190,
+        "exact_cube_tests": 1537
+      },
+      "hits": [],
+      "relax_extra_local_cube": false
+    },
+    {
+      "base": 14,
+      "height": [
+        141,
+        162
+      ],
+      "counts": {
+        "shapes": 1276486,
+        "factor_pairs": 30816978,
+        "after_extra_local": 742032,
+        "exact_cube_tests": 1960
+      },
+      "hits": [
+        {
+          "F": 2245,
+          "shape": [
+            75,
+            100,
+            120,
+            144
+          ],
+          "Y": 5434994403,
+          "factor_pair": [
+            8374925264,
+            2939930861
+          ],
+          "D": 13080062963881,
+          "failed_at_2_3_7": [],
+          "first_other_tested_bad_prime": 13,
+          "already_known": true
+        }
+      ],
+      "relax_extra_local_cube": false
+    },
+    {
+      "base": 42,
+      "height": [
+        1,
+        55
+      ],
+      "counts": {
+        "shapes": 390148,
+        "factor_pairs": 14199744,
+        "after_extra_local": 14199744,
+        "exact_cube_tests": 18965
+      },
+      "hits": [
+        {
+          "F": 2173,
+          "shape": [
+            23,
+            35,
+            43,
+            47
+          ],
+          "Y": 717311771,
+          "factor_pair": [
+            5489031744,
+            4771719973
+          ],
+          "D": 19086879892,
+          "failed_at_2_3_7": [],
+          "first_other_tested_bad_prime": 11,
+          "already_known": true
+        }
+      ],
+      "relax_extra_local_cube": false
+    },
+    {
+      "base": 42,
+      "height": [
+        56,
+        69
+      ],
+      "counts": {
+        "shapes": 556299,
+        "factor_pairs": 22324380,
+        "after_extra_local": 22324380,
+        "exact_cube_tests": 30827
+      },
+      "hits": [],
+      "relax_extra_local_cube": false
+    },
+    {
+      "base": 42,
+      "height": [
+        70,
+        82
+      ],
+      "counts": {
+        "shapes": 912217,
+        "factor_pairs": 38186132,
+        "after_extra_local": 38186132,
+        "exact_cube_tests": 49197
+      },
+      "hits": [],
+      "relax_extra_local_cube": false
+    }
+  ],
+  "secant_window": {
+    "source_rows": 67,
+    "compact_endpoints": 20,
+    "counts": {
+      "2,2": {
+        "lines_and_signs": 1019898
+      },
+      "3,1": {
+        "lines_and_signs": 1020434
+      }
+    },
+    "new_square_seeds": []
+  },
+  "rank_timeout_per_quotient": 6,
+  "mordell_audits": [
+    {
+      "shape": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "D": 732,
+      "factorization": {
+        "2": 2,
+        "3": 1,
+        "61": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "732",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "6128487",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-183",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-6128487",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "183",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        4
+      ]
+    },
+    {
+      "shape": [
+        1,
+        4,
+        6,
+        17
+      ],
+      "D": 24188322,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "293": 1,
+        "13759": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "24188322",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "14151980587522063162248",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-24188322",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        37
+      ]
+    },
+    {
+      "shape": [
+        1,
+        9,
+        47,
+        53
+      ],
+      "D": 32944107900,
+      "factorization": {
+        "2": 2,
+        "3": 1,
+        "5": 2,
+        "11": 1,
+        "17": 1,
+        "151": 1,
+        "3889": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "32944107900",
+          "status": "completed",
+          "rank": [
+            4,
+            4
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "35754709603454567121336039",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-329441079",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        100
+      ]
+    },
+    {
+      "shape": [
+        1,
+        10,
+        102,
+        374
+      ],
+      "D": 2737841419432641,
+      "factorization": {
+        "3": 1,
+        "37499783": 1,
+        "24336509": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "2737841419432641",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "20522245012383585887413745214952320987134150721",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-2737841419432641",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-20522245012383585887413745214952320987134150721",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "2737841419432641",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "7495775637960938459902336234881",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "2737841419432641"
+            ],
+            [
+              "0",
+              "-2737841419432641"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        409
+      ]
+    },
+    {
+      "shape": [
+        1,
+        18,
+        20,
+        71
+      ],
+      "D": 128198296146,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "17581": 1,
+        "1215311": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "128198296146",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "2106913759368289530655344443720136",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-128198296146",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        341
+      ]
+    },
+    {
+      "shape": [
+        2,
+        12,
+        32,
+        33
+      ],
+      "D": 2368195841,
+      "factorization": {
+        "11": 1,
+        "37": 1,
+        "71": 1,
+        "81953": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "2368195841",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        405
+      ]
+    },
+    {
+      "shape": [
+        3,
+        27,
+        49,
+        81
+      ],
+      "D": 296658244900,
+      "factorization": {
+        "2": 2,
+        "5": 2,
+        "439": 1,
+        "1187": 1,
+        "5693": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "296658244900",
+          "status": "completed",
+          "rank": [
+            3,
+            3
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "26107739398961086955011864849",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-2966582449",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-26107739398961086955011864849",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "2966582449",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "88006114267148376010000",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "296658244900"
+            ],
+            [
+              "0",
+              "-296658244900"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        1199
+      ]
+    },
+    {
+      "shape": [
+        3,
+        249,
+        527,
+        601
+      ],
+      "D": 68785029195481820,
+      "factorization": {
+        "2": 2,
+        "5": 1,
+        "13": 1,
+        "1709": 1,
+        "68963": 1,
+        "2244721": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "68785029195481820",
+          "status": "completed",
+          "rank": [
+            1,
+            3
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "5085127000644165215785983963174539577864279446375",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-17196257298870455",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-5085127000644165215785983963174539577864279446375",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "17196257298870455",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "4731380241423286353558701950512400",
+          "status": "pari_error"
+        }
+      ],
+      "source_F": [
+        852
+      ]
+    },
+    {
+      "shape": [
+        4,
+        5,
+        12,
+        16
+      ],
+      "D": 19782921,
+      "factorization": {
+        "3": 1,
+        "23": 1,
+        "409": 1,
+        "701": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "19782921",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        29
+      ]
+    },
+    {
+      "shape": [
+        4,
+        15,
+        19,
+        34
+      ],
+      "D": 1603245018,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "53": 1,
+        "293": 1,
+        "17207": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "1603245018",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "4120972317091237304704145832",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-1603245018",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-4120972317091237304704145832",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "1603245018",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "2570394587741820324",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "1603245018"
+            ],
+            [
+              "0",
+              "-1603245018"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        317
+      ]
+    },
+    {
+      "shape": [
+        5,
+        52,
+        138,
+        251
+      ],
+      "D": 256985440251474,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "11": 1,
+        "257": 1,
+        "557": 1,
+        "1021": 1,
+        "26641": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "256985440251474",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "16971708192947151886330795561236520029524424",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-256985440251474",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-16971708192947151886330795561236520029524424",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "256985440251474",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "66041516501243913140359172676",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "256985440251474"
+            ],
+            [
+              "0",
+              "-256985440251474"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        625
+      ]
+    },
+    {
+      "shape": [
+        5,
+        71,
+        269,
+        549
+      ],
+      "D": 27759057839465628,
+      "factorization": {
+        "2": 2,
+        "3": 1,
+        "13": 1,
+        "17": 1,
+        "23": 1,
+        "37": 1,
+        "47": 1,
+        "11113": 1,
+        "23549": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "27759057839465628",
+          "status": "pari_error"
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "334221351772727970365362205743022907977372521143",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-6939764459866407",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        772
+      ]
+    },
+    {
+      "shape": [
+        5,
+        108,
+        116,
+        145
+      ],
+      "D": 13317385052010,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "5": 1,
+        "13": 1,
+        "37": 1,
+        "41777": 1,
+        "22091": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "13317385052010",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "2361874790181937677157428247104635601000",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-13317385052010",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-2361874790181937677157428247104635601000",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "13317385052010",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "177352744623499390405040100",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "13317385052010"
+            ],
+            [
+              "0",
+              "-13317385052010"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        433
+      ]
+    },
+    {
+      "shape": [
+        6,
+        17,
+        42,
+        94
+      ],
+      "D": 695382997025,
+      "factorization": {
+        "5": 2,
+        "392113": 1,
+        "70937": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "695382997025",
+          "status": "completed",
+          "rank": [
+            3,
+            3
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "21520491027967748416921437874841",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-27815319881",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        105
+      ]
+    },
+    {
+      "shape": [
+        6,
+        19,
+        60,
+        375
+      ],
+      "D": 2780961009733162,
+      "factorization": {
+        "2": 1,
+        "29": 1,
+        "67": 1,
+        "142553": 1,
+        "5020139": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "2780961009733162",
+          "status": "pari_error"
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "21507240906073996565712641128000733461756807528",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-2780961009733162",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-21507240906073996565712641128000733461756807528",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "2780961009733162",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        767
+      ]
+    },
+    {
+      "shape": [
+        8,
+        17,
+        112,
+        129
+      ],
+      "D": 6582120747618,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "13": 1,
+        "43": 1,
+        "107": 1,
+        "263": 1,
+        "69737": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "6582120747618",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "285165863003083003086030534044453713032",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-6582120747618",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        763
+      ]
+    },
+    {
+      "shape": [
+        9,
+        33,
+        67,
+        361
+      ],
+      "D": 2213406669447740,
+      "factorization": {
+        "2": 2,
+        "5": 1,
+        "13": 1,
+        "47": 1,
+        "53": 1,
+        "148997": 1,
+        "22937": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "2213406669447740",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "169435211344768214576825891494486698233075375",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-553351667361935",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-169435211344768214576825891494486698233075375",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "553351667361935",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "4899169084355736965156591107600",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "2213406669447740"
+            ],
+            [
+              "0",
+              "-2213406669447740"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        783
+      ]
+    },
+    {
+      "shape": [
+        9,
+        41,
+        87,
+        96
+      ],
+      "D": 1221134626387,
+      "factorization": {
+        "13": 1,
+        "17": 1,
+        "37": 1,
+        "179": 1,
+        "281": 1,
+        "2969": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "1221134626387",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "1820919047003883718045692327498142603",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-1221134626387",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-1820919047003883718045692327498142603",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "1221134626387",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "1491169775761318076673769",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "1221134626387"
+            ],
+            [
+              "0",
+              "-1221134626387"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        2099
+      ]
+    },
+    {
+      "shape": [
+        10,
+        74,
+        118,
+        333
+      ],
+      "D": 1366395970168569,
+      "factorization": {
+        "3": 1,
+        "1678571": 1,
+        "271341113": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "1366395970168569",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "2551113127332822390924345554691492343237764009",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-1366395970168569",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-2551113127332822390924345554691492343237764009",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "1366395970168569",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "1867037947292904904562275507761",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "1366395970168569"
+            ],
+            [
+              "0",
+              "-1366395970168569"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        517
+      ]
+    },
+    {
+      "shape": [
+        10,
+        86,
+        118,
+        279
+      ],
+      "D": 474759966122481,
+      "factorization": {
+        "3": 1,
+        "13": 1,
+        "41": 1,
+        "229": 1,
+        "6329": 1,
+        "204859": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "474759966122481",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        319
+      ]
+    },
+    {
+      "shape": [
+        12,
+        31,
+        84,
+        212
+      ],
+      "D": 91137411705665,
+      "factorization": {
+        "5": 1,
+        "13": 1,
+        "1061": 1,
+        "1459": 1,
+        "905759": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "91137411705665",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        231
+      ]
+    },
+    {
+      "shape": [
+        13,
+        50,
+        171,
+        208
+      ],
+      "D": 105998157055074,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "17": 1,
+        "47": 1,
+        "113": 1,
+        "195668917": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "105998157055074",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "1190953879092497960622665632351710649945224",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-105998157055074",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-1190953879092497960622665632351710649945224",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "105998157055074",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "11235609299072134000269145476",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "105998157055074"
+            ],
+            [
+              "0",
+              "-105998157055074"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        589
+      ]
+    },
+    {
+      "shape": [
+        14,
+        33,
+        57,
+        66
+      ],
+      "D": 118249394770,
+      "factorization": {
+        "2": 1,
+        "5": 1,
+        "13": 1,
+        "59": 1,
+        "15417131": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "118249394770",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "1653471751848195267743496724333000",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-118249394770",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-1653471751848195267743496724333000",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "118249394770",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        1049
+      ]
+    },
+    {
+      "shape": [
+        15,
+        17,
+        17,
+        51
+      ],
+      "D": 17655953564,
+      "factorization": {
+        "2": 2,
+        "22853": 1,
+        "193147": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "17655953564",
+          "status": "completed",
+          "rank": [
+            1,
+            3
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "85999031397552115957670060471",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-4413988391",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-85999031397552115957670060471",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "4413988391",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "311732696254124302096",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "17655953564"
+            ],
+            [
+              "0",
+              "-17655953564"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        60
+      ]
+    },
+    {
+      "shape": [
+        15,
+        17,
+        43,
+        83
+      ],
+      "D": 333297264612,
+      "factorization": {
+        "2": 2,
+        "3": 1,
+        "13": 1,
+        "257": 1,
+        "1103": 1,
+        "7537": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "333297264612",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        293
+      ]
+    },
+    {
+      "shape": [
+        15,
+        24,
+        55,
+        86
+      ],
+      "D": 432450369362,
+      "factorization": {
+        "2": 1,
+        "11": 1,
+        "43": 1,
+        "83": 1,
+        "5507659": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "432450369362",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "80873980157791883503587958359145928",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-432450369362",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-80873980157791883503587958359145928",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "432450369362",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "187013321961330228287044",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "432450369362"
+            ],
+            [
+              "0",
+              "-432450369362"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        393
+      ]
+    },
+    {
+      "shape": [
+        15,
+        79,
+        127,
+        365
+      ],
+      "D": 2369036257526460,
+      "factorization": {
+        "2": 2,
+        "3": 1,
+        "5": 1,
+        "53": 1,
+        "103": 1,
+        "131": 1,
+        "139": 1,
+        "397211": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "2369036257526460",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "207747185430794283745006976865646999788783375",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-592259064381615",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-207747185430794283745006976865646999788783375",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "592259064381615",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "5612332789474975704997600131600",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "2369036257526460"
+            ],
+            [
+              "0",
+              "-2369036257526460"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        404
+      ]
+    },
+    {
+      "shape": [
+        15,
+        139,
+        235,
+        277
+      ],
+      "D": 627367468287900,
+      "factorization": {
+        "2": 2,
+        "3": 1,
+        "5": 2,
+        "23": 1,
+        "53813": 1,
+        "1689607": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "627367468287900",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "246925524368246894999644128972592637439",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-6273674682879",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        580
+      ]
+    },
+    {
+      "shape": [
+        17,
+        48,
+        119,
+        136
+      ],
+      "D": 9179534471250,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "5": 4,
+        "11": 2,
+        "13": 1,
+        "37": 1,
+        "137": 1,
+        "307": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "9179534471250",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "1788404723193224173666824",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-121382274",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        385
+      ]
+    },
+    {
+      "shape": [
+        19,
+        30,
+        31,
+        58
+      ],
+      "D": 39732242106,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "29": 1,
+        "113": 1,
+        "1063": 1,
+        "1901": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "39732242106",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "62723346226863869337989766527016",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-39732242106",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        185
+      ]
+    },
+    {
+      "shape": [
+        21,
+        30,
+        112,
+        126
+      ],
+      "D": 5976141592681,
+      "factorization": {
+        "13": 1,
+        "41": 2,
+        "3019": 1,
+        "90583": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "5976141592681",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "44932387506646275308628333001",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-3555111001",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        1039
+      ]
+    },
+    {
+      "shape": [
+        22,
+        126,
+        198,
+        421
+      ],
+      "D": 5632171069091465,
+      "factorization": {
+        "5": 1,
+        "853": 1,
+        "2293": 1,
+        "17159": 1,
+        "33563": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "5632171069091465",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        483
+      ]
+    },
+    {
+      "shape": [
+        22,
+        135,
+        342,
+        422
+      ],
+      "D": 7253928737866577,
+      "factorization": {
+        "13": 1,
+        "23": 1,
+        "59": 1,
+        "71": 1,
+        "479": 1,
+        "607": 1,
+        "19919": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "7253928737866577",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        849
+      ]
+    },
+    {
+      "shape": [
+        23,
+        35,
+        43,
+        47
+      ],
+      "D": 19086879892,
+      "factorization": {
+        "2": 2,
+        "409": 1,
+        "11666797": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "19086879892",
+          "status": "completed",
+          "rank": [
+            4,
+            4
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "108648778459478206005351620317",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-4771719973",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        2173
+      ]
+    },
+    {
+      "shape": [
+        25,
+        29,
+        151,
+        417
+      ],
+      "D": 5269803272746716,
+      "factorization": {
+        "2": 2,
+        "3": 1,
+        "11": 2,
+        "47": 1,
+        "64627": 1,
+        "1194857": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "5269803272746716",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        484
+      ]
+    },
+    {
+      "shape": [
+        25,
+        38,
+        42,
+        71
+      ],
+      "D": 136844392674,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "11": 2,
+        "41": 1,
+        "59": 1,
+        "67": 1,
+        "1163": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "136844392674",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "1446521551520438270745222984",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-1130945394",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-1446521551520438270745222984",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "1130945394",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "18726387806315904870276",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "136844392674"
+            ],
+            [
+              "0",
+              "-136844392674"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        385
+      ]
+    },
+    {
+      "shape": [
+        26,
+        38,
+        78,
+        125
+      ],
+      "D": 4043216718489,
+      "factorization": {
+        "3": 1,
+        "13": 2,
+        "7331": 1,
+        "1087817": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "4043216718489",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        481
+      ]
+    },
+    {
+      "shape": [
+        26,
+        50,
+        65,
+        78
+      ],
+      "D": 316552407105,
+      "factorization": {
+        "3": 1,
+        "5": 1,
+        "11": 1,
+        "23": 2,
+        "29": 1,
+        "79": 1,
+        "1583": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "316552407105",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "214274181484610225413268625",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-598397745",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-214274181484610225413268625",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "598397745",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "100205426443969654481025",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "316552407105"
+            ],
+            [
+              "0",
+              "-316552407105"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        559
+      ]
+    },
+    {
+      "shape": [
+        26,
+        221,
+        222,
+        450
+      ],
+      "D": 8539979900541401,
+      "factorization": {
+        "13": 1,
+        "2111": 1,
+        "149113": 1,
+        "2086939": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "8539979900541401",
+          "status": "pari_error"
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "622831466353325894000481259975913231876987504201",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-8539979900541401",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        555
+      ]
+    },
+    {
+      "shape": [
+        27,
+        57,
+        145,
+        321
+      ],
+      "D": 1103361224756284,
+      "factorization": {
+        "2": 2,
+        "13": 1,
+        "17": 1,
+        "3131113": 1,
+        "398627": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "1103361224756284",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "20988102604453258031041374493035112069604911",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-275840306189071",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-20988102604453258031041374493035112069604911",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "275840306189071",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "1217405992295687056435197488656",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "1103361224756284"
+            ],
+            [
+              "0",
+              "-1103361224756284"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        388
+      ]
+    },
+    {
+      "shape": [
+        27,
+        60,
+        96,
+        220
+      ],
+      "D": 114209705210185,
+      "factorization": {
+        "5": 1,
+        "13": 1,
+        "79": 1,
+        "6673": 1,
+        "3333047": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "114209705210185",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        509
+      ]
+    },
+    {
+      "shape": [
+        27,
+        83,
+        89,
+        119
+      ],
+      "D": 3664069940100,
+      "factorization": {
+        "2": 2,
+        "3": 1,
+        "5": 2,
+        "23": 1,
+        "37": 1,
+        "107": 1,
+        "113": 1,
+        "1187": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "3664069940100",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "49191635813475191447629187178201",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-36640699401",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-49191635813475191447629187178201",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "36640699401",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "13425408525944417588010000",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "3664069940100"
+            ],
+            [
+              "0",
+              "-3664069940100"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        707
+      ]
+    },
+    {
+      "shape": [
+        27,
+        125,
+        178,
+        194
+      ],
+      "D": 88932095623074,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "11": 1,
+        "79": 1,
+        "75611": 1,
+        "225581": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "88932095623074",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "703356619116176404938421176844138533049224",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-88932095623074",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-703356619116176404938421176844138533049224",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "88932095623074",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "7908917631911577708281209476",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "88932095623074"
+            ],
+            [
+              "0",
+              "-88932095623074"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        589
+      ]
+    },
+    {
+      "shape": [
+        28,
+        28,
+        133,
+        139
+      ],
+      "D": 12748414047538,
+      "factorization": {
+        "2": 1,
+        "13": 1,
+        "163": 1,
+        "569": 1,
+        "1103": 1,
+        "4793": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "12748414047538",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "2071898522012828664101633063678741324872",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-12748414047538",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-2071898522012828664101633063678741324872",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "12748414047538",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        1273
+      ]
+    },
+    {
+      "shape": [
+        29,
+        29,
+        57,
+        63
+      ],
+      "D": 98009596100,
+      "factorization": {
+        "2": 2,
+        "5": 2,
+        "13": 1,
+        "313": 1,
+        "240869": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "98009596100",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "941468509907113409905988681",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-980095961",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        189
+      ]
+    },
+    {
+      "shape": [
+        30,
+        30,
+        142,
+        295
+      ],
+      "D": 667270714311569,
+      "factorization": {
+        "29": 4,
+        "827": 1,
+        "1140787": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "667270714311569",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "839711728356887076774250049",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-943430849",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        783
+      ]
+    },
+    {
+      "shape": [
+        30,
+        69,
+        102,
+        269
+      ],
+      "D": 380125277964226,
+      "factorization": {
+        "2": 1,
+        "79": 1,
+        "631": 1,
+        "1063": 1,
+        "1433": 1,
+        "2503": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "380125277964226",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "54926288307876772265078797857635466567335176",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-380125277964226",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-54926288307876772265078797857635466567335176",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "380125277964226",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        673
+      ]
+    },
+    {
+      "shape": [
+        30,
+        178,
+        190,
+        379
+      ],
+      "D": 3042560370945225,
+      "factorization": {
+        "3": 1,
+        "5": 2,
+        "13": 1,
+        "191": 1,
+        "223": 1,
+        "937": 1,
+        "78191": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "3042560370945225",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "1802592612820544246158350934815401296266129",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-121702414837809",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-1802592612820544246158350934815401296266129",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "121702414837809",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "9257173610846345152359950300625",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "3042560370945225"
+            ],
+            [
+              "0",
+              "-3042560370945225"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        515
+      ]
+    },
+    {
+      "shape": [
+        32,
+        60,
+        127,
+        372
+      ],
+      "D": 2654315394063617,
+      "factorization": {
+        "17": 1,
+        "61": 1,
+        "578803": 1,
+        "4422247": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "2654315394063617",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        519
+      ]
+    },
+    {
+      "shape": [
+        33,
+        38,
+        131,
+        330
+      ],
+      "D": 1296526184548634,
+      "factorization": {
+        "2": 1,
+        "13": 1,
+        "79": 1,
+        "1381": 1,
+        "457074691": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "1296526184548634",
+          "status": "pari_error"
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "2179434776577456955810322283189451806990504104",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-1296526184548634",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-2179434776577456955810322283189451806990504104",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "1296526184548634",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        795
+      ]
+    },
+    {
+      "shape": [
+        34,
+        78,
+        78,
+        261
+      ],
+      "D": 316565444541385,
+      "factorization": {
+        "5": 1,
+        "13": 1,
+        "193": 1,
+        "433": 1,
+        "9521": 1,
+        "6121": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "316565444541385",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        317
+      ]
+    },
+    {
+      "shape": [
+        35,
+        36,
+        42,
+        54
+      ],
+      "D": 34298991001,
+      "factorization": {
+        "11": 1,
+        "61": 2,
+        "613": 1,
+        "1367": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "34298991001",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        989
+      ]
+    },
+    {
+      "shape": [
+        37,
+        77,
+        146,
+        330
+      ],
+      "D": 1301364347588994,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "13": 1,
+        "41": 1,
+        "61": 1,
+        "103": 1,
+        "1741": 1,
+        "37201": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "1301364347588994",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "2203924504448796697817563856539662785961611784",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-1301364347588994",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        791
+      ]
+    },
+    {
+      "shape": [
+        43,
+        45,
+        45,
+        95
+      ],
+      "D": 758020784924,
+      "factorization": {
+        "2": 2,
+        "13": 1,
+        "29": 1,
+        "227": 1,
+        "487": 1,
+        "4547": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "758020784924",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "6805552184212907792627998591594391",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-189505196231",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-6805552184212907792627998591594391",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "189505196231",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "574595510376797065685776",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "758020784924"
+            ],
+            [
+              "0",
+              "-758020784924"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        132
+      ]
+    },
+    {
+      "shape": [
+        44,
+        165,
+        188,
+        412
+      ],
+      "D": 4955176315899849,
+      "factorization": {
+        "3": 1,
+        "13": 1,
+        "61": 1,
+        "599": 1,
+        "32573": 1,
+        "106753": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "4955176315899849",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        515
+      ]
+    },
+    {
+      "shape": [
+        46,
+        78,
+        89,
+        104
+      ],
+      "D": 1996974207057,
+      "factorization": {
+        "3": 1,
+        "41": 1,
+        "173": 1,
+        "2281": 1,
+        "41143": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "1996974207057",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        661
+      ]
+    },
+    {
+      "shape": [
+        46,
+        113,
+        414,
+        582
+      ],
+      "D": 43900263104724065,
+      "factorization": {
+        "5": 1,
+        "13": 1,
+        "17": 1,
+        "41": 1,
+        "67": 1,
+        "229": 1,
+        "6131": 1,
+        "10301": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "43900263104724065",
+          "status": "pari_error"
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "84606040183282627559331247129242253517930696974625",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-43900263104724065",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        759
+      ]
+    },
+    {
+      "shape": [
+        47,
+        136,
+        216,
+        352
+      ],
+      "D": 2010097394238945,
+      "factorization": {
+        "3": 1,
+        "5": 1,
+        "11": 1,
+        "41": 1,
+        "109": 1,
+        "479": 1,
+        "5690983": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "2010097394238945",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "8121781504593604741417260379259893566753758625",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-2010097394238945",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-8121781504593604741417260379259893566753758625",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "2010097394238945",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "4040491534326196679675754713025",
+          "status": "pari_error"
+        }
+      ],
+      "source_F": [
+        463
+      ]
+    },
+    {
+      "shape": [
+        50,
+        81,
+        246,
+        410
+      ],
+      "D": 4972023159004577,
+      "factorization": {
+        "13": 1,
+        "17": 1,
+        "37": 1,
+        "41": 1,
+        "179": 1,
+        "199": 1,
+        "223": 1,
+        "1867": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "4972023159004577",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "122913455582249461383743586805347843836016248033",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-4972023159004577",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        489
+      ]
+    },
+    {
+      "shape": [
+        55,
+        106,
+        114,
+        118
+      ],
+      "D": 6340726529841,
+      "factorization": {
+        "3": 1,
+        "11": 1,
+        "19": 1,
+        "23": 2,
+        "37": 1,
+        "47": 1,
+        "10993": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "6340726529841",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "1722067031654990729920206785889",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-11986250529",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-1722067031654990729920206785889",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "11986250529",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "40204812926229489863485281",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "6340726529841"
+            ],
+            [
+              "0",
+              "-6340726529841"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        815
+      ]
+    },
+    {
+      "shape": [
+        62,
+        93,
+        94,
+        230
+      ],
+      "D": 149429549200089,
+      "factorization": {
+        "3": 1,
+        "23": 1,
+        "137": 1,
+        "641": 1,
+        "2011": 1,
+        "12263": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "149429549200089",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        277
+      ]
+    },
+    {
+      "shape": [
+        67,
+        129,
+        191,
+        241
+      ],
+      "D": 249180552462972,
+      "factorization": {
+        "2": 2,
+        "3": 1,
+        "13": 1,
+        "89": 1,
+        "97": 1,
+        "193": 1,
+        "958673": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "249180552462972",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "241747760269568493556042429080917678077407",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-62295138115743",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-241747760269568493556042429080917678077407",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "62295138115743",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "62090947725751941255431072784",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "249180552462972"
+            ],
+            [
+              "0",
+              "-249180552462972"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        404
+      ]
+    },
+    {
+      "shape": [
+        75,
+        100,
+        120,
+        144
+      ],
+      "D": 13080062963881,
+      "factorization": {
+        "4657": 1,
+        "24989": 1,
+        "112397": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "13080062963881",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        2245
+      ]
+    },
+    {
+      "shape": [
+        76,
+        86,
+        183,
+        185
+      ],
+      "D": 78245095213506,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "13": 2,
+        "17": 1,
+        "19": 1,
+        "139": 1,
+        "1718707": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "78245095213506",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "99245598765041396766340335742417224",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-462988729074",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-99245598765041396766340335742417224",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "462988729074",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "6122294924970619551724812036",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "78245095213506"
+            ],
+            [
+              "0",
+              "-78245095213506"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        625
+      ]
+    },
+    {
+      "shape": [
+        100,
+        125,
+        132,
+        281
+      ],
+      "D": 502413713484330,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "5": 1,
+        "37": 2,
+        "47": 1,
+        "1721": 1,
+        "151237": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "502413713484330",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "49428122090452307604948725580393000",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-366993216570",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-49428122090452307604948725580393000",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "366993216570",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "252419539497114436469155548900",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "502413713484330"
+            ],
+            [
+              "0",
+              "-502413713484330"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        709
+      ]
+    },
+    {
+      "shape": [
+        107,
+        241,
+        453,
+        453
+      ],
+      "D": 17480434420385948,
+      "factorization": {
+        "2": 2,
+        "11": 1,
+        "463": 1,
+        "738923": 1,
+        "1161233": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "17480434420385948",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "83459675216635916921769854382422332246731173303",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-4370108605096487",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-83459675216635916921769854382422332246731173303",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "4370108605096487",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "305565587525413813807209275858704",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "17480434420385948"
+            ],
+            [
+              "0",
+              "-17480434420385948"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        708
+      ]
+    },
+    {
+      "shape": [
+        109,
+        122,
+        177,
+        250
+      ],
+      "D": 279864638094234,
+      "factorization": {
+        "2": 1,
+        "3": 1,
+        "37": 1,
+        "101": 1,
+        "797": 1,
+        "15660851": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "279864638094234",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "21920178268473868896560555094097845310004904",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-279864638094234",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-21920178268473868896560555094097845310004904",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "279864638094234",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "78324215655616572603464046756",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "279864638094234"
+            ],
+            [
+              "0",
+              "-279864638094234"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        799
+      ]
+    },
+    {
+      "shape": [
+        131,
+        141,
+        215,
+        509
+      ],
+      "D": 17501968040188188,
+      "factorization": {
+        "2": 2,
+        "3": 1,
+        "43": 1,
+        "461": 1,
+        "6857": 1,
+        "10730059": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "17501968040188188",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "83768489691759138674243036772871960225050572823",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-4375492010047047",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-83768489691759138674243036772871960225050572823",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "4375492010047047",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "306318885279768762323058454723344",
+          "status": "completed",
+          "rank": [
+            2,
+            2
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "17501968040188188"
+            ],
+            [
+              "0",
+              "-17501968040188188"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        748
+      ]
+    },
+    {
+      "shape": [
+        156,
+        188,
+        251,
+        260
+      ],
+      "D": 617539123621641,
+      "factorization": {
+        "3": 1,
+        "13": 1,
+        "17": 1,
+        "161141": 1,
+        "5780227": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "617539123621641",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        485
+      ]
+    },
+    {
+      "shape": [
+        162,
+        165,
+        206,
+        570
+      ],
+      "D": 34411121273328265,
+      "factorization": {
+        "5": 1,
+        "73": 1,
+        "457": 1,
+        "19763": 1,
+        "10438471": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "34411121273328265",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        739
+      ]
+    },
+    {
+      "shape": [
+        166,
+        230,
+        258,
+        667
+      ],
+      "D": 88519088709477129,
+      "factorization": {
+        "3": 1,
+        "11": 2,
+        "17": 1,
+        "2848919": 1,
+        "5035021": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "88519088709477129",
+          "status": "pari_error"
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "391520667018489053038531768418774079470259249",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-731562716607249",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-391520667018489053038531768418774079470259249",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "731562716607249",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "7835629065956281335234500574082641",
+          "status": "pari_error"
+        }
+      ],
+      "source_F": [
+        803
+      ]
+    },
+    {
+      "shape": [
+        195,
+        311,
+        415,
+        473
+      ],
+      "D": 17266924246619100,
+      "factorization": {
+        "2": 2,
+        "3": 1,
+        "5": 2,
+        "29": 1,
+        "4003": 1,
+        "19699": 1,
+        "25169": 1
+      },
+      "closed": false,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "17266924246619100",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "5148076016010299430699010474507741601405871",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-172669242466191",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": -1,
+          "power": 3,
+          "constant": "-5148076016010299430699010474507741601405871",
+          "status": "completed",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "172669242466191",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 2,
+          "constant": "298146672938482574117780484810000",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 3,
+          "torsion_points": [
+            [
+              "0",
+              "17266924246619100"
+            ],
+            [
+              "0",
+              "-17266924246619100"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        740
+      ]
+    },
+    {
+      "shape": [
+        229,
+        257,
+        271,
+        297
+      ],
+      "D": 1514801597336220,
+      "factorization": {
+        "2": 2,
+        "3": 1,
+        "5": 1,
+        "29": 1,
+        "120277": 1,
+        "7238089": 1
+      },
+      "closed": true,
+      "quotients": [
+        {
+          "sign": 1,
+          "power": 1,
+          "constant": "1514801597336220",
+          "status": "completed",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "torsion_points": [],
+          "axis_torsion_only": true
+        },
+        {
+          "sign": 1,
+          "power": 3,
+          "constant": "54310936213092281942280022634659014696216375",
+          "status": "completed",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 2,
+          "torsion_points": [
+            [
+              "-378700399334055",
+              "0"
+            ]
+          ],
+          "axis_torsion_only": true
+        }
+      ],
+      "source_F": [
+        596
+      ]
+    }
+  ],
+  "proved_primes": [
+    2,
+    3,
+    5,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89,
+    97,
+    101,
+    103,
+    107,
+    109,
+    113,
+    131,
+    137,
+    139,
+    151,
+    163,
+    173,
+    179,
+    191,
+    193,
+    199,
+    223,
+    227,
+    229,
+    257,
+    263,
+    281,
+    293,
+    307,
+    313,
+    409,
+    433,
+    439,
+    457,
+    461,
+    463,
+    479,
+    487,
+    557,
+    569,
+    599,
+    607,
+    613,
+    631,
+    641,
+    701,
+    797,
+    827,
+    853,
+    937,
+    1021,
+    1061,
+    1063,
+    1103,
+    1163,
+    1187,
+    1367,
+    1381,
+    1433,
+    1459,
+    1583,
+    1709,
+    1721,
+    1741,
+    1867,
+    1901,
+    2011,
+    2111,
+    2281,
+    2293,
+    2503,
+    2969,
+    3019,
+    3889,
+    4003,
+    4547,
+    4657,
+    4793,
+    5693,
+    6121,
+    6131,
+    6329,
+    6673,
+    6857,
+    7331,
+    7537,
+    9521,
+    10301,
+    10993,
+    11113,
+    12263,
+    13759,
+    17159,
+    17207,
+    17581,
+    19699,
+    19763,
+    19919,
+    22091,
+    22853,
+    22937,
+    23549,
+    24989,
+    25169,
+    26641,
+    32573,
+    33563,
+    37201,
+    41143,
+    41777,
+    53813,
+    64627,
+    68963,
+    69737,
+    70937,
+    75611,
+    78191,
+    81953,
+    90583,
+    106753,
+    112397,
+    120277,
+    142553,
+    148997,
+    149113,
+    151237,
+    161141,
+    193147,
+    204859,
+    225581,
+    240869,
+    392113,
+    397211,
+    398627,
+    578803,
+    738923,
+    905759,
+    958673,
+    1087817,
+    1140787,
+    1161233,
+    1194857,
+    1215311,
+    1678571,
+    1689607,
+    1718707,
+    2086939,
+    2244721,
+    2848919,
+    3131113,
+    3333047,
+    4422247,
+    5020139,
+    5035021,
+    5507659,
+    5690983,
+    5780227,
+    7238089,
+    10438471,
+    10730059,
+    11666797,
+    15417131,
+    15660851,
+    24336509,
+    37499783,
+    195668917,
+    271341113,
+    457074691
+  ],
+  "cube_allocation_audits": [
+    {
+      "base": 6,
+      "shape": [
+        21,
+        30,
+        112,
+        126
+      ],
+      "allocations": 48,
+      "obstructions": {
+        "3": 32,
+        "13": 10,
+        "41": 1,
+        "43": 1,
+        "3019": 2,
+        "90583": 1
+      },
+      "surviving_allocations": [
+        [
+          69705715537031184,
+          1
+        ]
+      ],
+      "cubic_rank_exclusions": [
+        {
+          "factor_pair": [
+            69705715537031184,
+            1
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        }
+      ],
+      "remaining_allocations": [],
+      "late_local_exclusions": []
+    },
+    {
+      "base": 6,
+      "shape": [
+        28,
+        28,
+        133,
+        139
+      ],
+      "allocations": 64,
+      "obstructions": {
+        "3": 44,
+        "13": 14,
+        "19": 2,
+        "31": 2
+      },
+      "surviving_allocations": [
+        [
+          148697501450483232,
+          1
+        ],
+        [
+          203974624760608,
+          729
+        ]
+      ],
+      "cubic_rank_exclusions": [
+        {
+          "factor_pair": [
+            148697501450483232,
+            1
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        },
+        {
+          "factor_pair": [
+            203974624760608,
+            729
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        }
+      ],
+      "remaining_allocations": [],
+      "late_local_exclusions": []
+    },
+    {
+      "base": 14,
+      "shape": [
+        3,
+        27,
+        49,
+        81
+      ],
+      "allocations": 48,
+      "obstructions": {
+        "5": 4,
+        "7": 32,
+        "13": 4,
+        "439": 4
+      },
+      "surviving_allocations": [
+        [
+          7529536,
+          74164561225
+        ],
+        [
+          558424733667841600,
+          1
+        ],
+        [
+          64,
+          8725386463560025
+        ],
+        [
+          4746531918400,
+          117649
+        ]
+      ],
+      "cubic_rank_exclusions": [
+        {
+          "factor_pair": [
+            7529536,
+            74164561225
+          ],
+          "side": "difference",
+          "cubic_coefficient": 2
+        },
+        {
+          "factor_pair": [
+            558424733667841600,
+            1
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        },
+        {
+          "factor_pair": [
+            64,
+            8725386463560025
+          ],
+          "side": "difference",
+          "cubic_coefficient": 2
+        },
+        {
+          "factor_pair": [
+            4746531918400,
+            117649
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        }
+      ],
+      "remaining_allocations": [],
+      "late_local_exclusions": []
+    },
+    {
+      "base": 14,
+      "shape": [
+        9,
+        41,
+        87,
+        96
+      ],
+      "allocations": 128,
+      "obstructions": {
+        "7": 80,
+        "13": 24,
+        "37": 16,
+        "193": 4
+      },
+      "surviving_allocations": [
+        [
+          4380307568,
+          524767781
+        ],
+        [
+          2298644282556866608,
+          1
+        ],
+        [
+          37232,
+          61738404666869
+        ],
+        [
+          19538154022192,
+          117649
+        ]
+      ],
+      "cubic_rank_exclusions": [
+        {
+          "factor_pair": [
+            2298644282556866608,
+            1
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        },
+        {
+          "factor_pair": [
+            19538154022192,
+            117649
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        }
+      ],
+      "remaining_allocations": [],
+      "late_local_exclusions": [
+        {
+          "factor_pair": [
+            4380307568,
+            524767781
+          ],
+          "prime": 229
+        },
+        {
+          "factor_pair": [
+            37232,
+            61738404666869
+          ],
+          "prime": 229
+        }
+      ]
+    },
+    {
+      "base": 14,
+      "shape": [
+        14,
+        33,
+        57,
+        66
+      ],
+      "allocations": 32,
+      "obstructions": {
+        "7": 20,
+        "13": 6,
+        "37": 2,
+        "61": 2
+      },
+      "surviving_allocations": [
+        [
+          222590768724731680,
+          1
+        ],
+        [
+          1891990316320,
+          117649
+        ]
+      ],
+      "cubic_rank_exclusions": [
+        {
+          "factor_pair": [
+            222590768724731680,
+            1
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        },
+        {
+          "factor_pair": [
+            1891990316320,
+            117649
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        }
+      ],
+      "remaining_allocations": [],
+      "late_local_exclusions": []
+    },
+    {
+      "base": 14,
+      "shape": [
+        35,
+        36,
+        42,
+        54
+      ],
+      "allocations": 48,
+      "obstructions": {
+        "7": 32,
+        "43": 1,
+        "61": 11,
+        "613": 2
+      },
+      "surviving_allocations": [
+        [
+          64563871876426384,
+          1
+        ],
+        [
+          895242832,
+          72118837
+        ]
+      ],
+      "cubic_rank_exclusions": [
+        {
+          "factor_pair": [
+            64563871876426384,
+            1
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        },
+        {
+          "factor_pair": [
+            895242832,
+            72118837
+          ],
+          "side": "sum",
+          "cubic_coefficient": 1226
+        }
+      ],
+      "remaining_allocations": [],
+      "late_local_exclusions": []
+    },
+    {
+      "base": 14,
+      "shape": [
+        75,
+        100,
+        120,
+        144
+      ],
+      "allocations": 16,
+      "obstructions": {
+        "7": 12,
+        "13": 2
+      },
+      "surviving_allocations": [
+        [
+          24621701242202172304,
+          1
+        ],
+        [
+          209281007422096,
+          117649
+        ]
+      ],
+      "cubic_rank_exclusions": [
+        {
+          "factor_pair": [
+            24621701242202172304,
+            1
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        },
+        {
+          "factor_pair": [
+            209281007422096,
+            117649
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        }
+      ],
+      "remaining_allocations": [],
+      "late_local_exclusions": []
+    },
+    {
+      "base": 42,
+      "shape": [
+        23,
+        35,
+        43,
+        47
+      ],
+      "allocations": 16,
+      "obstructions": {
+        "3": 8
+      },
+      "surviving_allocations": [
+        [
+          5489031744,
+          4771719973
+        ],
+        [
+          26192122405275822912,
+          1
+        ],
+        [
+          7529536,
+          3478583860317
+        ],
+        [
+          35928837318622528,
+          729
+        ],
+        [
+          46656,
+          561388083103477
+        ],
+        [
+          222629367060288,
+          117649
+        ],
+        [
+          64,
+          409251912582434733
+        ],
+        [
+          305390078272,
+          85766121
+        ]
+      ],
+      "cubic_rank_exclusions": [
+        {
+          "factor_pair": [
+            5489031744,
+            4771719973
+          ],
+          "side": "sum",
+          "cubic_coefficient": 9543439946
+        },
+        {
+          "factor_pair": [
+            26192122405275822912,
+            1
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        },
+        {
+          "factor_pair": [
+            7529536,
+            3478583860317
+          ],
+          "side": "sum",
+          "cubic_coefficient": 9543439946
+        },
+        {
+          "factor_pair": [
+            35928837318622528,
+            729
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        },
+        {
+          "factor_pair": [
+            46656,
+            561388083103477
+          ],
+          "side": "sum",
+          "cubic_coefficient": 9543439946
+        },
+        {
+          "factor_pair": [
+            222629367060288,
+            117649
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        },
+        {
+          "factor_pair": [
+            64,
+            409251912582434733
+          ],
+          "side": "sum",
+          "cubic_coefficient": 9543439946
+        },
+        {
+          "factor_pair": [
+            305390078272,
+            85766121
+          ],
+          "side": "sum",
+          "cubic_coefficient": 2
+        }
+      ],
+      "remaining_allocations": [],
+      "late_local_exclusions": []
+    }
+  ],
+  "cube_coefficient_cap": 10000000000,
+  "cubic_curves": {
+    "2": {
+      "status": "completed",
+      "rank": [
+        0,
+        0
+      ],
+      "torsion_order": 2,
+      "torsion_points": [
+        [
+          "12",
+          "0"
+        ]
+      ],
+      "axis_torsion_only": true
+    },
+    "1226": {
+      "status": "completed",
+      "rank": [
+        0,
+        0
+      ],
+      "torsion_order": 1,
+      "torsion_points": [],
+      "axis_torsion_only": true
+    },
+    "9308": {
+      "status": "completed",
+      "rank": [
+        1,
+        1
+      ],
+      "torsion_order": 1,
+      "torsion_points": [],
+      "axis_torsion_only": true
+    },
+    "223810708": {
+      "status": "completed",
+      "rank": [
+        2,
+        2
+      ],
+      "torsion_order": 1,
+      "torsion_points": [],
+      "axis_torsion_only": true
+    },
+    "1049535562": {
+      "status": "completed",
+      "rank": [
+        1,
+        1
+      ],
+      "torsion_order": 1,
+      "torsion_points": [],
+      "axis_torsion_only": true
+    },
+    "9543439946": {
+      "status": "completed",
+      "rank": [
+        0,
+        0
+      ],
+      "torsion_order": 1,
+      "torsion_points": [],
+      "axis_torsion_only": true
+    }
+  },
+  "relaxation_audits": [
+    {
+      "F": 1039,
+      "terms": [
+        126,
+        180,
+        672,
+        756
+      ],
+      "two_moving": [
+        {
+          "kept": [
+            126,
+            180,
+            672
+          ],
+          "N": "1165907941550851681",
+          "stage": "small_prime",
+          "prime": 7
+        },
+        {
+          "kept": [
+            126,
+            180,
+            756
+          ],
+          "N": "1071304435530757729",
+          "stage": "small_prime",
+          "prime": 7
+        },
+        {
+          "kept": [
+            126,
+            672,
+            756
+          ],
+          "N": "979247776554813025",
+          "stage": "small_prime",
+          "prime": 19
+        },
+        {
+          "kept": [
+            180,
+            672,
+            756
+          ],
+          "N": "979217765834954401",
+          "stage": "small_prime",
+          "prime": 7
+        }
+      ],
+      "three_moving": [
+        {
+          "kept": [
+            126,
+            180
+          ],
+          "N": "1257998612750796385",
+          "integral_local_obstructions": [
+            7
+          ]
+        },
+        {
+          "kept": [
+            126,
+            672
+          ],
+          "N": "1165941953774851681",
+          "integral_local_obstructions": [],
+          "denominator_window": {
+            "bound": 8192,
+            "denominators": 2180,
+            "anchors": 467476,
+            "paired_anchors": 2691,
+            "targets": 9821463,
+            "exact_root_checks": 252,
+            "hits": 0,
+            "counterexamples": []
+          }
+        },
+        {
+          "kept": [
+            126,
+            756
+          ],
+          "N": "1071338447754757729",
+          "integral_local_obstructions": [],
+          "denominator_window": {
+            "bound": 8192,
+            "denominators": 2180,
+            "anchors": 460987,
+            "paired_anchors": 3502,
+            "targets": 12541519,
+            "exact_root_checks": 249,
+            "hits": 0,
+            "counterexamples": []
+          }
+        },
+        {
+          "kept": [
+            180,
+            672
+          ],
+          "N": "1165911943054993057",
+          "integral_local_obstructions": [
+            7
+          ]
+        },
+        {
+          "kept": [
+            180,
+            756
+          ],
+          "N": "1071308437034899105",
+          "integral_local_obstructions": [
+            7
+          ]
+        },
+        {
+          "kept": [
+            672,
+            756
+          ],
+          "N": "979251778058954401",
+          "integral_local_obstructions": [],
+          "denominator_window": {
+            "bound": 8192,
+            "denominators": 2180,
+            "anchors": 454172,
+            "paired_anchors": 1260,
+            "targets": 4427118,
+            "exact_root_checks": 87,
+            "hits": 0,
+            "counterexamples": []
+          }
+        }
+      ]
+    },
+    {
+      "F": 1273,
+      "terms": [
+        168,
+        168,
+        798,
+        834
+      ],
+      "two_moving": [
+        {
+          "kept": [
+            168,
+            168,
+            798
+          ],
+          "N": "3997412982593802577",
+          "stage": "small_prime",
+          "prime": 19
+        },
+        {
+          "kept": [
+            168,
+            168,
+            834
+          ],
+          "N": "3919140611406809425",
+          "stage": "small_prime",
+          "prime": 7
+        },
+        {
+          "kept": [
+            168,
+            798,
+            834
+          ],
+          "N": "3660926760247386385",
+          "stage": "small_prime",
+          "prime": 7
+        }
+      ],
+      "three_moving": [
+        {
+          "kept": [
+            168,
+            168
+          ],
+          "N": "4255649316827249041",
+          "integral_local_obstructions": [
+            19
+          ]
+        },
+        {
+          "kept": [
+            168,
+            798
+          ],
+          "N": "3997435465667826001",
+          "integral_local_obstructions": [],
+          "denominator_window": {
+            "bound": 8192,
+            "denominators": 2180,
+            "anchors": 574095,
+            "paired_anchors": 6996,
+            "targets": 31256064,
+            "exact_root_checks": 1044,
+            "hits": 0,
+            "counterexamples": []
+          }
+        },
+        {
+          "kept": [
+            168,
+            834
+          ],
+          "N": "3919163094480832849",
+          "integral_local_obstructions": [
+            7,
+            19
+          ]
+        },
+        {
+          "kept": [
+            798,
+            834
+          ],
+          "N": "3660949243321409809",
+          "integral_local_obstructions": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "F": 989,
+      "terms": [
+        490,
+        504,
+        588,
+        756
+      ],
+      "two_moving": [
+        {
+          "kept": [
+            490,
+            504,
+            588
+          ],
+          "N": "864227288364798681",
+          "stage": "small_prime",
+          "prime": 3
+        },
+        {
+          "kept": [
+            490,
+            504,
+            756
+          ],
+          "N": "718862973266350809",
+          "stage": "small_prime",
+          "prime": 3
+        },
+        {
+          "kept": [
+            490,
+            588,
+            756
+          ],
+          "N": "693923272107836121",
+          "stage": "small_prime",
+          "prime": 3
+        },
+        {
+          "kept": [
+            504,
+            588,
+            756
+          ],
+          "N": "691374398345760025",
+          "stage": "small_prime",
+          "prime": 19
+        }
+      ],
+      "three_moving": [
+        {
+          "kept": [
+            490,
+            504
+          ],
+          "N": "905557150486389465",
+          "integral_local_obstructions": [
+            3,
+            19
+          ]
+        },
+        {
+          "kept": [
+            490,
+            588
+          ],
+          "N": "880617449327874777",
+          "integral_local_obstructions": [
+            3
+          ]
+        },
+        {
+          "kept": [
+            490,
+            756
+          ],
+          "N": "735253134229426905",
+          "integral_local_obstructions": [
+            3,
+            19
+          ]
+        },
+        {
+          "kept": [
+            504,
+            588
+          ],
+          "N": "878068575565798681",
+          "integral_local_obstructions": [],
+          "denominator_window": {
+            "bound": 8192,
+            "denominators": 2180,
+            "anchors": 445705,
+            "paired_anchors": 780,
+            "targets": 2631664,
+            "exact_root_checks": 37,
+            "hits": 0,
+            "counterexamples": []
+          }
+        },
+        {
+          "kept": [
+            504,
+            756
+          ],
+          "N": "732704260467350809",
+          "integral_local_obstructions": [
+            19
+          ]
+        },
+        {
+          "kept": [
+            588,
+            756
+          ],
+          "N": "707764559308836121",
+          "integral_local_obstructions": [],
+          "denominator_window": {
+            "bound": 8192,
+            "denominators": 2180,
+            "anchors": 430218,
+            "paired_anchors": 1708,
+            "targets": 5688670,
+            "exact_root_checks": 150,
+            "hits": 0,
+            "counterexamples": []
+          }
+        }
+      ]
+    },
+    {
+      "F": 1049,
+      "terms": [
+        196,
+        462,
+        798,
+        924
+      ],
+      "two_moving": [
+        {
+          "kept": [
+            196,
+            462,
+            798
+          ],
+          "N": "1064438977996527057",
+          "stage": "small_prime",
+          "prime": 3
+        },
+        {
+          "kept": [
+            196,
+            462,
+            924
+          ],
+          "N": "700329420042300945",
+          "stage": "small_prime",
+          "prime": 3
+        },
+        {
+          "kept": [
+            196,
+            798,
+            924
+          ],
+          "N": "451817240374286865",
+          "stage": "small_prime",
+          "prime": 3
+        },
+        {
+          "kept": [
+            462,
+            798,
+            924
+          ],
+          "N": "442149779721229777",
+          "stage": "small_prime",
+          "prime": 31
+        }
+      ],
+      "three_moving": [
+        {
+          "kept": [
+            196,
+            462
+          ],
+          "N": "1322675312229973521",
+          "integral_local_obstructions": [
+            3
+          ]
+        },
+        {
+          "kept": [
+            196,
+            798
+          ],
+          "N": "1074163132561959441",
+          "integral_local_obstructions": [
+            3
+          ]
+        },
+        {
+          "kept": [
+            196,
+            924
+          ],
+          "N": "710053574607733329",
+          "integral_local_obstructions": [
+            3,
+            31
+          ]
+        },
+        {
+          "kept": [
+            462,
+            798
+          ],
+          "N": "1064495671908902353",
+          "integral_local_obstructions": [],
+          "denominator_window": {
+            "bound": 8192,
+            "denominators": 2180,
+            "anchors": 460455,
+            "paired_anchors": 3972,
+            "targets": 14119218,
+            "exact_root_checks": 544,
+            "hits": 0,
+            "counterexamples": []
+          }
+        },
+        {
+          "kept": [
+            462,
+            924
+          ],
+          "N": "700386113954676241",
+          "integral_local_obstructions": [
+            31
+          ]
+        },
+        {
+          "kept": [
+            798,
+            924
+          ],
+          "N": "451873934286662161",
+          "integral_local_obstructions": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "F": 1199,
+      "terms": [
+        42,
+        378,
+        686,
+        1134
+      ],
+      "two_moving": [
+        {
+          "kept": [
+            42,
+            378,
+            686
+          ],
+          "N": "2863949577187229217",
+          "stage": "small_prime",
+          "prime": 3
+        },
+        {
+          "kept": [
+            42,
+            378,
+            1134
+          ],
+          "N": "841604685056495137",
+          "stage": "small_prime",
+          "prime": 19
+        },
+        {
+          "kept": [
+            42,
+            686,
+            1134
+          ],
+          "N": "740303311309289505",
+          "stage": "small_prime",
+          "prime": 3
+        },
+        {
+          "kept": [
+            378,
+            686,
+            1134
+          ],
+          "N": "737386220279258145",
+          "stage": "small_prime",
+          "prime": 3
+        }
+      ],
+      "three_moving": [
+        {
+          "kept": [
+            42,
+            378
+          ],
+          "N": "2968168047453497953",
+          "integral_local_obstructions": [],
+          "denominator_window": {
+            "bound": 8192,
+            "denominators": 2180,
+            "anchors": 545303,
+            "paired_anchors": 1918,
+            "targets": 8037286,
+            "exact_root_checks": 185,
+            "hits": 0,
+            "counterexamples": []
+          }
+        },
+        {
+          "kept": [
+            42,
+            686
+          ],
+          "N": "2866866673706292321",
+          "integral_local_obstructions": [
+            3
+          ]
+        },
+        {
+          "kept": [
+            42,
+            1134
+          ],
+          "N": "844521781575558241",
+          "integral_local_obstructions": [],
+          "denominator_window": {
+            "bound": 8192,
+            "denominators": 2180,
+            "anchors": 443101,
+            "paired_anchors": 1119,
+            "targets": 3795489,
+            "exact_root_checks": 94,
+            "hits": 0,
+            "counterexamples": []
+          }
+        },
+        {
+          "kept": [
+            378,
+            686
+          ],
+          "N": "2863949582676260961",
+          "integral_local_obstructions": [
+            3
+          ]
+        },
+        {
+          "kept": [
+            378,
+            1134
+          ],
+          "N": "841604690545526881",
+          "integral_local_obstructions": [],
+          "denominator_window": {
+            "bound": 8192,
+            "denominators": 2180,
+            "anchors": 442853,
+            "paired_anchors": 2463,
+            "targets": 8424648,
+            "exact_root_checks": 163,
+            "hits": 0,
+            "counterexamples": []
+          }
+        },
+        {
+          "kept": [
+            686,
+            1134
+          ],
+          "N": "740303316798321249",
+          "integral_local_obstructions": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "F": 2099,
+      "terms": [
+        126,
+        574,
+        1218,
+        1344
+      ],
+      "two_moving": [
+        {
+          "kept": [
+            126,
+            574,
+            1218
+          ],
+          "N": "82220592302915132025",
+          "stage": "small_prime",
+          "prime": 31
+        },
+        {
+          "kept": [
+            126,
+            574,
+            1344
+          ],
+          "N": "79591793437159172793",
+          "stage": "small_prime",
+          "prime": 67
+        },
+        {
+          "kept": [
+            126,
+            1218,
+            1344
+          ],
+          "N": "76362555427005033145",
+          "stage": "small_prime",
+          "prime": 19
+        },
+        {
+          "kept": [
+            574,
+            1218,
+            1344
+          ],
+          "N": "76326793347622812345",
+          "stage": "small_prime",
+          "prime": 19
+        }
+      ],
+      "three_moving": [
+        {
+          "kept": [
+            126,
+            574
+          ],
+          "N": "85485596393955633849",
+          "integral_local_obstructions": [],
+          "denominator_window": {
+            "bound": 8192,
+            "denominators": 2180,
+            "anchors": 318849,
+            "paired_anchors": 6862,
+            "targets": 220611096,
+            "exact_root_checks": 13918,
+            "hits": 0,
+            "counterexamples": []
+          }
+        },
+        {
+          "kept": [
+            126,
+            1218
+          ],
+          "N": "82256358383801494201",
+          "integral_local_obstructions": [
+            31
+          ]
+        },
+        {
+          "kept": [
+            126,
+            1344
+          ],
+          "N": "79627559518045534969",
+          "integral_local_obstructions": [],
+          "denominator_window": {
+            "bound": 8192,
+            "denominators": 2180,
+            "anchors": 945118,
+            "paired_anchors": 9675,
+            "targets": 71078621,
+            "exact_root_checks": 788,
+            "hits": 0,
+            "counterexamples": []
+          }
+        },
+        {
+          "kept": [
+            574,
+            1218
+          ],
+          "N": "82220596304419273401",
+          "integral_local_obstructions": [
+            31
+          ]
+        },
+        {
+          "kept": [
+            574,
+            1344
+          ],
+          "N": "79591797438663314169",
+          "integral_local_obstructions": [],
+          "denominator_window": {
+            "bound": 8192,
+            "denominators": 2180,
+            "anchors": 315236,
+            "paired_anchors": 1302,
+            "targets": 3148867,
+            "exact_root_checks": 95,
+            "hits": 0,
+            "counterexamples": []
+          }
+        },
+        {
+          "kept": [
+            1218,
+            1344
+          ],
+          "N": "76362559428509174521",
+          "integral_local_obstructions": [
+            19,
+            31
+          ]
+        }
+      ]
+    }
+  ]
+}

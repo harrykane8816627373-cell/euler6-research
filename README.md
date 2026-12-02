@@ -13,6 +13,7 @@
 
 ## 证明、文献与代码
 
+- [真平方因子对、同尺度立方条件与差六次幂下降](geometry/square_factor_pair_cubics.md)
 - [三项余数的共同分母筛与固定比例下降](geometry/ternary_sixth_frontier.md)
 - [真平方种子、有符号辅助腿与两项下降](geometry/exact_square_frontiers.md)
 - [四项平方矩、两个同横坐标椭圆商与定向局部种子](geometry/four_square_moment.md)
