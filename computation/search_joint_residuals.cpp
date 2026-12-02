@@ -204,6 +204,35 @@ void enumerate_cube_anchors(int high) {
               << ",\"after_cube_moduli\":" << after_moduli << ",\"emitted\":" << emitted << "}\n";
 }
 
+void enumerate_positive_cube_pairs(int high) {
+    if (high < 2 || high > 50000)
+        throw std::invalid_argument("require 2 <= MAX <= 50000");
+    const LocalTest local;
+    std::vector<Integer> cubes(high + 1);
+    std::vector<bool> squares(high + 1);
+    for (int n = 1; n <= high; ++n) cubes[n] = Integer(n)*n*n;
+    for (int n = 1; n*n <= high; ++n) squares[n*n] = true;
+    Integer emitted = 0;
+    for (int a = 2; a <= high; ++a) {
+        for (int b = 1; b < a; ++b) {
+            if (squares[a] && squares[b]) continue;
+            const auto R = cubes[a] + cubes[b];
+            bool passes = true;
+            for (int p : primes) {
+                if (!local.passes(R, p)) {
+                    passes = false;
+                    break;
+                }
+            }
+            if (!passes || std::gcd(a,b) != 1) continue;
+            ++emitted;
+            std::cout << a << ',' << b << ',' << R << '\n';
+        }
+    }
+    std::cerr << "{\"bound\":" << high << ",\"pairs\":" << Integer(high)*(high-1)/2
+              << ",\"emitted\":" << emitted << "}\n";
+}
+
 int main(int argc, char** argv) {
     try {
         if (argc == 5 && std::string(argv[1]) == "--ratio") {
@@ -214,8 +243,12 @@ int main(int argc, char** argv) {
             enumerate_cube_anchors(std::stoi(argv[2]));
             return 0;
         }
+        if (argc == 3 && std::string(argv[1]) == "--positive-cubes") {
+            enumerate_positive_cube_pairs(std::stoi(argv[2]));
+            return 0;
+        }
         if (argc < 2 || argc > 3)
-            throw std::invalid_argument("usage: search_joint_residuals MAX [MIN] | --ratio F A Q | --cube-anchor MAX");
+            throw std::invalid_argument("usage: search_joint_residuals MAX [MIN] | --ratio F A Q | --cube-anchor MAX | --positive-cubes MAX");
         const int high = std::stoi(argv[1]);
         const int low = argc == 3 ? std::stoi(argv[2]) : 2;
         if (low < 2 || high < low || high > 4000)

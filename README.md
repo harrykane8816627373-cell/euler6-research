@@ -42,6 +42,8 @@
 - [固定四项六次和的四块下降与带分母的立方种子](geometry/four_block_difference.md)
 - [双方向反向平方种子与两参数割线](geometry/reverse_orbit_secants.md)
 - [真实平方的立方余数入口、勾股条件与割线反解](geometry/reverse_square_fibres.md)
+- [正立方余数的高斯–Eisenstein 联合下降](descent/joint_gaussian_eisenstein_cubes.md)
+- [勾股分支的五个立方类与后三项反向生成](geometry/pythagorean_cube_class_complements.md)
 - [右侧因子平方类下降与射影比例格](geometry/gaussian_projective_and_factor_descent.md)
 - [迭代高斯截面与 13 进整表示的构造](geometry/gaussian_iterated_charts.md)
 - [批量分裂素数赋值、两个新高斯种子和并行比例格](geometry/gaussian_split_valuation_lattices.md)
