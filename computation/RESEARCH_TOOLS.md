@@ -12,6 +12,7 @@
 | [`search_gaussian_iterated_charts.py`](search_gaussian_iterated_charts.py) 与 [`scan_gaussian_iterated_valuations.py`](scan_gaussian_iterated_valuations.py) | 两次换截面，按需切换归一化。使用结点参数与除法多项式模余式计算完整惰性支撑 | 可认证附件同图种子、新整 13 图及分裂素数赋值。输出可接已有比例格工具。[证明与复算](../geometry/gaussian_iterated_charts.md) |
 | [`verify_gaussian_factor_descent.py`](verify_gaussian_factor_descent.py) | 由已查素数和剥除单位排除二次、四次因子的平方自由类 | 必要条件适用于任意比例高度。可选 PARI/GP 独立复核扭曲曲线。[证明与复算](../geometry/gaussian_projective_and_factor_descent.md) |
 | [`search_gaussian_projective_ratio.py`](search_gaussian_projective_ratio.py) 与 [`gaussian_projective_ratio.cpp`](gaussian_projective_ratio.cpp) | 将单位类的射影直线并入强制相消格，使用宽整数并行穷举比例盒 | 保留无穷射影线和深相消。有限表幸存后回到精确六次幂键。[实现与范围](../geometry/gaussian_projective_and_factor_descent.md#3-射影剩余类提前进入比例格) |
+| [`construct_gaussian_cubic_bridge.py`](construct_gaussian_cubic_bridge.py) | 从非挠点和高斯范数生成真右端，列出最小分母相位，再按六商秩筛保留可用的精确立方差 | 输出紧凑种子、两平方同点的局部证书与单平方商指标记录。[证明及复算](../geometry/gaussian_cubic_bridge.md) |
 | [`join_residual_sixth_classes.py`](join_residual_sixth_classes.py) | 重建第一层余数并独立生成右侧比例。局部键匹配后用精确开方恢复有理缩放 | 档案和新倍点的有限比例盒。可复用余数生成函数和带分母正对照。[命令](../geometry/gaussian_ratio_lattices.md#匹配独立生成的比例与余数) |
 | [`search_projective_ratio_cover.py`](search_projective_ratio_cover.py) | 精确余数，输出惰性赋值证书或带逐项高度的格报告。可用 `--retry-from` 续算 | 普通有限斜率、无穷斜率及分母相消共同进入格。全高度排除和有限阴性有各自的状态。[证明和命令](../descent/projective_ratio_cover.md) |
 | [`sieve_cc_hermite.py`](sieve_cc_hermite.py) | 由六次数域中的原始元生成两端，对整体范数做插值与公因式检验 | 两端均相消且底曲线可有理参数化的六次多截面。对已给端点一次覆盖全部相对缩放。[证明和命令](../geometry/cc_hermite_pencil.md) |
