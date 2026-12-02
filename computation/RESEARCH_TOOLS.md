@@ -4,6 +4,7 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [`search_four_square_moment.cpp`](search_four_square_moment.cpp) 与 [`audit_four_square_moment.py`](audit_four_square_moment.py) | 整数投影穷举、球面方向的三个椭圆商、同横坐标的幂次筛、定向局部构造及二次 Chabauty 输入 | 参数盒可核对小窗。秩零证书覆盖固定矩的所有尺度。返回点的有限指标盒保留约化到无穷点的分母图。[恒等式与复算](../geometry/four_square_moment.md) |
 | [`search_crt_five.cpp`](search_crt_five.cpp) 与 [`verify_crt_five.py`](verify_crt_five.py) | 给定右端整数区间，输出全五分支计数和首个候选 | 原五项方程，允许重复加数。报告可由独立程序核对小区间。[证明和命令](../descent/crt_five_search.md) |
 | [`sieve_gaussian_ratio_lattices.py`](sieve_gaussian_ratio_lattices.py) | 从高斯倍点余数读取分母相消素数，输出格的最短长度和比例盒幸存者 | 固定高斯轨道和六个旧种子，保留有分母图。[证明和命令](../geometry/gaussian_ratio_lattices.md) |
 | [`search_gaussian_switched_slopes.py`](search_gaussian_switched_slopes.py) | 以两层倍点指标生成新斜率，用结点多项式和模最大公因子认证完整局部性，再检验右侧比例格 | 高斯 K3 的可变斜率截面，含模 $p^7$ 的分母相消分支。[证明和命令](../geometry/gaussian_switched_slopes.md) |

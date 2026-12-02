@@ -13,6 +13,7 @@
 
 ## 证明、文献与代码
 
+- [四项平方矩、两个同横坐标椭圆商与定向局部种子](geometry/four_square_moment.md)
 - [五项原方程的全分支 CRT 穷举](descent/crt_five_search.md)
 - [高斯多截面的右侧整数格与六次幂类匹配](geometry/gaussian_ratio_lattices.md)
 - [两端相消的六次多截面与 Hermite 铅笔](geometry/cc_hermite_pencil.md)
