@@ -1,0 +1,56 @@
+{
+  "archive_sha256": "ba0f4dc74e6ab99d18c36d0545636ec696651a30912a8647677dff2c057902cc",
+  "ramified_allocations": 6088608,
+  "primitive_norm_parameters": 36755158,
+  "initial_phases": 33048,
+  "local_survivors": 24,
+  "ramified_excluded": 6,
+  "split_support_excluded": 6,
+  "remaining_phases": 12,
+  "norm_bound": 100000000,
+  "verified_exact_hits": 12,
+  "bounds": [
+    {
+      "a": 57,
+      "b": 88,
+      "D": 498700534033,
+      "denominator_lower_bound": 921596752295,
+      "conditional_F_lower_bound": 82069333762621
+    },
+    {
+      "a": 40,
+      "b": 189,
+      "D": 45583729110361,
+      "denominator_lower_bound": 989112847190,
+      "conditional_F_lower_bound": 186945127933411
+    },
+    {
+      "a": 286,
+      "b": 591,
+      "D": 43158573078401377,
+      "denominator_lower_bound": 949766579160,
+      "conditional_F_lower_bound": 562507170488590
+    },
+    {
+      "a": 636,
+      "b": 653,
+      "D": 143714088606951865,
+      "denominator_lower_bound": 891053489933,
+      "conditional_F_lower_bound": 644892015175296
+    },
+    {
+      "a": 233,
+      "b": 690,
+      "D": 108078168807539569,
+      "denominator_lower_bound": 973485627985,
+      "conditional_F_lower_bound": 671870965679219
+    },
+    {
+      "a": 534,
+      "b": 775,
+      "D": 239862862480217041,
+      "denominator_lower_bound": 915163451209,
+      "conditional_F_lower_bound": 721371814374795
+    }
+  ]
+}

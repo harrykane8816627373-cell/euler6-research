@@ -45,6 +45,7 @@
 - [正立方余数的高斯–Eisenstein 联合下降](descent/joint_gaussian_eisenstein_cubes.md)
 - [固定 57:88 的全尺度分支与双立方恒等式](descent/fixed_right_scale_branches.md)
 - [40:189 的深 7 进格、秩四平方商和有理分母下界](descent/fixed_40_189_deep_charts.md)
+- [联动立方锚点的全高度群商和百万倍指标筛](geometry/linked_anchor_periodic_descent.md)
 - [把联合数环相位前置的双向生成](geometry/bidirectional_norm_phase_generation.md)
 - [高斯相位的射影下降、倍点周期和同余构造](geometry/projective_gaussian_feedback.md)
 - [勾股分支的五个立方类与后三项反向生成](geometry/pythagorean_cube_class_complements.md)

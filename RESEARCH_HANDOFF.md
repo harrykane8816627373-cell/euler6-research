@@ -18,6 +18,7 @@
 | 两项余数与割线反解 | 若 $F^6-A^6-B^6$ 是立方，可自动保留 $C^6$ 并生成两个正有理立方。已有对照均局部失败。三个固定比例的有理定项窗已关闭 | [构造、下降、六次逆像](geometry/reverse_square_fibres.md) |
 | 正立方生成的真实双六次右侧 | $57:88$ 全尺度分支在 $F\le2000000$ 已排除，四分支处处局部。新增五个双立方右侧比例，六例的两生成元指标盒至 500 无新单平方 | [全尺度、恒等式与秩证书](descent/fixed_right_scale_branches.md) · [双数环旧证书](descent/joint_gaussian_eisenstein_cubes.md) |
 | $40:189$ 的深 7 图与替代表示 | 全尺度查到 $F=2000000$。若 $7\nmid q$ 且其它三项都被 49 整除，$F\ge11037137$。原 $D$ 的不同正有理两项表示须有共同分母至少 $811269216212102704198315678$ | [格、平方商和双数环复算](descent/fixed_40_189_deep_charts.md) |
+| 联动立方锚点 | $26\mid n$ 必要。$n\equiv2\bmod4$ 时 $H+3E(\mathbb Q)$ 全高度排除，到 $n=10^6$ 时各正锚点的 $H+180E(\mathbb Q)$ 全部排除。第 182 倍的提升须秩至少 3 | [周期、群商和附件复核](geometry/linked_anchor_periodic_descent.md) |
 | 两项勾股的立方类 | 勾股乘积的立方自由部分至少有三个不同素因子。独立约分后最大底数至 10000 的后三项全部排除 | [五块支撑与逆向生成](geometry/pythagorean_cube_class_complements.md) |
 | 两环相位的双向生成 | 左侧 793 个独立候选，反推两环的区间外支撑。右侧先用 13、16 生成再匹配同一左记录，完整键无吻合 | [算法、参数与证书](geometry/bidirectional_norm_phase_generation.md) |
 | 固定高斯相位与左侧支撑 | 奇倍至 23 的输入窗中，剩余 76 组固定配对在任意右侧高度均已排除。另关闭一个交叉奇倍轨道。继续构造可预置左侧两条线性块的六次类 | [射影表、指标周期和 CRT](geometry/projective_gaussian_feedback.md) |
