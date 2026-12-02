@@ -267,16 +267,17 @@ def verify_quadratic_product_gp(gp):
     return rows
 
 
-def four_sixth_local_exceptions():
-    """List residues with no four-term representation smooth modulo p."""
+def sixth_sum_local_exceptions(terms=4):
+    """List residues with no smooth representation by the specified number of terms."""
     result = {}
     for p in REFINEMENT:
         if p<5:
             continue
         values = {pow(a,6,p) for a in range(p)}
-        pair = {(a+b)%p for a,b in product(values,repeat=2)}
-        pair_with_unit = {(a+b)%p for a,b in product(values-{0},values)}
-        missing = sorted(set(range(p))-{(a+b)%p for a,b in product(pair,pair_with_unit)})
+        residues = values-{0}
+        for _ in range(terms-1):
+            residues = {(a+b)%p for a,b in product(residues,values)}
+        missing = sorted(set(range(p))-residues)
         if missing:
             result[p] = missing
     return result
@@ -314,7 +315,7 @@ def construct_quadratic_product_gp(gp):
                "if(t<1,t=1/t);print([n,numerator(t),denominator(t)]));quit(0);\n")
     order,*points = map(json.loads,pari(gp,program,timeout=30).splitlines())
     assert order==0 and [n for n,_,_ in points]==[1,3,5]
-    exceptions = four_sixth_local_exceptions()
+    exceptions = sixth_sum_local_exceptions()
     assert exceptions=={7:[0,5,6],13:[5,6,7,8],31:[0]}
     witnesses = []
     for n,F,A in points:

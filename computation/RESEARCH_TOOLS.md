@@ -15,6 +15,8 @@
 | [`construct_gaussian_cubic_bridge.py`](construct_gaussian_cubic_bridge.py) | 从非挠点和高斯范数生成真右端，列出最小分母相位，再按六商秩筛保留可用的精确立方差 | 输出紧凑种子、两平方同点的局部证书与单平方商指标记录。[证明及复算](../geometry/gaussian_cubic_bridge.md) |
 | [`descend_four_block_difference.py`](descend_four_block_difference.py) | 对固定四项和枚举四块六次类，按同一射影参数筛选，再由两个带符号立方商排除分配 | 接受带重复底数的单例，支持有限四项盒及指定分母界的正有理立方构造。[证明及复算](../geometry/four_block_difference.md) |
 | [`search_compact_cubic_bridges.cpp`](search_compact_cubic_bridges.cpp) | 用所给四底数上界，精确匹配四项六次和与正整数立方差 | 输出可直接交给四块下降的整数匹配表。[范围及复算](../geometry/four_block_difference.md#6-复算) |
+| [`sieve_quadratic_product_orbits.py`](sieve_quadratic_product_orbits.py) | 在倍点展开前，用有理实周期界与模 31 指标类判定四项和的完整局部性 | 复算模 379 独立性、小范围精确坐标及两个大指标窗。[证明和命令](../geometry/reverse_orbit_secants.md) |
+| [`construct_reverse_tangent_seeds.py`](construct_reverse_tangent_seeds.py) | 固定一项六次幂，由两切平面做割线，利用局部平方类和中国剩余定理构造精确正有理点 | 记录单切线统一 3 进障碍、亏格 2 单平方覆盖及双整数项支撑下降。[计算范围](../geometry/reverse_orbit_secants.md#5-固定两个整数项的范围和复算) |
 | [`join_residual_sixth_classes.py`](join_residual_sixth_classes.py) | 重建第一层余数并独立生成右侧比例。局部键匹配后用精确开方恢复有理缩放 | 档案和新倍点的有限比例盒。可复用余数生成函数和带分母正对照。[命令](../geometry/gaussian_ratio_lattices.md#匹配独立生成的比例与余数) |
 | [`search_projective_ratio_cover.py`](search_projective_ratio_cover.py) | 精确余数，输出惰性赋值证书或带逐项高度的格报告。可用 `--retry-from` 续算 | 普通有限斜率、无穷斜率及分母相消共同进入格。全高度排除和有限阴性有各自的状态。[证明和命令](../descent/projective_ratio_cover.md) |
 | [`sieve_cc_hermite.py`](sieve_cc_hermite.py) | 由六次数域中的原始元生成两端，对整体范数做插值与公因式检验 | 两端均相消且底曲线可有理参数化的六次多截面。对已给端点一次覆盖全部相对缩放。[证明和命令](../geometry/cc_hermite_pencil.md) |
