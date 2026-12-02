@@ -1,0 +1,249 @@
+{
+  "left_bounds": {
+    "integer_box": 100,
+    "elliptic_index_count": 9
+  },
+  "left_sources": {
+    "box": 3,
+    "elliptic": 790
+  },
+  "left_distinct_keys": 780,
+  "right_bounds": {
+    "gaussian": 67,
+    "signed_eisenstein": 320,
+    "gaussian_support_primes": 211,
+    "eisenstein_support_primes": 997,
+    "left_support_size": 2
+  },
+  "phase_moduli": [
+    [
+      13,
+      13
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      3,
+      27
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      19,
+      19
+    ],
+    [
+      31,
+      31
+    ],
+    [
+      5,
+      5
+    ]
+  ],
+  "join_primes": [
+    2,
+    3,
+    7,
+    5,
+    11,
+    13,
+    19,
+    31,
+    43,
+    61,
+    79,
+    109
+  ],
+  "stages": {
+    "common_full_local_key": 0,
+    "exact_same_sixth_class": 0,
+    "passed_right_crt": 1,
+    "passed_right_left_support": 0,
+    "gaussian_coordinate_box": 1395,
+    "initial_forward_residue_classes": 1020,
+    "initial_bidirectional_residue_classes": 256,
+    "eisenstein_crt": 19453,
+    "all_phase_and_left_column_tests": 1,
+    "trivial_sixth_class": 1,
+    "eisenstein_left_support": 76,
+    "gaussian_parameters_without_full_feedback": 1233,
+    "gaussian_parameters_without_left_support": 432,
+    "gaussian_left_support": 298
+  },
+  "gaussian_feedback": {
+    "enabled": true,
+    "discarded_left_key_associations": {
+      "2": 722,
+      "3": 2679,
+      "7": 1488,
+      "5": 538,
+      "11": 659,
+      "13": 408,
+      "19": 106,
+      "109": 27,
+      "43": 17,
+      "61": 22
+    }
+  },
+  "cube_denominator_bound_after_exact_join": 25,
+  "first_failed_shared_class": {},
+  "longest_partial_matches": [],
+  "exact_matches": [],
+  "controls": {
+    "mod_5_independent_eta_count_for_g_1_0": 12,
+    "gaussian_feedback_control": {
+      "gaussian": [
+        12,
+        7
+      ],
+      "left": [
+        "elliptic",
+        337075,
+        26460,
+        7602,
+        64638,
+        13
+      ],
+      "prime": 109,
+      "left_class": [
+        0,
+        64
+      ],
+      "possible_classes": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          45
+        ],
+        [
+          0,
+          46
+        ],
+        [
+          0,
+          63
+        ],
+        [
+          0,
+          108
+        ]
+      ]
+    },
+    "inversion_controls": [
+      {
+        "sixth_pair": [
+          "117/5",
+          "44/5"
+        ],
+        "gaussian_options": [
+          [
+            -1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "eisenstein": [
+          13689,
+          1936
+        ],
+        "D": 164634913,
+        "positive_integer_cubic_pairs": [],
+        "positive_rational_cubic_pairs": [
+          [
+            "13689/25",
+            "1936/25"
+          ]
+        ]
+      },
+      {
+        "sixth_pair": [
+          "88",
+          "57"
+        ],
+        "gaussian_options": [
+          [
+            -88,
+            -57
+          ],
+          [
+            -88,
+            57
+          ],
+          [
+            88,
+            -57
+          ],
+          [
+            88,
+            57
+          ]
+        ],
+        "eisenstein": [
+          7744,
+          3249
+        ],
+        "D": 498700534033,
+        "positive_integer_cubic_pairs": [
+          [
+            3441,
+            7708
+          ],
+          [
+            3249,
+            7744
+          ]
+        ],
+        "positive_rational_cubic_pairs": []
+      }
+    ],
+    "eisenstein_nonunit_control": {
+      "sixth_pair": [
+        "861642/13",
+        "1/13"
+      ],
+      "gaussian": [
+        861642,
+        1
+      ],
+      "eisenstein": [
+        -154889892,
+        -387609263
+      ],
+      "D": 84781490394051150240543196105,
+      "quotient_prime": 13
+    },
+    "excluded_before_cubic_values": [
+      {
+        "eta": [
+          13024,
+          9025
+        ],
+        "linear": 22049,
+        "first_excluding_modulus": 13
+      },
+      {
+        "eta": [
+          14620,
+          4761
+        ],
+        "linear": 19381,
+        "first_excluding_modulus": 13
+      }
+    ]
+  }
+}
