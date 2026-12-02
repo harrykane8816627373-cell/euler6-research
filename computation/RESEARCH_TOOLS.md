@@ -4,6 +4,7 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [`search_exact_square_frontiers.cpp`](search_exact_square_frontiers.cpp) 与 [`audit_exact_square_frontiers.py`](audit_exact_square_frontiers.py) | 由平方和配对或 2、3、7 单位掩码生成真实平方，反解有符号辅助腿，输出两项下降、三项分母窗与亏格 2 有理点窗 | 可完整遍历所给整数高度。三项分母筛使用固定两项皆为 7 的倍数的图。[公式与验证](../geometry/exact_square_frontiers.md) |
 | [`search_four_square_moment.cpp`](search_four_square_moment.cpp) 与 [`audit_four_square_moment.py`](audit_four_square_moment.py) | 整数投影穷举、球面方向的三个椭圆商、同横坐标的幂次筛、定向局部构造及二次 Chabauty 输入 | 参数盒可核对小窗。秩零证书覆盖固定矩的所有尺度。返回点的有限指标盒保留约化到无穷点的分母图。[恒等式与复算](../geometry/four_square_moment.md) |
 | [`search_crt_five.cpp`](search_crt_five.cpp) 与 [`verify_crt_five.py`](verify_crt_five.py) | 给定右端整数区间，输出全五分支计数和首个候选 | 原五项方程，允许重复加数。报告可由独立程序核对小区间。[证明和命令](../descent/crt_five_search.md) |
 | [`sieve_gaussian_ratio_lattices.py`](sieve_gaussian_ratio_lattices.py) | 从高斯倍点余数读取分母相消素数，输出格的最短长度和比例盒幸存者 | 固定高斯轨道和六个旧种子，保留有分母图。[证明和命令](../geometry/gaussian_ratio_lattices.md) |
