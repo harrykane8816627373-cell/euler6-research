@@ -13,6 +13,7 @@
 
 ## 证明、文献与代码
 
+- [平方类换臂、直接尺度比与联合三次下降](geometry/direct_cube_ratio_descent.md)
 - [五项联动的乘积、独立配对与共同立方参数](geometry/moving_five_term_parameters.md)
 - [真平方因子对、同尺度立方条件与差六次幂下降](geometry/square_factor_pair_cubics.md)
 - [三项余数的共同分母筛与固定比例下降](geometry/ternary_sixth_frontier.md)

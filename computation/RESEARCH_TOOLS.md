@@ -4,6 +4,7 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [`search_cube_ratio_lattices.py`](search_cube_ratio_lattices.py)、[`audit_square_class_arms.py`](audit_square_class_arms.py) 和 [`audit_coupled_cubic_quotient.py`](audit_coupled_cubic_quotient.py) | 从余数赋值生成本原比的格，直接验六次幂。反查平方类换臂与行列式，并给出联合三同源的指定立方类及秩上界 | 保留合法分母的射影图。输出有限验收窗和不依赖高度的必要类。[证明与复算](../geometry/direct_cube_ratio_descent.md) |
 | [`audit_linked_sixth_product.py`](audit_linked_sixth_product.py) 与 [`audit_moving_sixth_pairs.py`](audit_moving_sixth_pairs.py) | 输入首末与两组配对的高度。按支撑字符匹配生成曲线，输出处处局部检验、真实圆锥起点、共同 CRT 参数与秩证书 | 乘积图使用二同源和 Eisenstein 下降。独立图保留三个自由比率与合法分母。[证明与复算](../geometry/moving_five_term_parameters.md) |
 | [`search_square_factor_pairs.py`](search_square_factor_pairs.py)、[`audit_square_shape_cubics.py`](audit_square_shape_cubics.py) 与 [`probe_square_secants.py`](probe_square_secants.py) | 因子对反解真平方，给出同尺度双立方、差六次幂椭圆商及变比例补全的证书。插值工具可核验额外有理根和恒等平方 | 反解覆盖给定形状和固定倍数下的任意首项。变尺度排除严格标识整数倍数与任意有理尺度两种范围。[推导及复算](../geometry/square_factor_pair_cubics.md) |
 | [`search_ternary_sixth_denominators.cpp`](search_ternary_sixth_denominators.cpp) 与 [`audit_ternary_sixth_frontier.py`](audit_ternary_sixth_frontier.py) | 由模 $7^6$ 的唯一单位和 2、3 赋值位置生成分母进程，做精确末项根检验。再查固定比例的完整局部性、联合形状与六个 Mordell 商 | 支持 2、7 唯一单位以及 3 处一至三单位的归一化余数。保留合法分母。比例局部失败给出全高度证书。[算法和复算](../geometry/ternary_sixth_frontier.md) |

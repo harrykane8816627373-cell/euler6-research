@@ -1,0 +1,4531 @@
+{
+  "fibers": [
+    {
+      "input": {
+        "F": 83,
+        "E": 42,
+        "P": 117650,
+        "Q": 199146025,
+        "arm1": [
+          7,
+          1
+        ],
+        "arm2": [
+          22,
+          21
+        ],
+        "K": "321451341625"
+      },
+      "direct": {
+        "height": 422592,
+        "power": 6,
+        "modulus": "2571610733",
+        "active_places": [
+          [
+            41,
+            1,
+            2
+          ],
+          [
+            61,
+            1,
+            6
+          ],
+          [
+            199,
+            1,
+            6
+          ],
+          [
+            5167,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 432,
+        "first_possible_ratio_height": 245,
+        "ratios_checked": 17504,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 545564,
+        "power": 2,
+        "modulus": "2571610733",
+        "active_places": [
+          [
+            41,
+            1,
+            2
+          ],
+          [
+            61,
+            1,
+            6
+          ],
+          [
+            199,
+            1,
+            6
+          ],
+          [
+            5167,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 432,
+        "first_possible_ratio_height": 245,
+        "ratios_checked": 29085,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 2096225,
+        "power": 6,
+        "modulus": "11389663936457",
+        "active_places": [
+          [
+            41,
+            1,
+            2
+          ],
+          [
+            61,
+            1,
+            6
+          ],
+          [
+            199,
+            1,
+            6
+          ],
+          [
+            5167,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 31104,
+        "first_possible_ratio_height": 4278,
+        "ratios_checked": 6861,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            103,
+            6
+          ],
+          [
+            43,
+            12
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 456712,
+        "power": 2,
+        "modulus": "187727583509",
+        "active_places": [
+          [
+            41,
+            1,
+            2
+          ],
+          [
+            61,
+            1,
+            6
+          ],
+          [
+            199,
+            1,
+            6
+          ],
+          [
+            5167,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 10800,
+        "first_possible_ratio_height": 245,
+        "ratios_checked": 6874,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            73,
+            25
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 177290
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 221,
+        "E": 168,
+        "P": 7812793,
+        "Q": 31667105,
+        "arm1": [
+          13,
+          12
+        ],
+        "arm2": [
+          17,
+          14
+        ],
+        "K": "94024361263897"
+      },
+      "direct": {
+        "height": 139958596,
+        "power": 6,
+        "modulus": "94024361263897",
+        "active_places": [
+          [
+            53,
+            1,
+            2
+          ],
+          [
+            389,
+            1,
+            2
+          ],
+          [
+            39937,
+            1,
+            6
+          ],
+          [
+            114193,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 351299,
+        "ratios_checked": 17682,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "94024361263897",
+        "active_places": [
+          [
+            53,
+            1,
+            2
+          ],
+          [
+            389,
+            1,
+            2
+          ],
+          [
+            39937,
+            1,
+            6
+          ],
+          [
+            114193,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 351299,
+        "ratios_checked": 9069,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 1537788181,
+        "power": 6,
+        "modulus": "6129542135154709327",
+        "active_places": [
+          [
+            53,
+            1,
+            2
+          ],
+          [
+            389,
+            1,
+            2
+          ],
+          [
+            39937,
+            1,
+            6
+          ],
+          [
+            114193,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 31104,
+        "first_possible_ratio_height": 15685633,
+        "ratios_checked": 5999,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            139,
+            18
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            67,
+            12
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 130132606,
+        "power": 2,
+        "modulus": "6299632204681099",
+        "active_places": [
+          [
+            53,
+            1,
+            2
+          ],
+          [
+            389,
+            1,
+            2
+          ],
+          [
+            39937,
+            1,
+            6
+          ],
+          [
+            114193,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 4464,
+        "first_possible_ratio_height": 351299,
+        "ratios_checked": 6950,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            67,
+            31
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 101583735
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 253,
+        "E": 84,
+        "P": 1772290,
+        "Q": 629926193,
+        "arm1": [
+          11,
+          3
+        ],
+        "arm2": [
+          28,
+          23
+        ],
+        "K": "261903309521113"
+      },
+      "direct": {
+        "height": 5989426,
+        "power": 6,
+        "modulus": "1549723724977",
+        "active_places": [
+          [
+            109,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            457,
+            1,
+            6
+          ],
+          [
+            92317,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 1296,
+        "first_possible_ratio_height": 33509,
+        "ratios_checked": 18081,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 7732316,
+        "power": 2,
+        "modulus": "1549723724977",
+        "active_places": [
+          [
+            109,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            457,
+            1,
+            6
+          ],
+          [
+            92317,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 1296,
+        "first_possible_ratio_height": 33509,
+        "ratios_checked": 30060,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 36366558,
+        "power": 6,
+        "modulus": "856997219912281",
+        "active_places": [
+          [
+            109,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            457,
+            1,
+            6
+          ],
+          [
+            92317,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 7776,
+        "first_possible_ratio_height": 299960,
+        "ratios_checked": 6227,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            79,
+            6
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 4703384,
+        "power": 2,
+        "modulus": "57339777824149",
+        "active_places": [
+          [
+            109,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            457,
+            1,
+            6
+          ],
+          [
+            92317,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 31104,
+        "first_possible_ratio_height": 33509,
+        "ratios_checked": 7120,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            37,
+            24
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 1581617
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 323,
+        "E": 210,
+        "P": 1117649,
+        "Q": 481891033,
+        "arm1": [
+          10,
+          7
+        ],
+        "arm2": [
+          28,
+          3
+        ],
+        "K": "1049807077803289"
+      },
+      "direct": {
+        "height": 129706712,
+        "power": 6,
+        "modulus": "80754390600253",
+        "active_places": [
+          [
+            41,
+            1,
+            2
+          ],
+          [
+            113,
+            1,
+            2
+          ],
+          [
+            80599,
+            1,
+            6
+          ],
+          [
+            216259,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 367557,
+        "ratios_checked": 17569,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "80754390600253",
+        "active_places": [
+          [
+            41,
+            1,
+            2
+          ],
+          [
+            113,
+            1,
+            2
+          ],
+          [
+            80599,
+            1,
+            6
+          ],
+          [
+            216259,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 367557,
+        "ratios_checked": 10457,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 891795882,
+        "power": 6,
+        "modulus": "687139109617552777",
+        "active_places": [
+          [
+            41,
+            1,
+            2
+          ],
+          [
+            113,
+            1,
+            2
+          ],
+          [
+            80599,
+            1,
+            6
+          ],
+          [
+            216259,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 10368,
+        "first_possible_ratio_height": 6643009,
+        "ratios_checked": 6938,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            67,
+            6
+          ],
+          [
+            127,
+            12
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 118587509,
+        "power": 2,
+        "modulus": "13162965667841239",
+        "active_places": [
+          [
+            41,
+            1,
+            2
+          ],
+          [
+            113,
+            1,
+            2
+          ],
+          [
+            80599,
+            1,
+            6
+          ],
+          [
+            216259,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 11232,
+        "first_possible_ratio_height": 937840,
+        "ratios_checked": 6996,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            163,
+            78
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 28496933
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 221,
+        "E": 168,
+        "P": 24184225,
+        "Q": 486717113,
+        "arm1": [
+          17,
+          6
+        ],
+        "arm2": [
+          28,
+          13
+        ],
+        "K": "94024361263897"
+      },
+      "direct": {
+        "height": 139958596,
+        "power": 6,
+        "modulus": "94024361263897",
+        "active_places": [
+          [
+            53,
+            1,
+            2
+          ],
+          [
+            389,
+            1,
+            2
+          ],
+          [
+            39937,
+            1,
+            6
+          ],
+          [
+            114193,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 1004173,
+        "ratios_checked": 17887,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "94024361263897",
+        "active_places": [
+          [
+            53,
+            1,
+            2
+          ],
+          [
+            389,
+            1,
+            2
+          ],
+          [
+            39937,
+            1,
+            6
+          ],
+          [
+            114193,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 1004173,
+        "ratios_checked": 9188,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 2702636768,
+        "power": 6,
+        "modulus": "12621736231704269383",
+        "active_places": [
+          [
+            53,
+            1,
+            2
+          ],
+          [
+            389,
+            1,
+            2
+          ],
+          [
+            39937,
+            1,
+            6
+          ],
+          [
+            114193,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 20736,
+        "first_possible_ratio_height": 8693694,
+        "ratios_checked": 6147,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            151,
+            12
+          ],
+          [
+            127,
+            12
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 160987488,
+        "power": 2,
+        "modulus": "4043047534347571",
+        "active_places": [
+          [
+            53,
+            1,
+            2
+          ],
+          [
+            389,
+            1,
+            2
+          ],
+          [
+            39937,
+            1,
+            6
+          ],
+          [
+            114193,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 1872,
+        "first_possible_ratio_height": 1004173,
+        "ratios_checked": 6892,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            43,
+            13
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 215527643
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 253,
+        "E": 84,
+        "P": 87537682,
+        "Q": 148039985,
+        "arm1": [
+          21,
+          11
+        ],
+        "arm2": [
+          23,
+          4
+        ],
+        "K": "261903309521113"
+      },
+      "direct": {
+        "height": 7457879,
+        "power": 6,
+        "modulus": "2402782656157",
+        "active_places": [
+          [
+            13,
+            2,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            457,
+            1,
+            6
+          ],
+          [
+            92317,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 1296,
+        "first_possible_ratio_height": 55242,
+        "ratios_checked": 16837,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 1814145,
+        "power": 2,
+        "modulus": "14217648853",
+        "active_places": [
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            457,
+            1,
+            6
+          ],
+          [
+            92317,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 216,
+        "first_possible_ratio_height": 4250,
+        "ratios_checked": 30079,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 17383953,
+        "power": 6,
+        "modulus": "391653572953591",
+        "active_places": [
+          [
+            13,
+            2,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            457,
+            1,
+            6
+          ],
+          [
+            92317,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 15552,
+        "first_possible_ratio_height": 98521,
+        "ratios_checked": 6733,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            163,
+            12
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 1260145,
+        "power": 2,
+        "modulus": "2744006228629",
+        "active_places": [
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            457,
+            1,
+            6
+          ],
+          [
+            92317,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 20736,
+        "first_possible_ratio_height": 4250,
+        "ratios_checked": 7168,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            193,
+            96
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 1448186
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 215,
+        "E": 84,
+        "P": 86028265,
+        "Q": 729000001,
+        "arm1": [
+          21,
+          8
+        ],
+        "arm2": [
+          30,
+          1
+        ],
+        "K": "98419999609009"
+      },
+      "direct": {
+        "height": 58458199,
+        "power": 6,
+        "modulus": "98419999609009",
+        "active_places": [
+          [
+            13,
+            1,
+            6
+          ],
+          [
+            23,
+            1,
+            2
+          ],
+          [
+            131,
+            1,
+            2
+          ],
+          [
+            35221,
+            1,
+            6
+          ],
+          [
+            71341,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 864,
+        "first_possible_ratio_height": 43562,
+        "ratios_checked": 15825,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 75469211,
+        "power": 2,
+        "modulus": "98419999609009",
+        "active_places": [
+          [
+            13,
+            1,
+            6
+          ],
+          [
+            23,
+            1,
+            2
+          ],
+          [
+            131,
+            1,
+            2
+          ],
+          [
+            35221,
+            1,
+            6
+          ],
+          [
+            71341,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 864,
+        "first_possible_ratio_height": 43562,
+        "ratios_checked": 26529,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 473996315,
+        "power": 6,
+        "modulus": "582351137686506253",
+        "active_places": [
+          [
+            13,
+            1,
+            6
+          ],
+          [
+            23,
+            1,
+            2
+          ],
+          [
+            131,
+            1,
+            2
+          ],
+          [
+            35221,
+            1,
+            6
+          ],
+          [
+            71341,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 31104,
+        "first_possible_ratio_height": 5916556,
+        "ratios_checked": 6300,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            97,
+            6
+          ],
+          [
+            61,
+            6
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 59863270,
+        "power": 2,
+        "modulus": "9546739962073873",
+        "active_places": [
+          [
+            13,
+            1,
+            6
+          ],
+          [
+            23,
+            1,
+            2
+          ],
+          [
+            131,
+            1,
+            2
+          ],
+          [
+            35221,
+            1,
+            6
+          ],
+          [
+            71341,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 31968,
+        "first_possible_ratio_height": 83822,
+        "ratios_checked": 6294,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            97,
+            37
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 46348385
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 361,
+        "E": 336,
+        "P": 63823097,
+        "Q": 132812002,
+        "arm1": [
+          19,
+          16
+        ],
+        "arm2": [
+          21,
+          19
+        ],
+        "K": "774398181567025"
+      },
+      "direct": {
+        "height": 284018445,
+        "power": 6,
+        "modulus": "774398181567025",
+        "active_places": [
+          [
+            5,
+            2,
+            2
+          ],
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            41,
+            1,
+            2
+          ],
+          [
+            121921,
+            1,
+            6
+          ],
+          [
+            364513,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 288,
+        "first_possible_ratio_height": 1858917,
+        "ratios_checked": 14046,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "30975927262681",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            41,
+            1,
+            2
+          ],
+          [
+            121921,
+            1,
+            6
+          ],
+          [
+            364513,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 371784,
+        "ratios_checked": 26069,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 3040729022,
+        "power": 6,
+        "modulus": "17308573756204575775",
+        "active_places": [
+          [
+            5,
+            2,
+            2
+          ],
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            41,
+            1,
+            2
+          ],
+          [
+            121921,
+            1,
+            6
+          ],
+          [
+            364513,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 22464,
+        "first_possible_ratio_height": 19245428,
+        "ratios_checked": 4631,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            103,
+            13
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            31,
+            6
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 74139791,
+        "power": 2,
+        "modulus": "5606642834545261",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            41,
+            1,
+            2
+          ],
+          [
+            121921,
+            1,
+            6
+          ],
+          [
+            364513,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 12240,
+        "first_possible_ratio_height": 371784,
+        "ratios_checked": 6710,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            181,
+            85
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 200591863
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 401,
+        "E": 42,
+        "P": 3103633,
+        "Q": 594824050,
+        "arm1": [
+          12,
+          7
+        ],
+        "arm2": [
+          29,
+          3
+        ],
+        "K": "4157819793370657"
+      },
+      "direct": {
+        "height": 930705354,
+        "power": 6,
+        "modulus": "4157819793370657",
+        "active_places": [
+          [
+            359,
+            1,
+            2
+          ],
+          [
+            443,
+            1,
+            2
+          ],
+          [
+            145723,
+            1,
+            6
+          ],
+          [
+            179407,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 6538883,
+        "ratios_checked": 18248,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "4157819793370657",
+        "active_places": [
+          [
+            359,
+            1,
+            2
+          ],
+          [
+            443,
+            1,
+            2
+          ],
+          [
+            145723,
+            1,
+            6
+          ],
+          [
+            179407,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 6538883,
+        "ratios_checked": 188,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 98684282654,
+        "power": 6,
+        "modulus": "25242419170758587963647",
+        "active_places": [
+          [
+            359,
+            1,
+            2
+          ],
+          [
+            443,
+            1,
+            2
+          ],
+          [
+            145723,
+            1,
+            6
+          ],
+          [
+            179407,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 31104,
+        "first_possible_ratio_height": 1261867373,
+        "ratios_checked": 6717,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            37,
+            1
+          ],
+          [
+            79,
+            6
+          ],
+          [
+            67,
+            6
+          ],
+          [
+            31,
+            6
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 813798970,
+        "power": 2,
+        "modulus": "627830788798969207",
+        "active_places": [
+          [
+            359,
+            1,
+            2
+          ],
+          [
+            443,
+            1,
+            2
+          ],
+          [
+            145723,
+            1,
+            6
+          ],
+          [
+            179407,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 11376,
+        "first_possible_ratio_height": 6538883,
+        "ratios_checked": 7230,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            151,
+            79
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 2972227890
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 433,
+        "E": 420,
+        "P": 58436506,
+        "Q": 394950025,
+        "arm1": [
+          19,
+          15
+        ],
+        "arm2": [
+          27,
+          14
+        ],
+        "K": "1101605042811169"
+      },
+      "direct": {
+        "height": 159687559,
+        "power": 6,
+        "modulus": "1101605042811169",
+        "active_places": [
+          [
+            13,
+            1,
+            6
+          ],
+          [
+            853,
+            1,
+            6
+          ],
+          [
+            182029,
+            1,
+            6
+          ],
+          [
+            545749,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 1296,
+        "first_possible_ratio_height": 1502496,
+        "ratios_checked": 16953,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "1101605042811169",
+        "active_places": [
+          [
+            13,
+            1,
+            6
+          ],
+          [
+            853,
+            1,
+            6
+          ],
+          [
+            182029,
+            1,
+            6
+          ],
+          [
+            545749,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 1296,
+        "first_possible_ratio_height": 1502496,
+        "ratios_checked": 6656,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 984811880,
+        "power": 6,
+        "modulus": "1256931353847543829",
+        "active_places": [
+          [
+            13,
+            1,
+            6
+          ],
+          [
+            853,
+            1,
+            6
+          ],
+          [
+            182029,
+            1,
+            6
+          ],
+          [
+            545749,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 15552,
+        "first_possible_ratio_height": 7480924,
+        "ratios_checked": 5942,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            163,
+            12
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 100995280,
+        "power": 2,
+        "modulus": "1101605042811169",
+        "active_places": [
+          [
+            13,
+            1,
+            6
+          ],
+          [
+            853,
+            1,
+            6
+          ],
+          [
+            182029,
+            1,
+            6
+          ],
+          [
+            545749,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 1296,
+        "first_possible_ratio_height": 1502496,
+        "ratios_checked": 6796,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": []
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 60366547
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 437,
+        "E": 420,
+        "P": 111045881,
+        "Q": 233802010,
+        "arm1": [
+          20,
+          19
+        ],
+        "arm2": [
+          23,
+          21
+        ],
+        "K": "1475447073623209"
+      },
+      "direct": {
+        "height": 554422949,
+        "power": 6,
+        "modulus": "1475447073623209",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 2110220,
+        "ratios_checked": 17340,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "1475447073623209",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 2110220,
+        "ratios_checked": 561,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 31703436777,
+        "power": 6,
+        "modulus": "2605239685861635204361",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 31104,
+        "first_possible_ratio_height": 167490136,
+        "ratios_checked": 5690,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            103,
+            6
+          ],
+          [
+            79,
+            6
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            31,
+            6
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 916216825,
+        "power": 2,
+        "modulus": "1692337793445820723",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 24192,
+        "first_possible_ratio_height": 2110220,
+        "ratios_checked": 6429,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            31,
+            7
+          ],
+          [
+            37,
+            24
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 2060010721
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 437,
+        "E": 420,
+        "P": 132812002,
+        "Q": 212035889,
+        "arm1": [
+          21,
+          19
+        ],
+        "arm2": [
+          23,
+          20
+        ],
+        "K": "1475447073623209"
+      },
+      "direct": {
+        "height": 554422949,
+        "power": 6,
+        "modulus": "1475447073623209",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 4949003,
+        "ratios_checked": 17301,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "1475447073623209",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 4949003,
+        "ratios_checked": 580,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 3811923779,
+        "power": 6,
+        "modulus": "12554579149459885381",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 10368,
+        "first_possible_ratio_height": 28306644,
+        "ratios_checked": 6824,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            67,
+            6
+          ],
+          [
+            127,
+            12
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 573191945,
+        "power": 2,
+        "modulus": "240497873000583067",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 8784,
+        "first_possible_ratio_height": 5806047,
+        "ratios_checked": 6884,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            163,
+            61
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 255189709
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 425,
+        "E": 252,
+        "P": 31667105,
+        "Q": 278152849,
+        "arm1": [
+          17,
+          14
+        ],
+        "arm2": [
+          25,
+          18
+        ],
+        "K": "5636864916592561"
+      },
+      "direct": {
+        "height": 1000000000,
+        "power": 6,
+        "modulus": "5636864916592561",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 1212773,
+        "ratios_checked": 15247,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "5636864916592561",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 1212773,
+        "ratios_checked": 149,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 7019440828,
+        "power": 6,
+        "modulus": "127714448415237654577",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 31104,
+        "first_possible_ratio_height": 68226701,
+        "ratios_checked": 7145,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            163,
+            12
+          ],
+          [
+            139,
+            18
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 990774205,
+        "power": 2,
+        "modulus": "918808981404587443",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 11232,
+        "first_possible_ratio_height": 7540551,
+        "ratios_checked": 7154,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            163,
+            78
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 295958607
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 437,
+        "E": 420,
+        "P": 88137569,
+        "Q": 387538138,
+        "arm1": [
+          20,
+          17
+        ],
+        "arm2": [
+          27,
+          7
+        ],
+        "K": "1475447073623209"
+      },
+      "direct": {
+        "height": 554422949,
+        "power": 6,
+        "modulus": "1475447073623209",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 2854996,
+        "ratios_checked": 17304,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "1475447073623209",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 2854996,
+        "ratios_checked": 549,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 10527306245,
+        "power": 6,
+        "modulus": "95752088736925394473",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 10368,
+        "first_possible_ratio_height": 47925621,
+        "ratios_checked": 5957,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            73,
+            6
+          ],
+          [
+            127,
+            12
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 623325273,
+        "power": 2,
+        "modulus": "116560318816233511",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 3600,
+        "first_possible_ratio_height": 2854996,
+        "ratios_checked": 6864,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            79,
+            25
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 658198411
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 437,
+        "E": 84,
+        "P": 47049977,
+        "Q": 233802010,
+        "arm1": [
+          19,
+          4
+        ],
+        "arm2": [
+          23,
+          21
+        ],
+        "K": "6964127519591593"
+      },
+      "direct": {
+        "height": 334072758,
+        "power": 6,
+        "modulus": "535702116891661",
+        "active_places": [
+          [
+            353,
+            1,
+            2
+          ],
+          [
+            521,
+            1,
+            2
+          ],
+          [
+            12409,
+            1,
+            6
+          ],
+          [
+            234733,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 2554148,
+        "ratios_checked": 18213,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "535702116891661",
+        "active_places": [
+          [
+            353,
+            1,
+            2
+          ],
+          [
+            521,
+            1,
+            2
+          ],
+          [
+            12409,
+            1,
+            6
+          ],
+          [
+            234733,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 2554148,
+        "ratios_checked": 1663,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 5809595808,
+        "power": 6,
+        "modulus": "58322425168112024731",
+        "active_places": [
+          [
+            353,
+            1,
+            2
+          ],
+          [
+            521,
+            1,
+            2
+          ],
+          [
+            12409,
+            1,
+            6
+          ],
+          [
+            234733,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 20736,
+        "first_possible_ratio_height": 37278872,
+        "ratios_checked": 6254,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            151,
+            12
+          ],
+          [
+            103,
+            12
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 708862793,
+        "power": 2,
+        "modulus": "1013012703042130951",
+        "active_places": [
+          [
+            353,
+            1,
+            2
+          ],
+          [
+            521,
+            1,
+            2
+          ],
+          [
+            12409,
+            1,
+            6
+          ],
+          [
+            234733,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 24192,
+        "first_possible_ratio_height": 7477519,
+        "ratios_checked": 7018,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            31,
+            7
+          ],
+          [
+            61,
+            24
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 252596911
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 437,
+        "E": 336,
+        "P": 63823097,
+        "Q": 233802010,
+        "arm1": [
+          19,
+          16
+        ],
+        "arm2": [
+          23,
+          21
+        ],
+        "K": "5525562080124073"
+      },
+      "direct": {
+        "height": 49595775,
+        "power": 6,
+        "modulus": "425043236932621",
+        "active_places": [
+          [
+            37,
+            1,
+            6
+          ],
+          [
+            101,
+            1,
+            2
+          ],
+          [
+            373,
+            1,
+            6
+          ],
+          [
+            421,
+            1,
+            6
+          ],
+          [
+            773,
+            1,
+            2
+          ],
+          [
+            937,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 5184,
+        "first_possible_ratio_height": 360252,
+        "ratios_checked": 17473,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 64027870,
+        "power": 2,
+        "modulus": "425043236932621",
+        "active_places": [
+          [
+            37,
+            1,
+            6
+          ],
+          [
+            101,
+            1,
+            2
+          ],
+          [
+            373,
+            1,
+            6
+          ],
+          [
+            421,
+            1,
+            6
+          ],
+          [
+            773,
+            1,
+            2
+          ],
+          [
+            937,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 5184,
+        "first_possible_ratio_height": 360252,
+        "ratios_checked": 29095,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 277322737,
+        "power": 6,
+        "modulus": "199345278121399249",
+        "active_places": [
+          [
+            37,
+            1,
+            6
+          ],
+          [
+            101,
+            1,
+            2
+          ],
+          [
+            373,
+            1,
+            6
+          ],
+          [
+            421,
+            1,
+            6
+          ],
+          [
+            773,
+            1,
+            2
+          ],
+          [
+            937,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 31104,
+        "first_possible_ratio_height": 2861706,
+        "ratios_checked": 5973,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            67,
+            6
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 31367122,
+        "power": 2,
+        "modulus": "425043236932621",
+        "active_places": [
+          [
+            37,
+            1,
+            6
+          ],
+          [
+            101,
+            1,
+            2
+          ],
+          [
+            373,
+            1,
+            6
+          ],
+          [
+            421,
+            1,
+            6
+          ],
+          [
+            773,
+            1,
+            2
+          ],
+          [
+            937,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 5184,
+        "first_possible_ratio_height": 360252,
+        "ratios_checked": 6949,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": []
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 13185170
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 425,
+        "E": 252,
+        "P": 24669010,
+        "Q": 726030929,
+        "arm1": [
+          17,
+          9
+        ],
+        "arm2": [
+          28,
+          25
+        ],
+        "K": "5636864916592561"
+      },
+      "direct": {
+        "height": 1000000000,
+        "power": 6,
+        "modulus": "5636864916592561",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 3122778,
+        "ratios_checked": 15251,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "5636864916592561",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 3122778,
+        "ratios_checked": 161,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 13631012706,
+        "power": 6,
+        "modulus": "321070188784195681999",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 20736,
+        "first_possible_ratio_height": 104881730,
+        "ratios_checked": 6148,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            103,
+            12
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            79,
+            12
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 1073302541,
+        "power": 2,
+        "modulus": "580597086409033783",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 6048,
+        "first_possible_ratio_height": 3122778,
+        "ratios_checked": 7040,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            103,
+            42
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 551290453
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 425,
+        "E": 252,
+        "P": 109903690,
+        "Q": 247126609,
+        "arm1": [
+          21,
+          17
+        ],
+        "arm2": [
+          25,
+          12
+        ],
+        "K": "5636864916592561"
+      },
+      "direct": {
+        "height": 1000000000,
+        "power": 6,
+        "modulus": "5636864916592561",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 3123036,
+        "ratios_checked": 14987,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "5636864916592561",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 3123036,
+        "ratios_checked": 147,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 8960437614,
+        "power": 6,
+        "modulus": "138740156192092703893",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 20736,
+        "first_possible_ratio_height": 87312431,
+        "ratios_checked": 7180,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            163,
+            12
+          ],
+          [
+            151,
+            12
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 1012072836,
+        "power": 2,
+        "modulus": "884987791905032077",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 10368,
+        "first_possible_ratio_height": 3407911,
+        "ratios_checked": 7016,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            157,
+            72
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 464863016
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 425,
+        "E": 168,
+        "P": 109903690,
+        "Q": 244402769,
+        "arm1": [
+          21,
+          17
+        ],
+        "arm2": [
+          25,
+          8
+        ],
+        "K": "5870478107617201"
+      },
+      "direct": {
+        "height": 125218592,
+        "power": 6,
+        "modulus": "451575239047477",
+        "active_places": [
+          [
+            97,
+            1,
+            6
+          ],
+          [
+            109,
+            1,
+            6
+          ],
+          [
+            257,
+            1,
+            2
+          ],
+          [
+            593,
+            1,
+            2
+          ],
+          [
+            280249,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 864,
+        "first_possible_ratio_height": 841349,
+        "ratios_checked": 17752,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "451575239047477",
+        "active_places": [
+          [
+            97,
+            1,
+            6
+          ],
+          [
+            109,
+            1,
+            6
+          ],
+          [
+            257,
+            1,
+            2
+          ],
+          [
+            593,
+            1,
+            2
+          ],
+          [
+            280249,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 864,
+        "first_possible_ratio_height": 841349,
+        "ratios_checked": 11350,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 291878423,
+        "power": 6,
+        "modulus": "73606763964738751",
+        "active_places": [
+          [
+            97,
+            1,
+            6
+          ],
+          [
+            109,
+            1,
+            6
+          ],
+          [
+            257,
+            1,
+            2
+          ],
+          [
+            593,
+            1,
+            2
+          ],
+          [
+            280249,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 10368,
+        "first_possible_ratio_height": 3663407,
+        "ratios_checked": 7044,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            163,
+            12
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 127288461,
+        "power": 2,
+        "modulus": "13998832410471787",
+        "active_places": [
+          [
+            97,
+            1,
+            6
+          ],
+          [
+            109,
+            1,
+            6
+          ],
+          [
+            257,
+            1,
+            2
+          ],
+          [
+            593,
+            1,
+            2
+          ],
+          [
+            280249,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 10368,
+        "first_possible_ratio_height": 2351567,
+        "ratios_checked": 6829,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            31,
+            12
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 15040368
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 437,
+        "E": 420,
+        "P": 155565425,
+        "Q": 776045881,
+        "arm1": [
+          23,
+          14
+        ],
+        "arm2": [
+          30,
+          19
+        ],
+        "K": "1475447073623209"
+      },
+      "direct": {
+        "height": 554422949,
+        "power": 6,
+        "modulus": "1475447073623209",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 2068284,
+        "ratios_checked": 17253,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "1475447073623209",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 2068284,
+        "ratios_checked": 561,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 4880661718,
+        "power": 6,
+        "modulus": "12005712838072051633",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 6048,
+        "first_possible_ratio_height": 20757444,
+        "ratios_checked": 6680,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            103,
+            6
+          ],
+          [
+            79,
+            7
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 623325273,
+        "power": 2,
+        "modulus": "116560318816233511",
+        "active_places": [
+          [
+            17,
+            1,
+            2
+          ],
+          [
+            857,
+            1,
+            2
+          ],
+          [
+            183829,
+            1,
+            6
+          ],
+          [
+            550909,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 3600,
+        "first_possible_ratio_height": 3593651,
+        "ratios_checked": 6890,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            79,
+            25
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 335462219
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 493,
+        "E": 252,
+        "P": 31667105,
+        "Q": 628835545,
+        "arm1": [
+          17,
+          14
+        ],
+        "arm2": [
+          29,
+          18
+        ],
+        "K": "14101492688398585"
+      },
+      "direct": {
+        "height": 180671924,
+        "power": 6,
+        "modulus": "2820298537679717",
+        "active_places": [
+          [
+            149,
+            1,
+            2
+          ],
+          [
+            241,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            541,
+            1,
+            6
+          ],
+          [
+            430789,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 2592,
+        "first_possible_ratio_height": 1532995,
+        "ratios_checked": 17884,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "2820298537679717",
+        "active_places": [
+          [
+            149,
+            1,
+            2
+          ],
+          [
+            241,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            541,
+            1,
+            6
+          ],
+          [
+            430789,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 2592,
+        "first_possible_ratio_height": 1532995,
+        "ratios_checked": 5511,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 371733673,
+        "power": 6,
+        "modulus": "358177914285324059",
+        "active_places": [
+          [
+            149,
+            1,
+            2
+          ],
+          [
+            241,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            541,
+            1,
+            6
+          ],
+          [
+            430789,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 31104,
+        "first_possible_ratio_height": 3685336,
+        "ratios_checked": 7182,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            127,
+            12
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 114266957,
+        "power": 2,
+        "modulus": "2820298537679717",
+        "active_places": [
+          [
+            149,
+            1,
+            2
+          ],
+          [
+            241,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            541,
+            1,
+            6
+          ],
+          [
+            430789,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 2592,
+        "first_possible_ratio_height": 1532995,
+        "ratios_checked": 7237,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": []
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 13452070
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 425,
+        "E": 168,
+        "P": 215240545,
+        "Q": 244258274,
+        "arm1": [
+          24,
+          17
+        ],
+        "arm2": [
+          25,
+          7
+        ],
+        "K": "5870478107617201"
+      },
+      "direct": {
+        "height": 125218592,
+        "power": 6,
+        "modulus": "451575239047477",
+        "active_places": [
+          [
+            97,
+            1,
+            6
+          ],
+          [
+            109,
+            1,
+            6
+          ],
+          [
+            257,
+            1,
+            2
+          ],
+          [
+            593,
+            1,
+            2
+          ],
+          [
+            280249,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 864,
+        "first_possible_ratio_height": 1128416,
+        "ratios_checked": 17728,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "451575239047477",
+        "active_places": [
+          [
+            97,
+            1,
+            6
+          ],
+          [
+            109,
+            1,
+            6
+          ],
+          [
+            257,
+            1,
+            2
+          ],
+          [
+            593,
+            1,
+            2
+          ],
+          [
+            280249,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 864,
+        "first_possible_ratio_height": 1128416,
+        "ratios_checked": 11251,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 3150131907,
+        "power": 6,
+        "modulus": "25721274040905242443",
+        "active_places": [
+          [
+            97,
+            1,
+            6
+          ],
+          [
+            109,
+            1,
+            6
+          ],
+          [
+            257,
+            1,
+            2
+          ],
+          [
+            593,
+            1,
+            2
+          ],
+          [
+            280249,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 31104,
+        "first_possible_ratio_height": 33642674,
+        "ratios_checked": 6159,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            103,
+            6
+          ],
+          [
+            79,
+            6
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 116427444,
+        "power": 2,
+        "modulus": "30255541016180959",
+        "active_places": [
+          [
+            97,
+            1,
+            6
+          ],
+          [
+            109,
+            1,
+            6
+          ],
+          [
+            257,
+            1,
+            2
+          ],
+          [
+            593,
+            1,
+            2
+          ],
+          [
+            280249,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 26784,
+        "first_possible_ratio_height": 1128416,
+        "ratios_checked": 6979,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            67,
+            31
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 181567108
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 437,
+        "E": 84,
+        "P": 148036618,
+        "Q": 528936185,
+        "arm1": [
+          23,
+          3
+        ],
+        "arm2": [
+          28,
+          19
+        ],
+        "K": "6964127519591593"
+      },
+      "direct": {
+        "height": 491741785,
+        "power": 6,
+        "modulus": "6964127519591593",
+        "active_places": [
+          [
+            13,
+            1,
+            6
+          ],
+          [
+            353,
+            1,
+            2
+          ],
+          [
+            521,
+            1,
+            2
+          ],
+          [
+            12409,
+            1,
+            6
+          ],
+          [
+            234733,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 864,
+        "first_possible_ratio_height": 3728842,
+        "ratios_checked": 17062,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "6964127519591593",
+        "active_places": [
+          [
+            13,
+            1,
+            6
+          ],
+          [
+            353,
+            1,
+            2
+          ],
+          [
+            521,
+            1,
+            2
+          ],
+          [
+            12409,
+            1,
+            6
+          ],
+          [
+            234733,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 864,
+        "first_possible_ratio_height": 3728842,
+        "ratios_checked": 705,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 3032629172,
+        "power": 6,
+        "modulus": "7946069499854007613",
+        "active_places": [
+          [
+            13,
+            1,
+            6
+          ],
+          [
+            353,
+            1,
+            2
+          ],
+          [
+            521,
+            1,
+            2
+          ],
+          [
+            12409,
+            1,
+            6
+          ],
+          [
+            234733,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 10368,
+        "first_possible_ratio_height": 11594655,
+        "ratios_checked": 5886,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            163,
+            12
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 654483852,
+        "power": 2,
+        "modulus": "215887953107339383",
+        "active_places": [
+          [
+            13,
+            1,
+            6
+          ],
+          [
+            353,
+            1,
+            2
+          ],
+          [
+            521,
+            1,
+            2
+          ],
+          [
+            12409,
+            1,
+            6
+          ],
+          [
+            234733,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 6048,
+        "first_possible_ratio_height": 7716783,
+        "ratios_checked": 6646,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            31,
+            7
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 159613535
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 425,
+        "E": 252,
+        "P": 244672066,
+        "Q": 506027873,
+        "arm1": [
+          25,
+          9
+        ],
+        "arm2": [
+          28,
+          17
+        ],
+        "K": "5636864916592561"
+      },
+      "direct": {
+        "height": 1000000000,
+        "power": 6,
+        "modulus": "5636864916592561",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 2215665,
+        "ratios_checked": 15234,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "5636864916592561",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 144,
+        "first_possible_ratio_height": 2215665,
+        "ratios_checked": 150,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 17371644130,
+        "power": 6,
+        "modulus": "564920965075989870859",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 22464,
+        "first_possible_ratio_height": 9369842,
+        "ratios_checked": 6158,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            139,
+            13
+          ],
+          [
+            103,
+            12
+          ],
+          [
+            7,
+            1
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 1073302541,
+        "power": 2,
+        "modulus": "580597086409033783",
+        "active_places": [
+          [
+            173,
+            1,
+            2
+          ],
+          [
+            677,
+            1,
+            2
+          ],
+          [
+            137029,
+            1,
+            6
+          ],
+          [
+            351229,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 6048,
+        "first_possible_ratio_height": 2215665,
+        "ratios_checked": 7171,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            103,
+            42
+          ]
+        ]
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 1029829633
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 493,
+        "E": 252,
+        "P": 109903690,
+        "Q": 597809305,
+        "arm1": [
+          21,
+          17
+        ],
+        "arm2": [
+          29,
+          12
+        ],
+        "K": "14101492688398585"
+      },
+      "direct": {
+        "height": 180671924,
+        "power": 6,
+        "modulus": "2820298537679717",
+        "active_places": [
+          [
+            149,
+            1,
+            2
+          ],
+          [
+            241,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            541,
+            1,
+            6
+          ],
+          [
+            430789,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 2592,
+        "first_possible_ratio_height": 1134873,
+        "ratios_checked": 18062,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "2820298537679717",
+        "active_places": [
+          [
+            149,
+            1,
+            2
+          ],
+          [
+            241,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            541,
+            1,
+            6
+          ],
+          [
+            430789,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 2592,
+        "first_possible_ratio_height": 1134873,
+        "ratios_checked": 5527,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 381840897,
+        "power": 6,
+        "modulus": "188960002024541039",
+        "active_places": [
+          [
+            149,
+            1,
+            2
+          ],
+          [
+            241,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            541,
+            1,
+            6
+          ],
+          [
+            430789,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 15552,
+        "first_possible_ratio_height": 4349784,
+        "ratios_checked": 7070,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            67,
+            6
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 114266957,
+        "power": 2,
+        "modulus": "2820298537679717",
+        "active_places": [
+          [
+            149,
+            1,
+            2
+          ],
+          [
+            241,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            541,
+            1,
+            6
+          ],
+          [
+            430789,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 2592,
+        "first_possible_ratio_height": 1134873,
+        "ratios_checked": 7192,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": []
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 17002273
+      },
+      "certificates": []
+    },
+    {
+      "input": {
+        "F": 493,
+        "E": 252,
+        "P": 506027873,
+        "Q": 595354762,
+        "arm1": [
+          28,
+          17
+        ],
+        "arm2": [
+          29,
+          9
+        ],
+        "K": "14101492688398585"
+      },
+      "direct": {
+        "height": 285667394,
+        "power": 6,
+        "modulus": "14101492688398585",
+        "active_places": [
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            149,
+            1,
+            2
+          ],
+          [
+            241,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            541,
+            1,
+            6
+          ],
+          [
+            430789,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 5184,
+        "first_possible_ratio_height": 3544339,
+        "ratios_checked": 15013,
+        "exact": 0,
+        "hits": []
+      },
+      "first_square": {
+        "height": 100000000,
+        "power": 2,
+        "modulus": "14101492688398585",
+        "active_places": [
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            149,
+            1,
+            2
+          ],
+          [
+            241,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            541,
+            1,
+            6
+          ],
+          [
+            430789,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 5184,
+        "first_possible_ratio_height": 3544339,
+        "ratios_checked": 1841,
+        "exact": 0,
+        "hits": []
+      },
+      "extended_direct": {
+        "height": 748572135,
+        "power": 6,
+        "modulus": "1452453746905054255",
+        "active_places": [
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            149,
+            1,
+            2
+          ],
+          [
+            241,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            541,
+            1,
+            6
+          ],
+          [
+            430789,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 31104,
+        "first_possible_ratio_height": 7380897,
+        "ratios_checked": 5944,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": [
+          [
+            103,
+            6
+          ]
+        ]
+      },
+      "extended_square": {
+        "height": 180671924,
+        "power": 2,
+        "modulus": "14101492688398585",
+        "active_places": [
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            149,
+            1,
+            2
+          ],
+          [
+            241,
+            1,
+            6
+          ],
+          [
+            337,
+            1,
+            6
+          ],
+          [
+            541,
+            1,
+            6
+          ],
+          [
+            430789,
+            1,
+            6
+          ]
+        ],
+        "residue_count": 5184,
+        "first_possible_ratio_height": 3544339,
+        "ratios_checked": 6017,
+        "exact": 0,
+        "hits": [],
+        "good_places_without_infinity": []
+      },
+      "scale_facts": {
+        "scale_numerator_divides": "1",
+        "scale_denominator_at_least": 42991760
+      },
+      "certificates": []
+    }
+  ]
+}
