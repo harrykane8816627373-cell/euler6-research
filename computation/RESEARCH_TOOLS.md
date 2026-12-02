@@ -4,6 +4,7 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [`search_ternary_sixth_denominators.cpp`](search_ternary_sixth_denominators.cpp) 与 [`audit_ternary_sixth_frontier.py`](audit_ternary_sixth_frontier.py) | 由模 $7^6$ 的唯一单位和 2、3 赋值位置生成分母进程，做精确末项根检验。再查固定比例的完整局部性、联合形状与六个 Mordell 商 | 支持 2、7 唯一单位以及 3 处一至三单位的归一化余数。保留合法分母。比例局部失败给出全高度证书。[算法和复算](../geometry/ternary_sixth_frontier.md) |
 | [`search_exact_square_frontiers.cpp`](search_exact_square_frontiers.cpp) 与 [`audit_exact_square_frontiers.py`](audit_exact_square_frontiers.py) | 由平方和配对或 2、3、7 单位掩码生成真实平方，反解有符号辅助腿，输出两项下降、三项分母窗与亏格 2 有理点窗 | 可完整遍历所给整数高度。三项分母筛使用固定两项皆为 7 的倍数的图。[公式与验证](../geometry/exact_square_frontiers.md) |
 | [`search_four_square_moment.cpp`](search_four_square_moment.cpp) 与 [`audit_four_square_moment.py`](audit_four_square_moment.py) | 整数投影穷举、球面方向的三个椭圆商、同横坐标的幂次筛、定向局部构造及二次 Chabauty 输入 | 参数盒可核对小窗。秩零证书覆盖固定矩的所有尺度。返回点的有限指标盒保留约化到无穷点的分母图。[恒等式与复算](../geometry/four_square_moment.md) |
 | [`search_crt_five.cpp`](search_crt_five.cpp) 与 [`verify_crt_five.py`](verify_crt_five.py) | 给定右端整数区间，输出全五分支计数和首个候选 | 原五项方程，允许重复加数。报告可由独立程序核对小区间。[证明和命令](../descent/crt_five_search.md) |
