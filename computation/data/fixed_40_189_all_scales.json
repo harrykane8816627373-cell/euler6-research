@@ -1,0 +1,1680 @@
+{
+  "right_ratio": [
+    40,
+    189
+  ],
+  "F_max": 2000000,
+  "left_unit": [
+    {
+      "mask": 0,
+      "scales": 504,
+      "F_choices": 222176,
+      "positive": 2428113,
+      "after_pair_moduli": 41563,
+      "exact_last_targets": 0,
+      "hits": 0
+    },
+    {
+      "mask": 1,
+      "scales": 504,
+      "F_choices": 1777416,
+      "positive": 21525058,
+      "after_pair_moduli": 367662,
+      "exact_last_targets": 1198,
+      "hits": 0
+    },
+    {
+      "mask": 2,
+      "scales": 252,
+      "F_choices": 8998258,
+      "positive": 100358308,
+      "after_pair_moduli": 1721769,
+      "exact_last_targets": 1226,
+      "hits": 0
+    },
+    {
+      "mask": 3,
+      "scales": 251,
+      "F_choices": 71699850,
+      "positive": 887066450,
+      "after_pair_moduli": 15119820,
+      "exact_last_targets": 13017,
+      "hits": 0
+    }
+  ],
+  "right_unit": [
+    {
+      "mask": 0,
+      "scales": 3023,
+      "F_choices": 58,
+      "cyclotomic_factors": [
+        4,
+        9,
+        24,
+        21
+      ],
+      "after_seventh": 30,
+      "seventh_all_nonunits": 0,
+      "after_triple_moduli": 4,
+      "pair_targets": 1934,
+      "exact_last_targets": 0,
+      "hits": 0
+    },
+    {
+      "mask": 1,
+      "scales": 3023,
+      "F_choices": 526,
+      "cyclotomic_factors": [
+        51,
+        55,
+        204,
+        216
+      ],
+      "after_seventh": 226,
+      "seventh_all_nonunits": 0,
+      "after_triple_moduli": 42,
+      "pair_targets": 1534,
+      "exact_last_targets": 0,
+      "hits": 0
+    },
+    {
+      "mask": 2,
+      "scales": 1512,
+      "F_choices": 3149,
+      "cyclotomic_factors": [
+        524,
+        560,
+        1014,
+        1051
+      ],
+      "after_seventh": 1315,
+      "seventh_all_nonunits": 0,
+      "after_triple_moduli": 331,
+      "pair_targets": 2012,
+      "exact_last_targets": 0,
+      "hits": 0
+    },
+    {
+      "mask": 3,
+      "scales": 1512,
+      "F_choices": 25823,
+      "cyclotomic_factors": [
+        4174,
+        4517,
+        8645,
+        8487
+      ],
+      "after_seventh": 11219,
+      "seventh_all_nonunits": 0,
+      "after_triple_moduli": 7125,
+      "pair_targets": 77169,
+      "exact_last_targets": 297,
+      "hits": 0
+    }
+  ],
+  "left_unit_short_audits": [
+    {
+      "F_min": 1,
+      "F_max": 5000,
+      "counts": [
+        {
+          "scales": 1,
+          "F_choices": 2,
+          "positive": 0,
+          "after_pair_moduli": 0,
+          "hits": 0
+        },
+        {
+          "scales": 1,
+          "F_choices": 8,
+          "positive": 0,
+          "after_pair_moduli": 0,
+          "hits": 0
+        },
+        {
+          "scales": 1,
+          "F_choices": 37,
+          "positive": 0,
+          "after_pair_moduli": 0,
+          "hits": 0
+        },
+        {
+          "scales": 0,
+          "F_choices": 0,
+          "positive": 0,
+          "after_pair_moduli": 0,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 39951,
+      "F_max": 40000,
+      "counts": [
+        {
+          "scales": 10,
+          "F_choices": 1,
+          "positive": 1,
+          "after_pair_moduli": 0,
+          "hits": 0
+        },
+        {
+          "scales": 10,
+          "F_choices": 2,
+          "positive": 0,
+          "after_pair_moduli": 0,
+          "hits": 0
+        },
+        {
+          "scales": 5,
+          "F_choices": 8,
+          "positive": 3,
+          "after_pair_moduli": 0,
+          "hits": 0
+        },
+        {
+          "scales": 5,
+          "F_choices": 70,
+          "positive": 13,
+          "after_pair_moduli": 0,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 149981,
+      "F_max": 150000,
+      "counts": [
+        {
+          "scales": 38,
+          "F_choices": 0,
+          "positive": 0,
+          "after_pair_moduli": 0,
+          "hits": 0
+        },
+        {
+          "scales": 38,
+          "F_choices": 3,
+          "positive": 3,
+          "after_pair_moduli": 0,
+          "hits": 0
+        },
+        {
+          "scales": 19,
+          "F_choices": 15,
+          "positive": 12,
+          "after_pair_moduli": 0,
+          "hits": 0
+        },
+        {
+          "scales": 18,
+          "F_choices": 108,
+          "positive": 126,
+          "after_pair_moduli": 1,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 1999998,
+      "F_max": 2000000,
+      "counts": [
+        {
+          "scales": 504,
+          "F_choices": 0,
+          "positive": 0,
+          "after_pair_moduli": 0,
+          "hits": 0
+        },
+        {
+          "scales": 504,
+          "F_choices": 6,
+          "positive": 111,
+          "after_pair_moduli": 6,
+          "hits": 0
+        },
+        {
+          "scales": 252,
+          "F_choices": 31,
+          "positive": 536,
+          "after_pair_moduli": 6,
+          "hits": 0
+        },
+        {
+          "scales": 251,
+          "F_choices": 251,
+          "positive": 4583,
+          "after_pair_moduli": 70,
+          "hits": 0
+        }
+      ]
+    }
+  ],
+  "right_unit_full_projection_audit": true,
+  "deep_lattice": [
+    {
+      "depth": 2,
+      "modulus": 13841287201,
+      "roots": [
+        4590297965,
+        12387498468,
+        3136509232,
+        10704777969,
+        1453788733,
+        9250989236
+      ],
+      "reduced_bases": [
+        [
+          [
+            17529,
+            -1597995
+          ],
+          [
+            1644799,
+            -706104
+          ]
+        ],
+        [
+          [
+            334667,
+            86373
+          ],
+          [
+            -2014876,
+            7296723
+          ]
+        ],
+        [
+          [
+            659782,
+            862407
+          ],
+          [
+            -2215985,
+            1068417
+          ]
+        ],
+        [
+          [
+            659782,
+            -862407
+          ],
+          [
+            2215985,
+            1068417
+          ]
+        ],
+        [
+          [
+            334667,
+            -86373
+          ],
+          [
+            2014876,
+            7296723
+          ]
+        ],
+        [
+          [
+            17529,
+            1597995
+          ],
+          [
+            -1644799,
+            -706104
+          ]
+        ]
+      ],
+      "certified_height": 12939248,
+      "minimum_congruences": [
+        5988173,
+        21522,
+        3
+      ],
+      "minimum_after_triple_residues": [
+        11037137,
+        56430,
+        1
+      ],
+      "congruence_candidates": 11,
+      "triple_residue_candidates": 2
+    },
+    {
+      "depth": 3,
+      "modulus": 1628413597910449,
+      "roots": [
+        1185773823520434,
+        991020868515666,
+        548381094125651,
+        1080032503784798,
+        637392729394783,
+        442639774390015
+      ],
+      "reduced_bases": [
+        [
+          [
+            306695109,
+            246869154
+          ],
+          [
+            -621056245,
+            503596359
+          ]
+        ],
+        [
+          [
+            -301823675,
+            250406289
+          ],
+          [
+            -585330424,
+            -534085839
+          ]
+        ],
+        [
+          [
+            512381867,
+            55171557
+          ],
+          [
+            140471413,
+            615791106
+          ]
+        ],
+        [
+          [
+            -512381867,
+            55171557
+          ],
+          [
+            140471413,
+            -615791106
+          ]
+        ],
+        [
+          [
+            -301823675,
+            -250406289
+          ],
+          [
+            585330424,
+            -534085839
+          ]
+        ],
+        [
+          [
+            306695109,
+            -246869154
+          ],
+          [
+            621056245,
+            503596359
+          ]
+        ]
+      ],
+      "certified_height": 4438163000,
+      "minimum_congruences": [
+        1165235147,
+        3841980,
+        2
+      ],
+      "minimum_after_triple_residues": [
+        3404310307,
+        6739566,
+        5
+      ],
+      "congruence_candidates": 14,
+      "triple_residue_candidates": 2
+    },
+    {
+      "depth": 4,
+      "modulus": 191581231380566414401,
+      "roots": [
+        63844769293500583928,
+        141962831659505638588,
+        14226369572439808115,
+        177354861808126606286,
+        49618399721060775813,
+        127736462087065830473
+      ],
+      "reduced_bases": [
+        [
+          [
+            -90359958692,
+            -7505908767
+          ],
+          [
+            74625975519,
+            -394518960423
+          ]
+        ],
+        [
+          [
+            -85092714592,
+            -65023665651
+          ],
+          [
+            240115485167,
+            -242037920691
+          ]
+        ],
+        [
+          [
+            -110493812149,
+            21739672269
+          ],
+          [
+            -115548709895,
+            -304966051866
+          ]
+        ],
+        [
+          [
+            -110493812149,
+            -21739672269
+          ],
+          [
+            115548709895,
+            -304966051866
+          ]
+        ],
+        [
+          [
+            -85092714592,
+            65023665651
+          ],
+          [
+            -240115485167,
+            -242037920691
+          ]
+        ],
+        [
+          [
+            -90359958692,
+            7505908767
+          ],
+          [
+            -74625975519,
+            -394518960423
+          ]
+        ]
+      ],
+      "certified_height": 761144955768,
+      "minimum_congruences": [
+        526425768979,
+        1888832892,
+        5
+      ],
+      "minimum_after_triple_residues": [
+        547414162999,
+        2303725320,
+        3
+      ],
+      "congruence_candidates": 5,
+      "triple_residue_candidates": 1
+    },
+    {
+      "depth": 5,
+      "modulus": 22539340290692258087863249,
+      "roots": [
+        15373691338134225990606574,
+        3928706693521554399345494,
+        19302398031655780389952068,
+        3236942259036477697911181,
+        18610633597170703688517755,
+        7165648952558032097256675
+      ],
+      "reduced_bases": [
+        [
+          [
+            39714340258885,
+            -13931928156321
+          ],
+          [
+            53273193623006,
+            88575990078051
+          ]
+        ],
+        [
+          [
+            -65529332079865,
+            14179585040397
+          ],
+          [
+            -41128288201338,
+            -56108511076275
+          ]
+        ],
+        [
+          [
+            -13640631263429,
+            56754341549514
+          ],
+          [
+            -76387322417444,
+            5525907865695
+          ]
+        ],
+        [
+          [
+            -13640631263429,
+            -56754341549514
+          ],
+          [
+            76387322417444,
+            5525907865695
+          ]
+        ],
+        [
+          [
+            -65529332079865,
+            -14179585040397
+          ],
+          [
+            41128288201338,
+            -56108511076275
+          ]
+        ],
+        [
+          [
+            39714340258885,
+            13931928156321
+          ],
+          [
+            -53273193623006,
+            88575990078051
+          ]
+        ]
+      ],
+      "certified_height": 261072719829268,
+      "minimum_congruences": [
+        90027953680873,
+        329525129181,
+        3
+      ],
+      "minimum_after_triple_residues": [
+        188914196683879,
+        815587027452,
+        1
+      ],
+      "congruence_candidates": 3,
+      "triple_residue_candidates": 1
+    }
+  ],
+  "left_unit_windows": [
+    {
+      "F_min": 1,
+      "F_max": 250000,
+      "ratio": [
+        40,
+        189
+      ],
+      "scale_multiple": 7,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 63,
+          "F_choices": 3464,
+          "positive": 4807,
+          "after_pair_moduli": 82,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 63,
+          "F_choices": 27770,
+          "positive": 42822,
+          "after_pair_moduli": 757,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 31,
+          "F_choices": 140560,
+          "positive": 198096,
+          "after_pair_moduli": 3519,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 31,
+          "F_choices": 1089317,
+          "positive": 1726669,
+          "after_pair_moduli": 29488,
+          "exact_last_targets": 3,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 250001,
+      "F_max": 500000,
+      "ratio": [
+        40,
+        189
+      ],
+      "scale_multiple": 7,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 126,
+          "F_choices": 10419,
+          "positive": 33727,
+          "after_pair_moduli": 573,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 126,
+          "F_choices": 83320,
+          "positive": 296918,
+          "after_pair_moduli": 4985,
+          "exact_last_targets": 1,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 63,
+          "F_choices": 421835,
+          "positive": 1392782,
+          "after_pair_moduli": 23008,
+          "exact_last_targets": 3,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 62,
+          "F_choices": 3338401,
+          "positive": 12143106,
+          "after_pair_moduli": 200086,
+          "exact_last_targets": 40,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 500001,
+      "F_max": 750000,
+      "ratio": [
+        40,
+        189
+      ],
+      "scale_multiple": 7,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 189,
+          "F_choices": 17357,
+          "positive": 89155,
+          "after_pair_moduli": 1492,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 189,
+          "F_choices": 138855,
+          "positive": 787285,
+          "after_pair_moduli": 12472,
+          "exact_last_targets": 19,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 94,
+          "F_choices": 702952,
+          "positive": 3684370,
+          "after_pair_moduli": 58618,
+          "exact_last_targets": 15,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 94,
+          "F_choices": 5588406,
+          "positive": 32337945,
+          "after_pair_moduli": 514806,
+          "exact_last_targets": 176,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 750001,
+      "F_max": 1000000,
+      "ratio": [
+        40,
+        189
+      ],
+      "scale_multiple": 7,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 252,
+          "F_choices": 24302,
+          "positive": 175266,
+          "after_pair_moduli": 2900,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 252,
+          "F_choices": 194408,
+          "positive": 1550922,
+          "after_pair_moduli": 25620,
+          "exact_last_targets": 49,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 126,
+          "F_choices": 984207,
+          "positive": 7243211,
+          "after_pair_moduli": 118823,
+          "exact_last_targets": 46,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 125,
+          "F_choices": 7837377,
+          "positive": 63813034,
+          "after_pair_moduli": 1042946,
+          "exact_last_targets": 514,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 1000001,
+      "F_max": 1250000,
+      "ratio": [
+        40,
+        189
+      ],
+      "scale_multiple": 7,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 315,
+          "F_choices": 31241,
+          "positive": 290884,
+          "after_pair_moduli": 4906,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 315,
+          "F_choices": 249950,
+          "positive": 2566962,
+          "after_pair_moduli": 43721,
+          "exact_last_targets": 110,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 157,
+          "F_choices": 1265355,
+          "positive": 12027350,
+          "after_pair_moduli": 204690,
+          "exact_last_targets": 117,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 157,
+          "F_choices": 10087554,
+          "positive": 105727364,
+          "after_pair_moduli": 1784453,
+          "exact_last_targets": 1187,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 1250001,
+      "F_max": 1500000,
+      "ratio": [
+        40,
+        189
+      ],
+      "scale_multiple": 7,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 378,
+          "F_choices": 38185,
+          "positive": 429833,
+          "after_pair_moduli": 7361,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 378,
+          "F_choices": 305491,
+          "positive": 3795554,
+          "after_pair_moduli": 65380,
+          "exact_last_targets": 206,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 189,
+          "F_choices": 1546594,
+          "positive": 17762205,
+          "after_pair_moduli": 309234,
+          "exact_last_targets": 202,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 188,
+          "F_choices": 12336429,
+          "positive": 156441236,
+          "after_pair_moduli": 2696768,
+          "exact_last_targets": 2169,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 1500001,
+      "F_max": 1750000,
+      "ratio": [
+        40,
+        189
+      ],
+      "scale_multiple": 7,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 441,
+          "F_choices": 45127,
+          "positive": 601352,
+          "after_pair_moduli": 10543,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 441,
+          "F_choices": 361039,
+          "positive": 5319228,
+          "after_pair_moduli": 91630,
+          "exact_last_targets": 319,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 220,
+          "F_choices": 1827750,
+          "positive": 24862022,
+          "after_pair_moduli": 433355,
+          "exact_last_targets": 333,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 220,
+          "F_choices": 14586631,
+          "positive": 219342944,
+          "after_pair_moduli": 3794852,
+          "exact_last_targets": 3535,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 1750001,
+      "F_max": 2000000,
+      "ratio": [
+        40,
+        189
+      ],
+      "scale_multiple": 7,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 504,
+          "F_choices": 52081,
+          "positive": 803089,
+          "after_pair_moduli": 13706,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 504,
+          "F_choices": 416583,
+          "positive": 7165367,
+          "after_pair_moduli": 123097,
+          "exact_last_targets": 494,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 252,
+          "F_choices": 2109005,
+          "positive": 33188272,
+          "after_pair_moduli": 570522,
+          "exact_last_targets": 510,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 251,
+          "F_choices": 16835735,
+          "positive": 295534152,
+          "after_pair_moduli": 5056421,
+          "exact_last_targets": 5393,
+          "hits": 0
+        }
+      ]
+    }
+  ],
+  "right_unit_windows": [
+    {
+      "F_min": 1,
+      "F_max": 250000,
+      "ratio": [
+        40,
+        189
+      ],
+      "right_unit_at_7": true,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 378,
+          "F_choices": 1,
+          "cyclotomic_factors": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "after_seventh": 1,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 0,
+          "pair_targets": 0,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 378,
+          "F_choices": 8,
+          "cyclotomic_factors": [
+            2,
+            1,
+            0,
+            5
+          ],
+          "after_seventh": 6,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 0,
+          "pair_targets": 0,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 189,
+          "F_choices": 45,
+          "cyclotomic_factors": [
+            15,
+            8,
+            11,
+            11
+          ],
+          "after_seventh": 18,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 3,
+          "pair_targets": 4,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 189,
+          "F_choices": 444,
+          "cyclotomic_factors": [
+            113,
+            73,
+            125,
+            133
+          ],
+          "after_seventh": 194,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 123,
+          "pair_targets": 120,
+          "exact_last_targets": 0,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 250001,
+      "F_max": 500000,
+      "ratio": [
+        40,
+        189
+      ],
+      "right_unit_at_7": true,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 756,
+          "F_choices": 3,
+          "cyclotomic_factors": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "after_seventh": 2,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 0,
+          "pair_targets": 0,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 756,
+          "F_choices": 20,
+          "cyclotomic_factors": [
+            0,
+            1,
+            12,
+            7
+          ],
+          "after_seventh": 9,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 3,
+          "pair_targets": 28,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 378,
+          "F_choices": 105,
+          "cyclotomic_factors": [
+            0,
+            6,
+            43,
+            56
+          ],
+          "after_seventh": 47,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 8,
+          "pair_targets": 11,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 378,
+          "F_choices": 808,
+          "cyclotomic_factors": [
+            0,
+            52,
+            383,
+            373
+          ],
+          "after_seventh": 364,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 211,
+          "pair_targets": 577,
+          "exact_last_targets": 2,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 500001,
+      "F_max": 750000,
+      "ratio": [
+        40,
+        189
+      ],
+      "right_unit_at_7": true,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 1134,
+          "F_choices": 4,
+          "cyclotomic_factors": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "after_seventh": 2,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 0,
+          "pair_targets": 0,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 1134,
+          "F_choices": 49,
+          "cyclotomic_factors": [
+            7,
+            6,
+            19,
+            17
+          ],
+          "after_seventh": 14,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 1,
+          "pair_targets": 18,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 567,
+          "F_choices": 230,
+          "cyclotomic_factors": [
+            71,
+            70,
+            45,
+            44
+          ],
+          "after_seventh": 99,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 24,
+          "pair_targets": 76,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 567,
+          "F_choices": 2545,
+          "cyclotomic_factors": [
+            564,
+            566,
+            741,
+            674
+          ],
+          "after_seventh": 999,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 625,
+          "pair_targets": 2666,
+          "exact_last_targets": 3,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 750001,
+      "F_max": 1000000,
+      "ratio": [
+        40,
+        189
+      ],
+      "right_unit_at_7": true,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 1511,
+          "F_choices": 8,
+          "cyclotomic_factors": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "after_seventh": 3,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 1,
+          "pair_targets": 308,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 1512,
+          "F_choices": 55,
+          "cyclotomic_factors": [
+            7,
+            4,
+            20,
+            24
+          ],
+          "after_seventh": 19,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 3,
+          "pair_targets": 61,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 756,
+          "F_choices": 299,
+          "cyclotomic_factors": [
+            78,
+            33,
+            117,
+            71
+          ],
+          "after_seventh": 86,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 19,
+          "pair_targets": 93,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 756,
+          "F_choices": 2815,
+          "cyclotomic_factors": [
+            630,
+            263,
+            911,
+            1011
+          ],
+          "after_seventh": 875,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 551,
+          "pair_targets": 3997,
+          "exact_last_targets": 3,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 1000001,
+      "F_max": 1250000,
+      "ratio": [
+        40,
+        189
+      ],
+      "right_unit_at_7": true,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 1890,
+          "F_choices": 9,
+          "cyclotomic_factors": [
+            0,
+            2,
+            6,
+            1
+          ],
+          "after_seventh": 4,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 0,
+          "pair_targets": 0,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 1889,
+          "F_choices": 68,
+          "cyclotomic_factors": [
+            2,
+            9,
+            27,
+            30
+          ],
+          "after_seventh": 29,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 5,
+          "pair_targets": 239,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 945,
+          "F_choices": 510,
+          "cyclotomic_factors": [
+            21,
+            82,
+            246,
+            161
+          ],
+          "after_seventh": 204,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 63,
+          "pair_targets": 338,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 945,
+          "F_choices": 3176,
+          "cyclotomic_factors": [
+            160,
+            650,
+            1163,
+            1203
+          ],
+          "after_seventh": 1261,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 879,
+          "pair_targets": 6998,
+          "exact_last_targets": 24,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 1250001,
+      "F_max": 1500000,
+      "ratio": [
+        40,
+        189
+      ],
+      "right_unit_at_7": true,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 2267,
+          "F_choices": 8,
+          "cyclotomic_factors": [
+            1,
+            2,
+            2,
+            3
+          ],
+          "after_seventh": 6,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 1,
+          "pair_targets": 65,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 2268,
+          "F_choices": 91,
+          "cyclotomic_factors": [
+            8,
+            12,
+            34,
+            37
+          ],
+          "after_seventh": 33,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 8,
+          "pair_targets": 277,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 1134,
+          "F_choices": 736,
+          "cyclotomic_factors": [
+            93,
+            123,
+            226,
+            294
+          ],
+          "after_seventh": 303,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 87,
+          "pair_targets": 417,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 1134,
+          "F_choices": 4629,
+          "cyclotomic_factors": [
+            735,
+            1006,
+            1434,
+            1454
+          ],
+          "after_seventh": 2278,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 1464,
+          "pair_targets": 17197,
+          "exact_last_targets": 51,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 1500001,
+      "F_max": 1750000,
+      "ratio": [
+        40,
+        189
+      ],
+      "right_unit_at_7": true,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 2646,
+          "F_choices": 17,
+          "cyclotomic_factors": [
+            2,
+            1,
+            8,
+            6
+          ],
+          "after_seventh": 7,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 0,
+          "pair_targets": 0,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 2645,
+          "F_choices": 109,
+          "cyclotomic_factors": [
+            18,
+            6,
+            43,
+            42
+          ],
+          "after_seventh": 63,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 13,
+          "pair_targets": 389,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 1323,
+          "F_choices": 530,
+          "cyclotomic_factors": [
+            162,
+            56,
+            118,
+            194
+          ],
+          "after_seventh": 280,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 63,
+          "pair_targets": 511,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 1323,
+          "F_choices": 5255,
+          "cyclotomic_factors": [
+            1294,
+            460,
+            1815,
+            1686
+          ],
+          "after_seventh": 2187,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 1364,
+          "pair_targets": 16478,
+          "exact_last_targets": 77,
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "F_min": 1750001,
+      "F_max": 2000000,
+      "ratio": [
+        40,
+        189
+      ],
+      "right_unit_at_7": true,
+      "branches": [
+        {
+          "mask": 0,
+          "enabled": 1,
+          "scales": 3023,
+          "F_choices": 8,
+          "cyclotomic_factors": [
+            1,
+            1,
+            3,
+            3
+          ],
+          "after_seventh": 5,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 2,
+          "pair_targets": 1561,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 1,
+          "enabled": 1,
+          "scales": 3023,
+          "F_choices": 126,
+          "cyclotomic_factors": [
+            7,
+            16,
+            49,
+            54
+          ],
+          "after_seventh": 53,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 9,
+          "pair_targets": 522,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 2,
+          "enabled": 1,
+          "scales": 1512,
+          "F_choices": 694,
+          "cyclotomic_factors": [
+            84,
+            182,
+            208,
+            220
+          ],
+          "after_seventh": 278,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 64,
+          "pair_targets": 562,
+          "exact_last_targets": 0,
+          "hits": 0
+        },
+        {
+          "mask": 3,
+          "enabled": 1,
+          "scales": 1512,
+          "F_choices": 6151,
+          "cyclotomic_factors": [
+            678,
+            1447,
+            2073,
+            1953
+          ],
+          "after_seventh": 3061,
+          "seventh_all_nonunits": 0,
+          "after_triple_moduli": 1908,
+          "pair_targets": 29136,
+          "exact_last_targets": 137,
+          "hits": 0
+        }
+      ]
+    }
+  ]
+}

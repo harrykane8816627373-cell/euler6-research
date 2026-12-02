@@ -88,8 +88,8 @@ def interval(offset, step, height):
     return ceil_div(offset-height, -step), (offset-1)//(-step)
 
 
-def lattice_pairs(a, b, height):
-    """Enumerate positive coprime x > y in [1, height]^2 using a reduced basis."""
+def lattice_pairs(a, b, height, *, primitive=True):
+    """Enumerate positive x > y in [1, height]^2 using a reduced basis."""
     modulus = determinant(a, b)
     m_low = ceil_div(height*(min(0, b[1]) + min(0, -b[0])), modulus)
     m_high = height*(max(0, b[1]) + max(0, -b[0]))//modulus
@@ -105,7 +105,7 @@ def lattice_pairs(a, b, height):
             lo, hi = max(lo for lo, _ in bounds), min(hi for _, hi in bounds)
             for n in range(lo, hi+1):
                 x, y = x0+n*b[0], y0+n*b[1]
-                if gcd(x, y) == 1:
+                if not primitive or gcd(x, y) == 1:
                     yield x, y
 
 
