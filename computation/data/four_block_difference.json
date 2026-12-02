@@ -1,0 +1,6213 @@
+{
+  "prefilter_primes": [
+    2,
+    3,
+    5,
+    7,
+    13,
+    17,
+    19,
+    23,
+    31,
+    37,
+    43,
+    61,
+    67,
+    79,
+    97
+  ],
+  "refinement_prime_limit": 449,
+  "cases": [
+    {
+      "terms": [
+        7,
+        9,
+        12,
+        21
+      ],
+      "scale": 1,
+      "K": 89401195,
+      "factorization": [
+        [
+          5,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          53,
+          1
+        ],
+        [
+          25951,
+          1
+        ]
+      ],
+      "allocations": 576,
+      "local_steps": [
+        [
+          2,
+          40
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          19,
+          2
+        ]
+      ],
+      "locally_remaining": [
+        [
+          2,
+          695183692320,
+          1,
+          3
+        ],
+        [
+          695183692320,
+          2,
+          3,
+          1
+        ]
+      ],
+      "cubic_classes": [
+        [
+          2,
+          357604780
+        ],
+        [
+          357604780,
+          2
+        ]
+      ],
+      "cubic_grouping_exclusions": 2,
+      "cubic_survivors": [],
+      "quadratic_product_classes": [],
+      "survivors": []
+    },
+    {
+      "terms": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "scale": 1,
+      "K": 67,
+      "factorization": [
+        [
+          67,
+          1
+        ]
+      ],
+      "allocations": 36,
+      "local_steps": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "locally_remaining": [
+        [
+          2,
+          520992,
+          1,
+          3
+        ],
+        [
+          520992,
+          2,
+          3,
+          1
+        ]
+      ],
+      "cubic_classes": [
+        [
+          2,
+          268
+        ],
+        [
+          268,
+          2
+        ]
+      ],
+      "cubic_grouping_exclusions": 2,
+      "cubic_survivors": [],
+      "quadratic_product_classes": [],
+      "survivors": []
+    },
+    {
+      "terms": [
+        14,
+        21,
+        23,
+        30
+      ],
+      "scale": 1,
+      "K": 970331546,
+      "factorization": [
+        [
+          2,
+          1
+        ],
+        [
+          97,
+          1
+        ],
+        [
+          1051,
+          1
+        ],
+        [
+          4759,
+          1
+        ]
+      ],
+      "allocations": 384,
+      "local_steps": [
+        [
+          2,
+          48
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          19,
+          2
+        ]
+      ],
+      "locally_remaining": [
+        [
+          2,
+          117895282839,
+          1,
+          3
+        ],
+        [
+          117895282839,
+          2,
+          3,
+          1
+        ]
+      ],
+      "cubic_classes": [
+        [
+          2,
+          485165773
+        ],
+        [
+          485165773,
+          2
+        ]
+      ],
+      "cubic_grouping_exclusions": 2,
+      "cubic_survivors": [],
+      "quadratic_product_classes": [],
+      "survivors": []
+    },
+    {
+      "terms": [
+        3,
+        11,
+        20,
+        35
+      ],
+      "scale": 1,
+      "K": 1904037915,
+      "factorization": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          47,
+          1
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          2017,
+          1
+        ]
+      ],
+      "allocations": 1536,
+      "local_steps": [
+        [
+          2,
+          128
+        ],
+        [
+          3,
+          40
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          13,
+          2
+        ]
+      ],
+      "locally_remaining": [
+        [
+          2,
+          20309737760,
+          1,
+          3
+        ],
+        [
+          20309737760,
+          2,
+          3,
+          1
+        ]
+      ],
+      "cubic_classes": [
+        [
+          2,
+          7616151660
+        ],
+        [
+          7616151660,
+          2
+        ]
+      ],
+      "cubic_grouping_exclusions": 2,
+      "cubic_survivors": [],
+      "quadratic_product_classes": [],
+      "survivors": []
+    }
+  ],
+  "pool": {
+    "range": 43,
+    "tested": 116375,
+    "distinct_normalized_constants": 116320,
+    "nontrivial_scale": 7,
+    "prefilter_survivors": [
+      {
+        "terms": [
+          1,
+          8,
+          20,
+          36
+        ],
+        "K": 2241044481,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            416,
+            114925358,
+            3,
+            1
+          ],
+          [
+            114925358,
+            416,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          1,
+          12,
+          32,
+          35
+        ],
+        "K": 2914993434,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            17,
+            57156734,
+            3,
+            1
+          ],
+          [
+            57156734,
+            17,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          1,
+          27,
+          28,
+          38
+        ],
+        "K": 3880247178,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            1411,
+            916666,
+            3,
+            1
+          ],
+          [
+            916666,
+            1411,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          3,
+          5,
+          13,
+          26
+        ],
+        "K": 313758939,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            416,
+            16090202,
+            3,
+            1
+          ],
+          [
+            16090202,
+            416,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          3,
+          10,
+          25,
+          36
+        ],
+        "K": 2421923690,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            35235,
+            16702922,
+            3,
+            1
+          ],
+          [
+            16702922,
+            35235,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          3,
+          15,
+          38,
+          43
+        ],
+        "K": 9343690787,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            2744928,
+            52938758,
+            3,
+            1
+          ],
+          [
+            52938758,
+            2744928,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          3,
+          22,
+          28,
+          36
+        ],
+        "K": 2772053273,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            85536,
+            504009686,
+            3,
+            1
+          ],
+          [
+            504009686,
+            85536,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          7,
+          11,
+          22,
+          26
+        ],
+        "K": 424184890,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            289546,
+            355995,
+            1,
+            3
+          ],
+          [
+            355995,
+            289546,
+            3,
+            1
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          7,
+          15,
+          27,
+          39
+        ],
+        "K": 3917672524,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            14094,
+            67546078,
+            3,
+            1
+          ],
+          [
+            67546078,
+            14094,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          7,
+          18,
+          25,
+          33
+        ],
+        "K": 1569738467,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            85536,
+            285406994,
+            3,
+            1
+          ],
+          [
+            285406994,
+            85536,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          8,
+          19,
+          21,
+          37
+        ],
+        "K": 2698800555,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            1760,
+            32712734,
+            3,
+            1
+          ],
+          [
+            32712734,
+            1760,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          8,
+          38,
+          39,
+          40
+        ],
+        "K": 10625942289,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            2272,
+            99774106,
+            3,
+            1
+          ],
+          [
+            99774106,
+            2272,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          9,
+          16,
+          28,
+          40
+        ],
+        "K": 4595198961,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            32,
+            3063465974,
+            3,
+            1
+          ],
+          [
+            3063465974,
+            32,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          9,
+          18,
+          29,
+          42
+        ],
+        "K": 6118398730,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            1215,
+            1223679746,
+            3,
+            1
+          ],
+          [
+            1223679746,
+            1215,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          11,
+          22,
+          23,
+          30
+        ],
+        "K": 992187354,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            17,
+            19454654,
+            3,
+            1
+          ],
+          [
+            19454654,
+            17,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          11,
+          27,
+          31,
+          40
+        ],
+        "K": 5372695731,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            5408,
+            21194066,
+            3,
+            1
+          ],
+          [
+            21194066,
+            5408,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          12,
+          13,
+          14,
+          42
+        ],
+        "K": 5504374073,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            85536,
+            1000795286,
+            3,
+            1
+          ],
+          [
+            1000795286,
+            85536,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          14,
+          21,
+          26,
+          38
+        ],
+        "K": 3413147817,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            544,
+            133848934,
+            3,
+            1
+          ],
+          [
+            133848934,
+            544,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          15,
+          21,
+          25,
+          29
+        ],
+        "K": 936120692,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            6318,
+            36004642,
+            3,
+            1
+          ],
+          [
+            36004642,
+            6318,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          17,
+          33,
+          37,
+          38
+        ],
+        "K": 6892268331,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            416,
+            353449658,
+            3,
+            1
+          ],
+          [
+            353449658,
+            416,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          24,
+          31,
+          32,
+          43
+        ],
+        "K": 8473711530,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            8495,
+            332498,
+            3,
+            1
+          ],
+          [
+            332498,
+            8495,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      }
+    ],
+    "refinement": [
+      {
+        "K": 313758939,
+        "factorization": [
+          [
+            3,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            349787,
+            1
+          ]
+        ],
+        "allocations": 96,
+        "local_steps": [
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            109,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            3346762016,
+            1,
+            3
+          ],
+          [
+            3346762016,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            1255035756
+          ],
+          [
+            1255035756,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 424184890,
+        "factorization": [
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            293,
+            1
+          ],
+          [
+            144773,
+            1
+          ]
+        ],
+        "allocations": 48,
+        "local_steps": [
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            103,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            51538464135,
+            1,
+            3
+          ],
+          [
+            51538464135,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            212092445
+          ],
+          [
+            212092445,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 936120692,
+        "factorization": [
+          [
+            2,
+            2
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            41,
+            1
+          ],
+          [
+            439081,
+            1
+          ]
+        ],
+        "allocations": 96,
+        "local_steps": [
+          [
+            2,
+            32
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            41,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            113738664078,
+            1,
+            3
+          ],
+          [
+            113738664078,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            468060346
+          ],
+          [
+            468060346,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 992187354,
+        "factorization": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            1597,
+            1
+          ],
+          [
+            6091,
+            1
+          ]
+        ],
+        "allocations": 128,
+        "local_steps": [
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            73,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            165364559,
+            1,
+            3
+          ],
+          [
+            165364559,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            496093677
+          ],
+          [
+            496093677,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 1569738467,
+        "factorization": [
+          [
+            11,
+            1
+          ],
+          [
+            199,
+            1
+          ],
+          [
+            717103,
+            1
+          ]
+        ],
+        "allocations": 288,
+        "local_steps": [
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            103,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            12206286319392,
+            1,
+            3
+          ],
+          [
+            12206286319392,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            6278953868
+          ],
+          [
+            6278953868,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 2241044481,
+        "factorization": [
+          [
+            3,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            57462679,
+            1
+          ]
+        ],
+        "allocations": 96,
+        "local_steps": [
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            109,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            23904474464,
+            1,
+            3
+          ],
+          [
+            23904474464,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            8964177924
+          ],
+          [
+            8964177924,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 2421923690,
+        "factorization": [
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            331,
+            1
+          ],
+          [
+            1097,
+            1
+          ]
+        ],
+        "allocations": 384,
+        "local_steps": [
+          [
+            2,
+            96
+          ],
+          [
+            3,
+            24
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            73,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            294263728335,
+            1,
+            3
+          ],
+          [
+            294263728335,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            1210961845
+          ],
+          [
+            1210961845,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 2698800555,
+        "factorization": [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            70199,
+            1
+          ]
+        ],
+        "allocations": 96,
+        "local_steps": [
+          [
+            2,
+            32
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            73,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            28787205920,
+            1,
+            3
+          ],
+          [
+            28787205920,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            10795202220
+          ],
+          [
+            10795202220,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 2772053273,
+        "factorization": [
+          [
+            11,
+            1
+          ],
+          [
+            252004843,
+            1
+          ]
+        ],
+        "allocations": 72,
+        "local_steps": [
+          [
+            2,
+            20
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            103,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            21555486250848,
+            1,
+            3
+          ],
+          [
+            21555486250848,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            11088213092
+          ],
+          [
+            11088213092,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 2914993434,
+        "factorization": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            277,
+            1
+          ],
+          [
+            103171,
+            1
+          ]
+        ],
+        "allocations": 128,
+        "local_steps": [
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            73,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            485832239,
+            1,
+            3
+          ],
+          [
+            485832239,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            1457496717
+          ],
+          [
+            1457496717,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 3413147817,
+        "factorization": [
+          [
+            3,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            59,
+            1
+          ],
+          [
+            1134313,
+            1
+          ]
+        ],
+        "allocations": 96,
+        "local_steps": [
+          [
+            2,
+            32
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            73,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            36406910048,
+            1,
+            3
+          ],
+          [
+            36406910048,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            13652591268
+          ],
+          [
+            13652591268,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 3880247178,
+        "factorization": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            83,
+            1
+          ],
+          [
+            458333,
+            1
+          ]
+        ],
+        "allocations": 32,
+        "local_steps": [
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            73,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            646707863,
+            1,
+            3
+          ],
+          [
+            646707863,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            1940123589
+          ],
+          [
+            1940123589,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 3917672524,
+        "factorization": [
+          [
+            2,
+            2
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            739,
+            1
+          ],
+          [
+            1987,
+            1
+          ]
+        ],
+        "allocations": 192,
+        "local_steps": [
+          [
+            2,
+            96
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            103,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            475997211666,
+            1,
+            3
+          ],
+          [
+            475997211666,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            1958836262
+          ],
+          [
+            1958836262,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 4595198961,
+        "factorization": [
+          [
+            3,
+            1
+          ],
+          [
+            89,
+            1
+          ],
+          [
+            1031,
+            1
+          ],
+          [
+            16693,
+            1
+          ]
+        ],
+        "allocations": 96,
+        "local_steps": [
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            89,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            49015455584,
+            1,
+            3
+          ],
+          [
+            49015455584,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            18380795844
+          ],
+          [
+            18380795844,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 5372695731,
+        "factorization": [
+          [
+            3,
+            1
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            347,
+            1
+          ],
+          [
+            30539,
+            1
+          ]
+        ],
+        "allocations": 96,
+        "local_steps": [
+          [
+            2,
+            32
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            103,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            57308754464,
+            1,
+            3
+          ],
+          [
+            57308754464,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            21490782924
+          ],
+          [
+            21490782924,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 5504374073,
+        "factorization": [
+          [
+            11,
+            1
+          ],
+          [
+            1933,
+            1
+          ],
+          [
+            258871,
+            1
+          ]
+        ],
+        "allocations": 288,
+        "local_steps": [
+          [
+            2,
+            44
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            103,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            42802012791648,
+            1,
+            3
+          ],
+          [
+            42802012791648,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            22017496292
+          ],
+          [
+            22017496292,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 6118398730,
+        "factorization": [
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            71,
+            1
+          ],
+          [
+            919,
+            1
+          ],
+          [
+            9377,
+            1
+          ]
+        ],
+        "allocations": 192,
+        "local_steps": [
+          [
+            2,
+            32
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            103,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            743385445695,
+            1,
+            3
+          ],
+          [
+            743385445695,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            3059199365
+          ],
+          [
+            3059199365,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 6892268331,
+        "factorization": [
+          [
+            3,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            176724829,
+            1
+          ]
+        ],
+        "allocations": 96,
+        "local_steps": [
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            223,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            73517528864,
+            1,
+            3
+          ],
+          [
+            73517528864,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            27569073324
+          ],
+          [
+            27569073324,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 8473711530,
+        "factorization": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            83,
+            1
+          ],
+          [
+            1699,
+            1
+          ],
+          [
+            2003,
+            1
+          ]
+        ],
+        "allocations": 128,
+        "local_steps": [
+          [
+            2,
+            32
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            73,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            1412285255,
+            1,
+            3
+          ],
+          [
+            1412285255,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            4236855765
+          ],
+          [
+            4236855765,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 9343690787,
+        "factorization": [
+          [
+            353,
+            1
+          ],
+          [
+            26469379,
+            1
+          ]
+        ],
+        "allocations": 72,
+        "local_steps": [
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            127,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            72656539559712,
+            1,
+            3
+          ],
+          [
+            72656539559712,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            37374763148
+          ],
+          [
+            37374763148,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 10625942289,
+        "factorization": [
+          [
+            3,
+            1
+          ],
+          [
+            71,
+            1
+          ],
+          [
+            49887053,
+            1
+          ]
+        ],
+        "allocations": 24,
+        "local_steps": [
+          [
+            2,
+            8
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            103,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            113343384416,
+            1,
+            3
+          ],
+          [
+            113343384416,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            42503769156
+          ],
+          [
+            42503769156,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      }
+    ],
+    "survivors": []
+  },
+  "local_pilot": {
+    "draws": 4000,
+    "seed": 17629,
+    "tested": 3981,
+    "distinct_normalized_constants": 3981,
+    "nontrivial_scale": 0,
+    "prefilter_survivors": [
+      {
+        "terms": [
+          12,
+          196,
+          441,
+          546
+        ],
+        "K": 33907029249972817,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            70162454,
+            7515730833696,
+            1,
+            3
+          ],
+          [
+            7515730833696,
+            70162454,
+            3,
+            1
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          14,
+          231,
+          366,
+          546
+        ],
+        "K": 29050182332026129,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            7776,
+            58100364664052258,
+            3,
+            1
+          ],
+          [
+            58100364664052258,
+            7776,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          60,
+          399,
+          406,
+          546
+        ],
+        "K": 35008240810731553,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            5486042,
+            99242433996768,
+            1,
+            3
+          ],
+          [
+            99242433996768,
+            5486042,
+            3,
+            1
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      },
+      {
+        "terms": [
+          168,
+          258,
+          315,
+          476
+        ],
+        "K": 12926002773684169,
+        "scale": 1,
+        "cubic_survivors": [
+          [
+            10045215648,
+            20012033806,
+            3,
+            1
+          ],
+          [
+            20012033806,
+            10045215648,
+            1,
+            3
+          ]
+        ],
+        "quadratic_product_classes": [
+          3,
+          3
+        ],
+        "survivors_after_quadratic": []
+      }
+    ],
+    "refinement": [
+      {
+        "K": 12926002773684169,
+        "factorization": [
+          [
+            13,
+            1
+          ],
+          [
+            5261,
+            1
+          ],
+          [
+            99371,
+            1
+          ],
+          [
+            1901923,
+            1
+          ]
+        ],
+        "allocations": 576,
+        "local_steps": [
+          [
+            2,
+            96
+          ],
+          [
+            3,
+            26
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            103,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            100512597568168098144,
+            1,
+            3
+          ],
+          [
+            100512597568168098144,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            51704011094736676
+          ],
+          [
+            51704011094736676,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 29050182332026129,
+        "factorization": [
+          [
+            3539,
+            1
+          ],
+          [
+            1550663,
+            1
+          ],
+          [
+            5293597,
+            1
+          ]
+        ],
+        "allocations": 144,
+        "local_steps": [
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            127,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            225894217813835179104,
+            1,
+            3
+          ],
+          [
+            225894217813835179104,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            116200729328104516
+          ],
+          [
+            116200729328104516,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 33907029249972817,
+        "factorization": [
+          [
+            433,
+            1
+          ],
+          [
+            81019,
+            1
+          ],
+          [
+            966529171,
+            1
+          ]
+        ],
+        "allocations": 576,
+        "local_steps": [
+          [
+            2,
+            152
+          ],
+          [
+            3,
+            72
+          ],
+          [
+            5,
+            48
+          ],
+          [
+            7,
+            20
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            109,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            263661059447788624992,
+            1,
+            3
+          ],
+          [
+            263661059447788624992,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            135628116999891268
+          ],
+          [
+            135628116999891268,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      },
+      {
+        "K": 35008240810731553,
+        "factorization": [
+          [
+            17,
+            1
+          ],
+          [
+            53,
+            1
+          ],
+          [
+            61,
+            1
+          ],
+          [
+            73,
+            1
+          ],
+          [
+            911,
+            1
+          ],
+          [
+            3011,
+            1
+          ],
+          [
+            3181,
+            1
+          ]
+        ],
+        "allocations": 9216,
+        "local_steps": [
+          [
+            2,
+            1280
+          ],
+          [
+            3,
+            512
+          ],
+          [
+            5,
+            336
+          ],
+          [
+            7,
+            128
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            103,
+            2
+          ]
+        ],
+        "locally_remaining": [
+          [
+            2,
+            272224080544248556128,
+            1,
+            3
+          ],
+          [
+            272224080544248556128,
+            2,
+            3,
+            1
+          ]
+        ],
+        "cubic_classes": [
+          [
+            2,
+            140032963242926212
+          ],
+          [
+            140032963242926212,
+            2
+          ]
+        ],
+        "cubic_grouping_exclusions": 2,
+        "cubic_survivors": [],
+        "quadratic_product_classes": [],
+        "survivors": []
+      }
+    ],
+    "survivors": []
+  },
+  "integer_bridges": [
+    {
+      "range": 145,
+      "primitive_tuples": 16425083,
+      "distinct_sums": 16422836,
+      "cubic_differences": 939412356,
+      "hits": [
+        {
+          "terms": [
+            7,
+            9,
+            12,
+            21
+          ],
+          "cube_bases": [
+            459,
+            194
+          ],
+          "scale": 1,
+          "K": 89401195,
+          "factorization": [
+            [
+              5,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              53,
+              1
+            ],
+            [
+              25951,
+              1
+            ]
+          ],
+          "allocations": 576,
+          "local_steps": [
+            [
+              2,
+              40
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              695183692320,
+              1,
+              3
+            ],
+            [
+              695183692320,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              357604780
+            ],
+            [
+              357604780,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            10,
+            14,
+            15,
+            21
+          ],
+          "cube_bases": [
+            1177,
+            1151
+          ],
+          "scale": 1,
+          "K": 105686282,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              37,
+              1
+            ],
+            [
+              61,
+              1
+            ],
+            [
+              1801,
+              1
+            ]
+          ],
+          "allocations": 1536,
+          "local_steps": [
+            [
+              2,
+              160
+            ],
+            [
+              3,
+              64
+            ],
+            [
+              5,
+              48
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              12840883263,
+              1,
+              3
+            ],
+            [
+              12840883263,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              52843141
+            ],
+            [
+              52843141,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            14,
+            21,
+            23,
+            30
+          ],
+          "cube_bases": [
+            1387,
+            1193
+          ],
+          "scale": 1,
+          "K": 970331546,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              97,
+              1
+            ],
+            [
+              1051,
+              1
+            ],
+            [
+              4759,
+              1
+            ]
+          ],
+          "allocations": 384,
+          "local_steps": [
+            [
+              2,
+              48
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              117895282839,
+              1,
+              3
+            ],
+            [
+              117895282839,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              485165773
+            ],
+            [
+              485165773,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            12,
+            21,
+            35,
+            47
+          ],
+          "cube_bases": [
+            2587,
+            1664
+          ],
+          "scale": 1,
+          "K": 12706233059,
+          "factorization": [
+            [
+              13,
+              3
+            ],
+            [
+              71,
+              1
+            ],
+            [
+              81457,
+              1
+            ]
+          ],
+          "allocations": 288,
+          "local_steps": [
+            [
+              2,
+              32
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              98803668266784,
+              1,
+              3
+            ],
+            [
+              98803668266784,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              23133788
+            ],
+            [
+              23133788,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            7,
+            15,
+            42,
+            53
+          ],
+          "cube_bases": [
+            20035,
+            20012
+          ],
+          "scale": 1,
+          "K": 27664901147,
+          "factorization": [
+            [
+              13,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              37,
+              1
+            ],
+            [
+              2500669,
+              1
+            ]
+          ],
+          "allocations": 1152,
+          "local_steps": [
+            [
+              2,
+              80
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              215122271319072,
+              1,
+              3
+            ],
+            [
+              215122271319072,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              110659604588
+            ],
+            [
+              110659604588,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            7,
+            21,
+            27,
+            64
+          ],
+          "cube_bases": [
+            8131,
+            7766
+          ],
+          "scale": 1,
+          "K": 69192780995,
+          "factorization": [
+            [
+              5,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              73,
+              1
+            ],
+            [
+              14582251,
+              1
+            ]
+          ],
+          "allocations": 1152,
+          "local_steps": [
+            [
+              2,
+              96
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              37,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              538043065017120,
+              1,
+              3
+            ],
+            [
+              538043065017120,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              276771123980
+            ],
+            [
+              276771123980,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            33,
+            43,
+            56,
+            63
+          ],
+          "cube_bases": [
+            4699,
+            1406
+          ],
+          "scale": 1,
+          "K": 100977312683,
+          "factorization": [
+            [
+              13,
+              1
+            ],
+            [
+              37,
+              3
+            ],
+            [
+              89,
+              1
+            ],
+            [
+              1723,
+              1
+            ]
+          ],
+          "allocations": 1152,
+          "local_steps": [
+            [
+              2,
+              72
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              37,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              785199583423008,
+              1,
+              3
+            ],
+            [
+              785199583423008,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              7974044
+            ],
+            [
+              7974044,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            23,
+            49,
+            54,
+            63
+          ],
+          "cube_bases": [
+            13603,
+            13418
+          ],
+          "scale": 1,
+          "K": 101307736595,
+          "factorization": [
+            [
+              5,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              37,
+              1
+            ],
+            [
+              3079,
+              1
+            ],
+            [
+              13681,
+              1
+            ]
+          ],
+          "allocations": 4608,
+          "local_steps": [
+            [
+              2,
+              256
+            ],
+            [
+              3,
+              32
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              31,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              787768959762720,
+              1,
+              3
+            ],
+            [
+              787768959762720,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              405230946380
+            ],
+            [
+              405230946380,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            14,
+            21,
+            60,
+            71
+          ],
+          "cube_bases": [
+            11509,
+            11051
+          ],
+          "scale": 1,
+          "K": 174849579578,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              229,
+              1
+            ],
+            [
+              1597,
+              1
+            ],
+            [
+              239053,
+              1
+            ]
+          ],
+          "allocations": 384,
+          "local_steps": [
+            [
+              2,
+              40
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              21244223918727,
+              1,
+              3
+            ],
+            [
+              21244223918727,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              87424789789
+            ],
+            [
+              87424789789,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            7,
+            15,
+            21,
+            78
+          ],
+          "cube_bases": [
+            15646,
+            15333
+          ],
+          "scale": 1,
+          "K": 225296875099,
+          "factorization": [
+            [
+              73,
+              1
+            ],
+            [
+              199,
+              1
+            ],
+            [
+              313,
+              1
+            ],
+            [
+              49549,
+              1
+            ]
+          ],
+          "allocations": 2304,
+          "local_steps": [
+            [
+              2,
+              160
+            ],
+            [
+              3,
+              32
+            ],
+            [
+              5,
+              24
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              1751908500769824,
+              1,
+              3
+            ],
+            [
+              1751908500769824,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              901187500396
+            ],
+            [
+              901187500396,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            7,
+            15,
+            56,
+            78
+          ],
+          "cube_bases": [
+            10621,
+            9803
+          ],
+          "scale": 1,
+          "K": 256052088434,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              337,
+              1
+            ],
+            [
+              409,
+              1
+            ],
+            [
+              928849,
+              1
+            ]
+          ],
+          "allocations": 384,
+          "local_steps": [
+            [
+              2,
+              128
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              31110328744731,
+              1,
+              3
+            ],
+            [
+              31110328744731,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              128026044217
+            ],
+            [
+              128026044217,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            7,
+            18,
+            69,
+            77
+          ],
+          "cube_bases": [
+            16300,
+            15893
+          ],
+          "scale": 1,
+          "K": 316374673043,
+          "factorization": [
+            [
+              11,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              37,
+              1
+            ],
+            [
+              439,
+              1
+            ],
+            [
+              136207,
+              1
+            ]
+          ],
+          "allocations": 4608,
+          "local_steps": [
+            [
+              2,
+              224
+            ],
+            [
+              3,
+              28
+            ],
+            [
+              5,
+              26
+            ],
+            [
+              7,
+              16
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              2460129457582368,
+              1,
+              3
+            ],
+            [
+              2460129457582368,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              1265498692172
+            ],
+            [
+              1265498692172,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            17,
+            21,
+            55,
+            84
+          ],
+          "cube_bases": [
+            20707,
+            20408
+          ],
+          "scale": 1,
+          "K": 379088575931,
+          "factorization": [
+            [
+              13,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              8713,
+              1
+            ],
+            [
+              145513,
+              1
+            ]
+          ],
+          "allocations": 1152,
+          "local_steps": [
+            [
+              2,
+              128
+            ],
+            [
+              3,
+              32
+            ],
+            [
+              5,
+              24
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              37,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              2947792766439456,
+              1,
+              3
+            ],
+            [
+              2947792766439456,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              1516354303724
+            ],
+            [
+              1516354303724,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            3,
+            35,
+            57,
+            84
+          ],
+          "cube_bases": [
+            7291,
+            528
+          ],
+          "scale": 1,
+          "K": 387432745219,
+          "factorization": [
+            [
+              13,
+              2
+            ],
+            [
+              61,
+              1
+            ],
+            [
+              5557,
+              1
+            ],
+            [
+              6763,
+              1
+            ]
+          ],
+          "allocations": 2304,
+          "local_steps": [
+            [
+              2,
+              144
+            ],
+            [
+              3,
+              28
+            ],
+            [
+              5,
+              24
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              3012677026822944,
+              1,
+              3
+            ],
+            [
+              3012677026822944,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              1549730980876
+            ],
+            [
+              1549730980876,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            15,
+            43,
+            56,
+            84
+          ],
+          "cube_bases": [
+            70585,
+            70559
+          ],
+          "scale": 1,
+          "K": 388471764746,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              61,
+              1
+            ],
+            [
+              5281,
+              1
+            ],
+            [
+              46381,
+              1
+            ]
+          ],
+          "allocations": 1536,
+          "local_steps": [
+            [
+              2,
+              160
+            ],
+            [
+              3,
+              28
+            ],
+            [
+              5,
+              24
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              47199319416639,
+              1,
+              3
+            ],
+            [
+              47199319416639,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              194235882373
+            ],
+            [
+              194235882373,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            49,
+            53,
+            63,
+            93
+          ],
+          "cube_bases": [
+            9073,
+            1109
+          ],
+          "scale": 1,
+          "K": 745519333988,
+          "factorization": [
+            [
+              2,
+              2
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              181,
+              1
+            ],
+            [
+              7200859,
+              1
+            ]
+          ],
+          "allocations": 384,
+          "local_steps": [
+            [
+              2,
+              72
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              90580599079542,
+              1,
+              3
+            ],
+            [
+              90580599079542,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              372759666994
+            ],
+            [
+              372759666994,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            42,
+            58,
+            75,
+            98
+          ],
+          "cube_bases": [
+            50878,
+            50735
+          ],
+          "scale": 1,
+          "K": 1107378620777,
+          "factorization": [
+            [
+              11,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              97,
+              1
+            ],
+            [
+              6679,
+              1
+            ],
+            [
+              11953,
+              1
+            ]
+          ],
+          "allocations": 4608,
+          "local_steps": [
+            [
+              2,
+              704
+            ],
+            [
+              3,
+              88
+            ],
+            [
+              5,
+              66
+            ],
+            [
+              7,
+              30
+            ],
+            [
+              11,
+              22
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              43,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              8610976155161952,
+              1,
+              3
+            ],
+            [
+              8610976155161952,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              4429514483108
+            ],
+            [
+              4429514483108,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            7,
+            12,
+            43,
+            105
+          ],
+          "cube_bases": [
+            11818,
+            6725
+          ],
+          "scale": 1,
+          "K": 1346420107307,
+          "factorization": [
+            [
+              11,
+              1
+            ],
+            [
+              73,
+              1
+            ],
+            [
+              463,
+              1
+            ],
+            [
+              3621463,
+              1
+            ]
+          ],
+          "allocations": 1152,
+          "local_steps": [
+            [
+              2,
+              96
+            ],
+            [
+              3,
+              40
+            ],
+            [
+              5,
+              30
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              11,
+              10
+            ],
+            [
+              13,
+              8
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              37,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              10469762754419232,
+              1,
+              3
+            ],
+            [
+              10469762754419232,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              5385680429228
+            ],
+            [
+              5385680429228,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            2,
+            33,
+            49,
+            105
+          ],
+          "cube_bases": [
+            39019,
+            38720
+          ],
+          "scale": 1,
+          "K": 1355228395859,
+          "factorization": [
+            [
+              13,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              79,
+              1
+            ],
+            [
+              57373879,
+              1
+            ]
+          ],
+          "allocations": 1152,
+          "local_steps": [
+            [
+              2,
+              64
+            ],
+            [
+              3,
+              14
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              10538256006199584,
+              1,
+              3
+            ],
+            [
+              10538256006199584,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              5420913583436
+            ],
+            [
+              5420913583436,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            14,
+            18,
+            74,
+            105
+          ],
+          "cube_bases": [
+            11545,
+            3254
+          ],
+          "scale": 1,
+          "K": 1504343672561,
+          "factorization": [
+            [
+              8291,
+              1
+            ],
+            [
+              181442971,
+              1
+            ]
+          ],
+          "allocations": 72,
+          "local_steps": [
+            [
+              2,
+              20
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              37,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              11697776397834336,
+              1,
+              3
+            ],
+            [
+              11697776397834336,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              6017374690244
+            ],
+            [
+              6017374690244,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            62,
+            63,
+            73,
+            105
+          ],
+          "cube_bases": [
+            12643,
+            7430
+          ],
+          "scale": 1,
+          "K": 1610753604707,
+          "factorization": [
+            [
+              13,
+              1
+            ],
+            [
+              401,
+              1
+            ],
+            [
+              10009,
+              1
+            ],
+            [
+              30871,
+              1
+            ]
+          ],
+          "allocations": 1152,
+          "local_steps": [
+            [
+              2,
+              80
+            ],
+            [
+              3,
+              16
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              12525220030201632,
+              1,
+              3
+            ],
+            [
+              12525220030201632,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              6443014418828
+            ],
+            [
+              6443014418828,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            30,
+            70,
+            84,
+            103
+          ],
+          "cube_bases": [
+            92401,
+            92336
+          ],
+          "scale": 1,
+          "K": 1663728328145,
+          "factorization": [
+            [
+              5,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              79,
+              1
+            ],
+            [
+              103,
+              1
+            ],
+            [
+              3145609,
+              1
+            ]
+          ],
+          "allocations": 4608,
+          "local_steps": [
+            [
+              2,
+              640
+            ],
+            [
+              3,
+              72
+            ],
+            [
+              5,
+              32
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              13,
+              8
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              12937151479655520,
+              1,
+              3
+            ],
+            [
+              12937151479655520,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              6654913312580
+            ],
+            [
+              6654913312580,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            7,
+            71,
+            90,
+            105
+          ],
+          "cube_bases": [
+            15772,
+            12437
+          ],
+          "scale": 1,
+          "K": 1999637042195,
+          "factorization": [
+            [
+              5,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              29,
+              1
+            ],
+            [
+              46122409,
+              1
+            ]
+          ],
+          "allocations": 1152,
+          "local_steps": [
+            [
+              2,
+              128
+            ],
+            [
+              3,
+              40
+            ],
+            [
+              5,
+              24
+            ],
+            [
+              7,
+              10
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              15549177640108320,
+              1,
+              3
+            ],
+            [
+              15549177640108320,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              7998548168780
+            ],
+            [
+              7998548168780,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            33,
+            63,
+            98,
+            102
+          ],
+          "cube_bases": [
+            29773,
+            28971
+          ],
+          "scale": 1,
+          "K": 2075819770306,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              401,
+              1
+            ],
+            [
+              1009,
+              1
+            ],
+            [
+              1291,
+              1
+            ],
+            [
+              1987,
+              1
+            ]
+          ],
+          "allocations": 768,
+          "local_steps": [
+            [
+              2,
+              192
+            ],
+            [
+              3,
+              64
+            ],
+            [
+              5,
+              56
+            ],
+            [
+              7,
+              16
+            ],
+            [
+              13,
+              12
+            ],
+            [
+              17,
+              8
+            ],
+            [
+              19,
+              4
+            ],
+            [
+              37,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              252212102092179,
+              1,
+              3
+            ],
+            [
+              252212102092179,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              1037909885153
+            ],
+            [
+              1037909885153,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            63,
+            85,
+            88,
+            105
+          ],
+          "cube_bases": [
+            43075,
+            42668
+          ],
+          "scale": 1,
+          "K": 2244172745243,
+          "factorization": [
+            [
+              11,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              37,
+              1
+            ],
+            [
+              3259,
+              1
+            ],
+            [
+              130147,
+              1
+            ]
+          ],
+          "allocations": 4608,
+          "local_steps": [
+            [
+              2,
+              288
+            ],
+            [
+              3,
+              28
+            ],
+            [
+              5,
+              26
+            ],
+            [
+              7,
+              18
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              37,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              17450687267009568,
+              1,
+              3
+            ],
+            [
+              17450687267009568,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              8976690980972
+            ],
+            [
+              8976690980972,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            16,
+            21,
+            63,
+            114
+          ],
+          "cube_bases": [
+            13171,
+            3009
+          ],
+          "scale": 1,
+          "K": 2257598669482,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              5081,
+              1
+            ],
+            [
+              17089297,
+              1
+            ]
+          ],
+          "allocations": 192,
+          "local_steps": [
+            [
+              2,
+              32
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              43,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              274298238342063,
+              1,
+              3
+            ],
+            [
+              274298238342063,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              1128799334741
+            ],
+            [
+              1128799334741,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            42,
+            56,
+            81,
+            120
+          ],
+          "cube_bases": [
+            25218,
+            23351
+          ],
+          "scale": 1,
+          "K": 3304743547681,
+          "factorization": [
+            [
+              1867,
+              1
+            ],
+            [
+              37447,
+              1
+            ],
+            [
+              47269,
+              1
+            ]
+          ],
+          "allocations": 576,
+          "local_steps": [
+            [
+              2,
+              84
+            ],
+            [
+              3,
+              22
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              25697685826767456,
+              1,
+              3
+            ],
+            [
+              25697685826767456,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              13218974190724
+            ],
+            [
+              13218974190724,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            2,
+            12,
+            35,
+            126
+          ],
+          "cube_bases": [
+            52378,
+            51887
+          ],
+          "scale": 1,
+          "K": 4003345393049,
+          "factorization": [
+            [
+              491,
+              1
+            ],
+            [
+              41047,
+              1
+            ],
+            [
+              198637,
+              1
+            ]
+          ],
+          "allocations": 288,
+          "local_steps": [
+            [
+              2,
+              44
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              31130013776349024,
+              1,
+              3
+            ],
+            [
+              31130013776349024,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              16013381572196
+            ],
+            [
+              16013381572196,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            4,
+            21,
+            70,
+            126
+          ],
+          "cube_bases": [
+            49408,
+            48839
+          ],
+          "scale": 1,
+          "K": 4119238911593,
+          "factorization": [
+            [
+              13,
+              1
+            ],
+            [
+              569,
+              1
+            ],
+            [
+              556879669,
+              1
+            ]
+          ],
+          "allocations": 288,
+          "local_steps": [
+            [
+              2,
+              40
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              7,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              32031201776547168,
+              1,
+              3
+            ],
+            [
+              32031201776547168,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              16476955646372
+            ],
+            [
+              16476955646372,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            42,
+            66,
+            73,
+            126
+          ],
+          "cube_bases": [
+            18937,
+            13662
+          ],
+          "scale": 1,
+          "K": 4240981349425,
+          "factorization": [
+            [
+              5,
+              2
+            ],
+            [
+              211,
+              1
+            ],
+            [
+              803977507,
+              1
+            ]
+          ],
+          "allocations": 288,
+          "local_steps": [
+            [
+              2,
+              76
+            ],
+            [
+              3,
+              18
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              31,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              32977870973128800,
+              1,
+              3
+            ],
+            [
+              32977870973128800,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              16963925397700
+            ],
+            [
+              16963925397700,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            21,
+            66,
+            86,
+            126
+          ],
+          "cube_bases": [
+            186561,
+            186518
+          ],
+          "scale": 1,
+          "K": 4488811092649,
+          "factorization": [
+            [
+              13,
+              1
+            ],
+            [
+              43,
+              1
+            ],
+            [
+              73,
+              1
+            ],
+            [
+              97,
+              1
+            ],
+            [
+              1134031,
+              1
+            ]
+          ],
+          "allocations": 9216,
+          "local_steps": [
+            [
+              2,
+              1344
+            ],
+            [
+              3,
+              288
+            ],
+            [
+              5,
+              218
+            ],
+            [
+              7,
+              50
+            ],
+            [
+              13,
+              8
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              34904995056438624,
+              1,
+              3
+            ],
+            [
+              34904995056438624,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              17955244370596
+            ],
+            [
+              17955244370596,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            6,
+            98,
+            105,
+            120
+          ],
+          "cube_bases": [
+            17481,
+            5066
+          ],
+          "scale": 1,
+          "K": 5211922068145,
+          "factorization": [
+            [
+              5,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              191,
+              1
+            ],
+            [
+              5197,
+              1
+            ],
+            [
+              80779,
+              1
+            ]
+          ],
+          "allocations": 2304,
+          "local_steps": [
+            [
+              2,
+              336
+            ],
+            [
+              3,
+              70
+            ],
+            [
+              5,
+              12
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              40527906001895520,
+              1,
+              3
+            ],
+            [
+              40527906001895520,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              20847688272580
+            ],
+            [
+              20847688272580,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            42,
+            96,
+            97,
+            126
+          ],
+          "cube_bases": [
+            18057,
+            6422
+          ],
+          "scale": 1,
+          "K": 5622722967745,
+          "factorization": [
+            [
+              5,
+              1
+            ],
+            [
+              13,
+              3
+            ],
+            [
+              179,
+              1
+            ],
+            [
+              229,
+              1
+            ],
+            [
+              12487,
+              1
+            ]
+          ],
+          "allocations": 2304,
+          "local_steps": [
+            [
+              2,
+              320
+            ],
+            [
+              3,
+              64
+            ],
+            [
+              5,
+              16
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              43722293797185120,
+              1,
+              3
+            ],
+            [
+              43722293797185120,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              10237092340
+            ],
+            [
+              10237092340,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            77,
+            84,
+            87,
+            135
+          ],
+          "cube_bases": [
+            19195,
+            2946
+          ],
+          "scale": 1,
+          "K": 7046791753339,
+          "factorization": [
+            [
+              13,
+              1
+            ],
+            [
+              499,
+              1
+            ],
+            [
+              16249,
+              1
+            ],
+            [
+              66853,
+              1
+            ]
+          ],
+          "allocations": 2304,
+          "local_steps": [
+            [
+              2,
+              144
+            ],
+            [
+              3,
+              32
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              54795852673964064,
+              1,
+              3
+            ],
+            [
+              54795852673964064,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              28187167013356
+            ],
+            [
+              28187167013356,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            42,
+            54,
+            110,
+            133
+          ],
+          "cube_bases": [
+            130846,
+            130703
+          ],
+          "scale": 1,
+          "K": 7336745796809,
+          "factorization": [
+            [
+              11,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              51305914663,
+              1
+            ]
+          ],
+          "allocations": 288,
+          "local_steps": [
+            [
+              2,
+              44
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              13,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              57050535315986784,
+              1,
+              3
+            ],
+            [
+              57050535315986784,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              29346983187236
+            ],
+            [
+              29346983187236,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            21,
+            63,
+            109,
+            134
+          ],
+          "cube_bases": [
+            114724,
+            114533
+          ],
+          "scale": 1,
+          "K": 7529045837987,
+          "factorization": [
+            [
+              37,
+              1
+            ],
+            [
+              73,
+              1
+            ],
+            [
+              191,
+              1
+            ],
+            [
+              14594257,
+              1
+            ]
+          ],
+          "allocations": 1152,
+          "local_steps": [
+            [
+              2,
+              128
+            ],
+            [
+              3,
+              64
+            ],
+            [
+              5,
+              48
+            ],
+            [
+              7,
+              16
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              19,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              58545860436186912,
+              1,
+              3
+            ],
+            [
+              58545860436186912,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              30116183351948
+            ],
+            [
+              30116183351948,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            7,
+            49,
+            96,
+            144
+          ],
+          "cube_bases": [
+            21865,
+            9047
+          ],
+          "scale": 1,
+          "K": 9712699642802,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              29,
+              1
+            ],
+            [
+              757739089,
+              1
+            ]
+          ],
+          "allocations": 384,
+          "local_steps": [
+            [
+              2,
+              64
+            ],
+            [
+              3,
+              32
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              13,
+              4
+            ],
+            [
+              17,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              1180093006600443,
+              1,
+              3
+            ],
+            [
+              1180093006600443,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              4856349821401
+            ],
+            [
+              4856349821401,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        },
+        {
+          "terms": [
+            6,
+            112,
+            133,
+            144
+          ],
+          "cube_bases": [
+            36313,
+            31568
+          ],
+          "scale": 1,
+          "K": 16424824033865,
+          "factorization": [
+            [
+              5,
+              1
+            ],
+            [
+              13,
+              1
+            ],
+            [
+              19,
+              1
+            ],
+            [
+              73,
+              1
+            ],
+            [
+              181,
+              1
+            ],
+            [
+              1006543,
+              1
+            ]
+          ],
+          "allocations": 18432,
+          "local_steps": [
+            [
+              2,
+              2496
+            ],
+            [
+              3,
+              240
+            ],
+            [
+              5,
+              60
+            ],
+            [
+              7,
+              38
+            ],
+            [
+              13,
+              16
+            ],
+            [
+              19,
+              8
+            ],
+            [
+              37,
+              2
+            ]
+          ],
+          "locally_remaining": [
+            [
+              2,
+              127719431687334240,
+              1,
+              3
+            ],
+            [
+              127719431687334240,
+              2,
+              3,
+              1
+            ]
+          ],
+          "cubic_classes": [
+            [
+              2,
+              65699296135460
+            ],
+            [
+              65699296135460,
+              2
+            ]
+          ],
+          "cubic_grouping_exclusions": 2,
+          "cubic_survivors": [],
+          "quadratic_product_classes": [],
+          "survivors": []
+        }
+      ],
+      "remaining": 0
+    }
+  ],
+  "cubic_constants_1_2": [
+    [
+      1,
+      0,
+      0,
+      3
+    ],
+    [
+      2,
+      0,
+      0,
+      2
+    ]
+  ],
+  "quadratic_product_rank_zero": [
+    [
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      3,
+      0,
+      0,
+      4
+    ],
+    [
+      7,
+      0,
+      0,
+      2
+    ],
+    [
+      13,
+      0,
+      0,
+      2
+    ],
+    [
+      31,
+      0,
+      0,
+      2
+    ],
+    [
+      37,
+      0,
+      0,
+      2
+    ]
+  ],
+  "quadratic_product_construction": {
+    "d": 9792133,
+    "starting_ratio": [
+      43,
+      42
+    ],
+    "elliptic_point_order": 0,
+    "witnesses": [
+      {
+        "multiple": 1,
+        "F": "43",
+        "A": "42",
+        "Z": "1",
+        "difference_mod_504": 1,
+        "difference_at_exceptional_primes": {
+          "7": 1,
+          "13": 0,
+          "31": 29
+        },
+        "integral_local_four_sixths_certified": true
+      },
+      {
+        "multiple": 3,
+        "F": "5620234321342494",
+        "A": "5236808787377621",
+        "Z": "16345052997402189784626058129",
+        "difference_mod_504": 503,
+        "difference_at_exceptional_primes": {
+          "7": 6,
+          "13": 0,
+          "31": 24
+        },
+        "integral_local_four_sixths_certified": false
+      },
+      {
+        "multiple": 5,
+        "F": "93785289978957338514605718802314652269391829",
+        "A": "83346523325606905974033569314682696892658446",
+        "Z": "4366737791752657109012378198773521393243939261600402981521546624672968949839959200689",
+        "difference_mod_504": 1,
+        "difference_at_exceptional_primes": {
+          "7": 1,
+          "13": 0,
+          "31": 1
+        },
+        "integral_local_four_sixths_certified": true
+      }
+    ],
+    "smooth_local_exceptions_through_449": {
+      "7": [
+        0,
+        5,
+        6
+      ],
+      "13": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "31": [
+        0
+      ]
+    },
+    "starting_difference": 832331305,
+    "starting_difference_search": {
+      "max_denominator": 49,
+      "impossible_denominator_primes": [
+        2,
+        3,
+        7,
+        31
+      ],
+      "denominator_checks": [
+        [
+          1,
+          30,
+          449
+        ],
+        [
+          5,
+          153,
+          11337
+        ],
+        [
+          11,
+          337,
+          54855
+        ],
+        [
+          13,
+          398,
+          76567
+        ],
+        [
+          17,
+          521,
+          131000
+        ],
+        [
+          19,
+          582,
+          163576
+        ],
+        [
+          23,
+          705,
+          239793
+        ],
+        [
+          25,
+          766,
+          283223
+        ],
+        [
+          29,
+          889,
+          381216
+        ],
+        [
+          37,
+          1134,
+          620428
+        ],
+        [
+          41,
+          1257,
+          761974
+        ],
+        [
+          43,
+          1318,
+          837979
+        ],
+        [
+          47,
+          1441,
+          1001304
+        ]
+      ]
+    }
+  }
+}
