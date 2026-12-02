@@ -43,6 +43,7 @@
 - [双方向反向平方种子与两参数割线](geometry/reverse_orbit_secants.md)
 - [真实平方的立方余数入口、勾股条件与割线反解](geometry/reverse_square_fibres.md)
 - [正立方余数的高斯–Eisenstein 联合下降](descent/joint_gaussian_eisenstein_cubes.md)
+- [固定 57:88 的全尺度分支与双立方恒等式](descent/fixed_right_scale_branches.md)
 - [把联合数环相位前置的双向生成](geometry/bidirectional_norm_phase_generation.md)
 - [高斯相位的射影下降、倍点周期和同余构造](geometry/projective_gaussian_feedback.md)
 - [勾股分支的五个立方类与后三项反向生成](geometry/pythagorean_cube_class_complements.md)

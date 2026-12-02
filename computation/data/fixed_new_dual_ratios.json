@@ -1,0 +1,104 @@
+[
+  {
+    "F_min": 1,
+    "F_max": 1000000,
+    "ratio": [
+      286,
+      591
+    ],
+    "scale_multiple": 7,
+    "branches": [
+      {
+        "mask": 0,
+        "enabled": 1,
+        "scales": 81,
+        "F_choices": 17714,
+        "positive": 96585,
+        "after_pair_moduli": 1204,
+        "exact_last_targets": 0,
+        "hits": 0
+      },
+      {
+        "mask": 1,
+        "enabled": 1,
+        "scales": 80,
+        "F_choices": 141801,
+        "positive": 854619,
+        "after_pair_moduli": 10867,
+        "exact_last_targets": 7,
+        "hits": 0
+      },
+      {
+        "mask": 2,
+        "enabled": 1,
+        "scales": 40,
+        "F_choices": 717860,
+        "positive": 3995161,
+        "after_pair_moduli": 51140,
+        "exact_last_targets": 12,
+        "hits": 0
+      },
+      {
+        "mask": 3,
+        "enabled": 1,
+        "scales": 40,
+        "F_choices": 5600738,
+        "positive": 34643982,
+        "after_pair_moduli": 431473,
+        "exact_last_targets": 97,
+        "hits": 0
+      }
+    ]
+  },
+  {
+    "F_min": 1,
+    "F_max": 1000000,
+    "ratio": [
+      233,
+      690
+    ],
+    "scale_multiple": 7,
+    "branches": [
+      {
+        "mask": 0,
+        "enabled": 1,
+        "scales": 69,
+        "F_choices": 15222,
+        "positive": 82979,
+        "after_pair_moduli": 1132,
+        "exact_last_targets": 0,
+        "hits": 0
+      },
+      {
+        "mask": 1,
+        "enabled": 1,
+        "scales": 69,
+        "F_choices": 121684,
+        "positive": 733330,
+        "after_pair_moduli": 10216,
+        "exact_last_targets": 25,
+        "hits": 0
+      },
+      {
+        "mask": 2,
+        "enabled": 1,
+        "scales": 34,
+        "F_choices": 615912,
+        "positive": 3427830,
+        "after_pair_moduli": 48034,
+        "exact_last_targets": 20,
+        "hits": 0
+      },
+      {
+        "mask": 3,
+        "enabled": 1,
+        "scales": 34,
+        "F_choices": 4786460,
+        "positive": 29634064,
+        "after_pair_moduli": 403161,
+        "exact_last_targets": 194,
+        "hits": 0
+      }
+    ]
+  }
+]
