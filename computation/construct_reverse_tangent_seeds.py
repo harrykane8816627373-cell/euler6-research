@@ -111,14 +111,14 @@ def tangent_obstruction_mod_9():
     return rows
 
 
-def secant_projection(point, left, right):
-    """Use the secant to the first tangent point and the second with its last two entries swapped."""
+def secant_projection(point, left, right, permutation=(0,2,1)):
+    """Use the secant to the first tangent point and a permutation of the second."""
     d,n = tangent_projection(point,*left)
     e,m = tangent_projection(point,*right)
     if not d or not e:
         return 0,()
     a = tuple(x*e for x in n)
-    b = tuple(m[i]*d for i in (0,2,1))
+    b = tuple(m[i]*d for i in permutation)
     direction = tuple(v-u for u,v in zip(a,b))
     L = sum(x**3 for x in direction)
     if not L:

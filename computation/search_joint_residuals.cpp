@@ -1,7 +1,9 @@
 #include <array>
 #include <algorithm>
+#include <cmath>
 #include <cstdint>
 #include <iostream>
+#include <numeric>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -109,9 +111,111 @@ void enumerate(int low, int high) {
               << ",\"emitted\":" << emitted << "}\n";
 }
 
+void enumerate_ratio(int f, int a, int denominator_bound) {
+    if (f <= a || a <= 0 || a % 42 || std::gcd(f, a) != 1 ||
+        denominator_bound < 1 || std::int64_t(f) * denominator_bound > 20000)
+        throw std::invalid_argument("require coprime F > A > 0, 42 dividing A, and 1 <= Q with F*Q <= 20000");
+    auto high = f * denominator_bound;
+    std::vector<Wide> powers(high + 1);
+    for (int n = 1; n <= high; ++n) powers[n] = sixth(n);
+    const LocalTest local;
+    Integer tested = 0, emitted = 0;
+    for (int q = 1; q <= denominator_bound; ++q) {
+        if (std::gcd(q, 42*31) != 1) continue;
+        int F = q*f, A = q*a;
+        auto difference = powers[F] - powers[A];
+        for (int b = 42; b < F && powers[b] < difference; b += 42) {
+            auto after_b = difference - powers[b];
+            for (int c = 1; c < F && powers[c] < after_b; ++c) {
+                if ((c % 42 == 0 && c < b) || std::gcd(std::gcd(b, c), q) != 1) continue;
+                ++tested;
+                auto R = after_b - powers[c];
+                bool passes = true;
+                for (int p : primes) {
+                    if (!local.passes(R, p)) {
+                        passes = false;
+                        break;
+                    }
+                }
+                if (!passes) continue;
+                ++emitted;
+                std::cout << q << ',' << b << ',' << c << ',' << decimal(R) << '\n';
+            }
+        }
+    }
+    std::cerr << "{\"F\":" << f << ",\"A\":" << a << ",\"denominator_bound\":" << denominator_bound
+              << ",\"tested\":" << tested << ",\"emitted\":" << emitted << "}\n";
+}
+
+void enumerate_cube_anchors(int high) {
+    if (high < 2 || high > 20000)
+        throw std::invalid_argument("require 2 <= MAX <= 20000");
+    constexpr std::array<int, 10> cube_primes{13,19,31,37,43,61,67,73,79,97};
+    std::array<std::array<bool, 100>, cube_primes.size()> allowed{};
+    for (std::size_t j = 0; j < cube_primes.size(); ++j) {
+        int p = cube_primes[j];
+        for (int u = 0; u < p; ++u) allowed[j][(u*u*u) % p] = true;
+    }
+    std::vector<Wide> powers(high + 1);
+    std::vector<int> masks(high + 1);
+    for (int n = 1; n <= high; ++n) {
+        powers[n] = sixth(n);
+        masks[n] = unit_mask(n);
+    }
+    auto cube = [](Integer n) { return Wide(n)*n*n; };
+    Integer tested = 0, after_moduli = 0, emitted = 0;
+    for (int F = 2; F <= high; ++F) {
+        if (masks[F] != 7) continue;
+        std::vector<int> values;
+        for (int n = 1; n < F; ++n) {
+            if ((masks[n] & 1) && powers[n] % 64 != powers[F] % 64) continue;
+            if ((masks[n] & 2) && powers[n] % 729 != powers[F] % 729) continue;
+            if ((masks[n] & 4) && powers[n] % 117649 != powers[F] % 117649) continue;
+            values.push_back(n);
+        }
+        for (std::size_t i = 0; i < values.size(); ++i) {
+            int A = values[i];
+            auto difference = powers[F] - powers[A];
+            for (std::size_t k = i; k < values.size(); ++k) {
+                int B = values[k];
+                if (powers[B] >= difference) break;
+                if ((masks[A] & masks[B]) || std::gcd(std::gcd(F,A),B) != 1) continue;
+                ++tested;
+                auto R = difference - powers[B];
+                bool passes = true;
+                for (std::size_t j = 0; j < cube_primes.size(); ++j) {
+                    if (!allowed[j][R % cube_primes[j]]) {
+                        passes = false;
+                        break;
+                    }
+                }
+                if (!passes) continue;
+                ++after_moduli;
+                Integer root = std::cbrt(static_cast<long double>(R));
+                while (cube(root) < R) ++root;
+                while (root && cube(root - 1) >= R) --root;
+                if (cube(root) != R) continue;
+                ++emitted;
+                std::cout << F << ',' << A << ',' << B << ',' << root << '\n';
+            }
+        }
+    }
+    std::cerr << "{\"max_F\":" << high << ",\"tested\":" << tested
+              << ",\"after_cube_moduli\":" << after_moduli << ",\"emitted\":" << emitted << "}\n";
+}
+
 int main(int argc, char** argv) {
     try {
-        if (argc < 2 || argc > 3) throw std::invalid_argument("usage: search_joint_residuals MAX [MIN]");
+        if (argc == 5 && std::string(argv[1]) == "--ratio") {
+            enumerate_ratio(std::stoi(argv[2]), std::stoi(argv[3]), std::stoi(argv[4]));
+            return 0;
+        }
+        if (argc == 3 && std::string(argv[1]) == "--cube-anchor") {
+            enumerate_cube_anchors(std::stoi(argv[2]));
+            return 0;
+        }
+        if (argc < 2 || argc > 3)
+            throw std::invalid_argument("usage: search_joint_residuals MAX [MIN] | --ratio F A Q | --cube-anchor MAX");
         const int high = std::stoi(argv[1]);
         const int low = argc == 3 ? std::stoi(argv[2]) : 2;
         if (low < 2 || high < low || high > 4000)

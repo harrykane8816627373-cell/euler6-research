@@ -1,0 +1,960 @@
+{
+  "outside_both_tangent_planes": [
+    {
+      "coords": [
+        45,
+        24,
+        36,
+        41
+      ],
+      "cubes": [
+        594,
+        992
+      ],
+      "inverse_checks": [
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "target": [
+            1681,
+            594,
+            992
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 37
+        },
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "target": [
+            1681,
+            992,
+            594
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 37
+        },
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "target": [
+            594,
+            1681,
+            992
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "target": [
+            594,
+            992,
+            1681
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "target": [
+            992,
+            1681,
+            594
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "target": [
+            992,
+            594,
+            1681
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "target": [
+            1681,
+            594,
+            992
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "target": [
+            1681,
+            992,
+            594
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 29
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "target": [
+            594,
+            1681,
+            992
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "target": [
+            594,
+            992,
+            1681
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 41
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "target": [
+            992,
+            1681,
+            594
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 29
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "target": [
+            992,
+            594,
+            1681
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 41
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            1681,
+            594,
+            992
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            1681,
+            992,
+            594
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            594,
+            1681,
+            992
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 19
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            594,
+            992,
+            1681
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            992,
+            1681,
+            594
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 29
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            992,
+            594,
+            1681
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "target": [
+            1681,
+            594,
+            992
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 29
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "target": [
+            1681,
+            992,
+            594
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 19
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "target": [
+            594,
+            1681,
+            992
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "target": [
+            594,
+            992,
+            1681
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "target": [
+            992,
+            1681,
+            594
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "target": [
+            992,
+            594,
+            1681
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "target": [
+            1681,
+            594,
+            992
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "target": [
+            1681,
+            992,
+            594
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "target": [
+            594,
+            1681,
+            992
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 29
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "target": [
+            594,
+            992,
+            1681
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "target": [
+            992,
+            1681,
+            594
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 29
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "target": [
+            992,
+            594,
+            1681
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 17
+        }
+      ]
+    },
+    {
+      "coords": [
+        31,
+        15,
+        14,
+        21
+      ],
+      "cubes": [
+        636,
+        807
+      ],
+      "inverse_checks": [
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "target": [
+            441,
+            636,
+            807
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "target": [
+            441,
+            807,
+            636
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "target": [
+            636,
+            441,
+            807
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "target": [
+            636,
+            807,
+            441
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "target": [
+            807,
+            441,
+            636
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            0,
+            2,
+            1
+          ],
+          "target": [
+            807,
+            636,
+            441
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "target": [
+            441,
+            636,
+            807
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "target": [
+            441,
+            807,
+            636
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 29
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "target": [
+            636,
+            441,
+            807
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "target": [
+            636,
+            807,
+            441
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "target": [
+            807,
+            441,
+            636
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 29
+        },
+        {
+          "permutation": [
+            1,
+            0,
+            2
+          ],
+          "target": [
+            807,
+            636,
+            441
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            441,
+            636,
+            807
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            441,
+            807,
+            636
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 19
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            636,
+            441,
+            807
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 7
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            636,
+            807,
+            441
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            807,
+            441,
+            636
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            1,
+            2,
+            0
+          ],
+          "target": [
+            807,
+            636,
+            441
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "target": [
+            441,
+            636,
+            807
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "target": [
+            441,
+            807,
+            636
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 7
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "target": [
+            636,
+            441,
+            807
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "target": [
+            636,
+            807,
+            441
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "target": [
+            807,
+            441,
+            636
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "target": [
+            807,
+            636,
+            441
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 19
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "target": [
+            441,
+            636,
+            807
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 19
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "target": [
+            441,
+            807,
+            636
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 19
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "target": [
+            636,
+            441,
+            807
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "target": [
+            636,
+            807,
+            441
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 19
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "target": [
+            807,
+            441,
+            636
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 11
+        },
+        {
+          "permutation": [
+            2,
+            1,
+            0
+          ],
+          "target": [
+            807,
+            636,
+            441
+          ],
+          "status": "excluded",
+          "degree": 6,
+          "no_projective_root_mod": 19
+        }
+      ]
+    }
+  ],
+  "roundtrip": {
+    "cubic_bases": [
+      "4197847590262521731041953858400991371842487130766184756902085636258352069954135655582410213683902004806954555083511157114569547628561982952166343473/3236494834935240158293491116784490214973309234020179016137353722288878386340011050760517088080883033663537589230334733385712417953186637760457",
+      "13767181325014660860799798346891079480779660802160140928041214388415421682542437602983031174414059886643245047658959773707789118225720212653421947804726468078916532/431069303467646001269700972410446932083639043787948770715858821215882392616167865907602387969928646461300290896209526802120833266700378347706192147787070350787197",
+      "1059088927082773005257511340957585391480080755171115435844934941401508442642650262101394227898257264151383361551493228431722185944531709905651062263832434269471476488/431069303467646001269700972410446932083639043787948770715858821215882392616167865907602387969928646461300290896209526802120833266700378347706192147787070350787197"
+    ],
+    "status": "recovered",
+    "degree": 6,
+    "rational_projective_left_roots": 1,
+    "preimages": [
+      {
+        "left": [
+          "1",
+          "-7"
+        ],
+        "right": [
+          "782322435810559635545952548226430934782773312/9873355018434975770738982085542493428967",
+          "1341124175675245089507347225531024459627611392/9873355018434975770738982085542493428967"
+        ]
+      }
+    ]
+  },
+  "historical_box": {
+    "F_bound": 45,
+    "cube_seeds": 356,
+    "excluded": 2136,
+    "small_prime_certificate": 2136
+  }
+}
