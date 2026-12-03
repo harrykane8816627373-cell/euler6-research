@@ -1,0 +1,2046 @@
+{
+  "counterexamples": [],
+  "mordell_join": {
+    "distinct_square_classes": 28,
+    "left_ratio_height": 1000000,
+    "left_ratio_points_counted_per_pivot": 28,
+    "maximum_positive_multiple_per_anchor": 10,
+    "new_seeds": [],
+    "pair_probes": 183,
+    "pivots": 28,
+    "recovered_input_seeds": 7,
+    "right_points": 183,
+    "right_ratio_height": 1000000,
+    "right_ratio_points": 37,
+    "viable_left_points_counted_per_pivot": 28
+  },
+  "seed_library": [
+    {
+      "bad_square_places_2_3_7": [
+        2,
+        3,
+        7
+      ],
+      "cube_base_factors": {
+        "3": 1,
+        "13": 1,
+        "19": 1,
+        "137": 1
+      },
+      "direct_square": false,
+      "fixed_one_projections": [
+        {
+          "fixed_base": 75,
+          "integral_local_obstructions": [
+            2,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            7
+          ],
+          "residual": 1934676167082904
+        },
+        {
+          "fixed_base": 119,
+          "integral_local_obstructions": [
+            2,
+            3
+          ],
+          "rational_local_obstructions": [
+            2,
+            3
+          ],
+          "residual": 1932014384743248
+        },
+        {
+          "fixed_base": 273,
+          "integral_local_obstructions": [
+            2
+          ],
+          "rational_local_obstructions": [
+            2
+          ],
+          "residual": 1520877460860640
+        },
+        {
+          "fixed_base": 279,
+          "integral_local_obstructions": [
+            2,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            7
+          ],
+          "residual": 1463198301864208
+        }
+      ],
+      "fixed_three_projections": [
+        {
+          "delta": 116264650696782,
+          "factors": {
+            "2": 1,
+            "3": 3,
+            "7": 1,
+            "31": 1,
+            "2551": 1,
+            "4051": 1,
+            "8641": 1
+          },
+          "fixed_bases": [
+            119,
+            273,
+            279
+          ],
+          "left": [
+            "14487621858675308238",
+            "40552407004934193594315466572"
+          ],
+          "moved_base": 75,
+          "prime": 2,
+          "residual": 1046381856271038,
+          "right": [
+            "1311426504976135366/625",
+            "1501941000182747910900572836/15625"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 1049043638610694,
+          "factors": {
+            "2": 1,
+            "37": 1,
+            "57839": 1,
+            "245098729": 1
+          },
+          "fixed_bases": [
+            75,
+            273,
+            279
+          ],
+          "left": [
+            "130720278763639968646",
+            "1100492555709564355302491161636"
+          ],
+          "moved_base": 119,
+          "prime": 2,
+          "residual": 1049043638610694,
+          "right": [
+            "106495763060841822798/14161",
+            "1100492555709564355302491161636/1685159"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 960013519062,
+          "factors": {
+            "2": 1,
+            "3": 3,
+            "13": 3,
+            "37": 1,
+            "61": 1,
+            "67": 1,
+            "199": 1,
+            "409": 1
+          },
+          "fixed_bases": [
+            75,
+            119,
+            279
+          ],
+          "left": [
+            "119626324596796758",
+            "35943412314490396457033916"
+          ],
+          "moved_base": 273,
+          "prime": 2,
+          "residual": 1460180562493302,
+          "right": [
+            "64074748464574/49",
+            "605934225366078262564/343"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 168651080165526,
+          "factors": {
+            "2": 1,
+            "3": 3,
+            "7": 1,
+            "67": 1,
+            "167": 1,
+            "179": 1,
+            "439": 1,
+            "4567": 1
+          },
+          "fixed_bases": [
+            75,
+            119,
+            273
+          ],
+          "left": [
+            "21015442448346029334",
+            "85329560522996032090676570028"
+          ],
+          "moved_base": 279,
+          "prime": 2,
+          "residual": 1517859721489734,
+          "right": [
+            "1902327967240411438/8649",
+            "3160354093444297484839872964/804357"
+          ],
+          "status": "local_obstruction"
+        }
+      ],
+      "fixed_two_projections": [
+        {
+          "fixed_bases": [
+            75,
+            119
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "residual": 1931836406227623
+        },
+        {
+          "fixed_bases": [
+            75,
+            273
+          ],
+          "integral_local_obstructions": [
+            2,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            7
+          ],
+          "residual": 1520699482345015
+        },
+        {
+          "fixed_bases": [
+            75,
+            279
+          ],
+          "integral_local_obstructions": [
+            2,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            7
+          ],
+          "residual": 1463020323348583
+        },
+        {
+          "fixed_bases": [
+            119,
+            273
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            31
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            31
+          ],
+          "residual": 1518037700005359
+        },
+        {
+          "fixed_bases": [
+            119,
+            279
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "residual": 1460358541008927
+        },
+        {
+          "fixed_bases": [
+            273,
+            279
+          ],
+          "integral_local_obstructions": [
+            2,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            7
+          ],
+          "residual": 1049221617126319
+        }
+      ],
+      "seed": [
+        353,
+        75,
+        119,
+        273,
+        279,
+        101517
+      ]
+    },
+    {
+      "bad_square_places_2_3_7": [
+        3,
+        7
+      ],
+      "cube_base_factors": {
+        "125753": 1
+      },
+      "direct_square": false,
+      "fixed_one_projections": [
+        {
+          "fixed_base": 168,
+          "integral_local_obstructions": [
+            3
+          ],
+          "rational_local_obstructions": [
+            3
+          ],
+          "residual": 4390478433492201
+        },
+        {
+          "fixed_base": 232,
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 4257032142855401
+        },
+        {
+          "fixed_base": 294,
+          "integral_local_obstructions": [
+            3
+          ],
+          "rational_local_obstructions": [
+            3
+          ],
+          "residual": 3767182411865769
+        },
+        {
+          "fixed_base": 342,
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 2812826464666281
+        }
+      ],
+      "fixed_three_projections": [
+        {
+          "delta": 2011118004356201,
+          "factors": {
+            "13": 1,
+            "31": 1,
+            "1051": 1,
+            "4967": 1,
+            "955951": 1
+          },
+          "fixed_bases": [
+            232,
+            294,
+            342
+          ],
+          "left": [
+            "329873630664525869025",
+            "4044595627445668504412487152401"
+          ],
+          "moved_base": 168,
+          "prime": 3,
+          "residual": 2011118004356201,
+          "right": [
+            "252904122401805344353/28224",
+            "4044595627445668504412487152401/4741632"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 2941789156369,
+          "factors": {
+            "3": 6,
+            "7": 1,
+            "31": 1,
+            "37": 1,
+            "739": 1,
+            "495799": 1
+          },
+          "fixed_bases": [
+            168,
+            294,
+            342
+          ],
+          "left": [
+            "482526966373425225",
+            "233661332894316283798132347"
+          ],
+          "moved_base": 232,
+          "prime": 3,
+          "residual": 2144564294993001,
+          "right": [
+            "369938811780870857/53824",
+            "233661332894316283798132347/12487168"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 2634414025982633,
+          "factors": {
+            "31": 1,
+            "67": 1,
+            "373": 1,
+            "523": 1,
+            "2053": 1,
+            "3167": 1
+          },
+          "fixed_bases": [
+            168,
+            232,
+            342
+          ],
+          "left": [
+            "432109760611801377825",
+            "6940137260294024939221217612689"
+          ],
+          "moved_base": 294,
+          "prime": 3,
+          "residual": 2634414025982633,
+          "right": [
+            "331285467009394047649/86436",
+            "6940137260294024939221217612689/25412184"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 73240203534329,
+          "factors": {
+            "7": 2,
+            "13": 1,
+            "251": 1,
+            "367": 1,
+            "967": 1,
+            "63247": 1
+          },
+          "fixed_bases": [
+            168,
+            232,
+            294
+          ],
+          "left": [
+            "12013224384718314225",
+            "37548891896249567001570361687"
+          ],
+          "moved_base": 342,
+          "prime": 3,
+          "residual": 3588769973182121,
+          "right": [
+            "9210175315052474737/116964",
+            "37548891896249567001570361687/40001688"
+          ],
+          "status": "local_obstruction"
+        }
+      ],
+      "fixed_two_projections": [
+        {
+          "fixed_bases": [
+            168,
+            232
+          ],
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 4234549068831977
+        },
+        {
+          "fixed_bases": [
+            168,
+            294
+          ],
+          "integral_local_obstructions": [
+            3
+          ],
+          "rational_local_obstructions": [
+            3
+          ],
+          "residual": 3744699337842345
+        },
+        {
+          "fixed_bases": [
+            168,
+            342
+          ],
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 2790343390642857
+        },
+        {
+          "fixed_bases": [
+            232,
+            294
+          ],
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 3611253047205545
+        },
+        {
+          "fixed_bases": [
+            232,
+            342
+          ],
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 2656897100006057
+        },
+        {
+          "fixed_bases": [
+            294,
+            342
+          ],
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 2167047369016425
+        }
+      ],
+      "seed": [
+        405,
+        168,
+        232,
+        294,
+        342,
+        125753
+      ]
+    },
+    {
+      "bad_square_places_2_3_7": [
+        2,
+        3,
+        7
+      ],
+      "cube_base_factors": {
+        "5": 3,
+        "331": 1
+      },
+      "direct_square": false,
+      "fixed_one_projections": [
+        {
+          "fixed_base": 266,
+          "integral_local_obstructions": [
+            3
+          ],
+          "rational_local_obstructions": [
+            3
+          ],
+          "residual": 4754209679249409
+        },
+        {
+          "fixed_base": 287,
+          "integral_local_obstructions": [
+            3
+          ],
+          "rational_local_obstructions": [
+            3
+          ],
+          "residual": 4549598320041216
+        },
+        {
+          "fixed_base": 342,
+          "integral_local_obstructions": [
+            7
+          ],
+          "rational_local_obstructions": [
+            7
+          ],
+          "residual": 3508308291041281
+        },
+        {
+          "fixed_base": 369,
+          "integral_local_obstructions": [
+            2,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            7
+          ],
+          "residual": 2584043185949344
+        }
+      ],
+      "fixed_three_projections": [
+        {
+          "delta": 5247692953711,
+          "factors": {
+            "3": 4,
+            "13": 1,
+            "271": 1,
+            "4153": 1,
+            "358669": 1
+          },
+          "fixed_bases": [
+            287,
+            342,
+            369
+          ],
+          "left": [
+            "903783918952876975",
+            "247844532027852716298043689"
+          ],
+          "moved_base": 266,
+          "prime": 2,
+          "residual": 425063129250591,
+          "right": [
+            "217123295959792625/70756",
+            "247844532027852716298043689/18821096"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 4372739503186,
+          "factors": {
+            "2": 5,
+            "3": 2,
+            "31": 1,
+            "1289": 1,
+            "1549": 1,
+            "35323": 1
+          },
+          "fixed_bases": [
+            266,
+            342,
+            369
+          ],
+          "left": [
+            "753095060936208850",
+            "229450209152680153249807152"
+          ],
+          "moved_base": 287,
+          "prime": 2,
+          "residual": 629674488458784,
+          "right": [
+            "180922096944320750/82369",
+            "229450209152680153249807152/23639903"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 34101316682831,
+          "factors": {
+            "7": 2,
+            "191": 1,
+            "829": 1,
+            "215369029": 1
+          },
+          "fixed_bases": [
+            266,
+            287,
+            369
+          ],
+          "left": [
+            "5873099265700568975",
+            "8140298596519095142151221927"
+          ],
+          "moved_base": 342,
+          "prime": 2,
+          "residual": 1670964517458719,
+          "right": [
+            "1410941977752132625/116964",
+            "8140298596519095142151221927/40001688"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 40550462852354,
+          "factors": {
+            "2": 7,
+            "7": 1,
+            "13": 1,
+            "19": 1,
+            "73": 1,
+            "523": 1,
+            "307147": 1
+          },
+          "fixed_bases": [
+            266,
+            287,
+            342
+          ],
+          "left": [
+            "6983803464746667650",
+            "13154720300321133612826730528"
+          ],
+          "moved_base": 369,
+          "prime": 3,
+          "residual": 2595229622550656,
+          "right": [
+            "1677775400516146750/136161",
+            "13154720300321133612826730528/50243409"
+          ],
+          "status": "local_obstruction"
+        }
+      ],
+      "fixed_two_projections": [
+        {
+          "fixed_bases": [
+            266,
+            287
+          ],
+          "integral_local_obstructions": [
+            3
+          ],
+          "rational_local_obstructions": [
+            3
+          ],
+          "residual": 4195364665400000
+        },
+        {
+          "fixed_bases": [
+            266,
+            342
+          ],
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 3154074636400065
+        },
+        {
+          "fixed_bases": [
+            266,
+            369
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "residual": 2229809531308128
+        },
+        {
+          "fixed_bases": [
+            287,
+            342
+          ],
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 2949463277191872
+        },
+        {
+          "fixed_bases": [
+            287,
+            369
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "residual": 2025198172099935
+        },
+        {
+          "fixed_bases": [
+            342,
+            369
+          ],
+          "integral_local_obstructions": [
+            2,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            7
+          ],
+          "residual": 983908143100000
+        }
+      ],
+      "seed": [
+        415,
+        266,
+        287,
+        342,
+        369,
+        41375
+      ]
+    },
+    {
+      "bad_square_places_2_3_7": [
+        2,
+        3,
+        7
+      ],
+      "cube_base_factors": {
+        "2": 1,
+        "3": 1,
+        "19": 1,
+        "2371": 1
+      },
+      "direct_square": false,
+      "fixed_one_projections": [
+        {
+          "fixed_base": 128,
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 21910226385509217
+        },
+        {
+          "fixed_base": 138,
+          "integral_local_obstructions": [
+            7
+          ],
+          "rational_local_obstructions": [
+            7
+          ],
+          "residual": 21907717669583137
+        },
+        {
+          "fixed_base": 210,
+          "integral_local_obstructions": [],
+          "rational_local_obstructions": [],
+          "residual": 21828858311020321
+        },
+        {
+          "fixed_base": 357,
+          "integral_local_obstructions": [
+            2
+          ],
+          "rational_local_obstructions": [
+            2
+          ],
+          "residual": 19844438768520472
+        }
+      ],
+      "fixed_three_projections": [
+        {
+          "delta": 4937941471270822,
+          "factors": {
+            "2": 3,
+            "7": 1,
+            "10159": 1,
+            "20477": 1,
+            "1695511": 1
+          },
+          "fixed_bases": [
+            138,
+            210,
+            357
+          ],
+          "left": [
+            "1381838479261898099302",
+            "48766531947392500422383337111368"
+          ],
+          "moved_base": 128,
+          "prime": 2,
+          "residual": 19751765885083288,
+          "right": [
+            "333673988008918890417/4096",
+            "6095816493424062552797917138921/262144"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 79653048342,
+          "factors": {
+            "2": 3,
+            "3": 3,
+            "7": 1,
+            "83": 2,
+            "23053": 1,
+            "82267": 1
+          },
+          "fixed_bases": [
+            128,
+            210,
+            357
+          ],
+          "left": [
+            "22290188701073622",
+            "3159614838866148496584072"
+          ],
+          "moved_base": 138,
+          "prime": 2,
+          "residual": 19754274601009368,
+          "right": [
+            "598048362459793/529",
+            "14627846476232168965667/12167"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 550920387765894,
+          "factors": {
+            "2": 3,
+            "3": 3,
+            "61": 1,
+            "859": 1,
+            "1752324751": 1
+          },
+          "fixed_bases": [
+            128,
+            138,
+            357
+          ],
+          "left": [
+            "154170112232795542854",
+            "1821079641936738044091297715416"
+          ],
+          "moved_base": 210,
+          "prime": 2,
+          "residual": 19833133959572184,
+          "right": [
+            "4136402091410959801/1225",
+            "8430924268225639093015267201/42875"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 2424172611341337,
+          "factors": {
+            "3": 3,
+            "37": 1,
+            "197": 1,
+            "673": 1,
+            "2221": 1,
+            "74167": 1
+          },
+          "fixed_bases": [
+            128,
+            138,
+            210
+          ],
+          "left": [
+            "678382887730371087417",
+            "17629838548732430802474974842707"
+          ],
+          "moved_base": 357,
+          "prime": 3,
+          "residual": 21817553502072033,
+          "right": [
+            "72804367978877260342/14161",
+            "652956983286386326017591660841/1685159"
+          ],
+          "status": "local_obstruction"
+        }
+      ],
+      "fixed_two_projections": [
+        {
+          "fixed_bases": [
+            128,
+            138
+          ],
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 21903319623072033
+        },
+        {
+          "fixed_bases": [
+            128,
+            210
+          ],
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 21824460264509217
+        },
+        {
+          "fixed_bases": [
+            128,
+            357
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "residual": 19840040722009368
+        },
+        {
+          "fixed_bases": [
+            138,
+            210
+          ],
+          "integral_local_obstructions": [
+            7
+          ],
+          "rational_local_obstructions": [
+            7
+          ],
+          "residual": 21821951548583137
+        },
+        {
+          "fixed_bases": [
+            138,
+            357
+          ],
+          "integral_local_obstructions": [
+            2,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            7
+          ],
+          "residual": 19837532006083288
+        },
+        {
+          "fixed_bases": [
+            210,
+            357
+          ],
+          "integral_local_obstructions": [
+            2
+          ],
+          "rational_local_obstructions": [
+            2
+          ],
+          "residual": 19758672647520472
+        }
+      ],
+      "seed": [
+        529,
+        128,
+        138,
+        210,
+        357,
+        270294
+      ]
+    },
+    {
+      "bad_square_places_2_3_7": [
+        2,
+        3,
+        7
+      ],
+      "cube_base_factors": {
+        "11": 1,
+        "43": 1,
+        "997": 1
+      },
+      "direct_square": false,
+      "fixed_one_projections": [
+        {
+          "fixed_base": 207,
+          "integral_local_obstructions": [
+            2,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            7
+          ],
+          "residual": 113593834496417247
+        },
+        {
+          "fixed_base": 243,
+          "integral_local_obstructions": [
+            2,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            7
+          ],
+          "residual": 113466615705208647
+        },
+        {
+          "fixed_base": 399,
+          "integral_local_obstructions": [
+            2,
+            3
+          ],
+          "rational_local_obstructions": [
+            2,
+            3
+          ],
+          "residual": 109637564114905695
+        },
+        {
+          "fixed_base": 406,
+          "integral_local_obstructions": [
+            2,
+            3
+          ],
+          "rational_local_obstructions": [
+            2,
+            3
+          ],
+          "residual": 109193763228194240
+        }
+      ],
+      "fixed_three_projections": [
+        {
+          "delta": 104952929373701990,
+          "factors": {
+            "2": 1,
+            "5": 1,
+            "7": 1,
+            "103": 1,
+            "523": 1,
+            "7349": 1,
+            "3787297": 1
+          },
+          "fixed_bases": [
+            243,
+            399,
+            406
+          ],
+          "left": [
+            "50840878235491223187840",
+            "11015117384121277986910597329960100"
+          ],
+          "moved_base": 207,
+          "prime": 2,
+          "residual": 104952929373701990,
+          "right": [
+            "49493807386979758146190/42849",
+            "11015117384121277986910597329960100/8869743"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 105080148164910590,
+          "factors": {
+            "2": 1,
+            "5": 1,
+            "7": 1,
+            "47": 1,
+            "73": 1,
+            "97": 1,
+            "157": 1,
+            "1129": 1,
+            "25447": 1
+          },
+          "fixed_bases": [
+            207,
+            399,
+            406
+          ],
+          "left": [
+            "50902505053453328365440",
+            "11041837538359562435130142694148100"
+          ],
+          "moved_base": 243,
+          "prime": 2,
+          "residual": 105080148164910590,
+          "right": [
+            "49553801351756700942790/59049",
+            "11041837538359562435130142694148100/14348907"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 108909199755213542,
+          "factors": {
+            "2": 1,
+            "139": 1,
+            "1723": 1,
+            "2269": 1,
+            "100207447": 1
+          },
+          "fixed_bases": [
+            207,
+            243,
+            406
+          ],
+          "left": [
+            "52757358908621523161472",
+            "11861213791321005436693210020185764"
+          ],
+          "moved_base": 399,
+          "prime": 2,
+          "residual": 108909199755213542,
+          "right": [
+            "51359509329763357349902/159201",
+            "11861213791321005436693210020185764/63521199"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 16667124011877,
+          "factors": {
+            "3": 9,
+            "97": 1,
+            "57275340247": 1
+          },
+          "fixed_bases": [
+            207,
+            243,
+            399
+          ],
+          "left": [
+            "8073821545337408832",
+            "22501234849010235954602113449"
+          ],
+          "moved_base": 406,
+          "prime": 2,
+          "residual": 109353000641924997,
+          "right": [
+            "7859899008644967537/164836",
+            "22501234849010235954602113449/66923416"
+          ],
+          "status": "local_obstruction"
+        }
+      ],
+      "fixed_two_projections": [
+        {
+          "fixed_bases": [
+            207,
+            243
+          ],
+          "integral_local_obstructions": [
+            2,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            7
+          ],
+          "residual": 113387943364322598
+        },
+        {
+          "fixed_bases": [
+            207,
+            399
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "residual": 109558891774019646
+        },
+        {
+          "fixed_bases": [
+            207,
+            406
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "residual": 109115090887308191
+        },
+        {
+          "fixed_bases": [
+            243,
+            399
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "residual": 109431672982811046
+        },
+        {
+          "fixed_bases": [
+            243,
+            406
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "residual": 108987872096099591
+        },
+        {
+          "fixed_bases": [
+            399,
+            406
+          ],
+          "integral_local_obstructions": [
+            2,
+            3
+          ],
+          "rational_local_obstructions": [
+            2,
+            3
+          ],
+          "residual": 105158820505796639
+        }
+      ],
+      "seed": [
+        696,
+        207,
+        243,
+        399,
+        406,
+        471581
+      ]
+    },
+    {
+      "bad_square_places_2_3_7": [
+        2,
+        3,
+        7
+      ],
+      "cube_base_factors": {
+        "924101": 1
+      },
+      "direct_square": false,
+      "fixed_one_projections": [
+        {
+          "fixed_base": 203,
+          "integral_local_obstructions": [
+            2,
+            3
+          ],
+          "rational_local_obstructions": [
+            2,
+            3
+          ],
+          "residual": 802461733250834007
+        },
+        {
+          "fixed_base": 259,
+          "integral_local_obstructions": [
+            2,
+            3
+          ],
+          "rational_local_obstructions": [
+            2,
+            3
+          ],
+          "residual": 802229858473433895
+        },
+        {
+          "fixed_base": 414,
+          "integral_local_obstructions": [
+            2,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            7
+          ],
+          "residual": 797496683803019200
+        },
+        {
+          "fixed_base": 447,
+          "integral_local_obstructions": [
+            2,
+            7,
+            31
+          ],
+          "rational_local_obstructions": [
+            2,
+            7,
+            31
+          ],
+          "residual": 794554611738094207
+        }
+      ],
+      "fixed_three_projections": [
+        {
+          "delta": 87690858530566070,
+          "factors": {
+            "2": 1,
+            "3": 2,
+            "5": 1,
+            "13": 1,
+            "23": 1,
+            "1399": 1,
+            "123547": 1,
+            "169681": 1
+          },
+          "fixed_bases": [
+            259,
+            414,
+            447
+          ],
+          "left": [
+            "81490764069020926586720",
+            "23069060009483256268429423905734700"
+          ],
+          "moved_base": 203,
+          "prime": 2,
+          "residual": 789217726775094630,
+          "right": [
+            "81035210058954635853070/41209",
+            "23069060009483256268429423905734700/8365427"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 87716622394721638,
+          "factors": {
+            "2": 1,
+            "3": 2,
+            "233": 1,
+            "709": 1,
+            "265490966527": 1
+          },
+          "fixed_bases": [
+            203,
+            414,
+            447
+          ],
+          "left": [
+            "81514706324925239306848",
+            "23082617533014544761416530516209132"
+          ],
+          "moved_base": 259,
+          "prime": 2,
+          "residual": 789449601552494742,
+          "right": [
+            "81059018471584660397438/67081",
+            "23082617533014544761416530516209132/17373979"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 16207811759651213,
+          "factors": {
+            "7": 2,
+            "13": 1,
+            "17": 1,
+            "4957": 1,
+            "62383": 1,
+            "237163": 1
+          },
+          "fixed_bases": [
+            203,
+            259,
+            447
+          ],
+          "left": [
+            "15061854636996833636048",
+            "1838852134254017046636159886599583"
+          ],
+          "moved_base": 414,
+          "prime": 2,
+          "residual": 794182776222909437,
+          "right": [
+            "14977655054905445584513/171396",
+            "1838852134254017046636159886599583/70957944"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 797124848287834430,
+          "factors": {
+            "2": 1,
+            "5": 1,
+            "7": 1,
+            "13": 1,
+            "31": 1,
+            "167": 1,
+            "673": 1,
+            "251415313": 1
+          },
+          "fixed_bases": [
+            203,
+            259,
+            414
+          ],
+          "left": [
+            "740764933014491384461280",
+            "635408023757903056608681939093424900"
+          ],
+          "moved_base": 447,
+          "prime": 2,
+          "residual": 797124848287834430,
+          "right": [
+            "736623869427636084597430/199809",
+            "635408023757903056608681939093424900/89314623"
+          ],
+          "status": "local_obstruction"
+        }
+      ],
+      "fixed_two_projections": [
+        {
+          "fixed_bases": [
+            203,
+            259
+          ],
+          "integral_local_obstructions": [
+            2,
+            3
+          ],
+          "rational_local_obstructions": [
+            2,
+            3
+          ],
+          "residual": 802159878104541566
+        },
+        {
+          "fixed_bases": [
+            203,
+            414
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "residual": 797426703434126871
+        },
+        {
+          "fixed_bases": [
+            203,
+            447
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7,
+            31
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7,
+            31
+          ],
+          "residual": 794484631369201878
+        },
+        {
+          "fixed_bases": [
+            259,
+            414
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "residual": 797194828656726759
+        },
+        {
+          "fixed_bases": [
+            259,
+            447
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7,
+            31
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7,
+            31
+          ],
+          "residual": 794252756591801766
+        },
+        {
+          "fixed_bases": [
+            414,
+            447
+          ],
+          "integral_local_obstructions": [
+            2,
+            7,
+            31
+          ],
+          "rational_local_obstructions": [
+            2,
+            7,
+            31
+          ],
+          "residual": 789519581921387071
+        }
+      ],
+      "seed": [
+        964,
+        203,
+        259,
+        414,
+        447,
+        924101
+      ]
+    },
+    {
+      "bad_square_places_2_3_7": [
+        2,
+        3,
+        7
+      ],
+      "cube_base_factors": {
+        "2": 3,
+        "107": 1,
+        "929": 1
+      },
+      "direct_square": false,
+      "fixed_one_projections": [
+        {
+          "fixed_base": 342,
+          "integral_local_obstructions": [
+            7
+          ],
+          "rational_local_obstructions": [
+            7
+          ],
+          "residual": 805939561039166281
+        },
+        {
+          "fixed_base": 504,
+          "integral_local_obstructions": [],
+          "rational_local_obstructions": [],
+          "residual": 791149535118939529
+        },
+        {
+          "fixed_base": 539,
+          "integral_local_obstructions": [
+            3
+          ],
+          "rational_local_obstructions": [
+            3
+          ],
+          "residual": 783019011486924864
+        },
+        {
+          "fixed_base": 800,
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 545395696082015625
+        }
+      ],
+      "fixed_three_projections": [
+        {
+          "delta": 7882575789435137,
+          "factors": {
+            "2": 6,
+            "7": 1,
+            "97": 1,
+            "2351": 1,
+            "35449": 1,
+            "139297": 1
+          },
+          "fixed_bases": [
+            504,
+            539,
+            800
+          ],
+          "left": [
+            "7340451639516735452825",
+            "497080008609511786267084241670152"
+          ],
+          "moved_base": 342,
+          "prime": 3,
+          "residual": 504484850523848768,
+          "right": [
+            "1567103362394441846422/29241",
+            "62135001076188973283385530208769/5000211"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 2028417486109670,
+          "factors": {
+            "2": 9,
+            "5": 1,
+            "17": 1,
+            "31": 1,
+            "127": 1,
+            "193": 1,
+            "1543": 1,
+            "10177": 1
+          },
+          "fixed_bases": [
+            342,
+            539,
+            800
+          ],
+          "left": [
+            "1888913073502477445750",
+            "65831639967287572598260280142400"
+          ],
+          "moved_base": 504,
+          "prime": 2,
+          "residual": 519274876444075520,
+          "right": [
+            "100815391685879763505/15876",
+            "1028619374488868321847816877225/2000376"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 58600600008454465,
+          "factors": {
+            "3": 2,
+            "5": 1,
+            "13": 1,
+            "72383": 1,
+            "82549": 1,
+            "150883": 1
+          },
+          "fixed_bases": [
+            342,
+            504,
+            800
+          ],
+          "left": [
+            "54570343742873009169625",
+            "10302090964052620330288433935308675"
+          ],
+          "moved_base": 539,
+          "prime": 3,
+          "residual": 527405400076090185,
+          "right": [
+            "46600603541123193475160/290521",
+            "10302090964052620330288433935308675/156590819"
+          ],
+          "status": "local_obstruction"
+        },
+        {
+          "delta": 332043713316406,
+          "factors": {
+            "2": 9,
+            "3": 2,
+            "7": 1,
+            "13": 1,
+            "8543": 1,
+            "213556831": 1
+          },
+          "fixed_bases": [
+            342,
+            504,
+            539
+          ],
+          "left": [
+            "309207406933070177350",
+            "5292145322541485530131300328128"
+          ],
+          "moved_base": 800,
+          "prime": 2,
+          "residual": 765028715480999424,
+          "right": [
+            "16503070617395352809/40000",
+            "82689770664710711408301567627/8000000"
+          ],
+          "status": "local_obstruction"
+        }
+      ],
+      "fixed_two_projections": [
+        {
+          "fixed_bases": [
+            342,
+            504
+          ],
+          "integral_local_obstructions": [
+            7
+          ],
+          "rational_local_obstructions": [
+            7
+          ],
+          "residual": 789549400076090185
+        },
+        {
+          "fixed_bases": [
+            342,
+            539
+          ],
+          "integral_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            2,
+            3,
+            7
+          ],
+          "residual": 781418876444075520
+        },
+        {
+          "fixed_bases": [
+            342,
+            800
+          ],
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 543795561039166281
+        },
+        {
+          "fixed_bases": [
+            504,
+            539
+          ],
+          "integral_local_obstructions": [
+            3
+          ],
+          "rational_local_obstructions": [
+            3
+          ],
+          "residual": 766628850523848768
+        },
+        {
+          "fixed_bases": [
+            504,
+            800
+          ],
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 529005535118939529
+        },
+        {
+          "fixed_bases": [
+            539,
+            800
+          ],
+          "integral_local_obstructions": [
+            3,
+            7
+          ],
+          "rational_local_obstructions": [
+            3,
+            7
+          ],
+          "residual": 520875011486924864
+        }
+      ],
+      "seed": [
+        965,
+        342,
+        504,
+        539,
+        800,
+        795224
+      ]
+    }
+  ],
+  "seven_term_compression": {
+    "inputs": 102,
+    "seeds": [],
+    "triple_probes": 3570
+  },
+  "windows": [
+    {
+      "first_f": 2,
+      "last_f": 700,
+      "leaves": 5656317296,
+      "mode": "unrestricted",
+      "rhs_tested": 699,
+      "root_checks": 224057200,
+      "seed_count": 5,
+      "seeds": [
+        [
+          353,
+          75,
+          119,
+          273,
+          279,
+          101517
+        ],
+        [
+          405,
+          168,
+          232,
+          294,
+          342,
+          125753
+        ],
+        [
+          415,
+          266,
+          287,
+          342,
+          369,
+          41375
+        ],
+        [
+          529,
+          128,
+          138,
+          210,
+          357,
+          270294
+        ],
+        [
+          696,
+          207,
+          243,
+          399,
+          406,
+          471581
+        ]
+      ]
+    },
+    {
+      "first_f": 701,
+      "last_f": 1000,
+      "leaves": 28447294011,
+      "mode": "unrestricted",
+      "rhs_tested": 300,
+      "root_checks": 1131934444,
+      "seed_count": 2,
+      "seeds": [
+        [
+          964,
+          203,
+          259,
+          414,
+          447,
+          924101
+        ],
+        [
+          965,
+          342,
+          504,
+          539,
+          800,
+          795224
+        ]
+      ]
+    },
+    {
+      "first_f": 2,
+      "last_f": 7000,
+      "leaves": 17742710293,
+      "mode": "local-first",
+      "rhs_tested": 1999,
+      "root_checks": 129686322,
+      "seed_count": 0,
+      "seeds": []
+    }
+  ]
+}
