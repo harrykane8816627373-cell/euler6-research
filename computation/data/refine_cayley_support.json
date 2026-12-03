@@ -1,0 +1,423 @@
+{
+  "all_index_obstructions": [
+    {
+      "K_valuation": 1,
+      "other_arm_period": 50,
+      "other_arm_square_ratios": [
+        8,
+        31,
+        50,
+        53,
+        62,
+        64,
+        65,
+        66,
+        70,
+        73,
+        93,
+        94,
+        95
+      ],
+      "prime": 97,
+      "seeds": [
+        6,
+        21
+      ],
+      "status": "all_indices_excluded",
+      "unit_ratio_legendre": -1
+    },
+    {
+      "left_mod3": [
+        0
+      ],
+      "left_unit_at_half_period": 3,
+      "negated_unit_ratio_legendre": -1,
+      "prime_for_index": 19,
+      "prime_for_unit_class": 13,
+      "right_unit_residues": [
+        2
+      ],
+      "seeds": [
+        3,
+        14
+      ],
+      "status": "all_indices_excluded"
+    }
+  ],
+  "maximum_odd_index": 262143,
+  "precision_for_linear_factor": 3,
+  "primes_in_order": [
+    13,
+    97,
+    113,
+    461,
+    73,
+    673,
+    4621
+  ],
+  "quadratic_factor_phases": [
+    {
+      "odd_half_period": 3,
+      "prime": 13,
+      "seed": 3,
+      "unit_mod_p": 3,
+      "valuation": 2
+    },
+    {
+      "odd_half_period": 1167,
+      "prime": 4621,
+      "seed": 3,
+      "unit_mod_p": 1648,
+      "valuation": 2
+    },
+    {
+      "odd_half_period": 3,
+      "prime": 97,
+      "seed": 14,
+      "unit_mod_p": 63,
+      "valuation": 2
+    },
+    {
+      "odd_half_period": 21,
+      "prime": 73,
+      "seed": 14,
+      "unit_mod_p": 23,
+      "valuation": 2
+    },
+    {
+      "odd_half_period": 177,
+      "prime": 673,
+      "seed": 14,
+      "unit_mod_p": 301,
+      "valuation": 2
+    },
+    {
+      "odd_half_period": 3,
+      "prime": 13,
+      "seed": 42,
+      "unit_mod_p": 1,
+      "valuation": 4
+    },
+    {
+      "odd_half_period": 3,
+      "prime": 73,
+      "seed": 42,
+      "unit_mod_p": 6,
+      "valuation": 2
+    }
+  ],
+  "sparse_finishing": {
+    "pairs": [
+      {
+        "first_obstruction": {
+          "prime": 101,
+          "valuation_classes_and_units": [
+            [
+              0,
+              89
+            ],
+            [
+              1,
+              33
+            ],
+            [
+              0,
+              78
+            ]
+          ]
+        },
+        "indices": [
+          367341,
+          2669829
+        ]
+      },
+      {
+        "first_obstruction": {
+          "prime": 241,
+          "valuation_classes_and_units": [
+            [
+              2,
+              120
+            ],
+            [
+              0,
+              117
+            ],
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        "indices": [
+          841971,
+          2669829
+        ]
+      },
+      {
+        "first_obstruction": {
+          "prime": 29,
+          "valuation_classes_and_units": [
+            [
+              1,
+              22
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              0,
+              25
+            ]
+          ]
+        },
+        "indices": [
+          911781,
+          271779
+        ]
+      },
+      {
+        "first_obstruction": {
+          "prime": 29,
+          "valuation_classes_and_units": [
+            [
+              2,
+              17
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              0,
+              25
+            ]
+          ]
+        },
+        "indices": [
+          1401309,
+          271779
+        ]
+      },
+      {
+        "first_obstruction": {
+          "prime": 29,
+          "valuation_classes_and_units": [
+            [
+              0,
+              10
+            ],
+            [
+              1,
+              15
+            ],
+            [
+              0,
+              25
+            ]
+          ]
+        },
+        "indices": [
+          2187861,
+          47961
+        ]
+      },
+      {
+        "first_obstruction": {
+          "prime": 29,
+          "valuation_classes_and_units": [
+            [
+              1,
+              11
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              0,
+              25
+            ]
+          ]
+        },
+        "indices": [
+          2201589,
+          687441
+        ]
+      },
+      {
+        "first_obstruction": {
+          "prime": 5,
+          "valuation_classes_and_units": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "indices": [
+          2349789,
+          2318115
+        ]
+      },
+      {
+        "first_obstruction": {
+          "prime": 5,
+          "valuation_classes_and_units": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "indices": [
+          2796339,
+          2318115
+        ]
+      },
+      {
+        "first_obstruction": {
+          "prime": 101,
+          "valuation_classes_and_units": [
+            [
+              0,
+              89
+            ],
+            [
+              1,
+              42
+            ],
+            [
+              0,
+              78
+            ]
+          ]
+        },
+        "indices": [
+          2816931,
+          271779
+        ]
+      }
+    ],
+    "precision": 3,
+    "prime_cap": 50000,
+    "undecided": 0
+  },
+  "sparse_window": {
+    "after_673_4621": 47897,
+    "after_full_new_sieve": 9,
+    "after_original_finite_sieve": 37,
+    "bound": 3000000,
+    "forced_right_divisor": 15987,
+    "lexicographic_first": [
+      367341,
+      2669829
+    ],
+    "pairs_after_valuation_congruence": 1035544,
+    "right_indices_after_73": 31,
+    "surviving_index_pairs": [
+      [
+        367341,
+        2669829
+      ],
+      [
+        841971,
+        2669829
+      ],
+      [
+        911781,
+        271779
+      ],
+      [
+        1401309,
+        271779
+      ],
+      [
+        2187861,
+        47961
+      ],
+      [
+        2201589,
+        687441
+      ],
+      [
+        2349789,
+        2318115
+      ],
+      [
+        2796339,
+        2318115
+      ],
+      [
+        2816931,
+        271779
+      ]
+    ]
+  },
+  "windows": [
+    {
+      "counts": [
+        587549,
+        13710,
+        13710,
+        12509,
+        12408,
+        2,
+        0,
+        0
+      ],
+      "first_survivor": null,
+      "seeds": [
+        3,
+        42
+      ],
+      "unknown_per_arm": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

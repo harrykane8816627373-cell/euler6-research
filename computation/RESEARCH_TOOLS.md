@@ -4,6 +4,7 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [`unified_square_cube_seeds.py`](unified_square_cube_seeds.py) 与 [`refine_cayley_support.py`](refine_cayley_support.py) | 构造同一余数的平方和立方表示，匹配真实左余数。用射影倍点、形式群和稀疏格筛高指标 | 输出处处局部的双表示种子及高指标坏素数，终筛见证可用独立除法多项式复算。[公式与命令](../geometry/unified_square_cube_seeds.md) |
 | [`cayley_sixth_pairs.py`](cayley_sixth_pairs.py) | 从指定平方类的奇倍轨道生成两个真六次底数，保留非挠和大整数证书。在不展开大坐标时筛两臂指标 | `--glue` 从同源曲线的两点与左纵坐标恢复有理底数。输出固定首末的全高度轨道排除及有限窗口剩余。[公式和命令](../geometry/cayley_sixth_pairs.md) |
 | [`search_single_cube_seeds.cpp`](search_single_cube_seeds.cpp) 与 [`audit_single_cube_seeds.py`](audit_single_cube_seeds.py) | 穷举正单立方余数，生成 2、3、7 进的单位掩码。审计二至四项的有理补全，生成并拼接左右 Mordell 点 | `glue` 接受两个有理点。证书记录固定一至三个底数的障碍、有限坐标盒及整式复核。[公式、输入与命令](../geometry/single_cube_mordell_join.md) |
 | [`audit_dual_class_sieve.py`](audit_dual_class_sieve.py)、[`audit_sextic_kummer_lines.py`](audit_sextic_kummer_lines.py) 与 [`audit_second_cubic_sieve.py`](audit_second_cubic_sieve.py) | 用真立方锚点和三同源矩阵对整个有理群筛平方。支持切线读坏约化类、第二锚点补图和除以 3 后的有理类筛 | 保留合法分母图和精度不足的局部图。输出全高度排除证书和剩余全局类。[推导与复算](../descent/sextic_dual_and_second_cubic_sieve.md) |
