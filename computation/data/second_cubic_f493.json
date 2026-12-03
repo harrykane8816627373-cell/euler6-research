@@ -1,0 +1,6 @@
+{
+  "prime_bound": 5000,
+  "crossed_pair_directions": [
+{"fiber":{"F":493,"E":252,"arm1":[17,14],"arm2":[29,18]},"unread":[],"branches":[{"index":1,"initial":27,"stages":[{"prime":19,"readout":[1,2,2,2,1,2,1,1,1,2],"allowed":[1],"remaining":9},{"prime":163,"readout":[0,2,2,2,0,2,2,1,2,2],"allowed":[1,2],"remaining":6}],"remaining":6,"remaining_in_known_cubic_span":3,"remaining_vectors":[[0,0,2,0,1,2,1,2,0,2],[0,1,2,0,2,2,2,0,1,2],[1,1,0,1,2,0,2,0,1,0],[1,2,0,1,0,0,0,1,2,0],[2,0,1,2,1,1,1,2,0,1],[2,2,1,2,0,1,0,1,2,1]]}],"closed":false}
+  ]
+}

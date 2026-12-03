@@ -4,6 +4,7 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [`audit_dual_class_sieve.py`](audit_dual_class_sieve.py)、[`audit_sextic_kummer_lines.py`](audit_sextic_kummer_lines.py) 与 [`audit_second_cubic_sieve.py`](audit_second_cubic_sieve.py) | 用真立方锚点和三同源矩阵对整个有理群筛平方。支持切线读坏约化类、第二锚点补图和除以 3 后的有理类筛 | 保留合法分母图和精度不足的局部图。输出全高度排除证书和剩余全局类。[推导与复算](../descent/sextic_dual_and_second_cubic_sieve.md) |
 | [`audit_shared_leg_transpose.py`](audit_shared_leg_transpose.py)、[`audit_shared_leg_transfers.py`](audit_shared_leg_transfers.py) 与 [`audit_crossed_pair_directions.py`](audit_crossed_pair_directions.py) | 生成两条签名立方锚点，检查完整局部性、群商独立性、单平方指标和跨纤维点移植 | 共享底数与交叉乘积两族，模 36 筛保留射影无穷点。[推导与复算](../geometry/shared_leg_transpose_and_crossed_cubics.md) |
 | [`search_ternary_cubic_lattices.py`](search_ternary_cubic_lattices.py) 与 [`search_extra_cubic_classes.py`](search_extra_cubic_classes.py) | 用全部可用系数支撑建三维格，在长格线上直接解整系数三次式。可从三同源矩阵枚举已知类之外的覆盖 | 输出本原齐次高度窗、精确有理点和额外立方类。区分正立方与联合平方。[格与覆盖](../geometry/shared_leg_transpose_and_crossed_cubics.md#4-三变量支持格与新立方类) |
 | [`search_cube_ratio_lattices.py`](search_cube_ratio_lattices.py)、[`audit_square_class_arms.py`](audit_square_class_arms.py) 和 [`audit_coupled_cubic_quotient.py`](audit_coupled_cubic_quotient.py) | 从余数赋值生成本原比的格，直接验六次幂。反查平方类换臂与行列式，并给出联合三同源的指定立方类及秩上界 | 保留合法分母的射影图。输出有限验收窗和不依赖高度的必要类。[证明与复算](../geometry/direct_cube_ratio_descent.md) |

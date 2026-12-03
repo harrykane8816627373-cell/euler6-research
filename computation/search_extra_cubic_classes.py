@@ -52,7 +52,7 @@ def coefficient_partition(fs, vector):
     return a,b,c
 
 
-def extra_covers(row):
+def extra_covers(row, *, all_partitions=False):
     fact = [factors(int(row[k])) for k in ('P','Q','K')]
     support = sorted(set().union(*fact))
     fs = {l:sum(f.get(l,0) for f in fact)%3 for l in support}
@@ -72,30 +72,39 @@ def extra_covers(row):
         assert len(batch)==18 and batch<=candidates
         candidates -= batch
         pairs = [(coefficient_partition(fs,v),v) for v in batch]
-        (p,q,k),rep = min(pairs,key=lambda item:(max(item[0]),item))
-        assert p*q*k==prod(l**e for l,e in fs.items())
-        yield rep,{'P':p,'Q':q,'K':k}
+        partitions = {}
+        for coefficients, rep in sorted(pairs,key=lambda item:(max(item[0]),item)):
+            partitions.setdefault(tuple(sorted(coefficients)),(coefficients,rep))
+        representatives = list(partitions.values()) if all_partitions else [next(iter(partitions.values()))]
+        for (p,q,k),rep in representatives:
+            assert p*q*k==prod(l**e for l,e in fs.items())
+            yield rep,{'P':p,'Q':q,'K':k}
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--budget',type=int,default=7000)
+    p.add_argument('--focus-493',action='store_true')
+    p.add_argument('--lattice-limit',type=int,default=243)
     p.add_argument('--output',type=Path,default=DATA/'new_cubic_classes.json')
     args = p.parse_args()
     base = json.loads((DATA/'moving_sixth_pairs.json').read_text(encoding='utf-8'))['local_fibers']
     shared = {'F':317,'E':84,'h':294,'P':317**6+294**6,'Q':84**6+294**6,'K':317**6-84**6}
     tested = [shared]+[r for r in base if r['F']==493 and tuple(r['arm1']) in ((17,14),(21,17))]
     assert len(tested)==3
+    if args.focus_493:
+        tested = [r for r in tested if r.get('arm1')==[17,14]]
     result = []
     for row in tested:
         data = []
-        for vector,cover in extra_covers(row):
-            reading = run_fiber(cover,10**12,args.budget,243)
+        for vector,cover in extra_covers(row,all_partitions=args.focus_493):
+            reading = run_fiber(cover,10**12,args.budget,args.lattice_limit)
             data.append({'class_vector':vector,**reading})
             print(row['F'],row['E'],cover,'height',reading['height'],'tested',reading['checked'],
                   'hits',reading['hits'],flush=True)
         result.append({'fiber':{k:row[k] for k in ('F','E','P','Q','K','h','arm1','arm2') if k in row},'covers':data})
-    args.output.write_text(json.dumps({'budget':args.budget,'fibers':result},indent=2)+'\n',encoding='utf-8')
+    args.output.write_text(json.dumps({'budget':args.budget,'lattice_limit':args.lattice_limit,
+                                      'fibers':result},indent=2)+'\n',encoding='utf-8')
 
 
 if __name__ == '__main__':
