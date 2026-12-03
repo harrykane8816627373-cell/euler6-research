@@ -13,6 +13,7 @@
 
 ## 证明、文献与代码
 
+- [两种真实种子的交点、分母单位根与 $1045:378$ 的五项候选曲线](geometry/shared_square_cube_charts.md)
 - [单平方与单立方的同余数构造、深赋值与三百万指标筛](geometry/unified_square_cube_seeds.md)
 - [二同源、Cayley 变换与奇倍点的双六次幂构造](geometry/cayley_sixth_pairs.md)
 - [正单立方种子、双 Mordell 拼接与逐项放宽](geometry/single_cube_mordell_join.md)

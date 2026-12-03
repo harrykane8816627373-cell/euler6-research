@@ -4,6 +4,8 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [共享图搜索](search_shared_square_charts.cpp) 与 [精确交点审计](audit_shared_square_cube_charts.py) | 固定首末或多一个底数，枚举实际单平方，与单立方做本原比例匹配 | 导出惰性素数见证和交叉配对，保留重复底数 |
+| [分母单位根枚举](denominator_mixed_seeds.py) 与 [保留配对的分母格](search_retained_pair_shapes.py) | 生成两种表示的六次类，筛目标曲线，构造同时局部为立方的正有理圆锥点 | 包含分母的零点和极点图、$i:j$ 射影筛、$i:h$ 两分支深提升，以及有符号三次商的三维格。[输入边界与复算](../geometry/shared_square_cube_charts.md) |
 | [`unified_square_cube_seeds.py`](unified_square_cube_seeds.py) 与 [`refine_cayley_support.py`](refine_cayley_support.py) | 构造同一余数的平方和立方表示，匹配真实左余数。用射影倍点、形式群和稀疏格筛高指标 | 输出处处局部的双表示种子及高指标坏素数，终筛见证可用独立除法多项式复算。[公式与命令](../geometry/unified_square_cube_seeds.md) |
 | [`cayley_sixth_pairs.py`](cayley_sixth_pairs.py) | 从指定平方类的奇倍轨道生成两个真六次底数，保留非挠和大整数证书。在不展开大坐标时筛两臂指标 | `--glue` 从同源曲线的两点与左纵坐标恢复有理底数。输出固定首末的全高度轨道排除及有限窗口剩余。[公式和命令](../geometry/cayley_sixth_pairs.md) |
 | [`search_single_cube_seeds.cpp`](search_single_cube_seeds.cpp) 与 [`audit_single_cube_seeds.py`](audit_single_cube_seeds.py) | 穷举正单立方余数，生成 2、3、7 进的单位掩码。审计二至四项的有理补全，生成并拼接左右 Mordell 点 | `glue` 接受两个有理点。证书记录固定一至三个底数的障碍、有限坐标盒及整式复核。[公式、输入与命令](../geometry/single_cube_mordell_join.md) |

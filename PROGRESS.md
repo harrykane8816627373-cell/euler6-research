@@ -1,5 +1,11 @@
 # 研究进展
 
+## 2026-12-03 · 两种真实种子的交点与五项候选曲线
+
+- 本原单立方完整整数盒扩大至 $F\le1250$，新增 $F=1045,1173$ 两条。另得到 $95:84$、$529:210$ 两个确实共享首末比例的单平方与单立方种子对。保留三个旧底数的 36 个余数全部因惰性素数的奇赋值排除有理单平方。[精确恒等式与共享图](geometry/shared_square_cube_charts.md) · [种子库](computation/data/shared_square_cube_charts.json)
+- 以分母单位根生成右侧平方和立方表示。$K\le48^6$、两既约分母各至 256 的非平凡交点有 166 个六次类，29 类有真六次配对，其余 137 类取得全高度排除。另得 50 个实际单平方种子。复算使用 `python computation/denominator_mixed_seeds.py --out mixed.json`。[种子及分配证书](computation/data/denominator_mixed_seeds.json)
+- 从实际种子保留一对，在 12,911,220 种搭配中得到一条处处局部可解的正五项曲线。固定首末为 $1045:378$，两对为 $(454,935),(378,1381)$。构造了在 175 处同点可开双立方的正圆锥点。转置后分母 $h\le10^{20}$ 的两张图均已排空，该固定族的本原右端若存在，至少为 $1045(10^{20}+1)$。原五项问题仍未解。[构造、范围与复算命令](geometry/shared_square_cube_charts.md#4-复算) · [有理点与格筛数据](computation/data/retained_pair_shapes.json)
+
 ## 2026-12-03 · 双表示同一余数与三百万奇指标
 
 - **同一余数同时生成平方与立方。** 在已知 $P=(a^2,b^3)$ 的 Mordell 曲线上，倍点 $(U,Y)$ 给出 $a^6+Y^2=b^6+U^3$。二倍图在既约比例 $a<ble10000$ 内的 590889 个正图中有 203361 个余数处处局部可补全。CRT 另生成第 11 倍的 12975 位既约分子、分母。两种直接完整提升均无命中。[推导和反解](geometry/unified_square_cube_seeds.md) · [双表示种子库](computation/data/unified_square_cube_seeds.json)
