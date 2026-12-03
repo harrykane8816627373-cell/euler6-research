@@ -1,0 +1,2361 @@
+{
+  "families": [
+    {
+      "c": 13,
+      "exact": [
+        {
+          "base_digits": [
+            1,
+            1
+          ],
+          "bases": [
+            2,
+            1
+          ],
+          "bases_sha256": "95f9b793048b3f0ba73933113a29d70ec0c954a4c442b246241ee6ac32f54e61",
+          "index": 1,
+          "rhs": 65,
+          "rhs_digits": 2
+        },
+        {
+          "base_digits": [
+            3,
+            3
+          ],
+          "bases": [
+            607,
+            346
+          ],
+          "bases_sha256": "68d3ac9bec27a99eb7c6a28c990d4fdb3facbea71156252e5e63e37435eb667a",
+          "index": 3,
+          "rhs": 51734430999276545,
+          "rhs_digits": 17
+        },
+        {
+          "base_digits": [
+            8,
+            8
+          ],
+          "bases": [
+            58000097,
+            24850646
+          ],
+          "bases_sha256": "7697cebde26b67d9b0c867ef56f244784e54ece44d1d8d0beacca992cf0c2e25",
+          "index": 5,
+          "rhs": 38304593625668655519858032525772675835653015425,
+          "rhs_digits": 47
+        },
+        {
+          "base_digits": [
+            38,
+            38
+          ],
+          "bases_sha256": "07b5578de6edde19796b6a28951eab0d2d63ba1d5170c2e987d7bd16b0635664",
+          "index": 11,
+          "rhs_digits": 226
+        },
+        {
+          "base_digits": [
+            299,
+            299
+          ],
+          "bases_sha256": "2588b7e4cfc58a41572d34c69302ebd898a90708c412f3f9940d3a8b23763edb",
+          "index": 31,
+          "rhs_digits": 1792
+        },
+        {
+          "base_digits": [
+            1234,
+            1234
+          ],
+          "bases_sha256": "badad5761513881dcefdb87ce91be9f671a7d0c5c8ef9dc0b4bcf77ea0a8307e",
+          "index": 63,
+          "rhs_digits": 7402
+        }
+      ],
+      "nontorsion": {
+        "curve_orders": {
+          "5": 4,
+          "7": 8,
+          "11": 16,
+          "17": 16,
+          "19": 16,
+          "23": 32,
+          "29": 24,
+          "31": 40
+        },
+        "torsion_order_divides": 8,
+        "witness_point_order": 16,
+        "witness_prime": 11
+      },
+      "seed_ratio": 2
+    },
+    {
+      "c": 73,
+      "exact": [
+        {
+          "base_digits": [
+            1,
+            1
+          ],
+          "bases": [
+            3,
+            1
+          ],
+          "bases_sha256": "48faac62e039d8b3d4ea76b48e46bb5956ca0918ad6c8ca5faffd9b79165abe7",
+          "index": 1,
+          "rhs": 730,
+          "rhs_digits": 3
+        },
+        {
+          "base_digits": [
+            4,
+            4
+          ],
+          "bases": [
+            4581,
+            4313
+          ],
+          "bases_sha256": "288c03c0980fd01d8862b4c08f44dfbe187196405cc903d5ce0ab51fe8c4848a",
+          "index": 3,
+          "rhs": 15678810136589169649690,
+          "rhs_digits": 23
+        },
+        {
+          "base_digits": [
+            11,
+            10
+          ],
+          "bases": [
+            15975636823,
+            7118467989
+          ],
+          "bases_sha256": "057fc69ce4e2f6ca7fbe73bbe616df5b1dc8e463ac4b6cfa3dc5bf4bcd864cca",
+          "index": 5,
+          "rhs": 16754631017103246915729532272744099688215077258381145517533850,
+          "rhs_digits": 62
+        },
+        {
+          "base_digits": [
+            50,
+            49
+          ],
+          "bases_sha256": "a190d95f724b0ed353178543b1bbaf4af5eb0413045910e4e65eb3c689d2c482",
+          "index": 11,
+          "rhs_digits": 295
+        },
+        {
+          "base_digits": [
+            390,
+            390
+          ],
+          "bases_sha256": "bcb60184960ada06d9190890e569a9c474241cbe111617e3c237cd3196510403",
+          "index": 31,
+          "rhs_digits": 2339
+        },
+        {
+          "base_digits": [
+            1610,
+            1609
+          ],
+          "bases_sha256": "a54742c6e34e7e5aa9a11d0e2f5ef840031b4b3490ef19df13e0f9b3a04c80f5",
+          "index": 63,
+          "rhs_digits": 9656
+        }
+      ],
+      "nontorsion": {
+        "curve_orders": {
+          "5": 4,
+          "7": 8,
+          "11": 16,
+          "17": 20,
+          "19": 24,
+          "23": 32,
+          "29": 36,
+          "31": 40
+        },
+        "torsion_order_divides": 4,
+        "witness_point_order": 16,
+        "witness_prime": 11
+      },
+      "seed_ratio": 3
+    },
+    {
+      "c": 241,
+      "exact": [
+        {
+          "base_digits": [
+            1,
+            1
+          ],
+          "bases": [
+            4,
+            1
+          ],
+          "bases_sha256": "7c1768ee69ea1dc705cf137c33678023126ca314b3414b29f07ccc9cd9bfddc8",
+          "index": 1,
+          "rhs": 4097,
+          "rhs_digits": 4
+        },
+        {
+          "base_digits": [
+            6,
+            6
+          ],
+          "bases": [
+            256244,
+            181759
+          ],
+          "bases_sha256": "0d0142220ba3d0eaab33928f279a696790cc69db45fdca967017aa989f33aebd",
+          "index": 3,
+          "rhs": 319144336376152458979133940100097,
+          "rhs_digits": 33
+        },
+        {
+          "base_digits": [
+            16,
+            15
+          ],
+          "bases": [
+            1135432551861761,
+            940013324415764
+          ],
+          "bases_sha256": "046a65fc5fcfd5959fd406647af0b11735f77b36f673b415d70d3d5a2e5c8771",
+          "index": 5,
+          "rhs": 2832661393468249426106060422478107512651761900480164796764267804907142546661814670699652097,
+          "rhs_digits": 91
+        },
+        {
+          "base_digits": [
+            74,
+            73
+          ],
+          "bases_sha256": "c55a30445a0c1849b9bdefc9235789436dba3a87432bf514309cb19a37931ad2",
+          "index": 11,
+          "rhs_digits": 439
+        },
+        {
+          "base_digits": [
+            581,
+            581
+          ],
+          "bases_sha256": "0e37a6463420752400d5a8e6715cecf6636361703b9d9ac161bcb91b22e3c2f6",
+          "index": 31,
+          "rhs_digits": 3483
+        },
+        {
+          "base_digits": [
+            2397,
+            2397
+          ],
+          "bases_sha256": "75268de27d5672bd94db6bc94c1197a43697a80b74ae0608e4407ab42c398636",
+          "index": 63,
+          "rhs_digits": 14382
+        }
+      ],
+      "nontorsion": {
+        "curve_orders": {
+          "5": 8,
+          "7": 8,
+          "11": 16,
+          "17": 20,
+          "19": 16,
+          "23": 16,
+          "29": 24,
+          "31": 40
+        },
+        "torsion_order_divides": 8,
+        "witness_point_order": 16,
+        "witness_prime": 11
+      },
+      "seed_ratio": 4
+    },
+    {
+      "c": 601,
+      "exact": [
+        {
+          "base_digits": [
+            1,
+            1
+          ],
+          "bases": [
+            5,
+            1
+          ],
+          "bases_sha256": "303dd90a91f107c5c9261de590606c133d8d00e92e9f8a8322235ac1fbb75d68",
+          "index": 1,
+          "rhs": 15626,
+          "rhs_digits": 5
+        },
+        {
+          "base_digits": [
+            6,
+            6
+          ],
+          "bases": [
+            483715,
+            278281
+          ],
+          "bases_sha256": "50d7c466dd336d44a07b90d0f9112e7b7ae42e6e1349c0803287353d002b06d1",
+          "index": 3,
+          "rhs": 13274061723225120786391840545551306,
+          "rhs_digits": 35
+        },
+        {
+          "base_digits": [
+            16,
+            16
+          ],
+          "bases": [
+            4322605595151475,
+            4022797496157959
+          ],
+          "bases_sha256": "d9b70b0a6712322cbe64d97082299658abfc11c2719fe0f8b9f29bf321c84a7c",
+          "index": 5,
+          "rhs": 10761473663117970906394553928224059332007845060365915697839464756930945464133176370107840321866,
+          "rhs_digits": 95
+        },
+        {
+          "base_digits": [
+            76,
+            75
+          ],
+          "bases_sha256": "8819cda0a1daa477bfdeeebcb42e31baa276000a8c8dd26f2890b2110cfa0c4f",
+          "index": 11,
+          "rhs_digits": 455
+        },
+        {
+          "base_digits": [
+            601,
+            600
+          ],
+          "bases_sha256": "00aa2aea3fe21bc76daa1a7cdb5251991e66c1b7e86ff85254f7ef38661b7acf",
+          "index": 31,
+          "rhs_digits": 3604
+        },
+        {
+          "base_digits": [
+            2481,
+            2480
+          ],
+          "bases_sha256": "c39be02613615a3be2b1f127d16865eed90faa09a71f1309611efa115320b2c1",
+          "index": 63,
+          "rhs_digits": 14881
+        }
+      ],
+      "nontorsion": {
+        "curve_orders": {
+          "5": 8,
+          "7": 8,
+          "11": 16,
+          "17": 20,
+          "19": 16,
+          "23": 32,
+          "29": 36,
+          "31": 40
+        },
+        "torsion_order_divides": 4,
+        "witness_point_order": 16,
+        "witness_prime": 11
+      },
+      "seed_ratio": 5
+    },
+    {
+      "c": 1261,
+      "exact": [
+        {
+          "base_digits": [
+            1,
+            1
+          ],
+          "bases": [
+            6,
+            1
+          ],
+          "bases_sha256": "1cc44adc8b68052f9c15ee20bd90361f2374060c0edd44e2d93d901f41dd107c",
+          "index": 1,
+          "rhs": 46657,
+          "rhs_digits": 5
+        },
+        {
+          "base_digits": [
+            8,
+            7
+          ],
+          "bases": [
+            10031886,
+            4859999
+          ],
+          "bases_sha256": "8a5284d3038df3129ffeea5c1a3e34ac65c7ba1eef493d6d5511423543a9377f",
+          "index": 3,
+          "rhs": 1032461773668836177245512575451509265255937,
+          "rhs_digits": 43
+        },
+        {
+          "base_digits": [
+            20,
+            20
+          ],
+          "bases": [
+            27414122960236085886,
+            21336259021299675361
+          ],
+          "bases_sha256": "ec88063c116de1f4921f1cf2c24f6a1d1cb9e6442cd853fde964233977c58d99",
+          "index": 5,
+          "rhs": 518812149540782767580637317457561460435063025344407282708386404200258441789537919011359207366090304622124808365556097,
+          "rhs_digits": 117
+        },
+        {
+          "base_digits": [
+            95,
+            94
+          ],
+          "bases_sha256": "95dc7caf20fed4b6d920849638f6660cb0d1431d95da19c11da98b04eda10c63",
+          "index": 11,
+          "rhs_digits": 566
+        },
+        {
+          "base_digits": [
+            749,
+            749
+          ],
+          "bases_sha256": "4b6054efde9e32c20ed83febdb0e287bebdc1447d7567f7be959b13ad5543318",
+          "index": 31,
+          "rhs_digits": 4492
+        },
+        {
+          "base_digits": [
+            3092,
+            3091
+          ],
+          "bases_sha256": "29669cfb11cda9432150bb4890b5c45b248e28c81b9ee7ae49335bc25bbb4d6c",
+          "index": 63,
+          "rhs_digits": 18550
+        }
+      ],
+      "nontorsion": {
+        "curve_orders": {
+          "5": 8,
+          "7": 8,
+          "11": 16,
+          "17": 20,
+          "19": 24,
+          "23": 16,
+          "29": 36,
+          "31": 40
+        },
+        "torsion_order_divides": 4,
+        "witness_point_order": 16,
+        "witness_prime": 11
+      },
+      "seed_ratio": 6
+    },
+    {
+      "c": 2353,
+      "exact": [
+        {
+          "base_digits": [
+            1,
+            1
+          ],
+          "bases": [
+            7,
+            1
+          ],
+          "bases_sha256": "f17c1aa0a5eba356f3305341c11c0aca858aa7a947f3b0a66ee97ddf4e23ae3a",
+          "index": 1,
+          "rhs": 117650,
+          "rhs_digits": 6
+        },
+        {
+          "base_digits": [
+            8,
+            7
+          ],
+          "bases": [
+            10063529,
+            4209553
+          ],
+          "bases_sha256": "76a759134d15e6d14004ebd1de7637de1e062eb961bbd20c0bd8b79016475cfc",
+          "index": 3,
+          "rhs": 1044292311145810014687749140626722851154450,
+          "rhs_digits": 43
+        },
+        {
+          "base_digits": [
+            20,
+            20
+          ],
+          "bases": [
+            20541763615989205961,
+            13840625108800894223
+          ],
+          "bases_sha256": "710b40b73d210c79c735c126df7bd20b2c57184650e2e46bea818973a835791a",
+          "index": 5,
+          "rhs": 82161903164540371079758370074892761023427457730985978634109330215593407649799158046503813272263105461884255586879250,
+          "rhs_digits": 116
+        },
+        {
+          "base_digits": [
+            94,
+            94
+          ],
+          "bases_sha256": "b50e8d40279c4b7676f9cce91b47250a7694be778ffc5e448fe68a4261b0eed8",
+          "index": 11,
+          "rhs_digits": 560
+        },
+        {
+          "base_digits": [
+            741,
+            740
+          ],
+          "bases_sha256": "060c83c43ca4f48db8f36fb8b81ea39f51c266a856430d5b4c8ef5844af5ca6d",
+          "index": 31,
+          "rhs_digits": 4443
+        },
+        {
+          "base_digits": [
+            3058,
+            3058
+          ],
+          "bases_sha256": "3972beba8f0a704a7ef3b0e6daea8d95d370f1dc88bf94e31b140c95d831c473",
+          "index": 63,
+          "rhs_digits": 18347
+        }
+      ],
+      "nontorsion": {
+        "curve_orders": {
+          "5": 4,
+          "7": 8,
+          "11": 16,
+          "17": 20,
+          "19": 24,
+          "23": 16,
+          "29": 24,
+          "31": 24
+        },
+        "torsion_order_divides": 4,
+        "witness_point_order": 16,
+        "witness_prime": 11
+      },
+      "seed_ratio": 7
+    },
+    {
+      "c": 38221,
+      "exact": [
+        {
+          "base_digits": [
+            2,
+            1
+          ],
+          "bases": [
+            14,
+            1
+          ],
+          "bases_sha256": "54df4518da8777deb9d297c8afdb63dc5cc0bb3fda71e0151f8de9b7fc9b8930",
+          "index": 1,
+          "rhs": 7529537,
+          "rhs_digits": 7
+        },
+        {
+          "base_digits": [
+            11,
+            10
+          ],
+          "bases": [
+            20657830774,
+            4397479519
+          ],
+          "bases_sha256": "8b9653d9b059f3984803b39563f964758888e48a704b148be75b3de313c3928c",
+          "index": 3,
+          "rhs": 77722847199561659044213349130983377111158577662516052589049857,
+          "rhs_digits": 62
+        },
+        {
+          "base_digits": [
+            29,
+            29
+          ],
+          "bases": [
+            44941056086349375711125221414,
+            15749510689721155438217832161
+          ],
+          "bases_sha256": "96d615d3b9e2dac03957c4ec9ffdbc80928ae6a24a6a821d0b6f64008cbf0080",
+          "index": 5,
+          "rhs": 8253979781940092851250102783547452330107953163357868567705916210967572357396997890225989898252650078074213848348240530735326619346211997305219024009449103231414546450228097,
+          "rhs_digits": 172
+        },
+        {
+          "base_digits": [
+            139,
+            139
+          ],
+          "bases_sha256": "562637a33d4259f55d4391067a257d8d770e603190ffc63ede29158415d23f21",
+          "index": 11,
+          "rhs_digits": 833
+        },
+        {
+          "base_digits": [
+            1102,
+            1101
+          ],
+          "bases_sha256": "e68b61353cb8e604bcf153ba6c73cb4a96f947f100da58f2030d9f6353293435",
+          "index": 31,
+          "rhs_digits": 6610
+        },
+        {
+          "base_digits": [
+            4550,
+            4549
+          ],
+          "bases_sha256": "d9be0a988c651f493a4232d894bd658b24d217f0241d865f890d4522b98b57a6",
+          "index": 63,
+          "rhs_digits": 27298
+        }
+      ],
+      "nontorsion": {
+        "curve_orders": {
+          "5": 8,
+          "7": 8,
+          "11": 16,
+          "17": 20,
+          "19": 16,
+          "23": 32,
+          "29": 24,
+          "31": 40
+        },
+        "torsion_order_divides": 8,
+        "witness_point_order": 16,
+        "witness_prime": 11
+      },
+      "seed_ratio": 14
+    },
+    {
+      "c": 194041,
+      "exact": [
+        {
+          "base_digits": [
+            2,
+            1
+          ],
+          "bases": [
+            21,
+            1
+          ],
+          "bases_sha256": "a640a483ad08026a00f05abaafce20251ba480ffd8cb21f10d6920ea6317a67f",
+          "index": 1,
+          "rhs": 85766122,
+          "rhs_digits": 8
+        },
+        {
+          "base_digits": [
+            12,
+            11
+          ],
+          "bases": [
+            198563894739,
+            28281670121
+          ],
+          "bases_sha256": "7443380b6bdc38bd0fb3e8e1dde87496c554dcdcf934e032d6f34cfa2efb88a2",
+          "index": 3,
+          "rhs": 61292215829526709746412567822759817489954628639734968121585901562282,
+          "rhs_digits": 68
+        },
+        {
+          "base_digits": [
+            32,
+            31
+          ],
+          "bases": [
+            17749716919198852428441278397699,
+            4189199308697318941023568941799
+          ],
+          "bases_sha256": "2e109781a7ae224d6469fac3455b6ace52c339d8dcaa2862739c54436faa0de1",
+          "index": 5,
+          "rhs": 31276895746549231934802072951959205356951241378864744701747258462025970969445099709632867805002714005875213064340649641478492329857775074369599746402718396452056860683513939935734403913002,
+          "rhs_digits": 188
+        },
+        {
+          "base_digits": [
+            151,
+            151
+          ],
+          "bases_sha256": "a968103e7463a095e80acb55120e0bb3f271b8af7f122080a351f7632e13ad4e",
+          "index": 11,
+          "rhs_digits": 906
+        },
+        {
+          "base_digits": [
+            1199,
+            1199
+          ],
+          "bases_sha256": "1acfb48e78dd8dea7e864038bd827d60c8dce294b7dfcea860ffb0e389193a2a",
+          "index": 31,
+          "rhs_digits": 7191
+        },
+        {
+          "base_digits": [
+            4950,
+            4950
+          ],
+          "bases_sha256": "31db717dce27fcfda294b9e7e7c30c7daa0aa787e575fdb9b10af1e20f8d44d5",
+          "index": 63,
+          "rhs_digits": 29697
+        }
+      ],
+      "nontorsion": {
+        "curve_orders": {
+          "5": 8,
+          "7": 8,
+          "11": 8,
+          "17": 20,
+          "19": 16,
+          "23": 32,
+          "29": 36,
+          "31": 40
+        },
+        "torsion_order_divides": 4,
+        "witness_point_order": 8,
+        "witness_prime": 19
+      },
+      "seed_ratio": 21
+    },
+    {
+      "c": 3109933,
+      "exact": [
+        {
+          "base_digits": [
+            2,
+            1
+          ],
+          "bases": [
+            42,
+            1
+          ],
+          "bases_sha256": "12e68fd2a95220cc0d59a827963607b1b0f426c5cfa9e694c6e2c8a7ac10b454",
+          "index": 1,
+          "rhs": 5489031745,
+          "rhs_digits": 10
+        },
+        {
+          "base_digits": [
+            15,
+            14
+          ],
+          "bases": [
+            406670599998306,
+            29026018532447
+          ],
+          "bases_sha256": "ded0cfccd1f4c5440a7b4f3675d7826b95a90f5d58cb2fed88c6170ace9f94e9",
+          "index": 3,
+          "rhs": 4523313787863185990497010308491159328750733108745458442114234156415711243822946706307585,
+          "rhs_digits": 88
+        },
+        {
+          "base_digits": [
+            41,
+            40
+          ],
+          "bases": [
+            38126355456616853729813251715805569053554,
+            4528655053515841254040171414051536950497
+          ],
+          "bases_sha256": "9de7843d756418626c66ce6ef338e922a39698a9481b72d8d7a48928284a76ec",
+          "index": 5,
+          "rhs": 3071517364450457723468072366544817869112862585404425411690410003010081056796581507083154907656277664601610054242117873600704715710057156793348538893079807673213224022524585074510445856401446827191437112707503001313355918729567123497570423537025,
+          "rhs_digits": 244
+        },
+        {
+          "base_digits": [
+            197,
+            196
+          ],
+          "bases_sha256": "d016c67f6ccf7965d091e6c9d9752c9c3f16ef81804753884abd71ff06da0172",
+          "index": 11,
+          "rhs_digits": 1179
+        },
+        {
+          "base_digits": [
+            1560,
+            1560
+          ],
+          "bases_sha256": "6b0987eae6c886288735e95c8932ac692100c051bf1d2b62cd6cde6121dfb8d8",
+          "index": 31,
+          "rhs_digits": 9360
+        },
+        {
+          "base_digits": [
+            6443,
+            6443
+          ],
+          "bases_sha256": "cc34a9628999d2f49d64ae3bfbb7f089a7b7417483f349621eb5fd5922a62325",
+          "index": 63,
+          "rhs_digits": 38657
+        }
+      ],
+      "nontorsion": {
+        "curve_orders": {
+          "5": 4,
+          "7": 8,
+          "11": 16,
+          "17": 16,
+          "19": 16,
+          "23": 16,
+          "29": 36,
+          "31": 40
+        },
+        "torsion_order_divides": 4,
+        "witness_point_order": 16,
+        "witness_prime": 11
+      },
+      "seed_ratio": 42
+    }
+  ],
+  "fixed_outer_ratios": [
+    {
+      "K": 21828858311020321,
+      "K_factors": {
+        "11": 1,
+        "29": 1,
+        "43": 1,
+        "67": 1,
+        "151": 1,
+        "739": 1,
+        "212851": 1
+      },
+      "a": 210,
+      "exact_local": {
+        "everywhere_local": [],
+        "large_prime_certificates": [
+          {
+            "children": [],
+            "p_minus_one_factors": {
+              "2": 8,
+              "3": 1,
+              "379931": 1,
+              "480133": 1,
+              "54121469": 1
+            },
+            "prime": 7582232252096454902017,
+            "witness": 5
+          }
+        ],
+        "maximum_odd_index": 3,
+        "pairs": 171
+      },
+      "f": 529,
+      "prime_cap": 6000,
+      "windows": [
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            2,
+            2
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            2,
+            3
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            2,
+            4
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            2,
+            5
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            2,
+            6
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            2,
+            7
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            2,
+            14
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            2,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            2,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            3,
+            3
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            3,
+            4
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            3,
+            5
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            3,
+            6
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            3,
+            7
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            24,
+            24
+          ],
+          "prime": 43,
+          "residues": [
+            [
+              5,
+              12,
+              17,
+              22,
+              36,
+              42
+            ],
+            [
+              5,
+              12,
+              17,
+              22,
+              36,
+              42
+            ]
+          ],
+          "seeds": [
+            3,
+            14
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            3,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            24,
+            4
+          ],
+          "prime": 43,
+          "residues": [
+            [
+              5,
+              12,
+              17,
+              22,
+              36,
+              42
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            3,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            4,
+            4
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            4,
+            5
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            4,
+            6
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            4,
+            7
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            4,
+            14
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            4,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            4,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            5,
+            5
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            5,
+            6
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            5,
+            7
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            5,
+            14
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            5,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            5,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            6,
+            6
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            20,
+            20
+          ],
+          "prime": 43,
+          "residues": [
+            [
+              2,
+              17,
+              36
+            ],
+            [
+              2,
+              17,
+              36
+            ]
+          ],
+          "seeds": [
+            6,
+            7
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            20,
+            24
+          ],
+          "prime": 43,
+          "residues": [
+            [
+              2,
+              17,
+              36
+            ],
+            [
+              5,
+              12,
+              17,
+              22,
+              36,
+              42
+            ]
+          ],
+          "seeds": [
+            6,
+            14
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            18,
+            9
+          ],
+          "prime": 67,
+          "residues": [
+            [
+              1,
+              15,
+              25,
+              41
+            ],
+            [
+              1,
+              15,
+              25,
+              63
+            ]
+          ],
+          "seeds": [
+            6,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            20,
+            4
+          ],
+          "prime": 43,
+          "residues": [
+            [
+              2,
+              17,
+              36
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            6,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            7,
+            7
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            7,
+            14
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            7,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            12,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              2
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            7,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            14,
+            14
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            14,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            14,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            21,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            21,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            42,
+            42
+          ],
+          "status": "all_indices_excluded"
+        }
+      ]
+    },
+    {
+      "K": 791149535118939529,
+      "K_factors": {
+        "13": 1,
+        "19": 1,
+        "97": 1,
+        "113": 1,
+        "127": 1,
+        "461": 1,
+        "907": 1,
+        "5503": 1
+      },
+      "a": 504,
+      "exact_local": {
+        "everywhere_local": [],
+        "large_prime_certificates": [
+          {
+            "children": [],
+            "p_minus_one_factors": {
+              "2": 8,
+              "3": 1,
+              "379931": 1,
+              "480133": 1,
+              "54121469": 1
+            },
+            "prime": 7582232252096454902017,
+            "witness": 5
+          }
+        ],
+        "maximum_odd_index": 3,
+        "pairs": 171
+      },
+      "f": 965,
+      "prime_cap": 6000,
+      "windows": [
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            2,
+            2
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            2,
+            3
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            2,
+            4
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            2,
+            5
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            2,
+            6
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            2,
+            7
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            2,
+            14
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            2,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            2,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            3,
+            3
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            3,
+            4
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            3,
+            5
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            3,
+            6
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            3,
+            7
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "first_survivor": [
+            27,
+            19635
+          ],
+          "seeds": [
+            3,
+            14
+          ],
+          "status": "finite_window",
+          "survivors": 605174,
+          "used_primes": [
+            19,
+            31,
+            43,
+            97,
+            113,
+            127,
+            461,
+            907,
+            5503
+          ]
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            3,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "first_survivor": [
+            21,
+            1389
+          ],
+          "seeds": [
+            3,
+            42
+          ],
+          "status": "finite_window",
+          "survivors": 587549,
+          "used_primes": [
+            19,
+            31,
+            43,
+            97,
+            113,
+            127,
+            461,
+            907,
+            5503
+          ]
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            4,
+            4
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            4,
+            5
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            4,
+            6
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            4,
+            7
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            4,
+            14
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            4,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            4,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            5,
+            5
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            5,
+            6
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            5,
+            7
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            5,
+            14
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            5,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            5,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            4,
+            4
+          ],
+          "prime": 7,
+          "residues": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            6,
+            6
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            6,
+            12
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              1,
+              12
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            6,
+            7
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "ramified_quadratic_class",
+          "periods": [
+            1,
+            4
+          ],
+          "prime": 13,
+          "residues": [
+            [
+              0
+            ],
+            [
+              2
+            ]
+          ],
+          "seeds": [
+            6,
+            14
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "first_survivor": [
+            51,
+            7375
+          ],
+          "seeds": [
+            6,
+            21
+          ],
+          "status": "finite_window",
+          "survivors": 146275,
+          "used_primes": [
+            19,
+            31,
+            43,
+            67,
+            79,
+            97,
+            113,
+            127,
+            461,
+            907,
+            5503
+          ]
+        },
+        {
+          "method": "ramified_quadratic_class",
+          "periods": [
+            1,
+            24
+          ],
+          "prime": 97,
+          "residues": [
+            [
+              0
+            ],
+            [
+              13,
+              34,
+              51,
+              71,
+              80,
+              90
+            ]
+          ],
+          "seeds": [
+            6,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            7,
+            7
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            7,
+            14
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            7,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            12,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              2
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            7,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 3,
+          "seeds": [
+            14,
+            14
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            14,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            14,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "unique_unit",
+          "prime": 2,
+          "seeds": [
+            21,
+            21
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            21,
+            42
+          ],
+          "status": "all_indices_excluded"
+        },
+        {
+          "method": "good_reduction",
+          "periods": [
+            8,
+            8
+          ],
+          "prime": 19,
+          "residues": [
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "seeds": [
+            42,
+            42
+          ],
+          "status": "all_indices_excluded"
+        }
+      ]
+    }
+  ],
+  "independent_529_cross_prime_obstruction": [
+    {
+      "left_index_mod_3": [
+        0
+      ],
+      "periods": [
+        3,
+        8
+      ],
+      "prime": 19
+    },
+    {
+      "left_index_mod_3": [
+        1,
+        2
+      ],
+      "periods": [
+        12,
+        9
+      ],
+      "prime": 67
+    }
+  ],
+  "maximum_odd_index": 262143
+}
