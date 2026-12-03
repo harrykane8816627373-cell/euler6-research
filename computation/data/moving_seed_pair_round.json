@@ -1,0 +1,5740 @@
+{
+  "height": 160,
+  "charts": [
+    {
+      "chart": [
+        95,
+        84,
+        1,
+        16
+      ],
+      "counts": {
+        "2": [
+          1387933,
+          1
+        ],
+        "3": [
+          786684,
+          0
+        ]
+      },
+      "hits": [
+        [
+          2,
+          7,
+          6,
+          577,
+          90828180
+        ]
+      ]
+    },
+    {
+      "chart": [
+        95,
+        84,
+        6,
+        577
+      ],
+      "counts": {
+        "2": [
+          34635,
+          1
+        ],
+        "3": [
+          27757,
+          0
+        ]
+      },
+      "hits": [
+        [
+          2,
+          7,
+          1,
+          96,
+          90828180
+        ]
+      ]
+    },
+    {
+      "chart": [
+        95,
+        84,
+        96,
+        577
+      ],
+      "counts": {
+        "2": [
+          53874,
+          1
+        ],
+        "3": [
+          11933,
+          0
+        ]
+      },
+      "hits": [
+        [
+          2,
+          7,
+          1,
+          6,
+          90828180
+        ]
+      ]
+    },
+    {
+      "chart": [
+        95,
+        84,
+        189,
+        227
+      ],
+      "counts": {
+        "2": [
+          93837,
+          0
+        ],
+        "3": [
+          249782,
+          1
+        ]
+      },
+      "hits": [
+        [
+          3,
+          11,
+          2,
+          935,
+          45974
+        ]
+      ]
+    },
+    {
+      "chart": [
+        95,
+        84,
+        378,
+        935
+      ],
+      "counts": {
+        "2": [
+          11731,
+          0
+        ],
+        "3": [
+          130728,
+          1
+        ]
+      },
+      "hits": [
+        [
+          3,
+          11,
+          1,
+          454,
+          45974
+        ]
+      ]
+    },
+    {
+      "chart": [
+        95,
+        84,
+        454,
+        935
+      ],
+      "counts": {
+        "2": [
+          12661,
+          0
+        ],
+        "3": [
+          9024,
+          1
+        ]
+      },
+      "hits": [
+        [
+          3,
+          11,
+          1,
+          378,
+          45974
+        ]
+      ]
+    },
+    {
+      "chart": [
+        529,
+        210,
+        46,
+        119
+      ],
+      "counts": {
+        "2": [
+          11902695,
+          0
+        ],
+        "3": [
+          8952902,
+          1
+        ]
+      },
+      "hits": [
+        [
+          3,
+          1,
+          3,
+          128,
+          270294
+        ]
+      ]
+    },
+    {
+      "chart": [
+        529,
+        210,
+        64,
+        69
+      ],
+      "counts": {
+        "2": [
+          13611463,
+          0
+        ],
+        "3": [
+          9452320,
+          1
+        ]
+      },
+      "hits": [
+        [
+          3,
+          1,
+          2,
+          357,
+          270294
+        ]
+      ]
+    },
+    {
+      "chart": [
+        529,
+        210,
+        106,
+        131
+      ],
+      "counts": {
+        "2": [
+          9213434,
+          1
+        ],
+        "3": [
+          472718,
+          0
+        ]
+      },
+      "hits": [
+        [
+          2,
+          7,
+          27,
+          1280,
+          7496161356
+        ]
+      ]
+    },
+    {
+      "chart": [
+        529,
+        210,
+        128,
+        357
+      ],
+      "counts": {
+        "2": [
+          3126438,
+          0
+        ],
+        "3": [
+          1763660,
+          1
+        ]
+      },
+      "hits": [
+        [
+          3,
+          1,
+          1,
+          138,
+          270294
+        ]
+      ]
+    },
+    {
+      "chart": [
+        529,
+        210,
+        640,
+        1431
+      ],
+      "counts": {
+        "2": [
+          784188,
+          1
+        ],
+        "3": [
+          271548,
+          0
+        ]
+      },
+      "hits": [
+        [
+          2,
+          7,
+          2,
+          3537,
+          7496161356
+        ]
+      ]
+    },
+    {
+      "chart": [
+        529,
+        210,
+        1280,
+        3537
+      ],
+      "counts": {
+        "2": [
+          366477,
+          1
+        ],
+        "3": [
+          31793,
+          0
+        ]
+      },
+      "hits": [
+        [
+          2,
+          7,
+          1,
+          2862,
+          7496161356
+        ]
+      ]
+    },
+    {
+      "chart": [
+        965,
+        504,
+        171,
+        400
+      ],
+      "counts": {
+        "2": [
+          17919721,
+          0
+        ],
+        "3": [
+          5785679,
+          1
+        ]
+      },
+      "hits": [
+        [
+          3,
+          1,
+          2,
+          539,
+          795224
+        ]
+      ]
+    },
+    {
+      "chart": [
+        965,
+        504,
+        342,
+        539
+      ],
+      "counts": {
+        "2": [
+          16967575,
+          0
+        ],
+        "3": [
+          43354945,
+          1
+        ]
+      },
+      "hits": [
+        [
+          3,
+          1,
+          1,
+          800,
+          795224
+        ]
+      ]
+    },
+    {
+      "chart": [
+        965,
+        504,
+        539,
+        800
+      ],
+      "counts": {
+        "2": [
+          6807810,
+          0
+        ],
+        "3": [
+          3562803,
+          1
+        ]
+      },
+      "hits": [
+        [
+          3,
+          1,
+          1,
+          342,
+          795224
+        ]
+      ]
+    },
+    {
+      "chart": [
+        1045,
+        378,
+        84,
+        85
+      ],
+      "counts": {
+        "2": [
+          26150059,
+          0
+        ],
+        "3": [
+          132439423,
+          1
+        ]
+      },
+      "hits": [
+        [
+          3,
+          1,
+          11,
+          454,
+          45974
+        ]
+      ]
+    },
+    {
+      "chart": [
+        1045,
+        378,
+        227,
+        462
+      ],
+      "counts": {
+        "2": [
+          6805710,
+          0
+        ],
+        "3": [
+          31762358,
+          1
+        ]
+      },
+      "hits": [
+        [
+          3,
+          1,
+          2,
+          935,
+          45974
+        ]
+      ]
+    },
+    {
+      "chart": [
+        1045,
+        378,
+        454,
+        935
+      ],
+      "counts": {
+        "2": [
+          2820634,
+          0
+        ],
+        "3": [
+          2333018,
+          1
+        ]
+      },
+      "hits": [
+        [
+          3,
+          1,
+          1,
+          924,
+          45974
+        ]
+      ]
+    }
+  ],
+  "left_residuals": 16,
+  "square_seeds": [
+    [
+      665,
+      6,
+      96,
+      577,
+      588,
+      90828180
+    ],
+    [
+      3703,
+      1280,
+      1470,
+      2862,
+      3537,
+      7496161356
+    ]
+  ],
+  "cube_seeds": [
+    [
+      529,
+      128,
+      138,
+      210,
+      357,
+      270294
+    ],
+    [
+      965,
+      342,
+      504,
+      539,
+      800,
+      795224
+    ],
+    [
+      1045,
+      378,
+      454,
+      924,
+      935,
+      45974
+    ]
+  ],
+  "shared_three_fixed_legs": [],
+  "counterexamples": [],
+  "mixed_square_projection_audit": [
+    {
+      "left": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "residual": 4093,
+      "source_indices": [
+        0
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        4,
+        1,
+        1,
+        3
+      ],
+      "residual": 3365,
+      "source_indices": [
+        0
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        11,
+        2,
+        2,
+        3
+      ],
+      "residual": 1770704,
+      "source_indices": [
+        94
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        17,
+        2,
+        4,
+        15
+      ],
+      "residual": 12742784,
+      "source_indices": [
+        88
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        17,
+        6,
+        10,
+        12
+      ],
+      "residual": 20104929,
+      "source_indices": [
+        1
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        17,
+        6,
+        10,
+        15
+      ],
+      "residual": 11700288,
+      "source_indices": [
+        1
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        17,
+        6,
+        12,
+        15
+      ],
+      "residual": 9714304,
+      "source_indices": [
+        1
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        17,
+        10,
+        12,
+        15
+      ],
+      "residual": 8760960,
+      "source_indices": [
+        1
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        19,
+        4,
+        8,
+        11
+      ],
+      "residual": 45008080,
+      "source_indices": [
+        2
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        19,
+        4,
+        8,
+        18
+      ],
+      "residual": 12767417,
+      "source_indices": [
+        2
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        19,
+        4,
+        11,
+        18
+      ],
+      "residual": 11258000,
+      "source_indices": [
+        2
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        19,
+        8,
+        11,
+        18
+      ],
+      "residual": 10999952,
+      "source_indices": [
+        2
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        20,
+        5,
+        17,
+        17
+      ],
+      "residual": 15709237,
+      "source_indices": [
+        104
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        21,
+        6,
+        11,
+        14
+      ],
+      "residual": 76418368,
+      "source_indices": [
+        3
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        21,
+        6,
+        11,
+        18
+      ],
+      "residual": 49935680,
+      "source_indices": [
+        3
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        21,
+        6,
+        14,
+        18
+      ],
+      "residual": 44177705,
+      "source_indices": [
+        3
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        21,
+        11,
+        14,
+        18
+      ],
+      "residual": 42452800,
+      "source_indices": [
+        3
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        22,
+        3,
+        11,
+        17
+      ],
+      "residual": 87470045,
+      "source_indices": [
+        4
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        22,
+        3,
+        11,
+        19
+      ],
+      "residual": 64561733,
+      "source_indices": [
+        4
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        22,
+        3,
+        17,
+        19
+      ],
+      "residual": 42195725,
+      "source_indices": [
+        4
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        22,
+        11,
+        17,
+        19
+      ],
+      "residual": 40424893,
+      "source_indices": [
+        4
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        23,
+        2,
+        6,
+        17
+      ],
+      "residual": 123851600,
+      "source_indices": [
+        5
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        23,
+        2,
+        6,
+        22
+      ],
+      "residual": 34609265,
+      "source_indices": [
+        5
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        23,
+        2,
+        17,
+        22
+      ],
+      "residual": 10518352,
+      "source_indices": [
+        5
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        23,
+        4,
+        9,
+        12
+      ],
+      "residual": 144514368,
+      "source_indices": [
+        6
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        23,
+        4,
+        9,
+        18
+      ],
+      "residual": 113488128,
+      "source_indices": [
+        6
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        23,
+        4,
+        12,
+        18
+      ],
+      "residual": 111033585,
+      "source_indices": [
+        6
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        23,
+        6,
+        12,
+        15
+      ],
+      "residual": 133612624,
+      "source_indices": [
+        7
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        23,
+        6,
+        12,
+        18
+      ],
+      "residual": 110991025,
+      "source_indices": [
+        7,
+        8
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        23,
+        6,
+        12,
+        20
+      ],
+      "residual": 81003249,
+      "source_indices": [
+        8,
+        74
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        23,
+        6,
+        15,
+        18
+      ],
+      "residual": 102586384,
+      "source_indices": [
+        7
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        23,
+        6,
+        17,
+        22
+      ],
+      "residual": 10471760,
+      "source_indices": [
+        5
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        23,
+        6,
+        18,
+        20
+      ],
+      "residual": 49977009,
+      "source_indices": [
+        8
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        23,
+        9,
+        12,
+        18
+      ],
+      "residual": 110506240,
+      "source_indices": [
+        6
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        23,
+        12,
+        15,
+        18
+      ],
+      "residual": 99647056,
+      "source_indices": [
+        7
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        23,
+        12,
+        18,
+        20
+      ],
+      "residual": 47037681,
+      "source_indices": [
+        8
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        27,
+        10,
+        12,
+        12
+      ],
+      "residual": 380448521,
+      "source_indices": [
+        9
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        27,
+        10,
+        12,
+        20
+      ],
+      "residual": 319434505,
+      "source_indices": [
+        9
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        27,
+        12,
+        12,
+        20
+      ],
+      "residual": 317448521,
+      "source_indices": [
+        9
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        29,
+        4,
+        5,
+        12
+      ],
+      "residual": 591817616,
+      "source_indices": [
+        10
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        29,
+        4,
+        5,
+        16
+      ],
+      "residual": 578026384,
+      "source_indices": [
+        10
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        29,
+        4,
+        12,
+        16
+      ],
+      "residual": 575056025,
+      "source_indices": [
+        10
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        29,
+        5,
+        12,
+        16
+      ],
+      "residual": 575044496,
+      "source_indices": [
+        10
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        29,
+        5,
+        18,
+        26
+      ],
+      "residual": 251879696,
+      "source_indices": [
+        75
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        31,
+        6,
+        20,
+        23
+      ],
+      "residual": 675421136,
+      "source_indices": [
+        76
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        31,
+        8,
+        9,
+        16
+      ],
+      "residual": 869932880,
+      "source_indices": [
+        95
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        31,
+        16,
+        16,
+        20
+      ],
+      "residual": 789949249,
+      "source_indices": [
+        11
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        31,
+        16,
+        16,
+        30
+      ],
+      "residual": 124949249,
+      "source_indices": [
+        11
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        31,
+        16,
+        20,
+        30
+      ],
+      "residual": 77726465,
+      "source_indices": [
+        11
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        31,
+        20,
+        22,
+        24
+      ],
+      "residual": 519020801,
+      "source_indices": [
+        12
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        31,
+        20,
+        22,
+        26
+      ],
+      "residual": 401208001,
+      "source_indices": [
+        12
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        31,
+        20,
+        24,
+        26
+      ],
+      "residual": 323484929,
+      "source_indices": [
+        12
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        31,
+        22,
+        24,
+        26
+      ],
+      "residual": 274105025,
+      "source_indices": [
+        12
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        32,
+        9,
+        27,
+        27
+      ],
+      "residual": 298369405,
+      "source_indices": [
+        77
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        33,
+        2,
+        9,
+        24
+      ],
+      "residual": 1099833488,
+      "source_indices": [
+        13
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        33,
+        2,
+        9,
+        32
+      ],
+      "residual": 217194640,
+      "source_indices": [
+        13
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        33,
+        2,
+        24,
+        32
+      ],
+      "residual": 26623105,
+      "source_indices": [
+        13
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        33,
+        8,
+        9,
+        16
+      ],
+      "residual": 1273897168,
+      "source_indices": [
+        14
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        33,
+        8,
+        9,
+        18
+      ],
+      "residual": 1256662160,
+      "source_indices": [
+        14
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        33,
+        8,
+        16,
+        18
+      ],
+      "residual": 1240416385,
+      "source_indices": [
+        14
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        33,
+        9,
+        16,
+        18
+      ],
+      "residual": 1240147088,
+      "source_indices": [
+        14
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        33,
+        9,
+        24,
+        32
+      ],
+      "residual": 26091728,
+      "source_indices": [
+        13
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        34,
+        3,
+        3,
+        9
+      ],
+      "residual": 1544271517,
+      "source_indices": [
+        15
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        34,
+        3,
+        3,
+        19
+      ],
+      "residual": 1497757077,
+      "source_indices": [
+        15
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        34,
+        3,
+        9,
+        19
+      ],
+      "residual": 1497226365,
+      "source_indices": [
+        15
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        35,
+        14,
+        20,
+        26
+      ],
+      "residual": 1457820313,
+      "source_indices": [
+        78
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        36,
+        11,
+        11,
+        27
+      ],
+      "residual": 1785818725,
+      "source_indices": [
+        16
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        36,
+        11,
+        11,
+        33
+      ],
+      "residual": 881771245,
+      "source_indices": [
+        16
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        36,
+        11,
+        27,
+        33
+      ],
+      "residual": 496122317,
+      "source_indices": [
+        16
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        36,
+        23,
+        23,
+        27
+      ],
+      "residual": 1493290069,
+      "source_indices": [
+        79
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        37,
+        2,
+        8,
+        12
+      ],
+      "residual": 2562478217,
+      "source_indices": [
+        17,
+        100
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        37,
+        2,
+        8,
+        34
+      ],
+      "residual": 1020659785,
+      "source_indices": [
+        17
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        37,
+        2,
+        12,
+        34
+      ],
+      "residual": 1017935945,
+      "source_indices": [
+        17
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        37,
+        4,
+        24,
+        24
+      ],
+      "residual": 2183516361,
+      "source_indices": [
+        18
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        37,
+        4,
+        24,
+        36
+      ],
+      "residual": 197837001,
+      "source_indices": [
+        18
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        37,
+        8,
+        12,
+        34
+      ],
+      "residual": 1017673865,
+      "source_indices": [
+        17
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        37,
+        24,
+        24,
+        36
+      ],
+      "residual": 6738121,
+      "source_indices": [
+        18
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        41,
+        2,
+        6,
+        6
+      ],
+      "residual": 4750010865,
+      "source_indices": [
+        19
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        41,
+        2,
+        6,
+        36
+      ],
+      "residual": 2573275185,
+      "source_indices": [
+        19
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        41,
+        6,
+        6,
+        36
+      ],
+      "residual": 2573228593,
+      "source_indices": [
+        19
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        41,
+        8,
+        22,
+        38
+      ],
+      "residual": 1625525809,
+      "source_indices": [
+        80
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        41,
+        9,
+        18,
+        24
+      ],
+      "residual": 4524457600,
+      "source_indices": [
+        20
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        41,
+        9,
+        18,
+        38
+      ],
+      "residual": 1704624192,
+      "source_indices": [
+        20
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        41,
+        9,
+        24,
+        38
+      ],
+      "residual": 1547533440,
+      "source_indices": [
+        20
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        41,
+        15,
+        22,
+        32
+      ],
+      "residual": 3551591888,
+      "source_indices": [
+        21
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        41,
+        15,
+        22,
+        38
+      ],
+      "residual": 1614397328,
+      "source_indices": [
+        21
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        41,
+        15,
+        32,
+        38
+      ],
+      "residual": 654035408,
+      "source_indices": [
+        21
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        41,
+        15,
+        36,
+        36
+      ],
+      "residual": 385148944,
+      "source_indices": [
+        81
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        41,
+        18,
+        22,
+        26
+      ],
+      "residual": 4293796337,
+      "source_indices": [
+        99
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        41,
+        18,
+        24,
+        38
+      ],
+      "residual": 1514052657,
+      "source_indices": [
+        20
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        41,
+        22,
+        32,
+        38
+      ],
+      "residual": 552046129,
+      "source_indices": [
+        21
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        43,
+        8,
+        20,
+        24
+      ],
+      "residual": 6065997929,
+      "source_indices": [
+        96
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        43,
+        11,
+        12,
+        18
+      ],
+      "residual": 6282593280,
+      "source_indices": [
+        22
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        43,
+        11,
+        12,
+        24
+      ],
+      "residual": 6125502528,
+      "source_indices": [
+        22
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        43,
+        11,
+        18,
+        24
+      ],
+      "residual": 6094476288,
+      "source_indices": [
+        22
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        43,
+        12,
+        18,
+        24
+      ],
+      "residual": 6093261865,
+      "source_indices": [
+        22
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        44,
+        3,
+        19,
+        29
+      ],
+      "residual": 6614443925,
+      "source_indices": [
+        23
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        44,
+        3,
+        19,
+        41
+      ],
+      "residual": 2459163005,
+      "source_indices": [
+        23
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        44,
+        3,
+        29,
+        41
+      ],
+      "residual": 1911385565,
+      "source_indices": [
+        23
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        44,
+        19,
+        29,
+        41
+      ],
+      "residual": 1864340413,
+      "source_indices": [
+        23
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        45,
+        4,
+        6,
+        18
+      ],
+      "residual": 8269702649,
+      "source_indices": [
+        24
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        45,
+        4,
+        6,
+        43
+      ],
+      "residual": 1982351824,
+      "source_indices": [
+        24
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        45,
+        4,
+        18,
+        43
+      ],
+      "residual": 1948386256,
+      "source_indices": [
+        24
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        45,
+        6,
+        18,
+        43
+      ],
+      "residual": 1948343696,
+      "source_indices": [
+        24
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        45,
+        6,
+        26,
+        26
+      ],
+      "residual": 7685887417,
+      "source_indices": [
+        82
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        45,
+        18,
+        20,
+        44
+      ],
+      "residual": 949439545,
+      "source_indices": [
+        102
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        45,
+        22,
+        32,
+        36
+      ],
+      "residual": 4939861561,
+      "source_indices": [
+        25
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        45,
+        22,
+        36,
+        36
+      ],
+      "residual": 3836821049,
+      "source_indices": [
+        25
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        45,
+        32,
+        36,
+        36
+      ],
+      "residual": 2876459129,
+      "source_indices": [
+        25
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        46,
+        5,
+        17,
+        27
+      ],
+      "residual": 9062723213,
+      "source_indices": [
+        26
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        46,
+        5,
+        17,
+        43
+      ],
+      "residual": 3128780653,
+      "source_indices": [
+        26
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        46,
+        5,
+        27,
+        43
+      ],
+      "residual": 2765497733,
+      "source_indices": [
+        26
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        46,
+        17,
+        27,
+        43
+      ],
+      "residual": 2741375789,
+      "source_indices": [
+        26
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        47,
+        4,
+        25,
+        36
+      ],
+      "residual": 8358288272,
+      "source_indices": [
+        27
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        47,
+        4,
+        25,
+        44
+      ],
+      "residual": 3278756752,
+      "source_indices": [
+        27
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        47,
+        4,
+        36,
+        44
+      ],
+      "residual": 1346115041,
+      "source_indices": [
+        27
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        47,
+        6,
+        18,
+        18
+      ],
+      "residual": 10711144225,
+      "source_indices": [
+        28
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        47,
+        6,
+        18,
+        20
+      ],
+      "residual": 10681156449,
+      "source_indices": [
+        28
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        47,
+        12,
+        12,
+        18
+      ],
+      "residual": 10739231137,
+      "source_indices": [
+        83
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        47,
+        15,
+        32,
+        38
+      ],
+      "residual": 6683146496,
+      "source_indices": [
+        29
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        47,
+        15,
+        32,
+        40
+      ],
+      "residual": 5598082880,
+      "source_indices": [
+        29
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        47,
+        15,
+        38,
+        40
+      ],
+      "residual": 3660888320,
+      "source_indices": [
+        29
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        47,
+        17,
+        24,
+        32
+      ],
+      "residual": 9490232960,
+      "source_indices": [
+        30
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        47,
+        17,
+        24,
+        46
+      ],
+      "residual": 1089677888,
+      "source_indices": [
+        30
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        47,
+        17,
+        32,
+        46
+      ],
+      "residual": 207039040,
+      "source_indices": [
+        30
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        47,
+        18,
+        18,
+        20
+      ],
+      "residual": 10647190881,
+      "source_indices": [
+        28
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        47,
+        24,
+        32,
+        46
+      ],
+      "residual": 40073633,
+      "source_indices": [
+        30
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        47,
+        25,
+        36,
+        44
+      ],
+      "residual": 1101978512,
+      "source_indices": [
+        27
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        47,
+        32,
+        38,
+        40
+      ],
+      "residual": 2598537121,
+      "source_indices": [
+        29
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        48,
+        15,
+        25,
+        25
+      ],
+      "residual": 11730918589,
+      "source_indices": [
+        84
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        49,
+        6,
+        7,
+        18
+      ],
+      "residual": 13807110672,
+      "source_indices": [
+        31
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        49,
+        6,
+        7,
+        36
+      ],
+      "residual": 11664340560,
+      "source_indices": [
+        31
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        49,
+        6,
+        18,
+        36
+      ],
+      "residual": 11630445985,
+      "source_indices": [
+        31
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        49,
+        7,
+        16,
+        36
+      ],
+      "residual": 11647610000,
+      "source_indices": [
+        32
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        49,
+        7,
+        16,
+        40
+      ],
+      "residual": 9728392336,
+      "source_indices": [
+        32
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        49,
+        7,
+        18,
+        36
+      ],
+      "residual": 11630374992,
+      "source_indices": [
+        31
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        49,
+        7,
+        36,
+        40
+      ],
+      "residual": 7568387216,
+      "source_indices": [
+        32
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        49,
+        16,
+        36,
+        40
+      ],
+      "residual": 7551727649,
+      "source_indices": [
+        32
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        50,
+        1,
+        17,
+        33
+      ],
+      "residual": 14309394461,
+      "source_indices": [
+        85
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        51,
+        6,
+        16,
+        22
+      ],
+      "residual": 17466084025,
+      "source_indices": [
+        33
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        51,
+        6,
+        16,
+        45
+      ],
+      "residual": 9275698304,
+      "source_indices": [
+        33
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        51,
+        6,
+        22,
+        45
+      ],
+      "residual": 9179095616,
+      "source_indices": [
+        33
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        51,
+        8,
+        34,
+        45
+      ],
+      "residual": 7747455616,
+      "source_indices": [
+        97
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        51,
+        10,
+        34,
+        36
+      ],
+      "residual": 13873701049,
+      "source_indices": [
+        34
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        51,
+        10,
+        34,
+        45
+      ],
+      "residual": 7746717760,
+      "source_indices": [
+        34
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        51,
+        10,
+        36,
+        45
+      ],
+      "residual": 7114739840,
+      "source_indices": [
+        34
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        51,
+        12,
+        16,
+        34
+      ],
+      "residual": 16031720185,
+      "source_indices": [
+        35
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        51,
+        12,
+        16,
+        36
+      ],
+      "residual": 15399742265,
+      "source_indices": [
+        35
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        51,
+        12,
+        34,
+        36
+      ],
+      "residual": 13871715065,
+      "source_indices": [
+        35
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        51,
+        16,
+        22,
+        45
+      ],
+      "residual": 9162365056,
+      "source_indices": [
+        33
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        51,
+        16,
+        34,
+        36
+      ],
+      "residual": 13857923833,
+      "source_indices": [
+        35
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        51,
+        34,
+        36,
+        45
+      ],
+      "residual": 5570935424,
+      "source_indices": [
+        34
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        53,
+        4,
+        24,
+        38
+      ],
+      "residual": 18962317673,
+      "source_indices": [
+        36
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        53,
+        4,
+        24,
+        43
+      ],
+      "residual": 15651891008,
+      "source_indices": [
+        36
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        53,
+        4,
+        38,
+        43
+      ],
+      "residual": 12832057600,
+      "source_indices": [
+        36
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        53,
+        24,
+        38,
+        43
+      ],
+      "residual": 12640958720,
+      "source_indices": [
+        36
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        53,
+        30,
+        32,
+        46
+      ],
+      "residual": 10887322409,
+      "source_indices": [
+        86
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        55,
+        4,
+        9,
+        32
+      ],
+      "residual": 26606363264,
+      "source_indices": [
+        37
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        55,
+        4,
+        9,
+        36
+      ],
+      "residual": 25503322752,
+      "source_indices": [
+        38
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        55,
+        4,
+        9,
+        50
+      ],
+      "residual": 12055105088,
+      "source_indices": [
+        37
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        55,
+        4,
+        9,
+        54
+      ],
+      "residual": 2885193792,
+      "source_indices": [
+        38,
+        87
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        55,
+        4,
+        32,
+        50
+      ],
+      "residual": 10981894705,
+      "source_indices": [
+        37
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        55,
+        4,
+        36,
+        54
+      ],
+      "residual": 708942897,
+      "source_indices": [
+        38
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        55,
+        9,
+        32,
+        50
+      ],
+      "residual": 10981367360,
+      "source_indices": [
+        37
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        55,
+        9,
+        36,
+        54
+      ],
+      "residual": 708415552,
+      "source_indices": [
+        38
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        55,
+        20,
+        23,
+        36
+      ],
+      "residual": 25291822400,
+      "source_indices": [
+        39
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        55,
+        20,
+        23,
+        50
+      ],
+      "residual": 11843604736,
+      "source_indices": [
+        39
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        55,
+        20,
+        36,
+        50
+      ],
+      "residual": 9814858289,
+      "source_indices": [
+        39
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        55,
+        23,
+        36,
+        50
+      ],
+      "residual": 9730822400,
+      "source_indices": [
+        39
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        57,
+        2,
+        12,
+        22
+      ],
+      "residual": 34180081297,
+      "source_indices": [
+        40
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        57,
+        2,
+        12,
+        24
+      ],
+      "residual": 34102358225,
+      "source_indices": [
+        40
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        57,
+        2,
+        22,
+        24
+      ],
+      "residual": 33991964305,
+      "source_indices": [
+        40
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        57,
+        12,
+        22,
+        24
+      ],
+      "residual": 33988978385,
+      "source_indices": [
+        40
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        2,
+        32,
+        45
+      ],
+      "residual": 32803026128,
+      "source_indices": [
+        89
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        59,
+        5,
+        16,
+        22
+      ],
+      "residual": 42050360896,
+      "source_indices": [
+        41
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        5,
+        16,
+        54
+      ],
+      "residual": 17368829504,
+      "source_indices": [
+        41
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        5,
+        22,
+        54
+      ],
+      "residual": 17272226816,
+      "source_indices": [
+        41
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        59,
+        6,
+        32,
+        34
+      ],
+      "residual": 39561940745,
+      "source_indices": [
+        42
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        6,
+        32,
+        37
+      ],
+      "residual": 38541018752,
+      "source_indices": [
+        42
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        6,
+        34,
+        37
+      ],
+      "residual": 38069956160,
+      "source_indices": [
+        42
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        16,
+        22,
+        54
+      ],
+      "residual": 17255465225,
+      "source_indices": [
+        41
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        22,
+        30,
+        37
+      ],
+      "residual": 38772427328,
+      "source_indices": [
+        43
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        22,
+        30,
+        58
+      ],
+      "residual": 3269461193,
+      "source_indices": [
+        43
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        22,
+        37,
+        58
+      ],
+      "residual": 1432734784,
+      "source_indices": [
+        43
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        27,
+        32,
+        40
+      ],
+      "residual": 36623371328,
+      "source_indices": [
+        98
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        30,
+        37,
+        58
+      ],
+      "residual": 817114688,
+      "source_indices": [
+        43
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        32,
+        34,
+        37
+      ],
+      "residual": 36996260992,
+      "source_indices": [
+        42
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        36,
+        37,
+        50
+      ],
+      "residual": 21813024896,
+      "source_indices": [
+        44
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        36,
+        50,
+        50
+      ],
+      "residual": 8753751305,
+      "source_indices": [
+        44
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        59,
+        37,
+        50,
+        50
+      ],
+      "residual": 8364807232,
+      "source_indices": [
+        44
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        60,
+        15,
+        17,
+        17
+      ],
+      "residual": 46596334237,
+      "source_indices": [
+        45
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        60,
+        15,
+        17,
+        51
+      ],
+      "residual": 29024184005,
+      "source_indices": [
+        45
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        60,
+        17,
+        17,
+        51
+      ],
+      "residual": 29011437061,
+      "source_indices": [
+        45
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        60,
+        19,
+        19,
+        45
+      ],
+      "residual": 38258142613,
+      "source_indices": [
+        46
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        60,
+        19,
+        19,
+        57
+      ],
+      "residual": 12265460989,
+      "source_indices": [
+        46
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        60,
+        19,
+        45,
+        57
+      ],
+      "residual": 4008741245,
+      "source_indices": [
+        46
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        61,
+        4,
+        6,
+        38
+      ],
+      "residual": 48509387225,
+      "source_indices": [
+        47
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        61,
+        4,
+        6,
+        46
+      ],
+      "residual": 42046026713,
+      "source_indices": [
+        47
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        61,
+        4,
+        38,
+        46
+      ],
+      "residual": 39035136985,
+      "source_indices": [
+        47
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        61,
+        6,
+        38,
+        46
+      ],
+      "residual": 39035094425,
+      "source_indices": [
+        47
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        61,
+        10,
+        12,
+        50
+      ],
+      "residual": 35891388377,
+      "source_indices": [
+        90
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        61,
+        10,
+        36,
+        40
+      ],
+      "residual": 45246592025,
+      "source_indices": [
+        48
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        61,
+        10,
+        36,
+        59
+      ],
+      "residual": 7162058384,
+      "source_indices": [
+        48
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        61,
+        10,
+        40,
+        59
+      ],
+      "residual": 5242840720,
+      "source_indices": [
+        48
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        61,
+        36,
+        40,
+        59
+      ],
+      "residual": 3067058384,
+      "source_indices": [
+        48
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        62,
+        19,
+        33,
+        55
+      ],
+      "residual": 27781081109,
+      "source_indices": [
+        49
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        62,
+        19,
+        55,
+        55
+      ],
+      "residual": 1391908453,
+      "source_indices": [
+        49
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        62,
+        33,
+        55,
+        55
+      ],
+      "residual": 147486365,
+      "source_indices": [
+        49
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        63,
+        1,
+        6,
+        30
+      ],
+      "residual": 61794455552,
+      "source_indices": [
+        50
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        63,
+        1,
+        6,
+        56
+      ],
+      "residual": 31682476096,
+      "source_indices": [
+        50
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        63,
+        1,
+        30,
+        56
+      ],
+      "residual": 30953522752,
+      "source_indices": [
+        50
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        63,
+        6,
+        9,
+        50
+      ],
+      "residual": 46897924112,
+      "source_indices": [
+        51
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        63,
+        6,
+        9,
+        56
+      ],
+      "residual": 31681944656,
+      "source_indices": [
+        51
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        63,
+        6,
+        30,
+        56
+      ],
+      "residual": 30953476097,
+      "source_indices": [
+        50
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        63,
+        6,
+        50,
+        56
+      ],
+      "residual": 16057476097,
+      "source_indices": [
+        51
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        63,
+        9,
+        50,
+        56
+      ],
+      "residual": 16056991312,
+      "source_indices": [
+        51
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        65,
+        12,
+        16,
+        41
+      ],
+      "residual": 70649023184,
+      "source_indices": [
+        52
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        65,
+        12,
+        16,
+        50
+      ],
+      "residual": 59774127425,
+      "source_indices": [
+        52
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        65,
+        12,
+        24,
+        48
+      ],
+      "residual": 62994211201,
+      "source_indices": [
+        92
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        65,
+        12,
+        41,
+        50
+      ],
+      "residual": 55040800400,
+      "source_indices": [
+        52
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        65,
+        16,
+        41,
+        50
+      ],
+      "residual": 55027009168,
+      "source_indices": [
+        52
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        65,
+        18,
+        26,
+        33
+      ],
+      "residual": 73784494656,
+      "source_indices": [
+        103
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        65,
+        18,
+        36,
+        54
+      ],
+      "residual": 48413184769,
+      "source_indices": [
+        53
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        65,
+        18,
+        36,
+        55
+      ],
+      "residual": 45527455440,
+      "source_indices": [
+        53
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        65,
+        18,
+        54,
+        55
+      ],
+      "residual": 22909326480,
+      "source_indices": [
+        53
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        65,
+        26,
+        30,
+        33
+      ],
+      "residual": 73089506880,
+      "source_indices": [
+        54
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        65,
+        26,
+        30,
+        48
+      ],
+      "residual": 62150384385,
+      "source_indices": [
+        54
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        65,
+        26,
+        33,
+        48
+      ],
+      "residual": 61587916416,
+      "source_indices": [
+        54
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        65,
+        30,
+        33,
+        48
+      ],
+      "residual": 61167832192,
+      "source_indices": [
+        54
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        65,
+        33,
+        38,
+        62
+      ],
+      "residual": 14316250688,
+      "source_indices": [
+        91
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        65,
+        36,
+        54,
+        55
+      ],
+      "residual": 20766556368,
+      "source_indices": [
+        53
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        67,
+        2,
+        27,
+        48
+      ],
+      "residual": 77840371152,
+      "source_indices": [
+        55
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        67,
+        2,
+        27,
+        54
+      ],
+      "residual": 65276050320,
+      "source_indices": [
+        55
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        67,
+        2,
+        48,
+        54
+      ],
+      "residual": 53432880345,
+      "source_indices": [
+        55
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        3,
+        6,
+        24
+      ],
+      "residual": 90267231808,
+      "source_indices": [
+        56
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        67,
+        3,
+        6,
+        52
+      ],
+      "residual": 70687725120,
+      "source_indices": [
+        56
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        3,
+        24,
+        52
+      ],
+      "residual": 70496668800,
+      "source_indices": [
+        56
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        4,
+        8,
+        22
+      ],
+      "residual": 90344736025,
+      "source_indices": [
+        57
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        4,
+        8,
+        54
+      ],
+      "residual": 65663204633,
+      "source_indices": [
+        57
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        4,
+        22,
+        54
+      ],
+      "residual": 65550086873,
+      "source_indices": [
+        57
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        6,
+        22,
+        32
+      ],
+      "residual": 89271213785,
+      "source_indices": [
+        58
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        6,
+        22,
+        38
+      ],
+      "residual": 87334019225,
+      "source_indices": [
+        58
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        6,
+        24,
+        52
+      ],
+      "residual": 70496622873,
+      "source_indices": [
+        56
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        6,
+        32,
+        38
+      ],
+      "residual": 86373657305,
+      "source_indices": [
+        58
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        8,
+        10,
+        29
+      ],
+      "residual": 89862296704,
+      "source_indices": [
+        59
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        8,
+        10,
+        30
+      ],
+      "residual": 89728120025,
+      "source_indices": [
+        59
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        8,
+        22,
+        54
+      ],
+      "residual": 65549828825,
+      "source_indices": [
+        57
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        8,
+        29,
+        30
+      ],
+      "residual": 89134296704,
+      "source_indices": [
+        59
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        10,
+        29,
+        30
+      ],
+      "residual": 89133558848,
+      "source_indices": [
+        59
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        22,
+        32,
+        38
+      ],
+      "residual": 86260324057,
+      "source_indices": [
+        58
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        27,
+        48,
+        54
+      ],
+      "residual": 53045459920,
+      "source_indices": [
+        55
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        67,
+        29,
+        34,
+        38
+      ],
+      "residual": 85307818048,
+      "source_indices": [
+        60
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        29,
+        34,
+        48
+      ],
+      "residual": 76088163968,
+      "source_indices": [
+        60
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        29,
+        38,
+        48
+      ],
+      "residual": 74622032000,
+      "source_indices": [
+        60
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        30,
+        50,
+        50
+      ],
+      "residual": 58479382169,
+      "source_indices": [
+        61
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        34,
+        38,
+        48
+      ],
+      "residual": 73672050905,
+      "source_indices": [
+        60
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        67,
+        50,
+        50,
+        50
+      ],
+      "residual": 43583382169,
+      "source_indices": [
+        61
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        69,
+        4,
+        18,
+        19
+      ],
+      "residual": 107837100880,
+      "source_indices": [
+        62
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        69,
+        4,
+        18,
+        66
+      ],
+      "residual": 25230196745,
+      "source_indices": [
+        62
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        69,
+        4,
+        19,
+        66
+      ],
+      "residual": 25217163088,
+      "source_indices": [
+        62
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        69,
+        5,
+        24,
+        30
+      ],
+      "residual": 106998044480,
+      "source_indices": [
+        63
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        69,
+        5,
+        24,
+        58
+      ],
+      "residual": 69658351936,
+      "source_indices": [
+        63
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        69,
+        5,
+        30,
+        58
+      ],
+      "residual": 69120454912,
+      "source_indices": [
+        63
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        69,
+        6,
+        12,
+        16
+      ],
+      "residual": 107898353225,
+      "source_indices": [
+        105
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        69,
+        8,
+        24,
+        36
+      ],
+      "residual": 105550015625,
+      "source_indices": [
+        64
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        69,
+        8,
+        24,
+        50
+      ],
+      "residual": 92101797961,
+      "source_indices": [
+        64
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        69,
+        8,
+        36,
+        50
+      ],
+      "residual": 90116118601,
+      "source_indices": [
+        64
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        69,
+        16,
+        36,
+        36
+      ],
+      "residual": 103547821193,
+      "source_indices": [
+        65
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        69,
+        16,
+        36,
+        68
+      ],
+      "residual": 6857120905,
+      "source_indices": [
+        65
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        69,
+        18,
+        19,
+        66
+      ],
+      "residual": 25183154960,
+      "source_indices": [
+        62
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        69,
+        18,
+        26,
+        44
+      ],
+      "residual": 100318921225,
+      "source_indices": [
+        66
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        69,
+        18,
+        26,
+        45
+      ],
+      "residual": 99271469456,
+      "source_indices": [
+        66
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        69,
+        18,
+        44,
+        45
+      ],
+      "residual": 92324071376,
+      "source_indices": [
+        66
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        69,
+        24,
+        30,
+        58
+      ],
+      "residual": 68929367561,
+      "source_indices": [
+        63
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        69,
+        24,
+        36,
+        50
+      ],
+      "residual": 89925277769,
+      "source_indices": [
+        64
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        69,
+        26,
+        44,
+        45
+      ],
+      "residual": 92049167824,
+      "source_indices": [
+        66
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        69,
+        36,
+        36,
+        68
+      ],
+      "residual": 4697115785,
+      "source_indices": [
+        65
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        70,
+        27,
+        35,
+        39
+      ],
+      "residual": 111904570125,
+      "source_indices": [
+        67
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        70,
+        27,
+        35,
+        69
+      ],
+      "residual": 7505150805,
+      "source_indices": [
+        67
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        70,
+        27,
+        39,
+        69
+      ],
+      "residual": 5824672669,
+      "source_indices": [
+        67
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        70,
+        35,
+        39,
+        69
+      ],
+      "residual": 4373827533,
+      "source_indices": [
+        67
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        71,
+        1,
+        6,
+        22
+      ],
+      "residual": 127986857360,
+      "source_indices": [
+        68
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        71,
+        1,
+        6,
+        68
+      ],
+      "residual": 29232754640,
+      "source_indices": [
+        68
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        71,
+        1,
+        22,
+        68
+      ],
+      "residual": 29119421392,
+      "source_indices": [
+        68
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        71,
+        2,
+        39,
+        44
+      ],
+      "residual": 117325226240,
+      "source_indices": [
+        93
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        71,
+        4,
+        32,
+        34
+      ],
+      "residual": 125481733585,
+      "source_indices": [
+        69
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        71,
+        4,
+        32,
+        39
+      ],
+      "residual": 123507794240,
+      "source_indices": [
+        69
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        71,
+        4,
+        34,
+        39
+      ],
+      "residual": 123036731648,
+      "source_indices": [
+        69
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        71,
+        6,
+        22,
+        68
+      ],
+      "residual": 29119374737,
+      "source_indices": [
+        68
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        71,
+        8,
+        46,
+        52
+      ],
+      "residual": 98855115217,
+      "source_indices": [
+        101
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        71,
+        16,
+        20,
+        30
+      ],
+      "residual": 127290506705,
+      "source_indices": [
+        70
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        71,
+        16,
+        20,
+        31
+      ],
+      "residual": 127132003024,
+      "source_indices": [
+        70
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        71,
+        16,
+        30,
+        31
+      ],
+      "residual": 126467003024,
+      "source_indices": [
+        70
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        71,
+        18,
+        22,
+        40
+      ],
+      "residual": 123856891793,
+      "source_indices": [
+        71
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        71,
+        18,
+        22,
+        62
+      ],
+      "residual": 71152656209,
+      "source_indices": [
+        71
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        71,
+        18,
+        40,
+        62
+      ],
+      "residual": 67170036113,
+      "source_indices": [
+        71
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        71,
+        20,
+        30,
+        31
+      ],
+      "residual": 126419780240,
+      "source_indices": [
+        70
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        71,
+        20,
+        44,
+        46
+      ],
+      "residual": 111305673169,
+      "source_indices": [
+        72
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        71,
+        20,
+        44,
+        60
+      ],
+      "residual": 74123970065,
+      "source_indices": [
+        72
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        71,
+        20,
+        46,
+        60
+      ],
+      "residual": 71905987025,
+      "source_indices": [
+        72
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        71,
+        22,
+        40,
+        62
+      ],
+      "residual": 67090668433,
+      "source_indices": [
+        71
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        71,
+        32,
+        34,
+        39
+      ],
+      "residual": 121962993920,
+      "source_indices": [
+        69
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        71,
+        33,
+        54,
+        60
+      ],
+      "residual": 55357904656,
+      "source_indices": [
+        73
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        71,
+        33,
+        60,
+        60
+      ],
+      "residual": 33496815952,
+      "source_indices": [
+        73
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        71,
+        44,
+        46,
+        60
+      ],
+      "residual": 64713673169,
+      "source_indices": [
+        72
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        71,
+        54,
+        60,
+        60
+      ],
+      "residual": 9993372625,
+      "source_indices": [
+        73
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        115,
+        30,
+        60,
+        96
+      ],
+      "residual": 1482917975929,
+      "source_indices": [
+        74
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        115,
+        30,
+        96,
+        100
+      ],
+      "residual": 529573975929,
+      "source_indices": [
+        74
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        115,
+        60,
+        96,
+        100
+      ],
+      "residual": 483646975929,
+      "source_indices": [
+        74
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        145,
+        25,
+        90,
+        116
+      ],
+      "residual": 6326032927184,
+      "source_indices": [
+        75
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        145,
+        25,
+        116,
+        130
+      ],
+      "residual": 2030664927184,
+      "source_indices": [
+        75
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        145,
+        90,
+        116,
+        130
+      ],
+      "residual": 1499468067809,
+      "source_indices": [
+        75
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        155,
+        30,
+        82,
+        100
+      ],
+      "residual": 12562509344201,
+      "source_indices": [
+        76
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        155,
+        30,
+        82,
+        115
+      ],
+      "residual": 11249448578576,
+      "source_indices": [
+        76
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        155,
+        82,
+        100,
+        115
+      ],
+      "residual": 10250177578576,
+      "source_indices": [
+        76
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        160,
+        17,
+        45,
+        135
+      ],
+      "residual": 10715442956181,
+      "source_indices": [
+        77
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        160,
+        17,
+        135,
+        135
+      ],
+      "residual": 4670301581181,
+      "source_indices": [
+        77
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        175,
+        39,
+        70,
+        100
+      ],
+      "residual": 27601732646864,
+      "source_indices": [
+        78
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        175,
+        39,
+        70,
+        130
+      ],
+      "residual": 23774923646864,
+      "source_indices": [
+        78
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        175,
+        39,
+        100,
+        130
+      ],
+      "residual": 22892572646864,
+      "source_indices": [
+        78
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        180,
+        115,
+        115,
+        141
+      ],
+      "residual": 21528054493909,
+      "source_indices": [
+        79
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        180,
+        115,
+        135,
+        141
+      ],
+      "residual": 17787670118909,
+      "source_indices": [
+        79
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        205,
+        40,
+        102,
+        110
+      ],
+      "residual": 71318559346361,
+      "source_indices": [
+        80
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        205,
+        40,
+        102,
+        190
+      ],
+      "residual": 26044239346361,
+      "source_indices": [
+        80
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        205,
+        75,
+        92,
+        180
+      ],
+      "residual": 39423821248656,
+      "source_indices": [
+        81
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        205,
+        92,
+        180,
+        180
+      ],
+      "residual": 5589575764281,
+      "source_indices": [
+        81
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        205,
+        102,
+        110,
+        190
+      ],
+      "residual": 24276774346361,
+      "source_indices": [
+        80
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        225,
+        30,
+        130,
+        204
+      ],
+      "residual": 52844405057729,
+      "source_indices": [
+        82
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        225,
+        130,
+        130,
+        204
+      ],
+      "residual": 48018325057729,
+      "source_indices": [
+        82
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        235,
+        60,
+        60,
+        194
+      ],
+      "residual": 115021719200169,
+      "source_indices": [
+        83
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        235,
+        60,
+        90,
+        194
+      ],
+      "residual": 114536934200169,
+      "source_indices": [
+        83
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        240,
+        75,
+        125,
+        129
+      ],
+      "residual": 182502026556029,
+      "source_indices": [
+        84
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        240,
+        125,
+        125,
+        129
+      ],
+      "residual": 178865307806029,
+      "source_indices": [
+        84
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        250,
+        5,
+        85,
+        241
+      ],
+      "residual": 47832881323309,
+      "source_indices": [
+        85
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        250,
+        5,
+        165,
+        241
+      ],
+      "residual": 28030843823309,
+      "source_indices": [
+        85
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        250,
+        85,
+        165,
+        241
+      ],
+      "residual": 27653694323309,
+      "source_indices": [
+        85
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        265,
+        150,
+        160,
+        233
+      ],
+      "residual": 158144575101056,
+      "source_indices": [
+        86
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        265,
+        150,
+        230,
+        233
+      ],
+      "residual": 26885902101056,
+      "source_indices": [
+        86
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        265,
+        160,
+        230,
+        233
+      ],
+      "residual": 21499311101056,
+      "source_indices": [
+        86
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        275,
+        20,
+        45,
+        102
+      ],
+      "residual": 431375479580736,
+      "source_indices": [
+        87
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        275,
+        20,
+        102,
+        270
+      ],
+      "residual": 43963294346361,
+      "source_indices": [
+        87
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        275,
+        45,
+        102,
+        270
+      ],
+      "residual": 43955054580736,
+      "source_indices": [
+        87
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        289,
+        34,
+        68,
+        190
+      ],
+      "residual": 535475943942721,
+      "source_indices": [
+        88
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        289,
+        34,
+        190,
+        255
+      ],
+      "residual": 260632814534720,
+      "source_indices": [
+        88
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        289,
+        68,
+        190,
+        255
+      ],
+      "residual": 260535491856512,
+      "source_indices": [
+        88
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        295,
+        10,
+        160,
+        242
+      ],
+      "residual": 441434205030481,
+      "source_indices": [
+        89
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        295,
+        10,
+        225,
+        242
+      ],
+      "residual": 328465083139856,
+      "source_indices": [
+        89
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        295,
+        160,
+        225,
+        242
+      ],
+      "residual": 311687868139856,
+      "source_indices": [
+        89
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        305,
+        50,
+        60,
+        88
+      ],
+      "residual": 804479164303841,
+      "source_indices": [
+        90
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        305,
+        50,
+        88,
+        250
+      ],
+      "residual": 560385195303841,
+      "source_indices": [
+        90
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        305,
+        60,
+        88,
+        250
+      ],
+      "residual": 560354164303841,
+      "source_indices": [
+        90
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        325,
+        52,
+        165,
+        190
+      ],
+      "residual": 1111175327390336,
+      "source_indices": [
+        91
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        325,
+        52,
+        165,
+        310
+      ],
+      "residual": 270717527390336,
+      "source_indices": [
+        91
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        325,
+        52,
+        190,
+        310
+      ],
+      "residual": 243850833405961,
+      "source_indices": [
+        91
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        325,
+        60,
+        120,
+        274
+      ],
+      "residual": 752228725976649,
+      "source_indices": [
+        92
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        325,
+        60,
+        240,
+        274
+      ],
+      "residual": 564111733976649,
+      "source_indices": [
+        92
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        325,
+        120,
+        240,
+        274
+      ],
+      "residual": 561172405976649,
+      "source_indices": [
+        92
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        355,
+        10,
+        195,
+        232
+      ],
+      "residual": 1790657199339776,
+      "source_indices": [
+        93
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        355,
+        10,
+        220,
+        232
+      ],
+      "residual": 1732257666605401,
+      "source_indices": [
+        93
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        355,
+        195,
+        220,
+        232
+      ],
+      "residual": 1677277296339776,
+      "source_indices": [
+        93
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        451,
+        2,
+        82,
+        82
+      ],
+      "residual": 8414491405947289,
+      "source_indices": [
+        94
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        451,
+        2,
+        82,
+        123
+      ],
+      "residual": 8411332586627024,
+      "source_indices": [
+        94
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        527,
+        136,
+        153,
+        202
+      ],
+      "residual": 21335088835558160,
+      "source_indices": [
+        95
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        527,
+        136,
+        202,
+        272
+      ],
+      "residual": 20942955320537185,
+      "source_indices": [
+        95
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        527,
+        153,
+        202,
+        272
+      ],
+      "residual": 20936455145618192,
+      "source_indices": [
+        95
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        559,
+        104,
+        200,
+        260
+      ],
+      "residual": 30137830962162145,
+      "source_indices": [
+        96
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        559,
+        104,
+        200,
+        312
+      ],
+      "residual": 29524329173678561,
+      "source_indices": [
+        96
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        559,
+        200,
+        260,
+        312
+      ],
+      "residual": 29216678716697057,
+      "source_indices": [
+        96
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        663,
+        104,
+        342,
+        442
+      ],
+      "residual": 75876044104200625,
+      "source_indices": [
+        97
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        663,
+        104,
+        342,
+        585
+      ],
+      "residual": 43251829309948544,
+      "source_indices": [
+        97
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        663,
+        342,
+        442,
+        585
+      ],
+      "residual": 35796618770578496,
+      "source_indices": [
+        97
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        767,
+        351,
+        416,
+        646
+      ],
+      "residual": 123867943276921856,
+      "source_indices": [
+        98
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        767,
+        351,
+        520,
+        646
+      ],
+      "residual": 109280080312681472,
+      "source_indices": [
+        98
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        767,
+        416,
+        520,
+        646
+      ],
+      "residual": 105967338316011457,
+      "source_indices": [
+        98
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        1025,
+        383,
+        450,
+        550
+      ],
+      "residual": 1120552607536009856,
+      "source_indices": [
+        99
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        1025,
+        383,
+        450,
+        650
+      ],
+      "residual": 1072814357536009856,
+      "source_indices": [
+        99
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        1025,
+        383,
+        550,
+        650
+      ],
+      "residual": 1053437482536009856,
+      "source_indices": [
+        99
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        1073,
+        58,
+        232,
+        601
+      ],
+      "residual": 1478873427620027920,
+      "source_indices": [
+        100
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        1073,
+        58,
+        348,
+        601
+      ],
+      "residual": 1477253224065355280,
+      "source_indices": [
+        100
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        1073,
+        232,
+        348,
+        601
+      ],
+      "residual": 1477097332769387600,
+      "source_indices": [
+        100
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        1207,
+        136,
+        192,
+        782
+      ],
+      "residual": 2863286522991613745,
+      "source_indices": [
+        101
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        1207,
+        136,
+        192,
+        884
+      ],
+      "residual": 2614758563108432753,
+      "source_indices": [
+        101
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        1207,
+        192,
+        782,
+        884
+      ],
+      "residual": 2386078395573634865,
+      "source_indices": [
+        101
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        1665,
+        216,
+        666,
+        740
+      ],
+      "residual": 21053616646730598593,
+      "source_indices": [
+        102
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        1665,
+        216,
+        666,
+        1628
+      ],
+      "residual": 2600107044574775489,
+      "source_indices": [
+        102
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        1665,
+        216,
+        740,
+        1628
+      ],
+      "residual": 2523166615744399105,
+      "source_indices": [
+        102
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        1885,
+        522,
+        540,
+        754
+      ],
+      "residual": 44632138504578377625,
+      "source_indices": [
+        103
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        1885,
+        522,
+        540,
+        957
+      ],
+      "residual": 44047693546082284672,
+      "source_indices": [
+        103
+      ],
+      "bad_prime": 7
+    },
+    {
+      "left": [
+        1885,
+        540,
+        754,
+        957
+      ],
+      "residual": 43884174502326948480,
+      "source_indices": [
+        103
+      ],
+      "bad_prime": 3
+    },
+    {
+      "left": [
+        2020,
+        505,
+        1299,
+        1717
+      ],
+      "residual": 37493613288503488205,
+      "source_indices": [
+        104
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        2020,
+        1299,
+        1717,
+        1717
+      ],
+      "residual": 11887683660834599861,
+      "source_indices": [
+        104
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        3657,
+        318,
+        636,
+        3505
+      ],
+      "residual": 537791354137555637264,
+      "source_indices": [
+        105
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        3657,
+        318,
+        848,
+        3505
+      ],
+      "residual": 537485680291093816336,
+      "source_indices": [
+        105
+      ],
+      "bad_prime": 2
+    },
+    {
+      "left": [
+        3657,
+        636,
+        848,
+        3505
+      ],
+      "residual": 537420531963825235024,
+      "source_indices": [
+        105
+      ],
+      "bad_prime": 2
+    }
+  ],
+  "extended_cube_windows": [
+    {
+      "mode": "unrestricted",
+      "first_f": 1251,
+      "last_f": 1300,
+      "rhs_tested": 50,
+      "leaves": 22556244257,
+      "root_checks": 894573099,
+      "seeds": []
+    },
+    {
+      "mode": "unrestricted",
+      "first_f": 1301,
+      "last_f": 1350,
+      "rhs_tested": 50,
+      "leaves": 26616955311,
+      "root_checks": 1059871884,
+      "seeds": []
+    },
+    {
+      "mode": "unrestricted",
+      "first_f": 1351,
+      "last_f": 1400,
+      "rhs_tested": 50,
+      "leaves": 29880854268,
+      "root_checks": 1195850453,
+      "seeds": []
+    },
+    {
+      "mode": "unrestricted",
+      "first_f": 1401,
+      "last_f": 1450,
+      "rhs_tested": 50,
+      "leaves": 35799226036,
+      "root_checks": 1420976502,
+      "seeds": []
+    },
+    {
+      "mode": "unrestricted",
+      "first_f": 1451,
+      "last_f": 1500,
+      "rhs_tested": 50,
+      "leaves": 39445501991,
+      "root_checks": 1575785469,
+      "seeds": []
+    },
+    {
+      "mode": "unrestricted",
+      "first_f": 1501,
+      "last_f": 1550,
+      "rhs_tested": 50,
+      "leaves": 47065930497,
+      "root_checks": 1865150775,
+      "seeds": []
+    },
+    {
+      "mode": "unrestricted",
+      "first_f": 1551,
+      "last_f": 1600,
+      "rhs_tested": 50,
+      "leaves": 53245411791,
+      "root_checks": 2134261831,
+      "seeds": []
+    },
+    {
+      "mode": "unrestricted",
+      "first_f": 1601,
+      "last_f": 1625,
+      "rhs_tested": 25,
+      "leaves": 28258257001,
+      "root_checks": 1118387014,
+      "seeds": []
+    }
+  ]
+}

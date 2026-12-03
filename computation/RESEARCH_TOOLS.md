@@ -4,6 +4,8 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [单位位置转置](search_transposed_sextic.py) 与 [格线同余筛](sieve_transposed_lines.cpp) | 从 $Pi^6+Qj^6=Lh^6$ 的强制非单位坐标生成不同投影，按行列式和格数选取稀疏的格 | 支持两两互素平方自由系数的指定图。整数证书复用原验收函数，同时输出有符号三次商窗口 |
+| [保留配对的变尺度种子](search_moving_seed_pair.cpp) 与 [交点审计](audit_moving_seed_pair.py) | 分别精确生成正平方和正立方余数。匹配共享三项和独立尺度，复核新平方库的固定三项 | 覆盖给定 $h$ 窗及历史的 18 张图。含朴素枚举和平方、立方正对照。[公式和命令](../geometry/transposed_sextic_1045.md) |
 | [共享图搜索](search_shared_square_charts.cpp) 与 [精确交点审计](audit_shared_square_cube_charts.py) | 固定首末或多一个底数，枚举实际单平方，与单立方做本原比例匹配 | 导出惰性素数见证和交叉配对，保留重复底数 |
 | [分母单位根枚举](denominator_mixed_seeds.py) 与 [保留配对的分母格](search_retained_pair_shapes.py) | 生成两种表示的六次类，筛目标曲线，构造同时局部为立方的正有理圆锥点 | 包含分母的零点和极点图、$i:j$ 射影筛、$i:h$ 两分支深提升，以及有符号三次商的三维格。[输入边界与复算](../geometry/shared_square_cube_charts.md) |
 | [`unified_square_cube_seeds.py`](unified_square_cube_seeds.py) 与 [`refine_cayley_support.py`](refine_cayley_support.py) | 构造同一余数的平方和立方表示，匹配真实左余数。用射影倍点、形式群和稀疏格筛高指标 | 输出处处局部的双表示种子及高指标坏素数，终筛见证可用独立除法多项式复算。[公式与命令](../geometry/unified_square_cube_seeds.md) |

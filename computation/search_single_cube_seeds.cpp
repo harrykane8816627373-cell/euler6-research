@@ -61,9 +61,9 @@ struct Search {
         }
         for (int f = first; f <= last; ++f) {
             ++rhs_tested;
-            for (int a = 1; 4 * w[a] < w[f]; ++a) {
-                for (int b = a; w[a] + 3 * w[b] < w[f]; ++b) {
-                    for (int c = b; w[a] + w[b] + 2 * w[c] < w[f]; ++c) {
+            for (int a = 1; w[a] <= (w[f] - 1) / 4; ++a) {
+                for (int b = a; w[b] <= (w[f] - w[a] - 1) / 3; ++b) {
+                    for (int c = b; w[c] <= (w[f] - w[a] - w[b] - 1) / 2; ++c) {
                         const U64 remaining = w[f] - w[a] - w[b] - w[c];
                         const int r = (3 * modulus + residues[f] - residues[a] - residues[b] - residues[c]) % modulus;
                         const auto& choices = buckets[r];
@@ -131,7 +131,8 @@ int main(int argc, char** argv) {
         const std::string mode(argv[1]);
         if (mode != "unrestricted" && mode != "local-first") throw std::invalid_argument("unknown search mode");
         const int first = std::stoi(argv[2]), last = std::stoi(argv[3]);
-        if (first < 2 || last < first || last > (mode == "unrestricted" ? 1250 : 20000)) {
+        // 1625^6 fits in a uint64_t. The sorted-loop bounds avoid multiplying it.
+        if (first < 2 || last < first || last > (mode == "unrestricted" ? 1625 : 20000)) {
             throw std::invalid_argument("invalid bounds");
         }
         Search search(last);
