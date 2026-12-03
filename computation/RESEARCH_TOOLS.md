@@ -4,6 +4,8 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [`audit_shared_leg_transpose.py`](audit_shared_leg_transpose.py)、[`audit_shared_leg_transfers.py`](audit_shared_leg_transfers.py) 与 [`audit_crossed_pair_directions.py`](audit_crossed_pair_directions.py) | 生成两条签名立方锚点，检查完整局部性、群商独立性、单平方指标和跨纤维点移植 | 共享底数与交叉乘积两族，模 36 筛保留射影无穷点。[推导与复算](../geometry/shared_leg_transpose_and_crossed_cubics.md) |
+| [`search_ternary_cubic_lattices.py`](search_ternary_cubic_lattices.py) 与 [`search_extra_cubic_classes.py`](search_extra_cubic_classes.py) | 用全部可用系数支撑建三维格，在长格线上直接解整系数三次式。可从三同源矩阵枚举已知类之外的覆盖 | 输出本原齐次高度窗、精确有理点和额外立方类。区分正立方与联合平方。[格与覆盖](../geometry/shared_leg_transpose_and_crossed_cubics.md#4-三变量支持格与新立方类) |
 | [`search_cube_ratio_lattices.py`](search_cube_ratio_lattices.py)、[`audit_square_class_arms.py`](audit_square_class_arms.py) 和 [`audit_coupled_cubic_quotient.py`](audit_coupled_cubic_quotient.py) | 从余数赋值生成本原比的格，直接验六次幂。反查平方类换臂与行列式，并给出联合三同源的指定立方类及秩上界 | 保留合法分母的射影图。输出有限验收窗和不依赖高度的必要类。[证明与复算](../geometry/direct_cube_ratio_descent.md) |
 | [`audit_linked_sixth_product.py`](audit_linked_sixth_product.py) 与 [`audit_moving_sixth_pairs.py`](audit_moving_sixth_pairs.py) | 输入首末与两组配对的高度。按支撑字符匹配生成曲线，输出处处局部检验、真实圆锥起点、共同 CRT 参数与秩证书 | 乘积图使用二同源和 Eisenstein 下降。独立图保留三个自由比率与合法分母。[证明与复算](../geometry/moving_five_term_parameters.md) |
 | [`search_square_factor_pairs.py`](search_square_factor_pairs.py)、[`audit_square_shape_cubics.py`](audit_square_shape_cubics.py) 与 [`probe_square_secants.py`](probe_square_secants.py) | 因子对反解真平方，给出同尺度双立方、差六次幂椭圆商及变比例补全的证书。插值工具可核验额外有理根和恒等平方 | 反解覆盖给定形状和固定倍数下的任意首项。变尺度排除严格标识整数倍数与任意有理尺度两种范围。[推导及复算](../geometry/square_factor_pair_cubics.md) |
