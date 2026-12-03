@@ -13,6 +13,7 @@
 
 ## 证明、文献与代码
 
+- [直接的带权六次参数盒、亏格四乘积覆盖与椭圆商](geometry/direct_weighted_sextics_and_cubic_cover.md)
 - [按局部单位位置转置 $1045:378$，分母至 $10^{22}$ 和新单平方种子](geometry/transposed_sextic_1045.md)
 - [两种真实种子的交点、分母单位根与 $1045:378$ 的五项候选曲线](geometry/shared_square_cube_charts.md)
 - [单平方与单立方的同余数构造、深赋值与三百万指标筛](geometry/unified_square_cube_seeds.md)
