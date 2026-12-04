@@ -1,0 +1,2290 @@
+{
+  "limit": 211,
+  "rows": [
+    {
+      "parameters": [
+        203,
+        114
+      ],
+      "constant": "548775258843002977856139632961876340284203741625345049629810542157837814201454402500",
+      "scale": 1,
+      "points": [
+        [
+          "8846303736421836066348532666394428225/168896016",
+          "26361523719951323383678696718692838616293896726286809825/2194972623936"
+        ],
+        [
+          "879826625221711013741278742954403600/1698181681",
+          "51847582584397396523922351575214975360054463819376792450/69980368892329"
+        ]
+      ],
+      "independence": {
+        "prime": 2,
+        "torsion_check_prime": 19,
+        "witnesses": [
+          {
+            "p": 17,
+            "order": 18,
+            "scaled_points": [
+              null,
+              [
+                3,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "p": 23,
+            "order": 24,
+            "scaled_points": [
+              [
+                6,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                1,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "obstruction": {
+        "status": "entire_subgroup_excluded",
+        "torsion_orders": {
+          "7": 3,
+          "11": 12,
+          "17": 18,
+          "19": 21,
+          "23": 24,
+          "29": 30,
+          "31": 43
+        },
+        "tables": [
+          {
+            "p": 11,
+            "orders": [
+              2,
+              3
+            ],
+            "count": 1,
+            "sha256": "b0d317a3ada5818326ed8cf9a2c369a0833045f2d94f5144cd19ddd7bf978738"
+          },
+          {
+            "p": 23,
+            "orders": [
+              8,
+              24
+            ],
+            "count": 48,
+            "sha256": "0e27e2563280e467968e689e484c7fd1db11457a471326f864e2be2deb5a26b9"
+          },
+          {
+            "p": 47,
+            "orders": [
+              24,
+              48
+            ],
+            "count": 288,
+            "sha256": "f0ef3536ba4b3c5800b99101d1f1cfc3e0d0bf1288aaad69b23783054fae79bf"
+          },
+          {
+            "p": 89,
+            "orders": [
+              18,
+              18
+            ],
+            "count": 198,
+            "sha256": "304d5373c5502f1aa10ae2b94f2ea1bc27a87d991f69ef1eada67f85c4b95727"
+          },
+          {
+            "p": 107,
+            "orders": [
+              36,
+              9
+            ],
+            "count": 81,
+            "sha256": "971126fa6ed75147aca093a7b21080aafb7066501887de0efda5db472d227e4c"
+          }
+        ],
+        "direct_search": {
+          "status": "entire_subgroup_excluded",
+          "visited": 34
+        },
+        "group_orders": {
+          "11": 12,
+          "23": 24,
+          "47": 48,
+          "89": 90,
+          "107": 108
+        },
+        "saturation": {
+          "2": {
+            "witnesses": [
+              {
+                "p": 17,
+                "group_order": 18,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              {
+                "p": 23,
+                "group_order": 24,
+                "removed_lines": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "3": {
+            "witnesses": [
+              {
+                "p": 7,
+                "group_order": 3,
+                "removed_lines": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              },
+              {
+                "p": 11,
+                "group_order": 12,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "5": {
+            "witnesses": [
+              {
+                "p": 59,
+                "group_order": 60,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              },
+              {
+                "p": 149,
+                "group_order": 150,
+                "removed_lines": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          }
+        },
+        "saturated_at_required_primes": true
+      },
+      "necessary_rank_if_positive": 3,
+      "closed": false,
+      "rank_probe": {
+        "attempts": [
+          {
+            "stack_bytes": 640000000,
+            "status": "timeout"
+          }
+        ]
+      }
+    },
+    {
+      "parameters": [
+        399,
+        314
+      ],
+      "constant": "10853945188341906719763675223316758098389837811858598255370576671781218547394349652603428",
+      "scale": 13,
+      "points": [
+        [
+          "3739379656589857128431979899469645407001/9721171216",
+          "249516942367387834787770174499512881516819271572347886446333/958468597212736"
+        ],
+        [
+          "1434255653854339259069805336652084828816/25344958401",
+          "423864245595285673672560004618968816397918778900935443884218/4034942722397601"
+        ]
+      ],
+      "independence": {
+        "prime": 2,
+        "torsion_check_prime": 19,
+        "witnesses": [
+          {
+            "p": 5,
+            "order": 6,
+            "scaled_points": [
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "p": 29,
+            "order": 30,
+            "scaled_points": [
+              [
+                14,
+                0
+              ],
+              null
+            ],
+            "removed": [
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "obstruction": {
+        "status": "entire_subgroup_excluded",
+        "torsion_orders": {
+          "5": 6,
+          "7": 3,
+          "11": 12,
+          "17": 18,
+          "19": 21,
+          "23": 24,
+          "29": 30,
+          "31": 43
+        },
+        "tables": [
+          {
+            "p": 47,
+            "orders": [
+              24,
+              48
+            ],
+            "count": 288,
+            "sha256": "f0ef3536ba4b3c5800b99101d1f1cfc3e0d0bf1288aaad69b23783054fae79bf"
+          },
+          {
+            "p": 73,
+            "orders": [
+              14,
+              42
+            ],
+            "count": 126,
+            "sha256": "f5b5d15744c1547f118dec35646b757352436bfa54b89461426dba38f8c93120"
+          },
+          {
+            "p": 83,
+            "orders": [
+              21,
+              14
+            ],
+            "count": 63,
+            "sha256": "6c4c048d81973ded27fd051b2404f32792d8141fa666b9c862bb8c155347ae39"
+          },
+          {
+            "p": 127,
+            "orders": [
+              18,
+              9
+            ],
+            "count": 30,
+            "sha256": "3cb28cb5a1175ccd65804242cb871c257f07a0a87fb1619e5db85488efce1d62"
+          }
+        ],
+        "direct_search": {
+          "status": "entire_subgroup_excluded",
+          "visited": 379
+        },
+        "group_orders": {
+          "47": 48,
+          "73": 84,
+          "83": 84,
+          "127": 108
+        },
+        "saturation": {
+          "2": {
+            "witnesses": [
+              {
+                "p": 5,
+                "group_order": 6,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              },
+              {
+                "p": 29,
+                "group_order": 30,
+                "removed_lines": [
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "3": {
+            "witnesses": [
+              {
+                "p": 5,
+                "group_order": 6,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              {
+                "p": 7,
+                "group_order": 3,
+                "removed_lines": [
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "7": {
+            "witnesses": [
+              {
+                "p": 41,
+                "group_order": 42,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    1,
+                    4
+                  ],
+                  [
+                    1,
+                    5
+                  ],
+                  [
+                    1,
+                    6
+                  ]
+                ]
+              },
+              {
+                "p": 73,
+                "group_order": 84,
+                "removed_lines": [
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          }
+        },
+        "saturated_at_required_primes": true
+      },
+      "necessary_rank_if_positive": 3,
+      "closed": false,
+      "rank_probe": {
+        "attempts": [
+          {
+            "stack_bytes": 640000000,
+            "status": "e_STACK"
+          },
+          {
+            "stack_bytes": 1280000000,
+            "status": "timeout"
+          }
+        ]
+      }
+    },
+    {
+      "parameters": [
+        532,
+        243
+      ],
+      "constant": "568258488619631298868381973970415348018663047052487665909698192598106141250101913447813462426497092",
+      "scale": 1,
+      "points": [
+        [
+          "41921690720753217897419605853653098526875904/3486784401",
+          "271474581912900635120648779815078280748136641161961503445358467266/205891132094649"
+        ],
+        [
+          "1824808750459022980717818827774922566923329/80102584576",
+          "540439741297157678088931911419905619124415355976547655870181766241/22670953897037824"
+        ]
+      ],
+      "independence": {
+        "prime": 2,
+        "torsion_check_prime": 19,
+        "witnesses": [
+          {
+            "p": 5,
+            "order": 6,
+            "scaled_points": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "p": 29,
+            "order": 30,
+            "scaled_points": [
+              null,
+              [
+                9,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "obstruction": {
+        "status": "entire_subgroup_excluded",
+        "torsion_orders": {
+          "5": 6,
+          "7": 3,
+          "11": 12,
+          "13": 9,
+          "17": 18,
+          "19": 21,
+          "23": 24,
+          "29": 30,
+          "31": 43
+        },
+        "tables": [
+          {
+            "p": 23,
+            "orders": [
+              3,
+              2
+            ],
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+          }
+        ],
+        "direct_search": {
+          "status": "entire_subgroup_excluded",
+          "visited": 1
+        },
+        "group_orders": {
+          "23": 24
+        },
+        "saturation": {
+          "2": {
+            "witnesses": [
+              {
+                "p": 5,
+                "group_order": 6,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              },
+              {
+                "p": 29,
+                "group_order": 30,
+                "removed_lines": [
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "3": {
+            "witnesses": [
+              {
+                "p": 5,
+                "group_order": 6,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              {
+                "p": 7,
+                "group_order": 3,
+                "removed_lines": [
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          }
+        },
+        "saturated_at_required_primes": true
+      },
+      "necessary_rank_if_positive": 3,
+      "closed": false,
+      "rank_probe": {
+        "attempts": [
+          {
+            "stack_bytes": 640000000,
+            "status": "e_STACK"
+          },
+          {
+            "stack_bytes": 1280000000,
+            "status": "e_STACK"
+          }
+        ]
+      }
+    },
+    {
+      "parameters": [
+        633,
+        266
+      ],
+      "constant": "291427706363819335737095840315690219945212722423486439154808817047870227675955630466797517059291002500",
+      "scale": 1,
+      "points": [
+        [
+          "671783041845521484686480445437349282376692225/5006411536",
+          "17412845464524757177492238120879742268254577582898543063634385709825/354233654641216"
+        ],
+        [
+          "20947912105115421363230533755672638920675600/160551674721",
+          "34728764578930268106062841270375049970409252734911838758798341568450/64331289992282769"
+        ]
+      ],
+      "independence": {
+        "prime": 2,
+        "torsion_check_prime": 19,
+        "witnesses": [
+          {
+            "p": 17,
+            "order": 18,
+            "scaled_points": [
+              [
+                5,
+                0
+              ],
+              null
+            ],
+            "removed": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "p": 23,
+            "order": 24,
+            "scaled_points": [
+              null,
+              [
+                13,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "obstruction": {
+        "status": "entire_subgroup_excluded",
+        "torsion_orders": {
+          "7": 3,
+          "11": 12,
+          "17": 18,
+          "19": 21,
+          "23": 24,
+          "29": 30,
+          "31": 43
+        },
+        "tables": [
+          {
+            "p": 11,
+            "orders": [
+              3,
+              2
+            ],
+            "count": 1,
+            "sha256": "b0d317a3ada5818326ed8cf9a2c369a0833045f2d94f5144cd19ddd7bf978738"
+          },
+          {
+            "p": 23,
+            "orders": [
+              2,
+              24
+            ],
+            "count": 12,
+            "sha256": "62ffcdab2aa2fd90c515e92f8831ab83f862d965b351444aedd22046b6d910bc"
+          }
+        ],
+        "direct_search": {
+          "status": "entire_subgroup_excluded",
+          "visited": 2
+        },
+        "group_orders": {
+          "11": 12,
+          "23": 24
+        },
+        "saturation": {
+          "2": {
+            "witnesses": [
+              {
+                "p": 17,
+                "group_order": 18,
+                "removed_lines": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              {
+                "p": 23,
+                "group_order": 24,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "3": {
+            "witnesses": [
+              {
+                "p": 7,
+                "group_order": 3,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              },
+              {
+                "p": 11,
+                "group_order": 12,
+                "removed_lines": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          }
+        },
+        "saturated_at_required_primes": true
+      },
+      "necessary_rank_if_positive": 3,
+      "closed": false,
+      "rank_probe": {
+        "attempts": [
+          {
+            "stack_bytes": 640000000,
+            "status": "e_STACK"
+          },
+          {
+            "stack_bytes": 1280000000,
+            "status": "e_STACK"
+          }
+        ]
+      }
+    },
+    {
+      "parameters": [
+        741,
+        140
+      ],
+      "constant": "82340641192853336097414100090906196232064501779535514729587116406622274204812855775217809108912039898564",
+      "scale": 1,
+      "points": [
+        [
+          "8262868357276059577885579449062811478917563841/384160000",
+          "751097389136235177782988634184528738275985443815199126803629563891361/7529536000000"
+        ],
+        [
+          "10528588317441967488493017332967453580960000/301489944561",
+          "1502160612226564091200898374048126905425295903362351549488505271782722/165542400249498441"
+        ]
+      ],
+      "independence": {
+        "prime": 2,
+        "torsion_check_prime": 13,
+        "witnesses": [
+          {
+            "p": 11,
+            "order": 12,
+            "scaled_points": [
+              [
+                6,
+                0
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "p": 17,
+            "order": 18,
+            "scaled_points": [
+              [
+                7,
+                0
+              ],
+              null
+            ],
+            "removed": [
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "obstruction": {
+        "status": "entire_subgroup_excluded",
+        "torsion_orders": {
+          "5": 6,
+          "7": 3,
+          "11": 12,
+          "13": 21,
+          "17": 18,
+          "19": 21,
+          "23": 24,
+          "29": 30,
+          "31": 43
+        },
+        "tables": [
+          {
+            "p": 23,
+            "orders": [
+              12,
+              8
+            ],
+            "count": 52,
+            "sha256": "cac44f4a08bf81fca6cbc339a993065f7c7accd92d6dcc38788d1a04c6ee2113"
+          },
+          {
+            "p": 29,
+            "orders": [
+              5,
+              10
+            ],
+            "count": 25,
+            "sha256": "9b3092ae7d8929482698a8909f6464dd50648d3c2c994b9530c69334dc8d1541"
+          },
+          {
+            "p": 41,
+            "orders": [
+              42,
+              7
+            ],
+            "count": 84,
+            "sha256": "6decdfe976b3d1f8f58bdcec6dcfc030b418dc04cc6f82a4ba670c7d977c67ca"
+          },
+          {
+            "p": 43,
+            "orders": [
+              7,
+              7
+            ],
+            "count": 12,
+            "sha256": "44b95495d91301afae52251f4ab3535920f8f5b4be14aa036831a4ff5f395d1b"
+          },
+          {
+            "p": 47,
+            "orders": [
+              24,
+              48
+            ],
+            "count": 288,
+            "sha256": "f0ef3536ba4b3c5800b99101d1f1cfc3e0d0bf1288aaad69b23783054fae79bf"
+          },
+          {
+            "p": 53,
+            "orders": [
+              2,
+              18
+            ],
+            "count": 10,
+            "sha256": "f4fc65ce023560ed60f4decf6068fc3c265c00251847516e4576eb4545cc98d5"
+          },
+          {
+            "p": 59,
+            "orders": [
+              3,
+              15
+            ],
+            "count": 3,
+            "sha256": "c78cc7417544068f9e964aeef3cb94e6489b5d08af003bb076e7fbcbe58d971b"
+          },
+          {
+            "p": 61,
+            "orders": [
+              15,
+              5
+            ],
+            "count": 24,
+            "sha256": "4430936ed2b3aaad20c9dd3acdd849b49936b2dc681c1cae2fc922184233d7c7"
+          }
+        ],
+        "direct_search": {
+          "status": "entire_subgroup_excluded",
+          "visited": 34
+        },
+        "group_orders": {
+          "23": 24,
+          "29": 30,
+          "41": 42,
+          "43": 49,
+          "47": 48,
+          "53": 54,
+          "59": 60,
+          "61": 75
+        },
+        "saturation": {
+          "2": {
+            "witnesses": [
+              {
+                "p": 11,
+                "group_order": 12,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              },
+              {
+                "p": 17,
+                "group_order": 18,
+                "removed_lines": [
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "3": {
+            "witnesses": [
+              {
+                "p": 5,
+                "group_order": 6,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              },
+              {
+                "p": 11,
+                "group_order": 12,
+                "removed_lines": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "5": {
+            "witnesses": [
+              {
+                "p": 29,
+                "group_order": 30,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              },
+              {
+                "p": 59,
+                "group_order": 60,
+                "removed_lines": [
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "7": {
+            "witnesses": [
+              {
+                "p": 41,
+                "group_order": 42,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    1,
+                    5
+                  ],
+                  [
+                    1,
+                    6
+                  ]
+                ]
+              },
+              {
+                "p": 157,
+                "group_order": 133,
+                "removed_lines": [
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          }
+        },
+        "saturated_at_required_primes": true
+      },
+      "necessary_rank_if_positive": 3,
+      "closed": false,
+      "rank_probe": {
+        "attempts": [
+          {
+            "stack_bytes": 640000000,
+            "status": "e_STACK"
+          },
+          {
+            "stack_bytes": 1280000000,
+            "status": "e_STACK"
+          }
+        ]
+      }
+    },
+    {
+      "parameters": [
+        798,
+        761
+      ],
+      "constant": "1658383556973815324942891205884836826092205726882366224201524957985588026127461955495393277383466592100",
+      "scale": 5,
+      "points": [
+        [
+          "3320755596962286448349807549801440883523680400/335381132641",
+          "314928489121069338613005818040010877170268249674263966445911695983210/194226256916188561"
+        ],
+        [
+          "2746401167128196266181759794207908675889386025/405519334416",
+          "362362120433544476527278782558713724229604735593115366211991389296085/258236334233446464"
+        ]
+      ],
+      "independence": {
+        "prime": 2,
+        "torsion_check_prime": 19,
+        "witnesses": [
+          {
+            "p": 23,
+            "order": 24,
+            "scaled_points": [
+              null,
+              [
+                1,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "p": 29,
+            "order": 30,
+            "scaled_points": [
+              [
+                10,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                1,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "obstruction": {
+        "status": "entire_subgroup_excluded",
+        "torsion_orders": {
+          "7": 3,
+          "11": 12,
+          "13": 9,
+          "19": 21,
+          "23": 24,
+          "29": 30,
+          "31": 43
+        },
+        "tables": [
+          {
+            "p": 11,
+            "orders": [
+              3,
+              2
+            ],
+            "count": 1,
+            "sha256": "b0d317a3ada5818326ed8cf9a2c369a0833045f2d94f5144cd19ddd7bf978738"
+          },
+          {
+            "p": 23,
+            "orders": [
+              2,
+              24
+            ],
+            "count": 12,
+            "sha256": "62ffcdab2aa2fd90c515e92f8831ab83f862d965b351444aedd22046b6d910bc"
+          }
+        ],
+        "direct_search": {
+          "status": "entire_subgroup_excluded",
+          "visited": 2
+        },
+        "group_orders": {
+          "11": 12,
+          "23": 24
+        },
+        "saturation": {
+          "2": {
+            "witnesses": [
+              {
+                "p": 23,
+                "group_order": 24,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              {
+                "p": 29,
+                "group_order": 30,
+                "removed_lines": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "3": {
+            "witnesses": [
+              {
+                "p": 7,
+                "group_order": 3,
+                "removed_lines": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              },
+              {
+                "p": 23,
+                "group_order": 24,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          }
+        },
+        "saturated_at_required_primes": true
+      },
+      "necessary_rank_if_positive": 3,
+      "closed": false,
+      "rank_probe": {
+        "attempts": [
+          {
+            "stack_bytes": 640000000,
+            "status": "e_STACK"
+          },
+          {
+            "stack_bytes": 1280000000,
+            "status": "e_STACK"
+          }
+        ]
+      }
+    },
+    {
+      "parameters": [
+        912,
+        35
+      ],
+      "constant": "145169097905030430798722100072771247444519517040305276041863703821804154550745254555554687981250555391140164",
+      "scale": 1,
+      "points": [
+        [
+          "229043207053569922420344966742258259970967535616/1500625",
+          "109616548686295692824052464100943030239533771396304295057850252857627586/1838265625"
+        ],
+        [
+          "496832777884593461145909236113353646050625/691798081536",
+          "219233097022392013642364171233773955777861972624840417347105579650083297/575398903529078784"
+        ]
+      ],
+      "independence": {
+        "prime": 2,
+        "torsion_check_prime": 7,
+        "witnesses": [
+          {
+            "p": 11,
+            "order": 12,
+            "scaled_points": [
+              [
+                10,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "p": 17,
+            "order": 18,
+            "scaled_points": [
+              [
+                7,
+                0
+              ],
+              null
+            ],
+            "removed": [
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "obstruction": {
+        "status": "entire_subgroup_excluded",
+        "torsion_orders": {
+          "5": 6,
+          "7": 3,
+          "11": 12,
+          "17": 18,
+          "19": 21,
+          "23": 24,
+          "29": 30,
+          "31": 43
+        },
+        "tables": [
+          {
+            "p": 17,
+            "orders": [
+              18,
+              9
+            ],
+            "count": 81,
+            "sha256": "2da845af21ee11802ac1f28ffe8a65827f20e4f66598dec51dad464acfd1ef88"
+          },
+          {
+            "p": 23,
+            "orders": [
+              3,
+              24
+            ],
+            "count": 18,
+            "sha256": "439b0db17860eb3647bf9d6bdfed2c2606cf1dd6b0848ac6593c02393ce79c81"
+          },
+          {
+            "p": 41,
+            "orders": [
+              42,
+              7
+            ],
+            "count": 84,
+            "sha256": "6decdfe976b3d1f8f58bdcec6dcfc030b418dc04cc6f82a4ba670c7d977c67ca"
+          },
+          {
+            "p": 53,
+            "orders": [
+              54,
+              27
+            ],
+            "count": 405,
+            "sha256": "7bbcb445a2fdcbfca85301a378e03bf3eca574051e2d4af28862abf765f0ee44"
+          },
+          {
+            "p": 67,
+            "orders": [
+              42,
+              21
+            ],
+            "count": 105,
+            "sha256": "d32b3614a5c59b534c7afe34a11db3e1f48ab6dcf30a9de3012ed624a8983d4f"
+          },
+          {
+            "p": 71,
+            "orders": [
+              12,
+              36
+            ],
+            "count": 96,
+            "sha256": "7cab1cc9d239f9b737c166746d6f96dc3ebf106ecb6fe70ab87ba407ae333a7e"
+          },
+          {
+            "p": 83,
+            "orders": [
+              7,
+              12
+            ],
+            "count": 21,
+            "sha256": "0f373dd051d74396aa1181cd75da60ec0da1849f58100bbd8a076cc4d0fd6d1d"
+          }
+        ],
+        "direct_search": {
+          "status": "entire_subgroup_excluded",
+          "visited": 111
+        },
+        "group_orders": {
+          "17": 18,
+          "23": 24,
+          "41": 42,
+          "53": 54,
+          "67": 84,
+          "71": 72,
+          "83": 84
+        },
+        "saturation": {
+          "2": {
+            "witnesses": [
+              {
+                "p": 11,
+                "group_order": 12,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              },
+              {
+                "p": 17,
+                "group_order": 18,
+                "removed_lines": [
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "3": {
+            "witnesses": [
+              {
+                "p": 5,
+                "group_order": 6,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              },
+              {
+                "p": 11,
+                "group_order": 12,
+                "removed_lines": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "7": {
+            "witnesses": [
+              {
+                "p": 41,
+                "group_order": 42,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    1,
+                    5
+                  ],
+                  [
+                    1,
+                    6
+                  ]
+                ]
+              },
+              {
+                "p": 67,
+                "group_order": 84,
+                "removed_lines": [
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          }
+        },
+        "saturated_at_required_primes": true
+      },
+      "necessary_rank_if_positive": 3,
+      "closed": false,
+      "rank_probe": {
+        "attempts": [
+          {
+            "stack_bytes": 640000000,
+            "status": "e_STACK"
+          },
+          {
+            "stack_bytes": 1280000000,
+            "status": "e_STACK"
+          }
+        ]
+      }
+    },
+    {
+      "parameters": [
+        931,
+        48
+      ],
+      "constant": "304963980414304134002338359554297913365963322055507521656655230316931416148226057491444552462472963982002500",
+      "scale": 1,
+      "points": [
+        [
+          "318562691508812025738143282861848603581585225025/5308416",
+          "179801109795535049198074692038894083690538713889995402770343137183827425/12230590464"
+        ],
+        [
+          "2250925585075532655150486722295769925222400/751274631121",
+          "359602216213987190955023427774070039894365063885839129421945636733914050/651175550545069081"
+        ]
+      ],
+      "independence": {
+        "prime": 2,
+        "torsion_check_prime": 7,
+        "witnesses": [
+          {
+            "p": 11,
+            "order": 12,
+            "scaled_points": [
+              [
+                7,
+                0
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "p": 17,
+            "order": 18,
+            "scaled_points": [
+              null,
+              [
+                3,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "obstruction": {
+        "status": "entire_subgroup_excluded",
+        "torsion_orders": {
+          "7": 3,
+          "11": 12,
+          "17": 18,
+          "19": 21,
+          "23": 24,
+          "29": 30,
+          "31": 43
+        },
+        "tables": [
+          {
+            "p": 59,
+            "orders": [
+              3,
+              15
+            ],
+            "count": 3,
+            "sha256": "c78cc7417544068f9e964aeef3cb94e6489b5d08af003bb076e7fbcbe58d971b"
+          },
+          {
+            "p": 67,
+            "orders": [
+              42,
+              42
+            ],
+            "count": 294,
+            "sha256": "c7c70b2b5dbd97742b3c03e6c457c94e46b3cfff0a92504ef9e66d5c36f7647d"
+          }
+        ],
+        "direct_search": {
+          "status": "entire_subgroup_excluded",
+          "visited": 4
+        },
+        "group_orders": {
+          "59": 60,
+          "67": 84
+        },
+        "saturation": {
+          "2": {
+            "witnesses": [
+              {
+                "p": 11,
+                "group_order": 12,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              },
+              {
+                "p": 17,
+                "group_order": 18,
+                "removed_lines": [
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "3": {
+            "witnesses": [
+              {
+                "p": 7,
+                "group_order": 3,
+                "removed_lines": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              },
+              {
+                "p": 17,
+                "group_order": 18,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "5": {
+            "witnesses": [
+              {
+                "p": 29,
+                "group_order": 30,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              },
+              {
+                "p": 59,
+                "group_order": 60,
+                "removed_lines": [
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "7": {
+            "witnesses": [
+              {
+                "p": 41,
+                "group_order": 42,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1,
+                    4
+                  ],
+                  [
+                    1,
+                    5
+                  ],
+                  [
+                    1,
+                    6
+                  ]
+                ]
+              },
+              {
+                "p": 67,
+                "group_order": 84,
+                "removed_lines": [
+                  [
+                    1,
+                    3
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          }
+        },
+        "saturated_at_required_primes": true
+      },
+      "necessary_rank_if_positive": 3,
+      "closed": false,
+      "rank_probe": {
+        "attempts": [
+          {
+            "stack_bytes": 640000000,
+            "status": "e_STACK"
+          },
+          {
+            "stack_bytes": 1280000000,
+            "status": "e_STACK"
+          }
+        ]
+      }
+    },
+    {
+      "parameters": [
+        969,
+        854
+      ],
+      "constant": "10110077304305447803841215424729306688752760521935037754495257364800485114290201511263113357838307154157065092",
+      "scale": 1,
+      "points": [
+        [
+          "1303133573682273270412660615796742097072139249409/531901827856",
+          "1932445304902174764534118280845858242457344191283038304194702124425411201/387924513484626496"
+        ],
+        [
+          "786186004894636952814711677308312519994578276624/881647759521",
+          "2722947249599685926524194648027281198791321600454002887986909679627802306/827832861927597681"
+        ]
+      ],
+      "independence": {
+        "prime": 2,
+        "torsion_check_prime": 37,
+        "witnesses": [
+          {
+            "p": 5,
+            "order": 6,
+            "scaled_points": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "p": 41,
+            "order": 42,
+            "scaled_points": [
+              null,
+              [
+                5,
+                0
+              ]
+            ],
+            "removed": [
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "obstruction": {
+        "status": "entire_subgroup_excluded",
+        "torsion_orders": {
+          "5": 6,
+          "7": 3,
+          "11": 12,
+          "17": 18,
+          "19": 21,
+          "23": 24,
+          "29": 30,
+          "31": 43
+        },
+        "tables": [
+          {
+            "p": 11,
+            "orders": [
+              3,
+              2
+            ],
+            "count": 1,
+            "sha256": "b0d317a3ada5818326ed8cf9a2c369a0833045f2d94f5144cd19ddd7bf978738"
+          },
+          {
+            "p": 37,
+            "orders": [
+              39,
+              39
+            ],
+            "count": 234,
+            "sha256": "3c6dcac62bfc5b5ddd7b7ab408bbd1476b08ca197b1a06fd082e685ab29c289a"
+          },
+          {
+            "p": 59,
+            "orders": [
+              12,
+              12
+            ],
+            "count": 36,
+            "sha256": "0d2594bf31a1844e2860499bb997ec4b46e7527d3c3bcc389fa3dd7827586d19"
+          }
+        ],
+        "direct_search": {
+          "status": "entire_subgroup_excluded",
+          "visited": 8
+        },
+        "group_orders": {
+          "11": 12,
+          "37": 39,
+          "59": 60
+        },
+        "saturation": {
+          "2": {
+            "witnesses": [
+              {
+                "p": 5,
+                "group_order": 6,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              },
+              {
+                "p": 41,
+                "group_order": 42,
+                "removed_lines": [
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "3": {
+            "witnesses": [
+              {
+                "p": 5,
+                "group_order": 6,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              {
+                "p": 7,
+                "group_order": 3,
+                "removed_lines": [
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "5": {
+            "witnesses": [
+              {
+                "p": 29,
+                "group_order": 30,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              },
+              {
+                "p": 89,
+                "group_order": 90,
+                "removed_lines": [
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          },
+          "13": {
+            "witnesses": [
+              {
+                "p": 37,
+                "group_order": 39,
+                "removed_lines": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    1,
+                    5
+                  ],
+                  [
+                    1,
+                    6
+                  ],
+                  [
+                    1,
+                    7
+                  ],
+                  [
+                    1,
+                    8
+                  ],
+                  [
+                    1,
+                    9
+                  ],
+                  [
+                    1,
+                    10
+                  ],
+                  [
+                    1,
+                    11
+                  ],
+                  [
+                    1,
+                    12
+                  ]
+                ]
+              },
+              {
+                "p": 43,
+                "group_order": 39,
+                "removed_lines": [
+                  [
+                    1,
+                    4
+                  ]
+                ]
+              }
+            ],
+            "remaining_lines": []
+          }
+        },
+        "saturated_at_required_primes": true
+      },
+      "necessary_rank_if_positive": 3,
+      "closed": false,
+      "rank_probe": {
+        "attempts": [
+          {
+            "stack_bytes": 640000000,
+            "status": "e_STACK"
+          },
+          {
+            "stack_bytes": 1280000000,
+            "status": "e_STACK"
+          }
+        ]
+      }
+    }
+  ],
+  "anchor_nonisogenous": [
+    {
+      "models": [
+        "product",
+        "complementary"
+      ],
+      "p": 7,
+      "group_orders": [
+        9,
+        12
+      ]
+    },
+    {
+      "models": [
+        "product",
+        "reciprocal"
+      ],
+      "p": 7,
+      "group_orders": [
+        9,
+        3
+      ]
+    },
+    {
+      "models": [
+        "complementary",
+        "reciprocal"
+      ],
+      "p": 7,
+      "group_orders": [
+        12,
+        3
+      ]
+    }
+  ],
+  "rank_probes_seconds": 18
+}

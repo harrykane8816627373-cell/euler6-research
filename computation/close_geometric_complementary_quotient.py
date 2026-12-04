@@ -67,9 +67,9 @@ def finite_image(P, Q, scale, p):
     return image
 
 
-def residue_table(P,Q,scale,points,p):
+def residue_table(P,Q,scale,points,p,image=finite_image):
     left,right=(orbit(reduction(pt,p),p) for pt in points)
-    target=finite_image(P,Q,scale,p)
+    target=image(P,Q,scale,p)
     rows=[(i,j) for i,a in enumerate(left) for j,b in enumerate(right) if add(a,b,p) in target]
     return p,len(left),len(right),rows
 
@@ -107,7 +107,7 @@ def verify_saved(row):
             assert not record["remaining_lines"]
 
 
-def obstruction(P, Q, n, scale, points, prime_limit):
+def obstruction(P, Q, n, scale, points, prime_limit, image=finite_image):
     tables = []
     torsion_orders = {}
     for p in primerange(5, prime_limit+1):
@@ -115,7 +115,7 @@ def obstruction(P, Q, n, scale, points, prime_limit):
             continue
         if gcd(*torsion_orders.values()) != 1:
             torsion_orders[p] = order_of_curve(n, p)
-        tables.append(residue_table(P,Q,scale,points,p))
+        tables.append(residue_table(P,Q,scale,points,p,image))
     if gcd(*torsion_orders.values()) != 1:
         return {"status": "torsion_not_certified_trivial", "torsion_orders": torsion_orders}
     fast = compatible_reduced(tables, 50000)

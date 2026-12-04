@@ -6,7 +6,7 @@
 
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
-| 等比三项与两项的自由尺度 | 29 组已关闭 20 组，其中分母交换排除 16 组，乘积商再关闭 4 组。$(798,761)$ 的一个商已知秩 3，另一个商必须达到秩 3 才能产生反例，已等价化为一条明确的对角三次曲线 | [三同源与二覆盖的新入口](geometry/rank_three_isogeny_cubics.md) · [原分母交换证书](geometry/complementary_mordell_quotients.md) |
+| 等比三项与两项的自由尺度 | 29 组已关闭 20 组。$(798,761)$ 的三次坐标盒至约 $5.05\cdot10^{19}$，乘积商的 $3^\infty$-Selmer 余秩恰为 3，有理秩仍在 2 与 3 之间。九组未决者若有反例，倒数商须至少为秩 3 | [切线格、奇偶及倒数商](geometry/tangent_lattice_and_selmer_corank.md) · [三次曲线反解](geometry/rank_three_isogeny_cubics.md) |
 | 一般三加二自由尺度 | 170 条处处局部曲线中，原有 13 条及新的 7 条已全高度排除。乘积商恢复 8 个实际正立方种子，三条来源纤维均已关闭 | [乘积商和种子库](geometry/complementary_mordell_quotients.md#同时追踪立方与平方的乘积商) · [完整核验](computation/data/three_two_product_quotient.json) |
 | 直接反推单位位置 | 31 处单单位的全部 15 个位置分拆已查至 $F=25000000$，其中与 7 同项者至 $10^8$。形状至 64 的五单位三项组另有 340,750 条既约方向被任意有理尺度排除 | [必要条件与分支高度](descent/reverse_unit_owners.md) |
 | 直接权数与圆锥乘积的三次覆盖 | 首末高度 800，两对形状分别至 64，641 条处处局部。474 条等权全高度排除，141 条新不等权可用三个附加椭圆商。覆盖点须带坏支撑的共同立方类 | [直接构造与完整反解](geometry/direct_weighted_sextics_and_cubic_cover.md) · [参数证书](computation/data/direct_weighted_sextics.json) |

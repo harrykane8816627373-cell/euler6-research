@@ -1,5 +1,11 @@
 # 研究进展
 
+## 2026-12-05 · 模 $7^4$ 切线格和乘积商的 Selmer 余秩
+
+- $(798,761)$ 的三个三次模型同时使用三个系数的全部素因子和模 $7^4$ 的切线整格，三个本原坐标盒都查至 50,526,189,573,390,366,155，共 625,475 个格线处理后的本原向量，无新点。复算使用 `python computation/search_ternary_tangent_lattices.py --out tangent.json`。[切线公式与证书](geometry/tangent_lattice_and_selmer_corank.md) · [三个坐标窗](computation/data/rank_three_tangent_lattices.json)
+- 乘积椭圆商的根数为 $-1$，两个三同源 Selmer 维数恰为 $(3,1)$，$3^\infty$-Selmer 余秩恰为 3。若其 Tate–Shafarevich 群的 3-主部分有限，乘积商的有理秩恰为 3，固定均衡三次曲线有有理点。[奇偶证明](geometry/tangent_lattice_and_selmer_corank.md) · [逐素数根数](computation/data/geometric_selmer_parity.json)
+- 倒数商 $Y^2=X^3+4PQ^4$ 的两个显式独立点在九组仍开放的参数上都给出了全射影障碍及相关饱和性。因此九组若有反例，倒数商必须至少秩 3。$(798,761)$ 的三个商两两不同源。五项反例仍未找到。[三个商的比较](computation/data/geometric_reciprocal_quotients.json)
+
 ## 2026-12-04 · 三同源下降再关闭四组，定位 $(798,761)$ 的三次覆盖
 
 - 乘积椭圆商的秩上界、三种挠点偏移与有限域饱和性共同关闭 $(399,272)$、$(817,588)$、$(931,522)$、$(931,738)$。29 组等比候选累计 20 组全高度排除。复算使用 `python computation/sieve_geometric_product_rank.py --out product_rank.json`。[证明和复算](geometry/rank_three_isogeny_cubics.md) · [证书](computation/data/geometric_product_rank.json)
