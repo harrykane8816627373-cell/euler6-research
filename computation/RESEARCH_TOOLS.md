@@ -4,6 +4,7 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [共同类筛](sieve_shared_reciprocal_classes.py)与[联合覆盖格](search_joint_reciprocal_cover.py) | 在同一全射影六次点读取椭圆商的二下降类。核验三次域的 Frobenius 见证，选择覆盖的 CRT 方向并按齐次高度查有理参数 | [无分歧条件、强制覆盖的假设及复算](../geometry/shared_reciprocal_class_field.md) |
 | [三次切线格](search_ternary_tangent_lattices.py)、[Selmer 奇偶](verify_geometric_selmer_parity.py) 与 [倒数商](verify_geometric_reciprocal_quotients.py) | 支撑和模平方的射影切线整格，纯整数根数与 PARI 对照，九条倒数椭圆商的饱和障碍 | [导出证据和复算入口](../geometry/tangent_lattice_and_selmer_corank.md) |
 | [乘积商秩与约化](sieve_geometric_product_rank.py)、[三同源整数格](search_rank_three_isogeny_cubics.py) 和 [二覆盖标签](sieve_rank_three_two_covers.py) | 带三挠点的饱和证书、第三类的对角三次模型、逐素数的平方类读数及四次式窗口 | [范围和验证](../geometry/rank_three_isogeny_cubics.md) |
 | [交换分母的椭圆商](close_geometric_complementary_quotient.py)、[立方乘积商](audit_three_two_product_quotient.py) 与 [对角三次比例格](search_geometric_cubic_quotients.py) | 同一有符号恒等式给出新商的两个有理点。秩二纤维用全射影模表和相关素数的饱和性关闭，另可直接恢复有理立方及查验继续开平方 | [公式、复算与失败范围](../geometry/complementary_mordell_quotients.md) |

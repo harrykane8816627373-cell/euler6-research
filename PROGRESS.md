@@ -1,5 +1,11 @@
 # 研究进展
 
+## 2026-12-05 · 倒数商的共同二下降与类数条件
+
+- 三个倒数椭圆商从同一个六次点得到同一平方类，且在 $K=\mathbb Q(\sqrt[3]{4PQ})$ 中给出无分歧二次特征。九组未决参数的两个已知特征均彼此独立。$(532,243)$ 和 $(633,266)$ 若含正解，各自的共同类必须给出第三个独立特征，因而各自的三次域类数须被 8 整除。类群二秩上界待定。[恒等式和局部证明](geometry/shared_reciprocal_class_field.md) · [Frobenius 见证](computation/data/shared_reciprocal_classes.json)
+- $(798,761)$ 若含正解，共同类或者给出第三个独立特征，或者限于同一四次覆盖上的两条分支。覆盖参数的射影高度分别查到 19,939,205 和 185,746,849，共 436,704 个本原向量无命中。五项反例仍未找到。[覆盖和窗口](computation/data/joint_reciprocal_cover.json)
+- 用 `python computation/sieve_shared_reciprocal_classes.py --gp /path/to/gp --out shared.json` 复算共同平方类和联合筛，再用 `python computation/search_joint_reciprocal_cover.py --gp /path/to/gp --out joint.json` 复算四次格窗。
+
 ## 2026-12-05 · 模 $7^4$ 切线格和乘积商的 Selmer 余秩
 
 - $(798,761)$ 的三个三次模型同时使用三个系数的全部素因子和模 $7^4$ 的切线整格，三个本原坐标盒都查至 50,526,189,573,390,366,155，共 625,475 个格线处理后的本原向量，无新点。复算使用 `python computation/search_ternary_tangent_lattices.py --out tangent.json`。[切线公式与证书](geometry/tangent_lattice_and_selmer_corank.md) · [三个坐标窗](computation/data/rank_three_tangent_lattices.json)
