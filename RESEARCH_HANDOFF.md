@@ -6,7 +6,8 @@
 
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
-| 等比三项与两项的自由尺度 | $(294,95)$ 的一个有理椭圆点通过 52 个素数的同点开根检验，在 227 处失败。15 个良素数和局部饱和证书证明，该纤维若有解则 Mordell 秩至少 3。$x\le1000$ 的参数窗内，29 个处处局部双点子群的五单位分支全部排除 | [已知子群、第三方向和复算](geometry/geometric_three_two.md) · [第三方向证书](computation/data/geometric_third_direction.json) |
+| 等比三项与两项的自由尺度 | 交换分母后 29 个双点子群均有全射影障碍，16 条秩二纤维全高度排除，包括 $(294,95)$。$(798,761)$ 的新商秩恰为 3，待恢复第三点坐标 | [证明和复算](geometry/complementary_mordell_quotients.md) · [秩三点搜索](computation/data/geometric_complementary_quotient.json) |
+| 一般三加二自由尺度 | 170 条处处局部曲线中，原有 13 条及新的 7 条已全高度排除。乘积商恢复 8 个实际正立方种子，三条来源纤维均已关闭 | [乘积商和种子库](geometry/complementary_mordell_quotients.md#同时追踪立方与平方的乘积商) · [完整核验](computation/data/three_two_product_quotient.json) |
 | 直接反推单位位置 | 31 处单单位的全部 15 个位置分拆已查至 $F=25000000$，其中与 7 同项者至 $10^8$。形状至 64 的五单位三项组另有 340,750 条既约方向被任意有理尺度排除 | [必要条件与分支高度](descent/reverse_unit_owners.md) |
 | 直接权数与圆锥乘积的三次覆盖 | 首末高度 800，两对形状分别至 64，641 条处处局部。474 条等权全高度排除，141 条新不等权可用三个附加椭圆商。覆盖点须带坏支撑的共同立方类 | [直接构造与完整反解](geometry/direct_weighted_sextics_and_cubic_cover.md) · [参数证书](computation/data/direct_weighted_sextics.json) |
 | 共享首末的实际单平方与单立方 | 完整单立方盒至 1625，共 9 条。$95:84,529:210$ 均有两种种子。$1045:378$ 的固定配对已排空共同分母至 $10^{22}$，三次商的有符号坐标至 $36898232742531428991$ 无点 | [十二张比例图和新种子库](geometry/transposed_sextic_1045.md) · [原圆锥点](computation/data/retained_pair_shapes.json) |

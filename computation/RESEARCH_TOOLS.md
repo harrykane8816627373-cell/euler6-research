@@ -4,6 +4,7 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [交换分母的椭圆商](close_geometric_complementary_quotient.py)、[立方乘积商](audit_three_two_product_quotient.py) 与 [对角三次比例格](search_geometric_cubic_quotients.py) | 同一有符号恒等式给出新商的两个有理点。秩二纤维用全射影模表和相关素数的饱和性关闭，另可直接恢复有理立方及查验继续开平方 | [公式、复算与失败范围](../geometry/complementary_mordell_quotients.md) |
 | [单位位置格](reverse_unit_owners.py)、[单位项反解](invert_sixth_unit_phases.py)、[两项和三项组](reverse_phase_blocks.py) 与 [有理比例下降](reverse_projective_blocks.py) | 给定原方程单位分布，生成正底数、同一右端下的空位数、整数窗和不限制分母的比例证书 | [模 31 的完整分类、原始计数和对照](../descent/reverse_unit_owners.md) |
 | [三加二权数](construct_three_two_blocks.py) 与 [秩一模像](sieve_three_two_rank_one.py) | 直接生成自由右端的二元带权曲线，取六个 Mordell 商，检查可逆的幂次条件 | 秩一时验证所用素数的饱和性，允许合法的无穷远 |
 | [等比双生成点](construct_geometric_three_two.py)、[共同指标](extend_geometric_three_two.py)、[逐素数提升](lift_geometric_three_two.py) 与 [第三方向检验](audit_geometric_third_direction.py) | 建立已知有理点、独立性和各处共同群指标；对固定有理点检查实际赋值与单位，检验饱和后给出条件秩下界 | [公式、有限域证书和复算入口](../geometry/geometric_three_two.md) |

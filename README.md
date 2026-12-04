@@ -13,6 +13,7 @@
 
 ## 证明、文献与代码
 
+- [分母交换后的椭圆商、16 条全高度排除与秩三纤维](geometry/complementary_mordell_quotients.md)
 - [从 31 进单位倒推整数底数及无分母上限的比例排除](descent/reverse_unit_owners.md)
 - [三项加两项、双生成点的 52 处提升与第三方向的必要性](geometry/geometric_three_two.md)
 - [直接的带权六次参数盒、亏格四乘积覆盖与椭圆商](geometry/direct_weighted_sextics_and_cubic_cover.md)

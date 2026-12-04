@@ -1,5 +1,10 @@
 # 研究进展
 
+## 2026-12-04 · 交换分母关闭 $(294,95)$，定位秩三纤维
+
+- $(294,95)$ 的固定三加二六次曲线已全高度排除。由有符号恒等式直接生成 $Y^2=X^3+P^3Q^2$ 上的两个独立点。二下降给出秩 2、已知两点在所需素数上饱和，六处全射影模像没有公共指标。29 个旧等比参数的双点子群全部排除，其中 16 条有秩 2 证书并全高度排除。$(798,761)$ 的同一商严格为秩 3，第三独立方向存在，坐标仍未取得。复算使用 `python computation/close_geometric_complementary_quotient.py --gp /path/to/gp --rank-three-search --out complementary.json`。[构造和证明](geometry/complementary_mordell_quotients.md) · [秩区间与模表](computation/data/geometric_complementary_quotient.json)
+- 一般三加二的 170 条中，乘积 Mordell 商秩零再关闭 7 条，使已关闭总数达到 20。8 个实际正立方种子均出自已排除的三条纤维。29 个对角三次比例格共精确检验 484,332 个比例，只复现两类有符号恒等式；最大的比例窗约为 $4.75\cdot10^{19}$。五项正整数反例仍未找到。[新秩零证书及正立方种子](computation/data/three_two_product_quotient.json) · [对角三次比例格](computation/data/geometric_cubic_quotients.json)
+
 ## 2026-12-04 · 从单位分布倒推，构造两个独立的 Mordell 点
 
 - **五项反例仍未找到。** 在 $x^2,xy,y^2$ 与 $x,y$ 的三加二构造中，$(294,95)$ 的同一有理点在全部 $p\le223$ 和另外四个支撑素数处同时满足平方、立方条件，随后的 227 处排除该点。15 处联合约化排除全部双指标。进一步检验 $2,3,5,7,13$ 饱和后，该固定纤维若有正解，其 Mordell 秩至少为 3。[公式与证明](geometry/geometric_three_two.md) · [52 处证书](computation/data/geometric_three_two_lift.json)
