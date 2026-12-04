@@ -1,5 +1,10 @@
 # 研究进展
 
+## 2026-12-04 · 三同源下降再关闭四组，定位 $(798,761)$ 的三次覆盖
+
+- 乘积椭圆商的秩上界、三种挠点偏移与有限域饱和性共同关闭 $(399,272)$、$(817,588)$、$(931,522)$、$(931,738)$。29 组等比候选累计 20 组全高度排除。复算使用 `python computation/sieve_geometric_product_rank.py --out product_rank.json`。[证明和复算](geometry/rank_three_isogeny_cubics.md) · [证书](computation/data/geometric_product_rank.json)
+- $(798,761)$ 若有正六次点，乘积商必须达秩 3。其秩 3 等价于系数 $(Q-(xy)^3,Q,Q+(xy)^3)$ 的一条对角三次曲线有有理点。三个等价模型查 886,258 个既约比例，无命中。原秩三商的二下降由 8 类缩到 5 类，原商及其三同源的六个四次式扩大到仿射既约分子 $5\cdot10^7$、分母 5000，仍无新点。五项反例仍未找到。[三次模型](computation/data/rank_three_isogeny_cubics.json) · [二覆盖](computation/data/rank_three_two_covers.json)
+
 ## 2026-12-04 · 交换分母关闭 $(294,95)$，定位秩三纤维
 
 - $(294,95)$ 的固定三加二六次曲线已全高度排除。由有符号恒等式直接生成 $Y^2=X^3+P^3Q^2$ 上的两个独立点。二下降给出秩 2、已知两点在所需素数上饱和，六处全射影模像没有公共指标。29 个旧等比参数的双点子群全部排除，其中 16 条有秩 2 证书并全高度排除。$(798,761)$ 的同一商严格为秩 3，第三独立方向存在，坐标仍未取得。复算使用 `python computation/close_geometric_complementary_quotient.py --gp /path/to/gp --rank-three-search --out complementary.json`。[构造和证明](geometry/complementary_mordell_quotients.md) · [秩区间与模表](computation/data/geometric_complementary_quotient.json)

@@ -13,6 +13,7 @@
 
 ## 证明、文献与代码
 
+- [三同源下降再关闭四组参数，秩三候选化为一条三次曲线](geometry/rank_three_isogeny_cubics.md)
 - [分母交换后的椭圆商、16 条全高度排除与秩三纤维](geometry/complementary_mordell_quotients.md)
 - [从 31 进单位倒推整数底数及无分母上限的比例排除](descent/reverse_unit_owners.md)
 - [三项加两项、双生成点的 52 处提升与第三方向的必要性](geometry/geometric_three_two.md)
