@@ -1,0 +1,278 @@
+[
+  {
+    "triple": [
+      21,
+      24,
+      28
+    ],
+    "pair": [
+      8,
+      7
+    ],
+    "P": 758759401,
+    "Q": 379793,
+    "point": [
+      "-3418137",
+      "8337215936"
+    ],
+    "saturation_witnesses": {
+      "2": {
+        "q": 5,
+        "group_order": 6,
+        "multiple": [
+          1,
+          0
+        ]
+      },
+      "3": {
+        "q": 5,
+        "group_order": 6,
+        "multiple": [
+          0,
+          2
+        ]
+      },
+      "5": {
+        "q": 29,
+        "group_order": 30,
+        "multiple": [
+          21,
+          22
+        ]
+      },
+      "43": {
+        "q": 31,
+        "group_order": 43,
+        "multiple": [
+          16,
+          17
+        ]
+      },
+      "37": {
+        "q": 37,
+        "group_order": 37,
+        "multiple": [
+          34,
+          16
+        ]
+      },
+      "7": {
+        "q": 41,
+        "group_order": 42,
+        "multiple": [
+          35,
+          39
+        ]
+      },
+      "31": {
+        "q": 43,
+        "group_order": 31,
+        "multiple": [
+          19,
+          30
+        ]
+      },
+      "19": {
+        "q": 61,
+        "group_order": 76,
+        "multiple": [
+          10,
+          39
+        ]
+      },
+      "73": {
+        "q": 67,
+        "group_order": 73,
+        "multiple": [
+          2,
+          50
+        ]
+      },
+      "13": {
+        "q": 73,
+        "group_order": 91,
+        "multiple": [
+          18,
+          55
+        ]
+      },
+      "67": {
+        "q": 79,
+        "group_order": 67,
+        "multiple": [
+          35,
+          74
+        ]
+      },
+      "17": {
+        "q": 101,
+        "group_order": 102,
+        "multiple": [
+          1,
+          99
+        ]
+      }
+    },
+    "uncertified_primes": [],
+    "all_projective_points": {
+      "closed": true,
+      "modulus": 9,
+      "surviving_classes": 0,
+      "places": [
+        {
+          "p": 19,
+          "group_order": 27,
+          "point_order": 9,
+          "indices": [],
+          "combined_modulus": 9,
+          "surviving_classes": 0
+        }
+      ]
+    },
+    "five_units_at_31": {
+      "closed": true,
+      "modulus": 9,
+      "surviving_classes": 0,
+      "places": [
+        {
+          "p": 19,
+          "group_order": 27,
+          "point_order": 9,
+          "indices": [],
+          "combined_modulus": 9,
+          "surviving_classes": 0
+        }
+      ]
+    }
+  },
+  {
+    "triple": [
+      6,
+      42,
+      49
+    ],
+    "pair": [
+      7,
+      1
+    ],
+    "P": 19330365601,
+    "Q": 117650,
+    "point": [
+      "-4235400",
+      "13841404850"
+    ],
+    "saturation_witnesses": {
+      "3": {
+        "q": 11,
+        "group_order": 12,
+        "multiple": [
+          9,
+          7
+        ]
+      },
+      "2": {
+        "q": 23,
+        "group_order": 24,
+        "multiple": [
+          6,
+          0
+        ]
+      },
+      "5": {
+        "q": 29,
+        "group_order": 30,
+        "multiple": [
+          14,
+          23
+        ]
+      },
+      "7": {
+        "q": 31,
+        "group_order": 28,
+        "multiple": [
+          9,
+          18
+        ]
+      },
+      "13": {
+        "q": 67,
+        "group_order": 52,
+        "multiple": [
+          40,
+          44
+        ]
+      },
+      "19": {
+        "q": 73,
+        "group_order": 57,
+        "multiple": [
+          43,
+          61
+        ]
+      },
+      "31": {
+        "q": 79,
+        "group_order": 93,
+        "multiple": [
+          46,
+          35
+        ]
+      },
+      "17": {
+        "q": 101,
+        "group_order": 102,
+        "multiple": [
+          15,
+          83
+        ]
+      },
+      "97": {
+        "q": 103,
+        "group_order": 97,
+        "multiple": [
+          63,
+          37
+        ]
+      },
+      "109": {
+        "q": 127,
+        "group_order": 109,
+        "multiple": [
+          50,
+          97
+        ]
+      }
+    },
+    "uncertified_primes": [],
+    "all_projective_points": {
+      "closed": true,
+      "modulus": 9,
+      "surviving_classes": 0,
+      "places": [
+        {
+          "p": 19,
+          "group_order": 27,
+          "point_order": 9,
+          "indices": [],
+          "combined_modulus": 9,
+          "surviving_classes": 0
+        }
+      ]
+    },
+    "five_units_at_31": {
+      "closed": true,
+      "modulus": 9,
+      "surviving_classes": 0,
+      "places": [
+        {
+          "p": 19,
+          "group_order": 27,
+          "point_order": 9,
+          "indices": [],
+          "combined_modulus": 9,
+          "surviving_classes": 0
+        }
+      ]
+    }
+  }
+]

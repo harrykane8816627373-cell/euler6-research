@@ -1,5 +1,11 @@
 # 研究进展
 
+## 2026-12-04 · 从单位分布倒推，构造两个独立的 Mordell 点
+
+- **五项反例仍未找到。** 在 $x^2,xy,y^2$ 与 $x,y$ 的三加二构造中，$(294,95)$ 的同一有理点在全部 $p\le223$ 和另外四个支撑素数处同时满足平方、立方条件，随后的 227 处排除该点。15 处联合约化排除全部双指标。进一步检验 $2,3,5,7,13$ 饱和后，该固定纤维若有正解，其 Mordell 秩至少为 3。[公式与证明](geometry/geometric_three_two.md) · [52 处证书](computation/data/geometric_three_two_lift.json)
+- 一般三加二参数盒有 170 条处处局部曲线，秩零及全挠点排除 11 条，秩一饱和加模 19 再排除 2 条。等比参数扩大至 $x\le1000$ 后，29 个经过局部筛并已证两点独立的子群均有任意指标的五单位障碍。29 个第三点搜索窗只恢复各自的两条已知表示。复算使用 `python computation/audit_geometric_third_direction.py --out third.json`。[参数库](computation/data/geometric_three_two_frontier.json) · [饱和与第三点搜索](computation/data/geometric_third_direction.json)
+- 31 单单位的 15 个分拆在实际右端 $F\le25000000$ 全覆盖，与 7 共用单位的分支查至 $10^8$。允许五个 31 进单位时，固定三项形状至 64，340,750 条既约分子不超过 $10^7$ 的方向在任意有理尺度下关闭。复算使用 `python computation/reverse_unit_owners.py --out units.json`。[严格范围](descent/reverse_unit_owners.md) · [有理比例证书](computation/data/reverse_projective_blocks.json)
+
 ## 2026-12-04 · 直接生成权数与亏格四的乘积覆盖
 
 - 首末比至 800、两对底数形状各至 64，从局部系数类直接生成，不以真平方或真立方种子为输入。641 条处处局部，其中 167 条不等权，超出旧清单 141 条。474 条等权全部由 Eisenstein 下降全高度排除。[范围、证明及复算](geometry/direct_weighted_sextics_and_cubic_cover.md) · [权数与下降证书](computation/data/direct_weighted_sextics.json)

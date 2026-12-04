@@ -1,0 +1,5289 @@
+{
+  "budget": 12000000,
+  "cases": [
+    {
+      "name": "two_units",
+      "shape_height": 64,
+      "rhs_height": 2000000000,
+      "unit_count": 2,
+      "scale": 1302,
+      "counts": {
+        "shapes_before_31": 105,
+        "anchors_before_phase_filter": 47,
+        "phase_compatible_anchors": 47,
+        "integral_local_triple_rejections": 45,
+        "completed": 2,
+        "shapes_after_31": 18
+      },
+      "first_rhs_not_excluded": 2000000001,
+      "shapes": [
+        {
+          "shape": [
+            2,
+            21
+          ],
+          "weight": 85766185,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 1,
+            "phase_compatible_anchors": 1,
+            "integral_local_triple_rejections": 1
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            3,
+            28
+          ],
+          "weight": 481891033,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4,
+            "phase_compatible_anchors": 4,
+            "integral_local_triple_rejections": 4
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            7,
+            24
+          ],
+          "weight": 191220625,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 3,
+            "phase_compatible_anchors": 3,
+            "integral_local_triple_rejections": 3
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            9,
+            14
+          ],
+          "weight": 8060977,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 10,
+            "phase_compatible_anchors": 10,
+            "integral_local_triple_rejections": 10
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            10,
+            21
+          ],
+          "weight": 86766121,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 3,
+            "phase_compatible_anchors": 3,
+            "integral_local_triple_rejections": 3
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            11,
+            42
+          ],
+          "weight": 5490803305,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 2,
+            "phase_compatible_anchors": 2,
+            "integral_local_triple_rejections": 2
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            39
+          ],
+          "weight": 3526273297,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 2,
+            "phase_compatible_anchors": 2,
+            "integral_local_triple_rejections": 2
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            45
+          ],
+          "weight": 8311295161,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 3,
+            "phase_compatible_anchors": 3,
+            "completed": 1,
+            "integral_local_triple_rejections": 2
+          },
+          "examples": [
+            {
+              "F": 1065931513,
+              "T": 13433603,
+              "residual": "291072714383474229627872875004632635",
+              "status": "completed"
+            }
+          ],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            15,
+            28
+          ],
+          "weight": 493280929,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 1,
+            "phase_compatible_anchors": 1,
+            "integral_local_triple_rejections": 1
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            18,
+            49
+          ],
+          "weight": 13875299425,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 3,
+            "phase_compatible_anchors": 3,
+            "integral_local_triple_rejections": 3
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            50
+          ],
+          "weight": 15710766121,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 1,
+            "phase_compatible_anchors": 1,
+            "integral_local_triple_rejections": 1
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            52
+          ],
+          "weight": 19856375785,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5,
+            "phase_compatible_anchors": 5,
+            "integral_local_triple_rejections": 5
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            64
+          ],
+          "weight": 68805242857,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 3,
+            "phase_compatible_anchors": 3,
+            "completed": 1,
+            "integral_local_triple_rejections": 2
+          },
+          "examples": [
+            {
+              "F": 1357557707,
+              "T": 573631,
+              "residual": "1284943086864203631242413927376905913",
+              "status": "completed"
+            }
+          ],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            24,
+            35
+          ],
+          "weight": 2029368601,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {},
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            26,
+            63
+          ],
+          "weight": 62832417985,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 2,
+            "phase_compatible_anchors": 2,
+            "integral_local_triple_rejections": 2
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            32,
+            63
+          ],
+          "weight": 63597244033,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 3,
+            "phase_compatible_anchors": 3,
+            "integral_local_triple_rejections": 3
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            55
+          ],
+          "weight": 33169672369,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {},
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            56,
+            57
+          ],
+          "weight": 65137426705,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 1,
+            "phase_compatible_anchors": 1,
+            "integral_local_triple_rejections": 1
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        }
+      ],
+      "counterexamples": []
+    },
+    {
+      "name": "three_units",
+      "shape_height": 64,
+      "rhs_height": 2000000000,
+      "unit_count": 3,
+      "scale": 1302,
+      "counts": {
+        "shapes_before_31": 161,
+        "anchors_before_phase_filter": 50,
+        "phase_compatible_anchors": 50,
+        "completed": 50,
+        "shapes_after_31": 20
+      },
+      "first_rhs_not_excluded": 2000000001,
+      "shapes": [
+        {
+          "shape": [
+            2,
+            21,
+            42
+          ],
+          "weight": 5574797929,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 1,
+            "phase_compatible_anchors": 1,
+            "completed": 1
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            6,
+            21,
+            56
+          ],
+          "weight": 30926792233,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 1,
+            "phase_compatible_anchors": 1,
+            "completed": 1
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            7,
+            42,
+            48
+          ],
+          "weight": 17719739857,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 1,
+            "phase_compatible_anchors": 1,
+            "completed": 1
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            7,
+            42,
+            54
+          ],
+          "weight": 30284060689,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 1,
+            "phase_compatible_anchors": 1,
+            "completed": 1
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            10,
+            21,
+            42
+          ],
+          "weight": 5575797865,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 2,
+            "phase_compatible_anchors": 2,
+            "completed": 2
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            12,
+            56,
+            63
+          ],
+          "weight": 93367467649,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 1,
+            "phase_compatible_anchors": 1,
+            "completed": 1
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            27,
+            42
+          ],
+          "weight": 5883981769,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 3,
+            "phase_compatible_anchors": 3,
+            "completed": 3
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            42,
+            51
+          ],
+          "weight": 23092849081,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 1,
+            "phase_compatible_anchors": 1,
+            "completed": 1
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            17,
+            42,
+            42
+          ],
+          "weight": 11002201057,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 3,
+            "phase_compatible_anchors": 3,
+            "completed": 3
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            18,
+            28,
+            63
+          ],
+          "weight": 63039404737,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 2,
+            "phase_compatible_anchors": 2,
+            "completed": 2
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            30,
+            56
+          ],
+          "weight": 31655745577,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 2,
+            "phase_compatible_anchors": 2,
+            "completed": 2
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            36,
+            56
+          ],
+          "weight": 33103527913,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 2,
+            "phase_compatible_anchors": 2,
+            "completed": 2
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            42,
+            50
+          ],
+          "weight": 21199797865,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 1,
+            "phase_compatible_anchors": 1,
+            "completed": 1
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            42,
+            52
+          ],
+          "weight": 25345407529,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 1,
+            "phase_compatible_anchors": 1,
+            "completed": 1
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            42,
+            64
+          ],
+          "weight": 74294274601,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {},
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            23,
+            42,
+            42
+          ],
+          "weight": 11126099377,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 17,
+            "phase_compatible_anchors": 17,
+            "completed": 17
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            35,
+            42,
+            48
+          ],
+          "weight": 19557887833,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 3,
+            "phase_compatible_anchors": 3,
+            "completed": 3
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            35,
+            42,
+            54
+          ],
+          "weight": 32122208665,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 2,
+            "phase_compatible_anchors": 2,
+            "completed": 2
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            42,
+            53
+          ],
+          "weight": 33142424617,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4,
+            "phase_compatible_anchors": 4,
+            "completed": 4
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            56,
+            60,
+            63
+          ],
+          "weight": 140020481665,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 2,
+            "phase_compatible_anchors": 2,
+            "completed": 2
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        }
+      ],
+      "counterexamples": []
+    },
+    {
+      "name": "five_units",
+      "shape_height": 64,
+      "rhs_height": 10000000,
+      "unit_count": 5,
+      "scale": 42,
+      "counts": {
+        "shapes_before_31": 161,
+        "anchors_before_phase_filter": 1146017,
+        "phase_compatible_anchors": 364005,
+        "completed": 364005,
+        "shapes_after_31": 161
+      },
+      "first_rhs_not_excluded": 10000001,
+      "shapes": [
+        {
+          "shape": [
+            1,
+            42,
+            42
+          ],
+          "weight": 10978063489,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6796,
+            "phase_compatible_anchors": 1260,
+            "completed": 1260
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            2,
+            21,
+            42
+          ],
+          "weight": 5574797929,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7422,
+            "phase_compatible_anchors": 2804,
+            "completed": 2804
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            2,
+            42,
+            63
+          ],
+          "weight": 68012534017,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4896,
+            "phase_compatible_anchors": 1790,
+            "completed": 1790
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            3,
+            14,
+            42
+          ],
+          "weight": 5496562009,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 9364,
+            "phase_compatible_anchors": 3486,
+            "completed": 3486
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            3,
+            28,
+            42
+          ],
+          "weight": 5970922777,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 9227,
+            "phase_compatible_anchors": 1763,
+            "completed": 1763
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            3,
+            42,
+            56
+          ],
+          "weight": 36330011929,
+          "allowed_F_over_T_mod31": [
+            2,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            19,
+            21,
+            22,
+            23,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6821,
+            "phase_compatible_anchors": 2571,
+            "completed": 2571
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            4,
+            21,
+            42
+          ],
+          "weight": 5574801961,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7435,
+            "phase_compatible_anchors": 1424,
+            "completed": 1424
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            4,
+            42,
+            63
+          ],
+          "weight": 68012538049,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4874,
+            "phase_compatible_anchors": 933,
+            "completed": 933
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            5,
+            42,
+            42
+          ],
+          "weight": 10978079113,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6809,
+            "phase_compatible_anchors": 1237,
+            "completed": 1237
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            6,
+            7,
+            42
+          ],
+          "weight": 5489196049,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8891,
+            "phase_compatible_anchors": 1726,
+            "completed": 1726
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            6,
+            14,
+            21
+          ],
+          "weight": 93342313,
+          "allowed_F_over_T_mod31": [
+            3,
+            4,
+            7,
+            11,
+            13,
+            15,
+            16,
+            18,
+            20,
+            24,
+            27,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 17572,
+            "phase_compatible_anchors": 6677,
+            "completed": 6677
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            6,
+            14,
+            63
+          ],
+          "weight": 62531078401,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5951,
+            "phase_compatible_anchors": 1115,
+            "completed": 1115
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            6,
+            21,
+            28
+          ],
+          "weight": 567703081,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            8,
+            9,
+            11,
+            14,
+            17,
+            20,
+            22,
+            23,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 13067,
+            "phase_compatible_anchors": 4899,
+            "completed": 4899
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            6,
+            21,
+            56
+          ],
+          "weight": 30926792233,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6682,
+            "phase_compatible_anchors": 2499,
+            "completed": 2499
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            6,
+            28,
+            63
+          ],
+          "weight": 63005439169,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5851,
+            "phase_compatible_anchors": 1091,
+            "completed": 1091
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            6,
+            35,
+            42
+          ],
+          "weight": 7327344025,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8467,
+            "phase_compatible_anchors": 1586,
+            "completed": 1586
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            6,
+            42,
+            49
+          ],
+          "weight": 19330365601,
+          "allowed_F_over_T_mod31": [
+            2,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            19,
+            21,
+            22,
+            23,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7235,
+            "phase_compatible_anchors": 2698,
+            "completed": 2698
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            6,
+            56,
+            63
+          ],
+          "weight": 93364528321,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            8,
+            9,
+            11,
+            14,
+            17,
+            20,
+            22,
+            23,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5571,
+            "phase_compatible_anchors": 2103,
+            "completed": 2103
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            7,
+            12,
+            42
+          ],
+          "weight": 5492135377,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8964,
+            "phase_compatible_anchors": 1693,
+            "completed": 1693
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            7,
+            18,
+            42
+          ],
+          "weight": 5523161617,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8915,
+            "phase_compatible_anchors": 3190,
+            "completed": 3190
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            7,
+            24,
+            42
+          ],
+          "weight": 5680252369,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8849,
+            "phase_compatible_anchors": 3359,
+            "completed": 3359
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            7,
+            30,
+            42
+          ],
+          "weight": 6218149393,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8733,
+            "phase_compatible_anchors": 1594,
+            "completed": 1594
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            7,
+            36,
+            42
+          ],
+          "weight": 7665931729,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8438,
+            "phase_compatible_anchors": 1556,
+            "completed": 1556
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            7,
+            42,
+            48
+          ],
+          "weight": 17719739857,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7318,
+            "phase_compatible_anchors": 2719,
+            "completed": 2719
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            7,
+            42,
+            54
+          ],
+          "weight": 30284060689,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6737,
+            "phase_compatible_anchors": 2468,
+            "completed": 2468
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            7,
+            42,
+            60
+          ],
+          "weight": 52145149393,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6119,
+            "phase_compatible_anchors": 1164,
+            "completed": 1164
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            8,
+            21,
+            42
+          ],
+          "weight": 5575060009,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7411,
+            "phase_compatible_anchors": 2755,
+            "completed": 2755
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            8,
+            42,
+            63
+          ],
+          "weight": 68012796097,
+          "allowed_F_over_T_mod31": [
+            2,
+            3,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            28,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4846,
+            "phase_compatible_anchors": 1826,
+            "completed": 1826
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            9,
+            14,
+            42
+          ],
+          "weight": 5497092721,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 9414,
+            "phase_compatible_anchors": 1749,
+            "completed": 1749
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            9,
+            28,
+            42
+          ],
+          "weight": 5971453489,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 9259,
+            "phase_compatible_anchors": 3463,
+            "completed": 3463
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            9,
+            42,
+            56
+          ],
+          "weight": 36330542641,
+          "allowed_F_over_T_mod31": [
+            2,
+            3,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            28,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6829,
+            "phase_compatible_anchors": 2530,
+            "completed": 2530
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            10,
+            21,
+            42
+          ],
+          "weight": 5575797865,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7399,
+            "phase_compatible_anchors": 2789,
+            "completed": 2789
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            10,
+            42,
+            63
+          ],
+          "weight": 68013533953,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4902,
+            "phase_compatible_anchors": 1841,
+            "completed": 1841
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            11,
+            42,
+            42
+          ],
+          "weight": 10979835049,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6858,
+            "phase_compatible_anchors": 2537,
+            "completed": 2537
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            12,
+            14,
+            21
+          ],
+          "weight": 96281641,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 17538,
+            "phase_compatible_anchors": 6558,
+            "completed": 6558
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            12,
+            14,
+            63
+          ],
+          "weight": 62534017729,
+          "allowed_F_over_T_mod31": [
+            3,
+            4,
+            7,
+            11,
+            13,
+            15,
+            16,
+            18,
+            20,
+            24,
+            27,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5954,
+            "phase_compatible_anchors": 2229,
+            "completed": 2229
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            12,
+            21,
+            28
+          ],
+          "weight": 570642409,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 12992,
+            "phase_compatible_anchors": 2364,
+            "completed": 2364
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            12,
+            21,
+            56
+          ],
+          "weight": 30929731561,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6698,
+            "phase_compatible_anchors": 1249,
+            "completed": 1249
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            12,
+            28,
+            63
+          ],
+          "weight": 63008378497,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            8,
+            9,
+            11,
+            14,
+            17,
+            20,
+            22,
+            23,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5947,
+            "phase_compatible_anchors": 2254,
+            "completed": 2254
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            12,
+            35,
+            42
+          ],
+          "weight": 7330283353,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8498,
+            "phase_compatible_anchors": 1560,
+            "completed": 1560
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            12,
+            42,
+            49
+          ],
+          "weight": 19333304929,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            14,
+            17,
+            22,
+            23,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7233,
+            "phase_compatible_anchors": 2676,
+            "completed": 2676
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            12,
+            56,
+            63
+          ],
+          "weight": 93367467649,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5525,
+            "phase_compatible_anchors": 2079,
+            "completed": 2079
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            13,
+            42,
+            42
+          ],
+          "weight": 10982890297,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6857,
+            "phase_compatible_anchors": 2561,
+            "completed": 2561
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            15,
+            42
+          ],
+          "weight": 5507951905,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 9175,
+            "phase_compatible_anchors": 3432,
+            "completed": 3432
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            18,
+            21
+          ],
+          "weight": 127307881,
+          "allowed_F_over_T_mod31": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            11,
+            20,
+            24,
+            25,
+            26,
+            27,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 16709,
+            "phase_compatible_anchors": 6267,
+            "completed": 6267
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            18,
+            63
+          ],
+          "weight": 62565043969,
+          "allowed_F_over_T_mod31": [
+            2,
+            4,
+            7,
+            10,
+            11,
+            12,
+            19,
+            20,
+            21,
+            24,
+            27,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5976,
+            "phase_compatible_anchors": 2301,
+            "completed": 2301
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            21,
+            24
+          ],
+          "weight": 284398633,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 14609,
+            "phase_compatible_anchors": 5433,
+            "completed": 5433
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            21,
+            30
+          ],
+          "weight": 822295657,
+          "allowed_F_over_T_mod31": [
+            3,
+            4,
+            7,
+            11,
+            13,
+            15,
+            16,
+            18,
+            20,
+            24,
+            27,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 12255,
+            "phase_compatible_anchors": 4569,
+            "completed": 4569
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            21,
+            36
+          ],
+          "weight": 2270077993,
+          "allowed_F_over_T_mod31": [
+            3,
+            4,
+            7,
+            11,
+            13,
+            15,
+            16,
+            18,
+            20,
+            24,
+            27,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 10351,
+            "phase_compatible_anchors": 3891,
+            "completed": 3891
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            21,
+            48
+          ],
+          "weight": 12323886121,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7831,
+            "phase_compatible_anchors": 1489,
+            "completed": 1489
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            21,
+            54
+          ],
+          "weight": 24888206953,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6939,
+            "phase_compatible_anchors": 1302,
+            "completed": 1302
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            21,
+            60
+          ],
+          "weight": 46749295657,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6269,
+            "phase_compatible_anchors": 2353,
+            "completed": 2353
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            24,
+            63
+          ],
+          "weight": 62722134721,
+          "allowed_F_over_T_mod31": [
+            2,
+            3,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            28,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5960,
+            "phase_compatible_anchors": 2157,
+            "completed": 2157
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            27,
+            42
+          ],
+          "weight": 5883981769,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 9118,
+            "phase_compatible_anchors": 3452,
+            "completed": 3452
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            30,
+            63
+          ],
+          "weight": 63260031745,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5923,
+            "phase_compatible_anchors": 1086,
+            "completed": 1086
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            33,
+            42
+          ],
+          "weight": 6788029249,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8773,
+            "phase_compatible_anchors": 3290,
+            "completed": 3290
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            36,
+            63
+          ],
+          "weight": 64707814081,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5912,
+            "phase_compatible_anchors": 1065,
+            "completed": 1065
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            39,
+            42
+          ],
+          "weight": 9015305041,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8271,
+            "phase_compatible_anchors": 1523,
+            "completed": 1523
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            42,
+            45
+          ],
+          "weight": 13800326905,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7696,
+            "phase_compatible_anchors": 1447,
+            "completed": 1447
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            42,
+            51
+          ],
+          "weight": 23092849081,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7008,
+            "phase_compatible_anchors": 2629,
+            "completed": 2629
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            42,
+            57
+          ],
+          "weight": 39793008529,
+          "allowed_F_over_T_mod31": [
+            2,
+            3,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            28,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6383,
+            "phase_compatible_anchors": 2388,
+            "completed": 2388
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            48,
+            63
+          ],
+          "weight": 74761622209,
+          "allowed_F_over_T_mod31": [
+            2,
+            4,
+            7,
+            10,
+            11,
+            12,
+            19,
+            20,
+            21,
+            24,
+            27,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5771,
+            "phase_compatible_anchors": 2141,
+            "completed": 2141
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            54,
+            63
+          ],
+          "weight": 87325943041,
+          "allowed_F_over_T_mod31": [
+            2,
+            4,
+            7,
+            10,
+            11,
+            12,
+            19,
+            20,
+            21,
+            24,
+            27,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5624,
+            "phase_compatible_anchors": 2132,
+            "completed": 2132
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            14,
+            60,
+            63
+          ],
+          "weight": 109187031745,
+          "allowed_F_over_T_mod31": [
+            3,
+            4,
+            7,
+            11,
+            13,
+            15,
+            16,
+            18,
+            20,
+            24,
+            27,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5421,
+            "phase_compatible_anchors": 2040,
+            "completed": 2040
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            15,
+            28,
+            42
+          ],
+          "weight": 5982312673,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 9051,
+            "phase_compatible_anchors": 1711,
+            "completed": 1711
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            15,
+            42,
+            56
+          ],
+          "weight": 36341401825,
+          "allowed_F_over_T_mod31": [
+            2,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            19,
+            21,
+            22,
+            23,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6894,
+            "phase_compatible_anchors": 2601,
+            "completed": 2601
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            16,
+            21,
+            42
+          ],
+          "weight": 5591575081,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            14,
+            17,
+            22,
+            23,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7415,
+            "phase_compatible_anchors": 2758,
+            "completed": 2758
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            16,
+            42,
+            63
+          ],
+          "weight": 68029311169,
+          "allowed_F_over_T_mod31": [
+            2,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            19,
+            21,
+            22,
+            23,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4876,
+            "phase_compatible_anchors": 1828,
+            "completed": 1828
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            17,
+            42,
+            42
+          ],
+          "weight": 11002201057,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6677,
+            "phase_compatible_anchors": 2499,
+            "completed": 2499
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            18,
+            21,
+            28
+          ],
+          "weight": 601668649,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            8,
+            9,
+            11,
+            14,
+            17,
+            20,
+            22,
+            23,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 12903,
+            "phase_compatible_anchors": 4863,
+            "completed": 4863
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            18,
+            21,
+            56
+          ],
+          "weight": 30960757801,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            8,
+            9,
+            11,
+            14,
+            17,
+            20,
+            22,
+            23,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6689,
+            "phase_compatible_anchors": 2531,
+            "completed": 2531
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            18,
+            28,
+            63
+          ],
+          "weight": 63039404737,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            8,
+            9,
+            11,
+            14,
+            17,
+            20,
+            22,
+            23,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5937,
+            "phase_compatible_anchors": 2267,
+            "completed": 2267
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            18,
+            35,
+            42
+          ],
+          "weight": 7361309593,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8450,
+            "phase_compatible_anchors": 3159,
+            "completed": 3159
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            18,
+            42,
+            49
+          ],
+          "weight": 19364331169,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7241,
+            "phase_compatible_anchors": 1323,
+            "completed": 1323
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            18,
+            56,
+            63
+          ],
+          "weight": 93398493889,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5562,
+            "phase_compatible_anchors": 1053,
+            "completed": 1053
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            19,
+            42,
+            42
+          ],
+          "weight": 11025109369,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6761,
+            "phase_compatible_anchors": 1304,
+            "completed": 1304
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            20,
+            21,
+            42
+          ],
+          "weight": 5638797865,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7317,
+            "phase_compatible_anchors": 1336,
+            "completed": 1336
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            20,
+            42,
+            63
+          ],
+          "weight": 68076533953,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4901,
+            "phase_compatible_anchors": 907,
+            "completed": 907
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            22,
+            42
+          ],
+          "weight": 5688177769,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7415,
+            "phase_compatible_anchors": 2769,
+            "completed": 2769
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            24,
+            28
+          ],
+          "weight": 758759401,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            14,
+            17,
+            22,
+            23,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 12404,
+            "phase_compatible_anchors": 4622,
+            "completed": 4622
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            24,
+            56
+          ],
+          "weight": 31117848553,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6679,
+            "phase_compatible_anchors": 2466,
+            "completed": 2466
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            26,
+            42
+          ],
+          "weight": 5883713641,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7342,
+            "phase_compatible_anchors": 2813,
+            "completed": 2813
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            28,
+            30
+          ],
+          "weight": 1296656425,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            8,
+            9,
+            11,
+            14,
+            17,
+            20,
+            22,
+            23,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 11357,
+            "phase_compatible_anchors": 4265,
+            "completed": 4265
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            28,
+            36
+          ],
+          "weight": 2744438761,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            8,
+            9,
+            11,
+            14,
+            17,
+            20,
+            22,
+            23,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 10653,
+            "phase_compatible_anchors": 4068,
+            "completed": 4068
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            28,
+            48
+          ],
+          "weight": 12798246889,
+          "allowed_F_over_T_mod31": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            11,
+            20,
+            24,
+            25,
+            26,
+            27,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7787,
+            "phase_compatible_anchors": 2931,
+            "completed": 2931
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            28,
+            54
+          ],
+          "weight": 25362567721,
+          "allowed_F_over_T_mod31": [
+            1,
+            4,
+            5,
+            6,
+            7,
+            11,
+            20,
+            24,
+            25,
+            26,
+            27,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6890,
+            "phase_compatible_anchors": 2620,
+            "completed": 2620
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            28,
+            60
+          ],
+          "weight": 47223656425,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6233,
+            "phase_compatible_anchors": 1150,
+            "completed": 1150
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            30,
+            56
+          ],
+          "weight": 31655745577,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6658,
+            "phase_compatible_anchors": 2537,
+            "completed": 2537
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            32,
+            42
+          ],
+          "weight": 6648539689,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7190,
+            "phase_compatible_anchors": 2738,
+            "completed": 2738
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            34,
+            42
+          ],
+          "weight": 7119602281,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            14,
+            17,
+            22,
+            23,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7128,
+            "phase_compatible_anchors": 2645,
+            "completed": 2645
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            36,
+            56
+          ],
+          "weight": 33103527913,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6620,
+            "phase_compatible_anchors": 2431,
+            "completed": 2431
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            38,
+            42
+          ],
+          "weight": 8585734249,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6895,
+            "phase_compatible_anchors": 1305,
+            "completed": 1305
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            40,
+            42
+          ],
+          "weight": 9670797865,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6772,
+            "phase_compatible_anchors": 2526,
+            "completed": 2526
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            42,
+            44
+          ],
+          "weight": 12831111721,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            14,
+            17,
+            22,
+            23,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6396,
+            "phase_compatible_anchors": 2399,
+            "completed": 2399
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            42,
+            46
+          ],
+          "weight": 15049094761,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            14,
+            17,
+            22,
+            23,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6282,
+            "phase_compatible_anchors": 2304,
+            "completed": 2304
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            42,
+            50
+          ],
+          "weight": 21199797865,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5930,
+            "phase_compatible_anchors": 2267,
+            "completed": 2267
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            42,
+            52
+          ],
+          "weight": 25345407529,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5757,
+            "phase_compatible_anchors": 2171,
+            "completed": 2171
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            42,
+            58
+          ],
+          "weight": 43643490409,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5316,
+            "phase_compatible_anchors": 1055,
+            "completed": 1055
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            42,
+            64
+          ],
+          "weight": 74294274601,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4801,
+            "phase_compatible_anchors": 1769,
+            "completed": 1769
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            48,
+            56
+          ],
+          "weight": 43157336041,
+          "allowed_F_over_T_mod31": [
+            3,
+            4,
+            7,
+            11,
+            13,
+            15,
+            16,
+            18,
+            20,
+            24,
+            27,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6293,
+            "phase_compatible_anchors": 2360,
+            "completed": 2360
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            54,
+            56
+          ],
+          "weight": 55721656873,
+          "allowed_F_over_T_mod31": [
+            3,
+            4,
+            7,
+            11,
+            13,
+            15,
+            16,
+            18,
+            20,
+            24,
+            27,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6116,
+            "phase_compatible_anchors": 2314,
+            "completed": 2314
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            21,
+            56,
+            60
+          ],
+          "weight": 77582745577,
+          "allowed_F_over_T_mod31": [
+            8,
+            9,
+            14,
+            17,
+            22,
+            23
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5742,
+            "phase_compatible_anchors": 1095,
+            "completed": 1095
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            22,
+            42,
+            63
+          ],
+          "weight": 68125913857,
+          "allowed_F_over_T_mod31": [
+            2,
+            3,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            28,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4867,
+            "phase_compatible_anchors": 1818,
+            "completed": 1818
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            23,
+            42,
+            42
+          ],
+          "weight": 11126099377,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6715,
+            "phase_compatible_anchors": 2528,
+            "completed": 2528
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            24,
+            28,
+            63
+          ],
+          "weight": 63196495489,
+          "allowed_F_over_T_mod31": [
+            2,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            19,
+            21,
+            22,
+            23,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6001,
+            "phase_compatible_anchors": 2156,
+            "completed": 2156
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            24,
+            35,
+            42
+          ],
+          "weight": 7518400345,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8466,
+            "phase_compatible_anchors": 3149,
+            "completed": 3149
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            24,
+            42,
+            49
+          ],
+          "weight": 19521421921,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7227,
+            "phase_compatible_anchors": 2705,
+            "completed": 2705
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            24,
+            56,
+            63
+          ],
+          "weight": 93555584641,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5585,
+            "phase_compatible_anchors": 2134,
+            "completed": 2134
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            25,
+            42,
+            42
+          ],
+          "weight": 11222204113,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6690,
+            "phase_compatible_anchors": 1255,
+            "completed": 1255
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            26,
+            42,
+            63
+          ],
+          "weight": 68321449729,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4907,
+            "phase_compatible_anchors": 1823,
+            "completed": 1823
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            27,
+            28,
+            42
+          ],
+          "weight": 6358342537,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 9059,
+            "phase_compatible_anchors": 3350,
+            "completed": 3350
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            27,
+            42,
+            56
+          ],
+          "weight": 36717431689,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6665,
+            "phase_compatible_anchors": 1254,
+            "completed": 1254
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            28,
+            30,
+            63
+          ],
+          "weight": 63734392513,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5949,
+            "phase_compatible_anchors": 1096,
+            "completed": 1096
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            28,
+            33,
+            42
+          ],
+          "weight": 7262390017,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            14,
+            17,
+            22,
+            23,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8700,
+            "phase_compatible_anchors": 3239,
+            "completed": 3239
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            28,
+            36,
+            63
+          ],
+          "weight": 65182174849,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            11,
+            20,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6215,
+            "phase_compatible_anchors": 1178,
+            "completed": 1178
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            28,
+            39,
+            42
+          ],
+          "weight": 9489665809,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8207,
+            "phase_compatible_anchors": 3107,
+            "completed": 3107
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            28,
+            42,
+            45
+          ],
+          "weight": 14274687673,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7610,
+            "phase_compatible_anchors": 2885,
+            "completed": 2885
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            28,
+            42,
+            51
+          ],
+          "weight": 23567209849,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7042,
+            "phase_compatible_anchors": 2588,
+            "completed": 2588
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            28,
+            42,
+            57
+          ],
+          "weight": 40267369297,
+          "allowed_F_over_T_mod31": [
+            2,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            19,
+            21,
+            22,
+            23,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6406,
+            "phase_compatible_anchors": 2371,
+            "completed": 2371
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            28,
+            48,
+            63
+          ],
+          "weight": 75235982977,
+          "allowed_F_over_T_mod31": [
+            2,
+            4,
+            7,
+            10,
+            11,
+            12,
+            19,
+            20,
+            21,
+            24,
+            27,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5776,
+            "phase_compatible_anchors": 2201,
+            "completed": 2201
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            28,
+            54,
+            63
+          ],
+          "weight": 87800303809,
+          "allowed_F_over_T_mod31": [
+            2,
+            4,
+            7,
+            10,
+            11,
+            12,
+            19,
+            20,
+            21,
+            24,
+            27,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5604,
+            "phase_compatible_anchors": 2104,
+            "completed": 2104
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            28,
+            60,
+            63
+          ],
+          "weight": 109661392513,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            8,
+            9,
+            11,
+            14,
+            17,
+            20,
+            22,
+            23,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5414,
+            "phase_compatible_anchors": 2028,
+            "completed": 2028
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            29,
+            42,
+            42
+          ],
+          "weight": 11572886809,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6731,
+            "phase_compatible_anchors": 1342,
+            "completed": 1342
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            30,
+            35,
+            42
+          ],
+          "weight": 8056297369,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8355,
+            "phase_compatible_anchors": 1526,
+            "completed": 1526
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            30,
+            42,
+            49
+          ],
+          "weight": 20059318945,
+          "allowed_F_over_T_mod31": [
+            2,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            19,
+            21,
+            22,
+            23,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7143,
+            "phase_compatible_anchors": 2668,
+            "completed": 2668
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            30,
+            56,
+            63
+          ],
+          "weight": 94093481665,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            8,
+            9,
+            11,
+            14,
+            17,
+            20,
+            22,
+            23,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5565,
+            "phase_compatible_anchors": 2083,
+            "completed": 2083
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            32,
+            42,
+            63
+          ],
+          "weight": 69086275777,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4877,
+            "phase_compatible_anchors": 1815,
+            "completed": 1815
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            33,
+            42,
+            56
+          ],
+          "weight": 37621479169,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6686,
+            "phase_compatible_anchors": 2458,
+            "completed": 2458
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            34,
+            42,
+            63
+          ],
+          "weight": 69557338369,
+          "allowed_F_over_T_mod31": [
+            2,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            19,
+            21,
+            22,
+            23,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4798,
+            "phase_compatible_anchors": 1794,
+            "completed": 1794
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            35,
+            36,
+            42
+          ],
+          "weight": 9504079705,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 8134,
+            "phase_compatible_anchors": 1491,
+            "completed": 1491
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            35,
+            42,
+            48
+          ],
+          "weight": 19557887833,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7182,
+            "phase_compatible_anchors": 2684,
+            "completed": 2684
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            35,
+            42,
+            54
+          ],
+          "weight": 32122208665,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6630,
+            "phase_compatible_anchors": 2463,
+            "completed": 2463
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            35,
+            42,
+            60
+          ],
+          "weight": 53983297369,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6181,
+            "phase_compatible_anchors": 1147,
+            "completed": 1147
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            36,
+            42,
+            49
+          ],
+          "weight": 21507101281,
+          "allowed_F_over_T_mod31": [
+            2,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            19,
+            21,
+            22,
+            23,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 7128,
+            "phase_compatible_anchors": 2658,
+            "completed": 2658
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            36,
+            56,
+            63
+          ],
+          "weight": 95541264001,
+          "allowed_F_over_T_mod31": [
+            4,
+            7,
+            8,
+            9,
+            11,
+            14,
+            17,
+            20,
+            22,
+            23,
+            24,
+            27
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5541,
+            "phase_compatible_anchors": 2033,
+            "completed": 2033
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            37,
+            42,
+            42
+          ],
+          "weight": 13543789897,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6516,
+            "phase_compatible_anchors": 1212,
+            "completed": 1212
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            38,
+            42,
+            63
+          ],
+          "weight": 71023470337,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4851,
+            "phase_compatible_anchors": 910,
+            "completed": 910
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            39,
+            42,
+            56
+          ],
+          "weight": 39848754961,
+          "allowed_F_over_T_mod31": [
+            2,
+            3,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            28,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6644,
+            "phase_compatible_anchors": 2498,
+            "completed": 2498
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            40,
+            42,
+            63
+          ],
+          "weight": 72108533953,
+          "allowed_F_over_T_mod31": [
+            2,
+            3,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            28,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4838,
+            "phase_compatible_anchors": 1789,
+            "completed": 1789
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            41,
+            42,
+            42
+          ],
+          "weight": 15728167729,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6277,
+            "phase_compatible_anchors": 1195,
+            "completed": 1195
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            42,
+            43
+          ],
+          "weight": 17299426537,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6172,
+            "phase_compatible_anchors": 1180,
+            "completed": 1180
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            42,
+            47
+          ],
+          "weight": 21757278817,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5927,
+            "phase_compatible_anchors": 2265,
+            "completed": 2265
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            42,
+            53
+          ],
+          "weight": 33142424617,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5505,
+            "phase_compatible_anchors": 2099,
+            "completed": 2099
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            42,
+            55
+          ],
+          "weight": 38658704113,
+          "allowed_F_over_T_mod31": [
+            1,
+            3,
+            5,
+            6,
+            13,
+            15,
+            16,
+            18,
+            25,
+            26,
+            28,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5346,
+            "phase_compatible_anchors": 2002,
+            "completed": 2002
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            42,
+            59
+          ],
+          "weight": 53158597129,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5095,
+            "phase_compatible_anchors": 1903,
+            "completed": 1903
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            42,
+            61
+          ],
+          "weight": 62498437849,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4958,
+            "phase_compatible_anchors": 926,
+            "completed": 926
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            44,
+            63
+          ],
+          "weight": 75268847809,
+          "allowed_F_over_T_mod31": [
+            2,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            19,
+            21,
+            22,
+            23,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4832,
+            "phase_compatible_anchors": 1807,
+            "completed": 1807
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            45,
+            56
+          ],
+          "weight": 44633776825,
+          "allowed_F_over_T_mod31": [
+            2,
+            3,
+            10,
+            12,
+            13,
+            15,
+            16,
+            18,
+            19,
+            21,
+            28,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6414,
+            "phase_compatible_anchors": 2387,
+            "completed": 2387
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            46,
+            63
+          ],
+          "weight": 77486830849,
+          "allowed_F_over_T_mod31": [
+            2,
+            8,
+            9,
+            10,
+            12,
+            14,
+            17,
+            19,
+            21,
+            22,
+            23,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4814,
+            "phase_compatible_anchors": 1793,
+            "completed": 1793
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            48,
+            49
+          ],
+          "weight": 31560909409,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6683,
+            "phase_compatible_anchors": 2484,
+            "completed": 2484
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            49,
+            54
+          ],
+          "weight": 44125230241,
+          "allowed_F_over_T_mod31": [
+            1,
+            2,
+            5,
+            6,
+            10,
+            12,
+            19,
+            21,
+            25,
+            26,
+            29,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6304,
+            "phase_compatible_anchors": 2381,
+            "completed": 2381
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            49,
+            60
+          ],
+          "weight": 65986318945,
+          "allowed_F_over_T_mod31": [
+            1,
+            5,
+            6,
+            8,
+            9,
+            14,
+            17,
+            22,
+            23,
+            25,
+            26,
+            30
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5884,
+            "phase_compatible_anchors": 2146,
+            "completed": 2146
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            50,
+            63
+          ],
+          "weight": 83637533953,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4747,
+            "phase_compatible_anchors": 1768,
+            "completed": 1768
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            51,
+            56
+          ],
+          "weight": 53926299001,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 6188,
+            "phase_compatible_anchors": 1142,
+            "completed": 1142
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            52,
+            63
+          ],
+          "weight": 87783143617,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4695,
+            "phase_compatible_anchors": 1788,
+            "completed": 1788
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            56,
+            57
+          ],
+          "weight": 70626458449,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5854,
+            "phase_compatible_anchors": 2166,
+            "completed": 2166
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            58,
+            63
+          ],
+          "weight": 106081226497,
+          "allowed_F_over_T_mod31": [
+            2,
+            10,
+            12,
+            19,
+            21,
+            29
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4564,
+            "phase_compatible_anchors": 852,
+            "completed": 852
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            42,
+            63,
+            64
+          ],
+          "weight": 136732010689,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 4360,
+            "phase_compatible_anchors": 1616,
+            "completed": 1616
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            48,
+            56,
+            63
+          ],
+          "weight": 105595072129,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5486,
+            "phase_compatible_anchors": 1009,
+            "completed": 1009
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            54,
+            56,
+            63
+          ],
+          "weight": 118159392961,
+          "allowed_F_over_T_mod31": [
+            3,
+            13,
+            15,
+            16,
+            18,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5352,
+            "phase_compatible_anchors": 1011,
+            "completed": 1011
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        },
+        {
+          "shape": [
+            56,
+            60,
+            63
+          ],
+          "weight": 140020481665,
+          "allowed_F_over_T_mod31": [
+            3,
+            8,
+            9,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            23,
+            28
+          ],
+          "counts": {
+            "anchors_before_phase_filter": 5187,
+            "phase_compatible_anchors": 1973,
+            "completed": 1973
+          },
+          "examples": [],
+          "first_pending_rhs": null
+        }
+      ],
+      "counterexamples": []
+    }
+  ]
+}

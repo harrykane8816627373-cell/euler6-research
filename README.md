@@ -13,6 +13,8 @@
 
 ## 证明、文献与代码
 
+- [从 31 进单位倒推整数底数及无分母上限的比例排除](descent/reverse_unit_owners.md)
+- [三项加两项、双生成点的 52 处提升与第三方向的必要性](geometry/geometric_three_two.md)
 - [直接的带权六次参数盒、亏格四乘积覆盖与椭圆商](geometry/direct_weighted_sextics_and_cubic_cover.md)
 - [按局部单位位置转置 $1045:378$，分母至 $10^{22}$ 和新单平方种子](geometry/transposed_sextic_1045.md)
 - [两种真实种子的交点、分母单位根与 $1045:378$ 的五项候选曲线](geometry/shared_square_cube_charts.md)
