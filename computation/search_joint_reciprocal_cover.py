@@ -110,12 +110,12 @@ def lattice_pairs(chosen,h,modulus):
                         yield sign*v,w
 
 
-def search(cover,recipe,height,budget):
+def search(cover,recipe,height,budget,*,lattice_cap=36_000):
     tables=[(p,set(values)) for p,values in recipe]
     if any(not opts for p,opts in tables):
         return {"local_obstruction":next(p for p,opts in tables if not opts)}
     tables.sort(key=lambda t:Fraction(len(t[1]),t[0]+1))
-    modulus,classes,used=choose_places(tables,36000)
+    modulus,classes,used=choose_places(tables,lattice_cap)
     chosen=[(p,opts) for p,opts in tables if p in used]
     h=min(height,max(1024,isqrt(budget*modulus//classes)))
     residual=[(p,opts) for p,opts in tables if p not in used]
@@ -149,6 +149,11 @@ def lift(source,cover,pt):
         return None
     X=Fraction(homogeneous(cover[1],a,b),y*y)
     Y=Fraction(homogeneous(cover[2],a,b),y**3)
+    return lift_point(source,(X,Y))
+
+
+def lift_point(source,pt):
+    X,Y=pt
     P,Q,k=(source[x] for x in ("P","Q","scale"))
     t=cube_root(abs(Y)*k**3/Fraction(P*P*Q))
     s=square_root(-X*k*k/Fraction(P*Q))

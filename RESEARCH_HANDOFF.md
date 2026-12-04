@@ -6,6 +6,7 @@
 
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
+| 乘积商同类与五个平移覆盖 | $(532,243)$、$(633,266)$ 若有正解，乘积商有理秩至少为 3，$3^\infty$-Selmer 余秩恰为 4。$(798,761)$ 五个互补商类的有界窗均无命中。二进直线仍待选定 | [共同类、范数证书和五个覆盖](geometry/product_kummer_and_translated_covers.md) |
 | 倒数商的共同二下降 | $(532,243)$、$(633,266)$ 有正解时，各自三次域类数必被 8 整除。$(798,761)$ 或有相同的类数条件，或进入指定四次覆盖，两个共同类的齐次高度窗至 19,939,205 和 185,746,849 | [共同类恒等式、证书和复算](geometry/shared_reciprocal_class_field.md) |
 | 等比三项与两项的自由尺度 | 29 组已关闭 20 组。$(798,761)$ 的三次坐标盒至约 $5.05\cdot10^{19}$，乘积商的 $3^\infty$-Selmer 余秩恰为 3，有理秩仍在 2 与 3 之间。九组未决者若有反例，倒数商须至少为秩 3 | [切线格、奇偶及倒数商](geometry/tangent_lattice_and_selmer_corank.md) · [三次曲线反解](geometry/rank_three_isogeny_cubics.md) |
 | 一般三加二自由尺度 | 170 条处处局部曲线中，原有 13 条及新的 7 条已全高度排除。乘积商恢复 8 个实际正立方种子，三条来源纤维均已关闭 | [乘积商和种子库](geometry/complementary_mordell_quotients.md#同时追踪立方与平方的乘积商) · [完整核验](computation/data/three_two_product_quotient.json) |

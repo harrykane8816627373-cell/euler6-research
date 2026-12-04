@@ -1,5 +1,11 @@
 # 研究进展
 
+## 2026-12-05 · 乘积商二下降、二进直线与五类覆盖
+
+- 乘积商的二下降值也等于三个倒数商的共同类。$(532,243)$、$(633,266)$ 若有正解，乘积商有理秩至少为 3，$2^\infty$-Selmer 余秩至少为 4，$3^\infty$-Selmer 余秩恰为 4。类群的普通二秩等于正负倒数商的二 Selmer 维数中较小者。[证明和根数复核](geometry/product_kummer_and_translated_covers.md) · [有限域证书](computation/data/product_kummer_link.json)
+- $(798,761)$ 的五个互补商二下降类归到倍点图与同一个四次覆盖的有理平移。无条件穷举五个齐次参数窗，共 1,094,881 个本原向量，最大高度 3,369,628，均未命中。[平移与五窗](computation/data/translated_complementary_covers.json)
+- 为选定类群判据的二进直线，搜 $X=2m b^2$ 的负倒数商点。在 $m\le50\,000$、奇数 $b\le10^{60}$ 的指定范数族中，217 个参数共查 335,278 个轨道元素，零命中。类群二秩上界仍待证。五项反例未找到。[三条复算命令](geometry/product_kummer_and_translated_covers.md#复算) · [二次范数证书](computation/data/negative_dyadic_line.json)
+
 ## 2026-12-05 · 倒数商的共同二下降与类数条件
 
 - 三个倒数椭圆商从同一个六次点得到同一平方类，且在 $K=\mathbb Q(\sqrt[3]{4PQ})$ 中给出无分歧二次特征。九组未决参数的两个已知特征均彼此独立。$(532,243)$ 和 $(633,266)$ 若含正解，各自的共同类必须给出第三个独立特征，因而各自的三次域类数须被 8 整除。类群二秩上界待定。[恒等式和局部证明](geometry/shared_reciprocal_class_field.md) · [Frobenius 见证](computation/data/shared_reciprocal_classes.json)

@@ -13,6 +13,7 @@
 
 ## 证明、文献与代码
 
+- [乘积商同类、实二次范数与五个平移覆盖](geometry/product_kummer_and_translated_covers.md)
 - [三个倒数商的共同二下降、三次域类数条件和指定四次覆盖](geometry/shared_reciprocal_class_field.md)
 - [模 7 深切线格、精确 Selmer 余秩与第三个独立椭圆商](geometry/tangent_lattice_and_selmer_corank.md)
 - [三同源下降再关闭四组参数，秩三候选化为一条三次曲线](geometry/rank_three_isogeny_cubics.md)
