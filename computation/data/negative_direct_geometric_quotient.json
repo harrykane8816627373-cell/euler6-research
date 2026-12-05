@@ -1,0 +1,272 @@
+{
+  "seconds": 35,
+  "stack_bytes": 900000000,
+  "rows": [
+    {
+      "parameters": [
+        203,
+        114
+      ],
+      "constant": "-9326662747752853757039030322367151951604967794075147057977574416270635579650223310117724234171865",
+      "scale": "1",
+      "torsion_reduction_orders": [
+        [
+          7,
+          4
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          31,
+          39
+        ]
+      ],
+      "all_height_closed": false,
+      "rank_interval": [
+        0,
+        2
+      ],
+      "sha_2rank_lower_from_pairing": 2,
+      "points": [],
+      "global_root_number": 1
+    },
+    {
+      "parameters": [
+        399,
+        314
+      ],
+      "constant": "-46686625464298102310185857728345680419193654326551777954795332943281108074045688878209364042759711686553449569",
+      "scale": "1",
+      "torsion_reduction_orders": [
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          43,
+          39
+        ]
+      ],
+      "all_height_closed": true,
+      "rank_interval": [
+        0,
+        0
+      ],
+      "sha_2rank_lower_from_pairing": 4,
+      "points": [],
+      "global_root_number": 1
+    },
+    {
+      "parameters": [
+        532,
+        243
+      ],
+      "constant": "-3192275680281655620555164314807130810390642221747971314141145926482072240487354207699078912477551046528939717787721",
+      "scale": "1",
+      "torsion_reduction_orders": [
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          13,
+          19
+        ]
+      ],
+      "all_height_closed": false,
+      "rank_interval": [
+        0,
+        2
+      ],
+      "sha_2rank_lower_from_pairing": 2,
+      "points": [],
+      "global_root_number": 1
+    },
+    {
+      "parameters": [
+        633,
+        266
+      ],
+      "constant": "-4661594152203509820770558972166882754536691805745528498865821111809551825602156671069827618845538834368304403998105585",
+      "scale": "1",
+      "torsion_reduction_orders": [
+        [
+          7,
+          4
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          37,
+          49
+        ]
+      ],
+      "all_height_closed": true,
+      "rank_interval": [
+        0,
+        0
+      ],
+      "sha_2rank_lower_from_pairing": 4,
+      "points": [],
+      "global_root_number": 1
+    },
+    {
+      "parameters": [
+        741,
+        140
+      ],
+      "constant": "-3407561869729407912846643288443032628285982921413263032852933256652946794025728357281121866448551861677073638108803034681",
+      "scale": "1",
+      "torsion_reduction_orders": [
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          61,
+          75
+        ]
+      ],
+      "all_height_closed": false,
+      "rank_interval": [
+        0,
+        2
+      ],
+      "sha_2rank_lower_from_pairing": 2,
+      "points": [],
+      "global_root_number": 1
+    },
+    {
+      "parameters": [
+        798,
+        761
+      ],
+      "constant": "-1670804329825044253568466138439296740723186493269508531097582443723146880852949428910545600950035602191183617514200098039025",
+      "scale": "1",
+      "torsion_reduction_orders": [
+        [
+          7,
+          4
+        ],
+        [
+          13,
+          19
+        ]
+      ],
+      "all_height_closed": false,
+      "rank_interval": [
+        1,
+        3
+      ],
+      "sha_2rank_lower_from_pairing": 0,
+      "points": [],
+      "global_root_number": -1
+    },
+    {
+      "parameters": [
+        912,
+        35
+      ],
+      "constant": "-8139034154323256015150241665959360548746896437567927522660678977718682091404974642559053475099421587654600141067041",
+      "scale": "37",
+      "torsion_reduction_orders": [
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          31,
+          39
+        ]
+      ],
+      "all_height_closed": false,
+      "rank_interval": [
+        0,
+        2
+      ],
+      "sha_2rank_lower_from_pairing": 4,
+      "points": [],
+      "global_root_number": 1
+    },
+    {
+      "parameters": [
+        931,
+        48
+      ],
+      "constant": "-49646271028202704579520688782001405553094430170976754514219740013719889404401691028977586343766060220973164347217532572179945",
+      "scale": "1",
+      "torsion_reduction_orders": [
+        [
+          7,
+          4
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          31,
+          39
+        ]
+      ],
+      "all_height_closed": false,
+      "rank_interval": [
+        0,
+        2
+      ],
+      "sha_2rank_lower_from_pairing": 2,
+      "points": [],
+      "global_root_number": 1
+    },
+    {
+      "parameters": [
+        969,
+        854
+      ],
+      "constant": "-1882640569108169577214084766807859996200395987656477749403326254872218881745291416585621462948744773947565297999251583092947729",
+      "scale": "1",
+      "torsion_reduction_orders": [
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          37,
+          49
+        ]
+      ],
+      "all_height_closed": false,
+      "rank_interval": [
+        0,
+        2
+      ],
+      "sha_2rank_lower_from_pairing": 2,
+      "points": [],
+      "global_root_number": 1
+    }
+  ]
+}

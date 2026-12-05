@@ -1,5 +1,18 @@
 # 研究进展
 
+## 2026-12-05 · 三份附件复核、29 个固定等比候选结案和新勾股恒等式
+
+- 29 组旧等比候选已全部在任意高度排除。本轮新增九组。$(798,761)$ 用附件的模 151 陪集证书，$(203,114)$ 和 $(532,243)$ 用同点二下降与对偶三同源联筛，其余六组由负号直接商或 Cassels–Tate 配对核排除。[证明及复算](geometry/attachment_joint_descent_and_triangle_seeds.md) · [29 组汇总与后两组证书](computation/data/geometric_combined_descent.json)
+- 附件的 6 条真单平方及 31 条勾股混合种子已复核。31 个勾股余数的 476 个定向高斯图均无法同时开立方；其中 26 个余数连一边也无法开立方。$F=6505,10417$ 释放一项后的两条固定二项纤维也全高度排除。[附件核验和种子](computation/data/constructive_attachment_inputs.json) · [逐图障碍](computation/data/triangle_gaussian_single_square.json)
+- 把高斯图筛前置于勾股余数生成，在 4,060 个新目标中得到两个真实三项六次幂加两个平方的起点，分别为 $F=5557273,8667425$。二项六次目标均处处局部可解，既约分母至 $10^6$ 无第一条可开立方的边。未找到五项正整数反例。[新恒等式及方向](computation/data/screened_triangle_remainders.json) · [分母窗口](computation/data/screened_triangle_single_square.json)
+
+## 2026-12-05 · 负号商全高度排除、同源联筛与正立方尺度
+
+- $(399,314)$、$(633,266)$ 的负号直接商 $Y^2=X^3-P^3Q$ 严格秩零，且良约化群阶互素性排除非零挠点。这一步将此前的累计排除数从 20 增至 22，后续已完成整张清单。[负号商、秩与挠点](geometry/negative_direct_and_isogeny_pullbacks.md) · [逐组证书](computation/data/negative_direct_geometric_quotient.json)
+- 两个直接商继续共享一个二下降值。对同一个原六次点联筛两边，并用可对齐四次式次序的 Cassels 配对核处理仍开放的类。[直接商共同类与证书](computation/data/paired_direct_classes.json)
+- $(798,761)$ 的乘积像恒在一个三同源类。合用已知共同平方类时得到两张度 12 的图，另作无条件三同源图。三窗合计 566,956 个本原向量，均未命中。[同源反解与格搜索](computation/data/product_isogeny_pullbacks.json)
+- 675 次精确逆变换构造出 207 条正立方尺度，$(798,761)$ 有 27 条。两个尺度各自均有明确平方障碍，五项反例仍未找到。[正立方种子库](computation/data/positive_geometric_product_seeds.json) · [四条复算命令](geometry/negative_direct_and_isogeny_pullbacks.md#复算)
+
 ## 2026-12-05 · 乘积商二下降、二进直线与五类覆盖
 
 - 乘积商的二下降值也等于三个倒数商的共同类。$(532,243)$、$(633,266)$ 若有正解，乘积商有理秩至少为 3，$2^\infty$-Selmer 余秩至少为 4，$3^\infty$-Selmer 余秩恰为 4。类群的普通二秩等于正负倒数商的二 Selmer 维数中较小者。[证明和根数复核](geometry/product_kummer_and_translated_covers.md) · [有限域证书](computation/data/product_kummer_link.json)

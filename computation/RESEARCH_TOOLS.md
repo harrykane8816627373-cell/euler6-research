@@ -4,6 +4,8 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [二三下降联筛](audit_geometric_combined_descent.py)、[勾股高斯图](search_triangle_gaussian_single_square.py)和[筛后生成](construct_screened_triangle_remainders.py) | 在同一六次点约束直接商和乘积商，有限域读出立方类。对高斯因子分配使用支撑特征及含共同因子的赋值，全高度排除后再枚举合法分母 | [29 组证书、31 例障碍与两个新种子](../geometry/attachment_joint_descent_and_triangle_seeds.md) |
+| [负号直接商](audit_negative_direct_quotient.py)、[成对直接商](sieve_paired_direct_classes.py)、[乘积商同源图](search_product_isogeny_pullbacks.py)和[正立方种子](construct_positive_product_seeds.py) | 秩零与挠点证书，共同二下降和 Cassels 核，三同源、倍点拉回及正立方尺度精确反解 | [模型、界和复算](../geometry/negative_direct_and_isogeny_pullbacks.md) |
 | [乘积共同类](verify_product_kummer_link.py)、[二进类定向范数](search_negative_dyadic_line.py)与[平移覆盖](search_translated_complementary_covers.py) | 同一个三次域中的正负二 Selmer 比较，限定横坐标的负范数轨道枚举，及一条二覆盖平移后同时覆盖三类 | [公式、正对照与精确窗口](../geometry/product_kummer_and_translated_covers.md) |
 | [共同类筛](sieve_shared_reciprocal_classes.py)与[联合覆盖格](search_joint_reciprocal_cover.py) | 在同一全射影六次点读取椭圆商的二下降类。核验三次域的 Frobenius 见证，选择覆盖的 CRT 方向并按齐次高度查有理参数 | [无分歧条件、强制覆盖的假设及复算](../geometry/shared_reciprocal_class_field.md) |
 | [三次切线格](search_ternary_tangent_lattices.py)、[Selmer 奇偶](verify_geometric_selmer_parity.py) 与 [倒数商](verify_geometric_reciprocal_quotients.py) | 支撑和模平方的射影切线整格，纯整数根数与 PARI 对照，九条倒数椭圆商的饱和障碍 | [导出证据和复算入口](../geometry/tangent_lattice_and_selmer_corank.md) |

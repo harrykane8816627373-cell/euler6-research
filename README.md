@@ -13,6 +13,8 @@
 
 ## 证明、文献与代码
 
+- [29 个固定等比候选全高度排除与两条勾股混合恒等式](geometry/attachment_joint_descent_and_triangle_seeds.md)
+- [负号直接商排除两族、同源覆盖与 207 条正立方尺度](geometry/negative_direct_and_isogeny_pullbacks.md)
 - [乘积商同类、实二次范数与五个平移覆盖](geometry/product_kummer_and_translated_covers.md)
 - [三个倒数商的共同二下降、三次域类数条件和指定四次覆盖](geometry/shared_reciprocal_class_field.md)
 - [模 7 深切线格、精确 Selmer 余秩与第三个独立椭圆商](geometry/tangent_lattice_and_selmer_corank.md)

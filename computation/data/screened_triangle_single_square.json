@@ -1,0 +1,1740 @@
+{
+  "pair_fibers": [],
+  "denominator_cap": 1000000,
+  "direction_count": 636557,
+  "prime_limit": 229,
+  "rows": [
+    {
+      "triangle": [
+        1372,
+        1917,
+        41
+      ],
+      "remainder": 1500659519581749280251647322434,
+      "charts": [
+        {
+          "anchor": [
+            181083618426047,
+            1211556124461215
+          ],
+          "one_cube_obstruction": {
+            "p": 61057,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            205591005744775,
+            1207638960094697
+          ],
+          "one_cube_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            320482857668903,
+            1182349465057655
+          ],
+          "one_cube_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            496162075265947,
+            1120036925574125
+          ],
+          "one_cube_obstruction": {
+            "p": 61057,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            503689381827803,
+            1116672076401875
+          ],
+          "one_cube_obstruction": null,
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            673064317058465,
+            1023544793687297
+          ],
+          "one_cube_obstruction": {
+            "p": 47325571861,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            820567429845565,
+            909576062052203
+          ],
+          "one_cube_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            826670855836685,
+            904032530217797
+          ],
+          "one_cube_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            904032530217797,
+            826670855836685
+          ],
+          "one_cube_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            909576062052203,
+            820567429845565
+          ],
+          "one_cube_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1023544793687297,
+            673064317058465
+          ],
+          "one_cube_obstruction": {
+            "p": 47325571861,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1116672076401875,
+            503689381827803
+          ],
+          "one_cube_obstruction": null,
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1120036925574125,
+            496162075265947
+          ],
+          "one_cube_obstruction": {
+            "p": 61057,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1182349465057655,
+            320482857668903
+          ],
+          "one_cube_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1207638960094697,
+            205591005744775
+          ],
+          "one_cube_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1211556124461215,
+            181083618426047
+          ],
+          "one_cube_obstruction": {
+            "p": 61057,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        }
+      ],
+      "exact_cubes_tested": 0,
+      "hits": []
+    },
+    {
+      "triangle": [
+        343,
+        2924,
+        85
+      ],
+      "remainder": 11745809233073688274194780076250,
+      "charts": [
+        {
+          "anchor": [
+            32520840592411,
+            3427061660956927
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            104879881674245,
+            3425610813197215
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            119257575733393,
+            3425140415180651
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            146731313163767,
+            3424073473921219
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            191556707807185,
+            3421858451305045
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            233355815927821,
+            3419262244439047
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            284905253327975,
+            3415353309644525
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            326617902362165,
+            3411616915617905
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            334039957778377,
+            3410898201307261
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            371264755477475,
+            3407047360165975
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            412869462256895,
+            3402256316065765
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            420270947187379,
+            3401349962003897
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            556277084731795,
+            3381769512855065
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            597559095588097,
+            3374719597293029
+          ],
+          "one_cube_obstruction": null,
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            641699550105335,
+            3366605251654595
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            682789883505611,
+            3358512648190577
+          ],
+          "one_cube_obstruction": {
+            "p": 432117765508736641,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            733371845152225,
+            3347831383121275
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            774225926870515,
+            3338619991438855
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            803901580057985,
+            3331598937845605
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            817878512060725,
+            3328195302650225
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            844552043546525,
+            3321526919778775
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            858486341287945,
+            3317952747538115
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            887974766379595,
+            3310182781561585
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            928357258099225,
+            3299085029884525
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1229807969895323,
+            3198965706326911
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1236765211451335,
+            3196282378767155
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1275729855833275,
+            3180931085077025
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1303982575492513,
+            3169454002803259
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1310387426104849,
+            3166811334225643
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1317274517030045,
+            3163952761950935
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1342614371941555,
+            3153283349356615
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1355838098660975,
+            3147620098311275
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1383791253366901,
+            3135431549273393
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1422001353750985,
+            3118288213588355
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1506603510908489,
+            3078303931386877
+          ],
+          "one_cube_obstruction": {
+            "p": 24109,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1584040039927603,
+            3039181861123129
+          ],
+          "one_cube_obstruction": {
+            "p": 24109,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1641429758620093,
+            3008574011153801
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1704593219452435,
+            2973242537915545
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1711058219833943,
+            2969526730206749
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1717058056320359,
+            2966061507167213
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1740797499342721,
+            2952191270794597
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1747216611717605,
+            2948396741419265
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1779306954561655,
+            2929142535712835
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1785675827481011,
+            2925264273911623
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1814966776142923,
+            2907181596421361
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1821287783124335,
+            2903225799712405
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1899869704537279,
+            2852420785728347
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            1971462582578933,
+            2803416579562319
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2082253669048085,
+            2722136824410095
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2115361365421511,
+            2696489482040627
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2139270393257725,
+            2677560721553225
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2150490309695105,
+            2668557786704485
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2171829134883745,
+            2651219991238715
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2182938202241693,
+            2642080626753751
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2206360437028775,
+            2622552736359725
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2238241999405685,
+            2595396305994545
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2277136188449095,
+            2561339495718835
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2308264471260475,
+            2533322791077025
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2341240220481565,
+            2502879034846295
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2371649359444975,
+            2474083375498475
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2474083375498475,
+            2371649359444975
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2502879034846295,
+            2341240220481565
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2533322791077025,
+            2308264471260475
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2561339495718835,
+            2277136188449095
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2595396305994545,
+            2238241999405685
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2622552736359725,
+            2206360437028775
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2642080626753751,
+            2182938202241693
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2651219991238715,
+            2171829134883745
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2668557786704485,
+            2150490309695105
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2677560721553225,
+            2139270393257725
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2696489482040627,
+            2115361365421511
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2722136824410095,
+            2082253669048085
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2803416579562319,
+            1971462582578933
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2852420785728347,
+            1899869704537279
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2903225799712405,
+            1821287783124335
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2907181596421361,
+            1814966776142923
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2925264273911623,
+            1785675827481011
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2929142535712835,
+            1779306954561655
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2948396741419265,
+            1747216611717605
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2952191270794597,
+            1740797499342721
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2966061507167213,
+            1717058056320359
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2969526730206749,
+            1711058219833943
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            2973242537915545,
+            1704593219452435
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3008574011153801,
+            1641429758620093
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3039181861123129,
+            1584040039927603
+          ],
+          "one_cube_obstruction": {
+            "p": 24109,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3078303931386877,
+            1506603510908489
+          ],
+          "one_cube_obstruction": {
+            "p": 24109,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3118288213588355,
+            1422001353750985
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3135431549273393,
+            1383791253366901
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3147620098311275,
+            1355838098660975
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3153283349356615,
+            1342614371941555
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3163952761950935,
+            1317274517030045
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3166811334225643,
+            1310387426104849
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3169454002803259,
+            1303982575492513
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3180931085077025,
+            1275729855833275
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3196282378767155,
+            1236765211451335
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3198965706326911,
+            1229807969895323
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3299085029884525,
+            928357258099225
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3310182781561585,
+            887974766379595
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3317952747538115,
+            858486341287945
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3321526919778775,
+            844552043546525
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3328195302650225,
+            817878512060725
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3331598937845605,
+            803901580057985
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3338619991438855,
+            774225926870515
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3347831383121275,
+            733371845152225
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3358512648190577,
+            682789883505611
+          ],
+          "one_cube_obstruction": {
+            "p": 432117765508736641,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3366605251654595,
+            641699550105335
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3374719597293029,
+            597559095588097
+          ],
+          "one_cube_obstruction": null,
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3381769512855065,
+            556277084731795
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3401349962003897,
+            420270947187379
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3402256316065765,
+            412869462256895
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3407047360165975,
+            371264755477475
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3410898201307261,
+            334039957778377
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3411616915617905,
+            326617902362165
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3415353309644525,
+            284905253327975
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3419262244439047,
+            233355815927821
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3421858451305045,
+            191556707807185
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3424073473921219,
+            146731313163767
+          ],
+          "one_cube_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3425140415180651,
+            119257575733393
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3425610813197215,
+            104879881674245
+          ],
+          "one_cube_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        },
+        {
+          "anchor": [
+            3427061660956927,
+            32520840592411
+          ],
+          "one_cube_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "two_cube_obstruction": null,
+          "checked": 0
+        }
+      ],
+      "exact_cubes_tested": 0,
+      "hits": []
+    }
+  ]
+}
