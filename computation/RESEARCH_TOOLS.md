@@ -4,6 +4,8 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [高斯因子分配](audit_gaussian_sixth_factor_transfer.py)与[单立方格](search_gaussian_projective_cubes.py) | 从同一双立方图分出线性和二次因子，核验支撑素数的六次及十二次幂类。单立方格枚举含分母相消的射影方向，输出完整分母窗 | [全高度证书、带分母对照和复算](../geometry/gaussian_factor_transfer_for_triangle_remainders.md) |
+| [勾股 CRT 参数](construct_triangle_crt_pool.py)、[筛后生成](construct_screened_triangle_remainders.py)与[双分母种子](construct_split_denominator_sixths.py) | 前置 2、3、7 的赋值限制。保存第一级和第二级高斯筛之间的实际恒等式。将两个分母素因子分配给不同范数因子并生成真实双六次幂，用精确六次类接回原方程 | [输入边界、种子库和命令](../geometry/gaussian_factor_transfer_for_triangle_remainders.md#复算) |
 | [二三下降联筛](audit_geometric_combined_descent.py)、[勾股高斯图](search_triangle_gaussian_single_square.py)和[筛后生成](construct_screened_triangle_remainders.py) | 在同一六次点约束直接商和乘积商，有限域读出立方类。对高斯因子分配使用支撑特征及含共同因子的赋值，全高度排除后再枚举合法分母 | [29 组证书、31 例障碍与两个新种子](../geometry/attachment_joint_descent_and_triangle_seeds.md) |
 | [负号直接商](audit_negative_direct_quotient.py)、[成对直接商](sieve_paired_direct_classes.py)、[乘积商同源图](search_product_isogeny_pullbacks.py)和[正立方种子](construct_positive_product_seeds.py) | 秩零与挠点证书，共同二下降和 Cassels 核，三同源、倍点拉回及正立方尺度精确反解 | [模型、界和复算](../geometry/negative_direct_and_isogeny_pullbacks.md) |
 | [乘积共同类](verify_product_kummer_link.py)、[二进类定向范数](search_negative_dyadic_line.py)与[平移覆盖](search_translated_complementary_covers.py) | 同一个三次域中的正负二 Selmer 比较，限定横坐标的负范数轨道枚举，及一条二覆盖平移后同时覆盖三类 | [公式、正对照与精确窗口](../geometry/product_kummer_and_translated_covers.md) |

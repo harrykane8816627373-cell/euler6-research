@@ -1,0 +1,14 @@
+{
+  "pool_slice": [
+    0,
+    120
+  ],
+  "base_limit": 260,
+  "prime_limit": 229,
+  "tested": 8880,
+  "passed_small": 407,
+  "factored_and_screened": 17,
+  "triangle_seeds": [],
+  "passed_first_orientation_sieve": 0,
+  "rejected_at_factor_transfer": []
+}

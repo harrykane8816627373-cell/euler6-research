@@ -1,0 +1,805 @@
+{
+  "linear_prime_cap": 41,
+  "quartic_prime_cap": 109,
+  "basis_index_bound": 3,
+  "kept_per_denominator": 16,
+  "base_cap": 360,
+  "denominator_shapes": 24,
+  "seeds": [
+    {
+      "N": "1696058418079421705883170",
+      "numerators": [
+        147683,
+        709819
+      ],
+      "denominator": 65,
+      "linear_prime": 5,
+      "quartic_prime": 13
+    },
+    {
+      "N": "1910869096005532962554474",
+      "numerators": [
+        399533,
+        720631
+      ],
+      "denominator": 65,
+      "linear_prime": 5,
+      "quartic_prime": 13
+    },
+    {
+      "N": "4145532581496554042158226",
+      "numerators": [
+        59687,
+        823841
+      ],
+      "denominator": 65,
+      "linear_prime": 5,
+      "quartic_prime": 13
+    },
+    {
+      "N": "13598610327747416535463370",
+      "numerators": [
+        280537,
+        1004141
+      ],
+      "denominator": 65,
+      "linear_prime": 5,
+      "quartic_prime": 13
+    },
+    {
+      "N": "65669477181657321614013140834",
+      "numerators": [
+        3084577,
+        11750111
+      ],
+      "denominator": 185,
+      "linear_prime": 5,
+      "quartic_prime": 37
+    },
+    {
+      "N": "618722657987947427615104747226",
+      "numerators": [
+        9182533,
+        17007881
+      ],
+      "denominator": 185,
+      "linear_prime": 5,
+      "quartic_prime": 37
+    },
+    {
+      "N": "11071288828689253862194210549250",
+      "numerators": [
+        1234571,
+        27618797
+      ],
+      "denominator": 185,
+      "linear_prime": 5,
+      "quartic_prime": 37
+    },
+    {
+      "N": "90730860389318119478665110220514",
+      "numerators": [
+        19064027,
+        64646461
+      ],
+      "denominator": 305,
+      "linear_prime": 5,
+      "quartic_prime": 61
+    },
+    {
+      "N": "567168083327818422474348968804162",
+      "numerators": [
+        7135637,
+        87750941
+      ],
+      "denominator": 305,
+      "linear_prime": 5,
+      "quartic_prime": 61
+    },
+    {
+      "N": "590904410985245119031937430144706",
+      "numerators": [
+        11162957,
+        88352549
+      ],
+      "denominator": 305,
+      "linear_prime": 5,
+      "quartic_prime": 61
+    },
+    {
+      "N": "10808076325619910855925764881498",
+      "numerators": [
+        29384689,
+        54042773
+      ],
+      "denominator": 365,
+      "linear_prime": 5,
+      "quartic_prime": 73
+    },
+    {
+      "N": "53623102905505541708633374318370",
+      "numerators": [
+        6634813,
+        70879091
+      ],
+      "denominator": 365,
+      "linear_prime": 5,
+      "quartic_prime": 73
+    },
+    {
+      "N": "2322448821144679891881305264150522",
+      "numerators": [
+        6599399,
+        132826243
+      ],
+      "denominator": 365,
+      "linear_prime": 5,
+      "quartic_prime": 73
+    },
+    {
+      "N": "1261414460228357655822609098109146",
+      "numerators": [
+        141469451,
+        142579457
+      ],
+      "denominator": 485,
+      "linear_prime": 5,
+      "quartic_prime": 97
+    },
+    {
+      "N": "1743372965568319368877270810062722",
+      "numerators": [
+        14422673,
+        168257111
+      ],
+      "denominator": 485,
+      "linear_prime": 5,
+      "quartic_prime": 97
+    },
+    {
+      "N": "460617745900223034350888932056764162",
+      "numerators": [
+        76962857,
+        426215599
+      ],
+      "denominator": 485,
+      "linear_prime": 5,
+      "quartic_prime": 97
+    },
+    {
+      "N": "10600923325499649976459568641872266",
+      "numerators": [
+        104320277,
+        255241039
+      ],
+      "denominator": 545,
+      "linear_prime": 5,
+      "quartic_prime": 109
+    },
+    {
+      "N": "97114570578949032616265893723573658",
+      "numerators": [
+        217682629,
+        366875897
+      ],
+      "denominator": 545,
+      "linear_prime": 5,
+      "quartic_prime": 109
+    },
+    {
+      "N": "2479321756378881468275553047235252098",
+      "numerators": [
+        151532369,
+        634023217
+      ],
+      "denominator": 545,
+      "linear_prime": 5,
+      "quartic_prime": 109
+    },
+    {
+      "N": "1459538315366251669629459599810",
+      "numerators": [
+        15539263,
+        23200951
+      ],
+      "denominator": 221,
+      "linear_prime": 17,
+      "quartic_prime": 13
+    },
+    {
+      "N": "2461055606815183579997676165602",
+      "numerators": [
+        10225571,
+        25661971
+      ],
+      "denominator": 221,
+      "linear_prime": 17,
+      "quartic_prime": 13
+    },
+    {
+      "N": "248105427022990153201046788696144322",
+      "numerators": [
+        231770311,
+        497763199
+      ],
+      "denominator": 629,
+      "linear_prime": 17,
+      "quartic_prime": 37
+    },
+    {
+      "N": "1444154184167626432234169450794169210",
+      "numerators": [
+        186315839,
+        668681093
+      ],
+      "denominator": 629,
+      "linear_prime": 17,
+      "quartic_prime": 37
+    },
+    {
+      "N": "3119675496117631293414515943493068122",
+      "numerators": [
+        581719339,
+        732485249
+      ],
+      "denominator": 629,
+      "linear_prime": 17,
+      "quartic_prime": 37
+    },
+    {
+      "N": "3331008908654176650712328877773346698",
+      "numerators": [
+        357354379,
+        1267180039
+      ],
+      "denominator": 1037,
+      "linear_prime": 17,
+      "quartic_prime": 61
+    },
+    {
+      "N": "5912740183001301714489006554346213340202",
+      "numerators": [
+        1118026447,
+        4409516723
+      ],
+      "denominator": 1037,
+      "linear_prime": 17,
+      "quartic_prime": 61
+    },
+    {
+      "N": "1370214799211497226208826335988289369402",
+      "numerators": [
+        1513534961,
+        4134241421
+      ],
+      "denominator": 1241,
+      "linear_prime": 17,
+      "quartic_prime": 73
+    },
+    {
+      "N": "2567145567229099974449912678391651167210",
+      "numerators": [
+        99623081,
+        4592123197
+      ],
+      "denominator": 1241,
+      "linear_prime": 17,
+      "quartic_prime": 73
+    },
+    {
+      "N": "3364683493223873820489821019124244187626",
+      "numerators": [
+        1413038009,
+        4803401875
+      ],
+      "denominator": 1241,
+      "linear_prime": 17,
+      "quartic_prime": 73
+    },
+    {
+      "N": "16883458073116597058825866530153539004914",
+      "numerators": [
+        3869115623,
+        8338321745
+      ],
+      "denominator": 1649,
+      "linear_prime": 17,
+      "quartic_prime": 97
+    },
+    {
+      "N": "247042073435643798898639145880859577714882",
+      "numerators": [
+        8912971549,
+        12832591019
+      ],
+      "denominator": 1649,
+      "linear_prime": 17,
+      "quartic_prime": 97
+    },
+    {
+      "N": "1098807958605682480705161531231489560444882",
+      "numerators": [
+        11673392651,
+        16414823531
+      ],
+      "denominator": 1649,
+      "linear_prime": 17,
+      "quartic_prime": 97
+    },
+    {
+      "N": "13116456933027500239080573863477240308154",
+      "numerators": [
+        208513855,
+        8998666891
+      ],
+      "denominator": 1853,
+      "linear_prime": 17,
+      "quartic_prime": 109
+    },
+    {
+      "N": "22423561786025152263423621545717817160562",
+      "numerators": [
+        3125927213,
+        9838262773
+      ],
+      "denominator": 1853,
+      "linear_prime": 17,
+      "quartic_prime": 109
+    },
+    {
+      "N": "1399161462638579356126792936165093393250978",
+      "numerators": [
+        16219958809,
+        18370117121
+      ],
+      "denominator": 1853,
+      "linear_prime": 17,
+      "quartic_prime": 109
+    },
+    {
+      "N": "2532523001966539033110745955166034663362410",
+      "numerators": [
+        9497829343,
+        21607979741
+      ],
+      "denominator": 1853,
+      "linear_prime": 17,
+      "quartic_prime": 109
+    },
+    {
+      "N": "540696715441278621991793227778258",
+      "numerators": [
+        24242411,
+        107602949
+      ],
+      "denominator": 377,
+      "linear_prime": 29,
+      "quartic_prime": 13
+    },
+    {
+      "N": "1423448668278750963211500204101450",
+      "numerators": [
+        98861629,
+        121095047
+      ],
+      "denominator": 377,
+      "linear_prime": 29,
+      "quartic_prime": 13
+    },
+    {
+      "N": "2044976040239158369471210144037138",
+      "numerators": [
+        48295339,
+        134266021
+      ],
+      "denominator": 377,
+      "linear_prime": 29,
+      "quartic_prime": 13
+    },
+    {
+      "N": "289109897351119473467963291183863730",
+      "numerators": [
+        122384933,
+        306354949
+      ],
+      "denominator": 377,
+      "linear_prime": 29,
+      "quartic_prime": 13
+    },
+    {
+      "N": "531091036579271307286558861312083146",
+      "numerators": [
+        23069533,
+        339262745
+      ],
+      "denominator": 377,
+      "linear_prime": 29,
+      "quartic_prime": 13
+    },
+    {
+      "N": "4559320258874416947298188998264896802",
+      "numerators": [
+        350259853,
+        1381647307
+      ],
+      "denominator": 1073,
+      "linear_prime": 29,
+      "quartic_prime": 37
+    },
+    {
+      "N": "346226872294589988157314969797741369954",
+      "numerators": [
+        2136539819,
+        2750811955
+      ],
+      "denominator": 1073,
+      "linear_prime": 29,
+      "quartic_prime": 37
+    },
+    {
+      "N": "463570143421586932977919733914299035354",
+      "numerators": [
+        137689031,
+        2985054725
+      ],
+      "denominator": 1073,
+      "linear_prime": 29,
+      "quartic_prime": 37
+    },
+    {
+      "N": "5093966802519530348502061043740756033130",
+      "numerators": [
+        128137717,
+        4450844351
+      ],
+      "denominator": 1073,
+      "linear_prime": 29,
+      "quartic_prime": 37
+    },
+    {
+      "N": "5212274190524792840098385126290225874",
+      "numerators": [
+        1073901917,
+        2325594275
+      ],
+      "denominator": 1769,
+      "linear_prime": 29,
+      "quartic_prime": 61
+    },
+    {
+      "N": "63843636733190060376198554870042994927338",
+      "numerators": [
+        4978038343,
+        11169033203
+      ],
+      "denominator": 1769,
+      "linear_prime": 29,
+      "quartic_prime": 61
+    },
+    {
+      "N": "97605899463346518520441740245461094788850",
+      "numerators": [
+        137635553,
+        12003480121
+      ],
+      "denominator": 1769,
+      "linear_prime": 29,
+      "quartic_prime": 61
+    },
+    {
+      "N": "4294994993914191707111695226888910337838090",
+      "numerators": [
+        8251035011,
+        22544877497
+      ],
+      "denominator": 1769,
+      "linear_prime": 29,
+      "quartic_prime": 61
+    },
+    {
+      "N": "5129949129835438674472155324940939655090",
+      "numerators": [
+        6830741303,
+        8435121319
+      ],
+      "denominator": 2117,
+      "linear_prime": 29,
+      "quartic_prime": 73
+    },
+    {
+      "N": "104524680771014961940460783809894639410482",
+      "numerators": [
+        10054160813,
+        14250826907
+      ],
+      "denominator": 2117,
+      "linear_prime": 29,
+      "quartic_prime": 73
+    },
+    {
+      "N": "6799849491498395915509756112749565769101210",
+      "numerators": [
+        13071102617,
+        38709038771
+      ],
+      "denominator": 2813,
+      "linear_prime": 29,
+      "quartic_prime": 97
+    },
+    {
+      "N": "35584497411867944232511711796249139805906442",
+      "numerators": [
+        3308678263,
+        51016798267
+      ],
+      "denominator": 2813,
+      "linear_prime": 29,
+      "quartic_prime": 97
+    },
+    {
+      "N": "1968958966720930984329232565555745635554095098",
+      "numerators": [
+        8323294439,
+        99588490979
+      ],
+      "denominator": 2813,
+      "linear_prime": 29,
+      "quartic_prime": 97
+    },
+    {
+      "N": "95390139858748524748379111642882677987476770",
+      "numerators": [
+        17327496407,
+        67564902329
+      ],
+      "denominator": 3161,
+      "linear_prime": 29,
+      "quartic_prime": 109
+    },
+    {
+      "N": "4534990716344087695295228760649703029716424226",
+      "numerators": [
+        85634109635,
+        126663757739
+      ],
+      "denominator": 3161,
+      "linear_prime": 29,
+      "quartic_prime": 109
+    },
+    {
+      "N": "19993393907573764927424374434314956578746848778",
+      "numerators": [
+        16825810207,
+        164679232363
+      ],
+      "denominator": 3161,
+      "linear_prime": 29,
+      "quartic_prime": 109
+    },
+    {
+      "N": "57386941516768237041490379989014695006291918978",
+      "numerators": [
+        79906815773,
+        196168884283
+      ],
+      "denominator": 3161,
+      "linear_prime": 29,
+      "quartic_prime": 109
+    },
+    {
+      "N": "101015576750934429882651631751490871344503435306",
+      "numerators": [
+        26846771725,
+        215719274759
+      ],
+      "denominator": 3161,
+      "linear_prime": 29,
+      "quartic_prime": 109
+    },
+    {
+      "N": "144557980757936826214262064973647410",
+      "numerators": [
+        193764523,
+        385096099
+      ],
+      "denominator": 533,
+      "linear_prime": 41,
+      "quartic_prime": 13
+    },
+    {
+      "N": "517205857025937478916862551757916010",
+      "numerators": [
+        40021931,
+        477534137
+      ],
+      "denominator": 533,
+      "linear_prime": 41,
+      "quartic_prime": 13
+    },
+    {
+      "N": "1208441436270217210062654423102393266",
+      "numerators": [
+        146574815,
+        550054303
+      ],
+      "denominator": 533,
+      "linear_prime": 41,
+      "quartic_prime": 13
+    },
+    {
+      "N": "2040398245449856756579700488081466738",
+      "numerators": [
+        276316969,
+        599313991
+      ],
+      "denominator": 533,
+      "linear_prime": 41,
+      "quartic_prime": 13
+    },
+    {
+      "N": "171147873697129629651755335525365722834",
+      "numerators": [
+        1873046821,
+        3562049875
+      ],
+      "denominator": 1517,
+      "linear_prime": 41,
+      "quartic_prime": 37
+    },
+    {
+      "N": "2757522194780672593743873049114470774866",
+      "numerators": [
+        3911389855,
+        5575071553
+      ],
+      "denominator": 1517,
+      "linear_prime": 41,
+      "quartic_prime": 37
+    },
+    {
+      "N": "184824093887531298897627294239179974018050",
+      "numerators": [
+        5289464503,
+        11430664129
+      ],
+      "denominator": 1517,
+      "linear_prime": 41,
+      "quartic_prime": 37
+    },
+    {
+      "N": "328732470454542661891146400764823079713514",
+      "numerators": [
+        1566922891,
+        12602568905
+      ],
+      "denominator": 1517,
+      "linear_prime": 41,
+      "quartic_prime": 37
+    },
+    {
+      "N": "11034401762847831534024371793238223666",
+      "numerators": [
+        3297072341,
+        3350946115
+      ],
+      "denominator": 2501,
+      "linear_prime": 41,
+      "quartic_prime": 61
+    },
+    {
+      "N": "1487929633948556363429856507819954662010710930",
+      "numerators": [
+        66648731179,
+        80713421837
+      ],
+      "denominator": 2501,
+      "linear_prime": 41,
+      "quartic_prime": 61
+    },
+    {
+      "N": "1906020556614242462173410809143198061775490154",
+      "numerators": [
+        60607745147,
+        86431165225
+      ],
+      "denominator": 2501,
+      "linear_prime": 41,
+      "quartic_prime": 61
+    },
+    {
+      "N": "11601057571869289847055446026298802655909226",
+      "numerators": [
+        33065356105,
+        43770918707
+      ],
+      "denominator": 2993,
+      "linear_prime": 41,
+      "quartic_prime": 73
+    },
+    {
+      "N": "22977285723766253614459720365145899256412162",
+      "numerators": [
+        20203460783,
+        50430259183
+      ],
+      "denominator": 2993,
+      "linear_prime": 41,
+      "quartic_prime": 73
+    },
+    {
+      "N": "302508800913500910865560879655388147979002594",
+      "numerators": [
+        27220823195,
+        77522454019
+      ],
+      "denominator": 2993,
+      "linear_prime": 41,
+      "quartic_prime": 73
+    },
+    {
+      "N": "154377409724512351112326564009475590614461714",
+      "numerators": [
+        49618522265,
+        91733760271
+      ],
+      "denominator": 3977,
+      "linear_prime": 41,
+      "quartic_prime": 97
+    },
+    {
+      "N": "7294001820249167744612224932001951825836584090",
+      "numerators": [
+        24921622283,
+        175138906841
+      ],
+      "denominator": 3977,
+      "linear_prime": 41,
+      "quartic_prime": 97
+    },
+    {
+      "N": "8351546141777486032309980848099617252171032050",
+      "numerators": [
+        64886394823,
+        179068726111
+      ],
+      "denominator": 3977,
+      "linear_prime": 41,
+      "quartic_prime": 97
+    },
+    {
+      "N": "4101675750908055415774234161291917101754",
+      "numerators": [
+        2058056893,
+        17880119095
+      ],
+      "denominator": 4469,
+      "linear_prime": 41,
+      "quartic_prime": 109
+    },
+    {
+      "N": "1564194071510975525817239501691918475947770210",
+      "numerators": [
+        121672217407,
+        144797455511
+      ],
+      "denominator": 4469,
+      "linear_prime": 41,
+      "quartic_prime": 109
+    },
+    {
+      "N": "55884754674121302152845722888758425457414152386410",
+      "numerators": [
+        150005672689,
+        873824184643
+      ],
+      "denominator": 4469,
+      "linear_prime": 41,
+      "quartic_prime": 109
+    }
+  ],
+  "match": {
+    "targets": 39449,
+    "local_class_collisions": 0,
+    "hits": []
+  }
+}

@@ -1,5 +1,11 @@
 # 研究进展
 
+## 2026-12-05 · 高斯因子分配与双分母反向构造
+
+- 把 $u^3+iv^3$ 拆为互素的高斯线性因子与二次因子，分别分配支撑和分母。上轮 $F=5557273,8667425$ 的 96 条剩余分支在支撑处全部失败，固定二项六次目标全高度无解。另得三条精确勾股混合恒等式，其固定余数的 112 条分支也全高度排除。[证明与复算](geometry/gaussian_factor_transfer_for_triangle_remainders.md) · [三条新恒等式](computation/data/transfer_screened_triangle_remainders_large.json)
+- 两个旧余数若有一项六次加一个平方的表示，既约分母必须被 13 整除。四个格窗共 1,107,932 个本原方向无命中，两例分别查完至分母 1,372,998,916 和 378,691,600。[完整分母窗](computation/data/gaussian_projective_cube_windows.json)
+- 从 2、3、7 的必要赋值倒推勾股参数，在 $5001\le n\le20000$ 得到 5,051 个不同的立方类。另把分母的两个素因子分别强制进入二次与四次范数因子，从 56 种分母形状构造 9,506 条实际双六次幂。与 39,449 个勾股余数匹配，144 个配对通过初筛，但均在追加至 53 的素数中排除。五项反例未找到。[勾股参数库](computation/data/triangle_crt_pool.json) · [基础种子与扩展配对](computation/data/split_denominator_sixth_matches.json)
+
 ## 2026-12-05 · 三份附件复核、29 个固定等比候选结案和新勾股恒等式
 
 - 29 组旧等比候选已全部在任意高度排除。本轮新增九组。$(798,761)$ 用附件的模 151 陪集证书，$(203,114)$ 和 $(532,243)$ 用同点二下降与对偶三同源联筛，其余六组由负号直接商或 Cassels–Tate 配对核排除。[证明及复算](geometry/attachment_joint_descent_and_triangle_seeds.md) · [29 组汇总与后两组证书](computation/data/geometric_combined_descent.json)

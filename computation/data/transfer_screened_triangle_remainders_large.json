@@ -1,0 +1,2774 @@
+{
+  "pool_slice": [
+    110,
+    263
+  ],
+  "base_limit": 360,
+  "prime_limit": 229,
+  "tested": 15759,
+  "passed_small": 821,
+  "factored_and_screened": 26,
+  "triangle_seeds": [],
+  "passed_first_orientation_sieve": 3,
+  "rejected_at_factor_transfer": [
+    {
+      "m": 2052,
+      "n": 3773,
+      "A": 15484392,
+      "B": 10024825,
+      "F": 18446233,
+      "R": 2863377759497771716200,
+      "G": 42,
+      "K": 38648333866453025,
+      "c": 145,
+      "q": 4481081131958459486557189480561250,
+      "factors": {
+        "2": 1,
+        "5": 4,
+        "29": 2,
+        "434146117": 1,
+        "9818403527098630117": 1
+      },
+      "r": 20243573207503919,
+      "s": 63806573922683617,
+      "branches": [
+        {
+          "anchor": [
+            20243573207503919,
+            63806573922683617
+          ],
+          "linear_factor": [
+            -311,
+            977
+          ],
+          "remaining_factor": [
+            53311078672940,
+            -37690193116467
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            20243573207503919,
+            63806573922683617
+          ],
+          "linear_factor": [
+            -311,
+            977
+          ],
+          "remaining_factor": [
+            53311078672940,
+            -37690193116467
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            20243573207503919,
+            63806573922683617
+          ],
+          "linear_factor": [
+            -5534257,
+            20634149
+          ],
+          "remaining_factor": [
+            2639288991,
+            -1688951494
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            20243573207503919,
+            63806573922683617
+          ],
+          "linear_factor": [
+            -5534257,
+            20634149
+          ],
+          "remaining_factor": [
+            2639288991,
+            -1688951494
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 29,
+            "value": 12,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            20243573207503919,
+            63806573922683617
+          ],
+          "linear_factor": [
+            829286733437,
+            3103849258841
+          ],
+          "remaining_factor": [
+            20814,
+            -961
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            20243573207503919,
+            63806573922683617
+          ],
+          "linear_factor": [
+            829286733437,
+            3103849258841
+          ],
+          "remaining_factor": [
+            20814,
+            -961
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 29,
+            "value": 10,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            20243573207503919,
+            63806573922683617
+          ],
+          "linear_factor": [
+            20243573207503919,
+            63806573922683617
+          ],
+          "remaining_factor": [
+            1,
+            0
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            20243573207503919,
+            63806573922683617
+          ],
+          "linear_factor": [
+            20243573207503919,
+            63806573922683617
+          ],
+          "remaining_factor": [
+            1,
+            0
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            63806573922683617,
+            20243573207503919
+          ],
+          "linear_factor": [
+            977,
+            -311
+          ],
+          "remaining_factor": [
+            53311078672940,
+            37690193116467
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            63806573922683617,
+            20243573207503919
+          ],
+          "linear_factor": [
+            977,
+            -311
+          ],
+          "remaining_factor": [
+            53311078672940,
+            37690193116467
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            63806573922683617,
+            20243573207503919
+          ],
+          "linear_factor": [
+            20634149,
+            -5534257
+          ],
+          "remaining_factor": [
+            2639288991,
+            1688951494
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            63806573922683617,
+            20243573207503919
+          ],
+          "linear_factor": [
+            20634149,
+            -5534257
+          ],
+          "remaining_factor": [
+            2639288991,
+            1688951494
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 29,
+            "value": 12,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            63806573922683617,
+            20243573207503919
+          ],
+          "linear_factor": [
+            3103849258841,
+            829286733437
+          ],
+          "remaining_factor": [
+            20814,
+            961
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            63806573922683617,
+            20243573207503919
+          ],
+          "linear_factor": [
+            3103849258841,
+            829286733437
+          ],
+          "remaining_factor": [
+            20814,
+            961
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 29,
+            "value": 10,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            63806573922683617,
+            20243573207503919
+          ],
+          "linear_factor": [
+            63806573922683617,
+            20243573207503919
+          ],
+          "remaining_factor": [
+            1,
+            0
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            63806573922683617,
+            20243573207503919
+          ],
+          "linear_factor": [
+            63806573922683617,
+            20243573207503919
+          ],
+          "remaining_factor": [
+            1,
+            0
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        }
+      ]
+    },
+    {
+      "m": 540,
+      "n": 4999,
+      "A": 5398920,
+      "B": 24698401,
+      "F": 25281601,
+      "R": 3371167276539031798920,
+      "G": 42,
+      "K": 45502203818958965,
+      "c": 5,
+      "q": 6211351657146251456680729061598050,
+      "factors": {
+        "2": 1,
+        "5": 2,
+        "571283125981969": 1,
+        "111651721": 1,
+        "1947597889": 1
+      },
+      "r": 34016356553069339,
+      "s": 71093172274141123,
+      "branches": [
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            7,
+            -1
+          ],
+          "remaining_factor": [
+            3340426471946885,
+            10633371249441144
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            7,
+            -1
+          ],
+          "remaining_factor": [
+            3340426471946885,
+            10633371249441144
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            72739,
+            -17077
+          ],
+          "remaining_factor": [
+            225748003721,
+            1030372577760
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            72739,
+            -17077
+          ],
+          "remaining_factor": [
+            225748003721,
+            1030372577760
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            305363,
+            64291
+          ],
+          "remaining_factor": [
+            153604477693,
+            200475456420
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            305363,
+            64291
+          ],
+          "remaining_factor": [
+            153604477693,
+            200475456420
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            128501411,
+            -109779523
+          ],
+          "remaining_factor": [
+            -120200460,
+            450560213
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            128501411,
+            -109779523
+          ],
+          "remaining_factor": [
+            -120200460,
+            450560213
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            3274121951,
+            390843007
+          ],
+          "remaining_factor": [
+            12799105,
+            20185788
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            3274121951,
+            390843007
+          ],
+          "remaining_factor": [
+            12799105,
+            20185788
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            1249723717247,
+            -1275706800271
+          ],
+          "remaining_factor": [
+            -15108,
+            41465
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            1249723717247,
+            -1275706800271
+          ],
+          "remaining_factor": [
+            -15108,
+            41465
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            6986860040599,
+            -2610608603807
+          ],
+          "remaining_factor": [
+            936,
+            10525
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            6986860040599,
+            -2610608603807
+          ],
+          "remaining_factor": [
+            936,
+            10525
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            71093172274141123,
+            -34016356553069339
+          ],
+          "remaining_factor": [
+            0,
+            1
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            34016356553069339,
+            71093172274141123
+          ],
+          "linear_factor": [
+            71093172274141123,
+            -34016356553069339
+          ],
+          "remaining_factor": [
+            0,
+            1
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            -1,
+            7
+          ],
+          "remaining_factor": [
+            3340426471946885,
+            -10633371249441144
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            -1,
+            7
+          ],
+          "remaining_factor": [
+            3340426471946885,
+            -10633371249441144
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            -17077,
+            72739
+          ],
+          "remaining_factor": [
+            225748003721,
+            -1030372577760
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            -17077,
+            72739
+          ],
+          "remaining_factor": [
+            225748003721,
+            -1030372577760
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            64291,
+            305363
+          ],
+          "remaining_factor": [
+            153604477693,
+            -200475456420
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            64291,
+            305363
+          ],
+          "remaining_factor": [
+            153604477693,
+            -200475456420
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            -109779523,
+            128501411
+          ],
+          "remaining_factor": [
+            -120200460,
+            -450560213
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            -109779523,
+            128501411
+          ],
+          "remaining_factor": [
+            -120200460,
+            -450560213
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            390843007,
+            3274121951
+          ],
+          "remaining_factor": [
+            12799105,
+            -20185788
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            390843007,
+            3274121951
+          ],
+          "remaining_factor": [
+            12799105,
+            -20185788
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            -1275706800271,
+            1249723717247
+          ],
+          "remaining_factor": [
+            -15108,
+            -41465
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            -1275706800271,
+            1249723717247
+          ],
+          "remaining_factor": [
+            -15108,
+            -41465
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            -2610608603807,
+            6986860040599
+          ],
+          "remaining_factor": [
+            936,
+            -10525
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            -2610608603807,
+            6986860040599
+          ],
+          "remaining_factor": [
+            936,
+            -10525
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            -34016356553069339,
+            71093172274141123
+          ],
+          "remaining_factor": [
+            0,
+            -1
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            71093172274141123,
+            34016356553069339
+          ],
+          "linear_factor": [
+            -34016356553069339,
+            71093172274141123
+          ],
+          "remaining_factor": [
+            0,
+            -1
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        }
+      ]
+    },
+    {
+      "m": 3773,
+      "n": 4948,
+      "A": 37337608,
+      "B": 10247175,
+      "F": 38718233,
+      "R": 14813789663085772174200,
+      "G": 42,
+      "K": 199948570120475275,
+      "c": 85,
+      "q": 119938292079667853783182998509461250,
+      "factors": {
+        "2": 1,
+        "5": 4,
+        "17": 2,
+        "73": 1,
+        "5983141": 1,
+        "391970809": 1,
+        "1939296355933": 1
+      },
+      "r": 186760510260887809,
+      "s": 291648425140203137,
+      "branches": [
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -601,
+            7
+          ],
+          "remaining_factor": [
+            -305056132016089,
+            -488824988459760
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -601,
+            7
+          ],
+          "remaining_factor": [
+            -305056132016089,
+            -488824988459760
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -4787,
+            1859
+          ],
+          "remaining_factor": [
+            -13342110832184,
+            -66106415119539
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -4787,
+            1859
+          ],
+          "remaining_factor": [
+            -13342110832184,
+            -66106415119539
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 17,
+            "value": 5,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -1470151,
+            8107
+          ],
+          "remaining_factor": [
+            -125937141334,
+            -199074379125
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -1470151,
+            8107
+          ],
+          "remaining_factor": [
+            -125937141334,
+            -199074379125
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -10990997,
+            -4560421
+          ],
+          "remaining_factor": [
+            -23889384437,
+            -16622948280
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -10990997,
+            -4560421
+          ],
+          "remaining_factor": [
+            -23889384437,
+            -16622948280
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -680300183,
+            487608931
+          ],
+          "remaining_factor": [
+            21635454,
+            -413198161
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -680300183,
+            487608931
+          ],
+          "remaining_factor": [
+            21635454,
+            -413198161
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 17,
+            "value": 5,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -11736887,
+            4475309
+          ],
+          "remaining_factor": [
+            -5620191689,
+            -26991869274
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -11736887,
+            4475309
+          ],
+          "remaining_factor": [
+            -5620191689,
+            -26991869274
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 17,
+            "value": 5,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -101609239,
+            -3510377
+          ],
+          "remaining_factor": [
+            -1934879872,
+            -2803448487
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 17,
+            "value": 11,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -101609239,
+            -3510377
+          ],
+          "remaining_factor": [
+            -1934879872,
+            -2803448487
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -3979574671,
+            5941771997
+          ],
+          "remaining_factor": [
+            19351755,
+            -44392862
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -3979574671,
+            5941771997
+          ],
+          "remaining_factor": [
+            19351755,
+            -44392862
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -26815572347,
+            -11319654721
+          ],
+          "remaining_factor": [
+            -9808022,
+            -6735825
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -26815572347,
+            -11319654721
+          ],
+          "remaining_factor": [
+            -9808022,
+            -6735825
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -1671328381583,
+            1182486942481
+          ],
+          "remaining_factor": [
+            7809,
+            -168976
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -1671328381583,
+            1182486942481
+          ],
+          "remaining_factor": [
+            7809,
+            -168976
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 17,
+            "value": 11,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -16182772091851,
+            3566678290007
+          ],
+          "remaining_factor": [
+            -7218,
+            -19613
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 17,
+            "value": 14,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -16182772091851,
+            3566678290007
+          ],
+          "remaining_factor": [
+            -7218,
+            -19613
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -248483542939,
+            -10110520727
+          ],
+          "remaining_factor": [
+            -798037,
+            -1141242
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 73,
+            "value": 66,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -248483542939,
+            -10110520727
+          ],
+          "remaining_factor": [
+            -798037,
+            -1141242
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -9823166225221,
+            14473880684597
+          ],
+          "remaining_factor": [
+            7800,
+            -18197
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -9823166225221,
+            14473880684597
+          ],
+          "remaining_factor": [
+            7800,
+            -18197
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -118762141864787,
+            77081742595609
+          ],
+          "remaining_factor": [
+            15,
+            -2446
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -118762141864787,
+            77081742595609
+          ],
+          "remaining_factor": [
+            15,
+            -2446
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -39636560711017651,
+            8481353515979357
+          ],
+          "remaining_factor": [
+            -3,
+            -8
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 73,
+            "value": 6,
+            "power": 12,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -39636560711017651,
+            8481353515979357
+          ],
+          "remaining_factor": [
+            -3,
+            -8
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -291648425140203137,
+            186760510260887809
+          ],
+          "remaining_factor": [
+            0,
+            -1
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            186760510260887809,
+            291648425140203137
+          ],
+          "linear_factor": [
+            -291648425140203137,
+            186760510260887809
+          ],
+          "remaining_factor": [
+            0,
+            -1
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            7,
+            -601
+          ],
+          "remaining_factor": [
+            -305056132016089,
+            488824988459760
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            7,
+            -601
+          ],
+          "remaining_factor": [
+            -305056132016089,
+            488824988459760
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            1859,
+            -4787
+          ],
+          "remaining_factor": [
+            -13342110832184,
+            66106415119539
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            1859,
+            -4787
+          ],
+          "remaining_factor": [
+            -13342110832184,
+            66106415119539
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 17,
+            "value": 5,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            8107,
+            -1470151
+          ],
+          "remaining_factor": [
+            -125937141334,
+            199074379125
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            8107,
+            -1470151
+          ],
+          "remaining_factor": [
+            -125937141334,
+            199074379125
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            -4560421,
+            -10990997
+          ],
+          "remaining_factor": [
+            -23889384437,
+            16622948280
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            -4560421,
+            -10990997
+          ],
+          "remaining_factor": [
+            -23889384437,
+            16622948280
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            487608931,
+            -680300183
+          ],
+          "remaining_factor": [
+            21635454,
+            413198161
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            487608931,
+            -680300183
+          ],
+          "remaining_factor": [
+            21635454,
+            413198161
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 17,
+            "value": 5,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            4475309,
+            -11736887
+          ],
+          "remaining_factor": [
+            -5620191689,
+            26991869274
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            4475309,
+            -11736887
+          ],
+          "remaining_factor": [
+            -5620191689,
+            26991869274
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 17,
+            "value": 5,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            -3510377,
+            -101609239
+          ],
+          "remaining_factor": [
+            -1934879872,
+            2803448487
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 17,
+            "value": 6,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            -3510377,
+            -101609239
+          ],
+          "remaining_factor": [
+            -1934879872,
+            2803448487
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            5941771997,
+            -3979574671
+          ],
+          "remaining_factor": [
+            19351755,
+            44392862
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            5941771997,
+            -3979574671
+          ],
+          "remaining_factor": [
+            19351755,
+            44392862
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            -11319654721,
+            -26815572347
+          ],
+          "remaining_factor": [
+            -9808022,
+            6735825
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            -11319654721,
+            -26815572347
+          ],
+          "remaining_factor": [
+            -9808022,
+            6735825
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            1182486942481,
+            -1671328381583
+          ],
+          "remaining_factor": [
+            7809,
+            168976
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            1182486942481,
+            -1671328381583
+          ],
+          "remaining_factor": [
+            7809,
+            168976
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 17,
+            "value": 11,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            3566678290007,
+            -16182772091851
+          ],
+          "remaining_factor": [
+            -7218,
+            19613
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 17,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            3566678290007,
+            -16182772091851
+          ],
+          "remaining_factor": [
+            -7218,
+            19613
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            -10110520727,
+            -248483542939
+          ],
+          "remaining_factor": [
+            -798037,
+            1141242
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 73,
+            "value": 7,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            -10110520727,
+            -248483542939
+          ],
+          "remaining_factor": [
+            -798037,
+            1141242
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            14473880684597,
+            -9823166225221
+          ],
+          "remaining_factor": [
+            7800,
+            18197
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            14473880684597,
+            -9823166225221
+          ],
+          "remaining_factor": [
+            7800,
+            18197
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            77081742595609,
+            -118762141864787
+          ],
+          "remaining_factor": [
+            15,
+            2446
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            77081742595609,
+            -118762141864787
+          ],
+          "remaining_factor": [
+            15,
+            2446
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            8481353515979357,
+            -39636560711017651
+          ],
+          "remaining_factor": [
+            -3,
+            8
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 73,
+            "value": 6,
+            "power": 12,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            8481353515979357,
+            -39636560711017651
+          ],
+          "remaining_factor": [
+            -3,
+            8
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 3,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            186760510260887809,
+            -291648425140203137
+          ],
+          "remaining_factor": [
+            0,
+            1
+          ],
+          "unit": [
+            1,
+            0
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        },
+        {
+          "anchor": [
+            291648425140203137,
+            186760510260887809
+          ],
+          "linear_factor": [
+            186760510260887809,
+            -291648425140203137
+          ],
+          "remaining_factor": [
+            0,
+            1
+          ],
+          "unit": [
+            0,
+            1
+          ],
+          "obstruction": {
+            "p": 5,
+            "value": 2,
+            "power": 6,
+            "type": "support"
+          }
+        }
+      ]
+    }
+  ]
+}

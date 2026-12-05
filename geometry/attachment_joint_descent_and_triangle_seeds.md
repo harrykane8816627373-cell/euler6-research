@@ -69,6 +69,8 @@ z=z_0 h^6
 \]
 这两个新起点都已精确回代，且各自的两项六次目标在全部完备域可解。坏素数使用完整支撑，$p<421$ 的其他地方直接查验，较大的良素数用平面六次曲线的 Hasse–Weil 界。指定高斯图仍有全局立方条件待满足。两个新余数也已查既约分母至 $10^6$，均未取得真实单立方。五项正整数反例仍未找到。[新恒等式、分解和图](../computation/data/screened_triangle_remainders.json) · [分母证书](../computation/data/screened_triangle_single_square.json)
 
+后续用高斯线性因子和二次因子排除了这两条固定余数的全部双六次表示，并把各自的单平方分母窗扩至 $1,372,998,916$ 和 $378,691,600$。[后续证明及精确窗口](gaussian_factor_transfer_for_triangle_remainders.md)
+
 ## 复算
 
 ~~~sh

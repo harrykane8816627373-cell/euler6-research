@@ -1,0 +1,1742 @@
+{
+  "prime_limit": 400,
+  "budget": 500000,
+  "lattice_cap": 42000,
+  "height_cap": 100000000,
+  "rows": [
+    {
+      "F": 5557273,
+      "N": 1500659519581749280251647322434,
+      "charts": [
+        {
+          "anchor": [
+            181083618426047,
+            1211556124461215
+          ],
+          "support_obstruction": {
+            "p": 61057,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            205591005744775,
+            1207638960094697
+          ],
+          "support_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            320482857668903,
+            1182349465057655
+          ],
+          "support_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            496162075265947,
+            1120036925574125
+          ],
+          "support_obstruction": {
+            "p": 61057,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            503689381827803,
+            1116672076401875
+          ],
+          "forced_denominator_primes": [
+            [
+              13,
+              [
+                8
+              ]
+            ]
+          ],
+          "gaussian_height": 37054,
+          "denominator_bound": 1372998916,
+          "chosen_places": [
+            [
+              13,
+              1,
+              false
+            ],
+            [
+              19,
+              8,
+              false
+            ],
+            [
+              31,
+              12,
+              false
+            ],
+            [
+              61,
+              7,
+              false
+            ],
+            [
+              241,
+              61,
+              true
+            ]
+          ],
+          "lattice_count": 40992,
+          "modulus": "112565557",
+          "primitive_vectors_in_disk": 266242,
+          "exact_cube_checks": 0,
+          "hits": []
+        },
+        {
+          "anchor": [
+            673064317058465,
+            1023544793687297
+          ],
+          "support_obstruction": {
+            "p": 47325571861,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            820567429845565,
+            909576062052203
+          ],
+          "support_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            826670855836685,
+            904032530217797
+          ],
+          "support_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            904032530217797,
+            826670855836685
+          ],
+          "support_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            909576062052203,
+            820567429845565
+          ],
+          "support_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1023544793687297,
+            673064317058465
+          ],
+          "support_obstruction": {
+            "p": 47325571861,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1116672076401875,
+            503689381827803
+          ],
+          "forced_denominator_primes": [
+            [
+              13,
+              [
+                5
+              ]
+            ]
+          ],
+          "gaussian_height": 37054,
+          "denominator_bound": 1372998916,
+          "chosen_places": [
+            [
+              13,
+              1,
+              false
+            ],
+            [
+              19,
+              8,
+              false
+            ],
+            [
+              31,
+              12,
+              false
+            ],
+            [
+              61,
+              7,
+              false
+            ],
+            [
+              241,
+              61,
+              false
+            ]
+          ],
+          "lattice_count": 40992,
+          "modulus": "112565557",
+          "primitive_vectors_in_disk": 267084,
+          "exact_cube_checks": 0,
+          "hits": []
+        },
+        {
+          "anchor": [
+            1120036925574125,
+            496162075265947
+          ],
+          "support_obstruction": {
+            "p": 61057,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1182349465057655,
+            320482857668903
+          ],
+          "support_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1207638960094697,
+            205591005744775
+          ],
+          "support_obstruction": {
+            "p": 157,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1211556124461215,
+            181083618426047
+          ],
+          "support_obstruction": {
+            "p": 61057,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        }
+      ]
+    },
+    {
+      "F": 8667425,
+      "N": 11745809233073688274194780076250,
+      "charts": [
+        {
+          "anchor": [
+            32520840592411,
+            3427061660956927
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            104879881674245,
+            3425610813197215
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            119257575733393,
+            3425140415180651
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            146731313163767,
+            3424073473921219
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            191556707807185,
+            3421858451305045
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            233355815927821,
+            3419262244439047
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            284905253327975,
+            3415353309644525
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            326617902362165,
+            3411616915617905
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            334039957778377,
+            3410898201307261
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            371264755477475,
+            3407047360165975
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            412869462256895,
+            3402256316065765
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            420270947187379,
+            3401349962003897
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            556277084731795,
+            3381769512855065
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            597559095588097,
+            3374719597293029
+          ],
+          "forced_denominator_primes": [
+            [
+              13,
+              [
+                8
+              ]
+            ]
+          ],
+          "gaussian_height": 19460,
+          "denominator_bound": 378691600,
+          "chosen_places": [
+            [
+              13,
+              1,
+              false
+            ],
+            [
+              73,
+              19,
+              false
+            ],
+            [
+              139,
+              38,
+              true
+            ],
+            [
+              199,
+              48,
+              false
+            ]
+          ],
+          "lattice_count": 34656,
+          "modulus": "26250289",
+          "primitive_vectors_in_disk": 287602,
+          "exact_cube_checks": 0,
+          "hits": []
+        },
+        {
+          "anchor": [
+            641699550105335,
+            3366605251654595
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            682789883505611,
+            3358512648190577
+          ],
+          "support_obstruction": {
+            "p": 432117765508736641,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            733371845152225,
+            3347831383121275
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            774225926870515,
+            3338619991438855
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            803901580057985,
+            3331598937845605
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            817878512060725,
+            3328195302650225
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            844552043546525,
+            3321526919778775
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            858486341287945,
+            3317952747538115
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            887974766379595,
+            3310182781561585
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            928357258099225,
+            3299085029884525
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1229807969895323,
+            3198965706326911
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1236765211451335,
+            3196282378767155
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1275729855833275,
+            3180931085077025
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1303982575492513,
+            3169454002803259
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1310387426104849,
+            3166811334225643
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1317274517030045,
+            3163952761950935
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1342614371941555,
+            3153283349356615
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1355838098660975,
+            3147620098311275
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1383791253366901,
+            3135431549273393
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1422001353750985,
+            3118288213588355
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1506603510908489,
+            3078303931386877
+          ],
+          "support_obstruction": {
+            "p": 24109,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1584040039927603,
+            3039181861123129
+          ],
+          "support_obstruction": {
+            "p": 24109,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1641429758620093,
+            3008574011153801
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1704593219452435,
+            2973242537915545
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1711058219833943,
+            2969526730206749
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1717058056320359,
+            2966061507167213
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1740797499342721,
+            2952191270794597
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1747216611717605,
+            2948396741419265
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1779306954561655,
+            2929142535712835
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1785675827481011,
+            2925264273911623
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1814966776142923,
+            2907181596421361
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1821287783124335,
+            2903225799712405
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1899869704537279,
+            2852420785728347
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            1971462582578933,
+            2803416579562319
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2082253669048085,
+            2722136824410095
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2115361365421511,
+            2696489482040627
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2139270393257725,
+            2677560721553225
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2150490309695105,
+            2668557786704485
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2171829134883745,
+            2651219991238715
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2182938202241693,
+            2642080626753751
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2206360437028775,
+            2622552736359725
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2238241999405685,
+            2595396305994545
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2277136188449095,
+            2561339495718835
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2308264471260475,
+            2533322791077025
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2341240220481565,
+            2502879034846295
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2371649359444975,
+            2474083375498475
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2474083375498475,
+            2371649359444975
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2502879034846295,
+            2341240220481565
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2533322791077025,
+            2308264471260475
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2561339495718835,
+            2277136188449095
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2595396305994545,
+            2238241999405685
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2622552736359725,
+            2206360437028775
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2642080626753751,
+            2182938202241693
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2651219991238715,
+            2171829134883745
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2668557786704485,
+            2150490309695105
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2677560721553225,
+            2139270393257725
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2696489482040627,
+            2115361365421511
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2722136824410095,
+            2082253669048085
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2803416579562319,
+            1971462582578933
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2852420785728347,
+            1899869704537279
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2903225799712405,
+            1821287783124335
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2907181596421361,
+            1814966776142923
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2925264273911623,
+            1785675827481011
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2929142535712835,
+            1779306954561655
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2948396741419265,
+            1747216611717605
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2952191270794597,
+            1740797499342721
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2966061507167213,
+            1717058056320359
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2969526730206749,
+            1711058219833943
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            2973242537915545,
+            1704593219452435
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3008574011153801,
+            1641429758620093
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3039181861123129,
+            1584040039927603
+          ],
+          "support_obstruction": {
+            "p": 24109,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3078303931386877,
+            1506603510908489
+          ],
+          "support_obstruction": {
+            "p": 24109,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3118288213588355,
+            1422001353750985
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3135431549273393,
+            1383791253366901
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3147620098311275,
+            1355838098660975
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3153283349356615,
+            1342614371941555
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3163952761950935,
+            1317274517030045
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3166811334225643,
+            1310387426104849
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3169454002803259,
+            1303982575492513
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3180931085077025,
+            1275729855833275
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3196282378767155,
+            1236765211451335
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3198965706326911,
+            1229807969895323
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3299085029884525,
+            928357258099225
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3310182781561585,
+            887974766379595
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3317952747538115,
+            858486341287945
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3321526919778775,
+            844552043546525
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3328195302650225,
+            817878512060725
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3331598937845605,
+            803901580057985
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3338619991438855,
+            774225926870515
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3347831383121275,
+            733371845152225
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3358512648190577,
+            682789883505611
+          ],
+          "support_obstruction": {
+            "p": 432117765508736641,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3366605251654595,
+            641699550105335
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3374719597293029,
+            597559095588097
+          ],
+          "forced_denominator_primes": [
+            [
+              13,
+              [
+                5
+              ]
+            ]
+          ],
+          "gaussian_height": 19460,
+          "denominator_bound": 378691600,
+          "chosen_places": [
+            [
+              13,
+              1,
+              false
+            ],
+            [
+              73,
+              19,
+              false
+            ],
+            [
+              139,
+              38,
+              true
+            ],
+            [
+              199,
+              48,
+              true
+            ]
+          ],
+          "lattice_count": 34656,
+          "modulus": "26250289",
+          "primitive_vectors_in_disk": 287004,
+          "exact_cube_checks": 0,
+          "hits": []
+        },
+        {
+          "anchor": [
+            3381769512855065,
+            556277084731795
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3401349962003897,
+            420270947187379
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3402256316065765,
+            412869462256895
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3407047360165975,
+            371264755477475
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3410898201307261,
+            334039957778377
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3411616915617905,
+            326617902362165
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3415353309644525,
+            284905253327975
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 2
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3419262244439047,
+            233355815927821
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3421858451305045,
+            191556707807185
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3424073473921219,
+            146731313163767
+          ],
+          "support_obstruction": {
+            "p": 3121,
+            "reason": "split_support_non_cube"
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3425140415180651,
+            119257575733393
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3425610813197215,
+            104879881674245
+          ],
+          "support_obstruction": {
+            "p": 5,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            3427061660956927,
+            32520840592411
+          ],
+          "support_obstruction": {
+            "p": 17,
+            "reason": "content_requires_cancellation",
+            "content_valuation": 1
+          },
+          "hits": []
+        }
+      ]
+    }
+  ]
+}
