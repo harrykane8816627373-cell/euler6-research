@@ -1,0 +1,527 @@
+{
+  "twist": 2353,
+  "points": [
+    [
+      "2353/49",
+      "5536609/343"
+    ],
+    [
+      "18100",
+      "2293270"
+    ]
+  ],
+  "coefficient_bound": 320,
+  "prime_cap": 97,
+  "denominator_trials": [
+    {
+      "prime": 37,
+      "periods": [
+        22,
+        22
+      ],
+      "linear_coefficients": [
+        1073,
+        1360
+      ],
+      "modulus": 1369,
+      "initial_charts": [
+        {
+          "base": [
+            -11,
+            0
+          ],
+          "two_torsion_reduction": [
+            20,
+            0
+          ],
+          "offset": 148
+        },
+        {
+          "base": [
+            -9,
+            -8
+          ],
+          "two_torsion_reduction": [
+            20,
+            0
+          ],
+          "offset": 1120
+        },
+        {
+          "base": [
+            -7,
+            6
+          ],
+          "two_torsion_reduction": [
+            20,
+            0
+          ],
+          "offset": 714
+        },
+        {
+          "base": [
+            -5,
+            -2
+          ],
+          "two_torsion_reduction": [
+            20,
+            0
+          ],
+          "offset": 317
+        },
+        {
+          "base": [
+            -3,
+            -10
+          ],
+          "two_torsion_reduction": [
+            20,
+            0
+          ],
+          "offset": 1289
+        },
+        {
+          "base": [
+            -1,
+            4
+          ],
+          "two_torsion_reduction": [
+            20,
+            0
+          ],
+          "offset": 883
+        },
+        {
+          "base": [
+            1,
+            -4
+          ],
+          "two_torsion_reduction": [
+            20,
+            0
+          ],
+          "offset": 486
+        },
+        {
+          "base": [
+            3,
+            10
+          ],
+          "two_torsion_reduction": [
+            20,
+            0
+          ],
+          "offset": 80
+        },
+        {
+          "base": [
+            5,
+            2
+          ],
+          "two_torsion_reduction": [
+            20,
+            0
+          ],
+          "offset": 1052
+        },
+        {
+          "base": [
+            7,
+            -6
+          ],
+          "two_torsion_reduction": [
+            20,
+            0
+          ],
+          "offset": 655
+        },
+        {
+          "base": [
+            9,
+            8
+          ],
+          "two_torsion_reduction": [
+            20,
+            0
+          ],
+          "offset": 249
+        }
+      ],
+      "indices": [
+        [
+          51,
+          148,
+          2,
+          7,
+          7,
+          -6
+        ],
+        [
+          -51,
+          -148,
+          -2,
+          -7,
+          -7,
+          6
+        ],
+        [
+          127,
+          -222,
+          6,
+          -10,
+          -5,
+          -2
+        ],
+        [
+          -127,
+          222,
+          -6,
+          10,
+          5,
+          2
+        ],
+        [
+          229,
+          74,
+          10,
+          3,
+          9,
+          8
+        ],
+        [
+          -229,
+          -74,
+          -10,
+          -3,
+          -9,
+          -8
+        ],
+        [
+          305,
+          -296,
+          14,
+          -13,
+          -3,
+          -10
+        ],
+        [
+          -305,
+          296,
+          -14,
+          13,
+          3,
+          10
+        ]
+      ],
+      "constructed_seed": {
+        "indices": [
+          51,
+          148
+        ],
+        "denominator": 37,
+        "quartic_valuation": 6,
+        "numerator_digits": [
+          18570,
+          18570
+        ],
+        "sum_digits": 111409,
+        "numerator_hashes": [
+          "88aa4c27d47cc772aa3a120d209dfe4027b7d882e4659b1b115c99621060357a",
+          "8ff259827fae5944d3dad1f12bcc89e14318314debbb768f6104d3afb5b5c0e4"
+        ],
+        "sum_hash": "8fc86f2144a1e62f7d7f1b3eb9902561fe952f88d2d0f350d0774d7209b45c3f"
+      }
+    },
+    {
+      "prime": 61,
+      "periods": [
+        30,
+        6
+      ],
+      "linear_coefficients": [
+        2394,
+        923
+      ],
+      "modulus": 3721,
+      "initial_charts": [
+        {
+          "base": [
+            -15,
+            0
+          ],
+          "two_torsion_reduction": [
+            33,
+            0
+          ],
+          "offset": 2524
+        },
+        {
+          "base": [
+            -5,
+            -2
+          ],
+          "two_torsion_reduction": [
+            33,
+            0
+          ],
+          "offset": 1774
+        },
+        {
+          "base": [
+            5,
+            2
+          ],
+          "two_torsion_reduction": [
+            33,
+            0
+          ],
+          "offset": 1947
+        }
+      ],
+      "indices": []
+    },
+    {
+      "prime": 73,
+      "periods": [
+        14,
+        42
+      ],
+      "linear_coefficients": [
+        493,
+        1201
+      ],
+      "modulus": 5329,
+      "initial_charts": [
+        {
+          "base": [
+            -7,
+            0
+          ],
+          "two_torsion_reduction": [
+            7,
+            0
+          ],
+          "offset": 2418
+        },
+        {
+          "base": [
+            -5,
+            -12
+          ],
+          "two_torsion_reduction": [
+            7,
+            0
+          ],
+          "offset": 1384
+        },
+        {
+          "base": [
+            -3,
+            18
+          ],
+          "two_torsion_reduction": [
+            7,
+            0
+          ],
+          "offset": 1551
+        },
+        {
+          "base": [
+            -1,
+            6
+          ],
+          "two_torsion_reduction": [
+            7,
+            0
+          ],
+          "offset": 517
+        },
+        {
+          "base": [
+            1,
+            -6
+          ],
+          "two_torsion_reduction": [
+            7,
+            0
+          ],
+          "offset": 4812
+        },
+        {
+          "base": [
+            3,
+            -18
+          ],
+          "two_torsion_reduction": [
+            7,
+            0
+          ],
+          "offset": 3778
+        },
+        {
+          "base": [
+            5,
+            12
+          ],
+          "two_torsion_reduction": [
+            7,
+            0
+          ],
+          "offset": 3945
+        }
+      ],
+      "indices": [
+        [
+          9,
+          -264,
+          1,
+          -6,
+          -5,
+          -12
+        ],
+        [
+          -9,
+          264,
+          -1,
+          6,
+          5,
+          12
+        ]
+      ],
+      "constructed_seed": {
+        "indices": [
+          9,
+          -264
+        ],
+        "denominator": 73,
+        "quartic_valuation": 6,
+        "numerator_digits": [
+          71767,
+          71767
+        ],
+        "sum_digits": 430589,
+        "numerator_hashes": [
+          "f11b1b99bf9866b95007b28be2fcd42a495f961ea1c25d0babec5787c98876d6",
+          "d866847c1a20e794fdf454e2a7dea8530b82b9bdd715967a18a06ca86ac02f12"
+        ],
+        "sum_hash": "2f11d30c9307200892f9ce2d169e8c9c303b26efb3a5a282e4a7f2129d15c6a3"
+      }
+    },
+    {
+      "prime": 97,
+      "periods": [
+        6,
+        48
+      ],
+      "linear_coefficients": [
+        7515,
+        2121
+      ],
+      "modulus": 9409,
+      "initial_charts": [
+        {
+          "base": [
+            -3,
+            -24
+          ],
+          "two_torsion_reduction": [
+            27,
+            0
+          ],
+          "offset": 4591
+        },
+        {
+          "base": [
+            -3,
+            0
+          ],
+          "two_torsion_reduction": [
+            95,
+            0
+          ],
+          "offset": 947
+        },
+        {
+          "base": [
+            -1,
+            -16
+          ],
+          "two_torsion_reduction": [
+            95,
+            0
+          ],
+          "offset": 2745
+        },
+        {
+          "base": [
+            -1,
+            8
+          ],
+          "two_torsion_reduction": [
+            27,
+            0
+          ],
+          "offset": 8510
+        },
+        {
+          "base": [
+            1,
+            -8
+          ],
+          "two_torsion_reduction": [
+            27,
+            0
+          ],
+          "offset": 899
+        },
+        {
+          "base": [
+            1,
+            16
+          ],
+          "two_torsion_reduction": [
+            95,
+            0
+          ],
+          "offset": 6664
+        }
+      ],
+      "indices": [
+        [
+          51,
+          -168,
+          9,
+          -3,
+          -3,
+          -24
+        ],
+        [
+          -51,
+          168,
+          -8,
+          4,
+          -3,
+          -24
+        ]
+      ],
+      "constructed_seed": {
+        "indices": [
+          51,
+          -168
+        ],
+        "denominator": 97,
+        "quartic_valuation": 6,
+        "numerator_digits": [
+          36514,
+          36515
+        ],
+        "sum_digits": 219077,
+        "numerator_hashes": [
+          "1b6aae5fe868b27f4959f133b63bfa82f0b90b50f1420ac3edd20e44a2634ad7",
+          "5bc1d1ddb133400ee1dffbba17d9bf37b0b1bb97a1aef438016065866782453b"
+        ],
+        "sum_hash": "968c091dd4be1d60a13a01f2fbe77c528ad507b81fa7121ce66efd0fb2f90d0d"
+      }
+    }
+  ]
+}

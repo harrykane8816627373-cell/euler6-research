@@ -4,6 +4,7 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [有理第三项](audit_rational_third_leg.py)、[最终朝向](certify_rational_third_leg.py)与[椭圆定向分母](construct_steered_reciprocal_seeds.py) | 用 CRT 枚举第三项的既约分数，记录二次、四次范数的配对失败。在线性形式群同余中选椭圆指标，生成真正带分母的双六次幂 | [完整分母窗、精确逆式和大整数导出](../geometry/rational_third_legs_and_formal_denominators.md) |
 | [两个范数的六次类](audit_split_norm_classes.py)、[指定分母格](steer_split_norm_lattices.py)与[覆盖证书](certify_target_norm_cover.py) | 从固定三项的余数分配支撑。高斯因子精确实现二次六次类，再把四次因子的支撑、局部类及分母根送进同一格。输出秩零商和 Eisenstein 联筛 | [判据、带分母正对照、完整局部证书和复算](../geometry/target_norm_classes_and_local_cover.md) |
 | [高斯因子分配](audit_gaussian_sixth_factor_transfer.py)与[单立方格](search_gaussian_projective_cubes.py) | 从同一双立方图分出线性和二次因子，核验支撑素数的六次及十二次幂类。单立方格枚举含分母相消的射影方向，输出完整分母窗 | [全高度证书、带分母对照和复算](../geometry/gaussian_factor_transfer_for_triangle_remainders.md) |
 | [勾股 CRT 参数](construct_triangle_crt_pool.py)、[筛后生成](construct_screened_triangle_remainders.py)与[双分母种子](construct_split_denominator_sixths.py) | 前置 2、3、7 的赋值限制。保存第一级和第二级高斯筛之间的实际恒等式。将两个分母素因子分配给不同范数因子并生成真实双六次幂，用精确六次类接回原方程 | [输入边界、种子库和命令](../geometry/gaussian_factor_transfer_for_triangle_remainders.md#复算) |

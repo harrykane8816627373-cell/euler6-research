@@ -172,12 +172,12 @@ def pari_factors(gp,values):
     return result
 
 
-def target_report(source,bound,factor_limit,prime_limit,gp=None):
+def audit_targets(inputs,factor_limit,prime_limit,gp=None):
     primes=tuple(primerange(5,prime_limit+1))
     counts=Counter()
     reasons=Counter()
     candidates=[]
-    for N,coords,tag,scale in targets(source,bound):
+    for N,coords,tag,scale in inputs:
         counts["targets"]+=1
         assert coords[0]**6-sum(x**6 for x in coords[1:])==N*scale**6
         bad=product_failure(N)
@@ -215,9 +215,21 @@ def target_report(source,bound,factor_limit,prime_limit,gp=None):
         cols.append({"tag":tag,"coords":coords,"normalization":scale,"N":str(N),"factors":f,
                      "allocations":result})
     factor_method={"factor_method":"PARI proven"} if gp else {"factor_limit":factor_limit}
-    return {"base_bound":bound,**factor_method,"prime_limit":prime_limit,
+    return {**factor_method,"prime_limit":prime_limit,
             "counts":dict(sorted(counts.items())),"first_product_obstructions":dict(sorted(reasons.items())),
             "factored_targets":cols}
+
+
+def target_report(source,bound,factor_limit,prime_limit,gp=None):
+    return {"base_bound":bound,**audit_targets(targets(source,bound),factor_limit,prime_limit,gp)}
+
+
+def write_report(output,path):
+    rows=output["factored_targets"]
+    heading=json.dumps({k:v for k,v in output.items() if k!="factored_targets"},indent=2)
+    joined=",\n".join("    "+json.dumps(row,separators=(",",":")) for row in rows)
+    path.write_text(heading[:-2]+',\n  "factored_targets": [\n'+joined+"\n  ]\n}\n",
+                    encoding="utf-8",newline="\n")
 
 
 def controls():
@@ -264,11 +276,7 @@ def main():
         parser.error("use positive bounds")
     controls()
     output=target_report(args.source,args.base_bound,args.factor_limit,args.prime_limit,args.gp)
-    rows=output["factored_targets"]
-    heading=json.dumps({k:v for k,v in output.items() if k!="factored_targets"},indent=2)
-    joined=",\n".join("    "+json.dumps(row,separators=(",",":")) for row in rows)
-    args.out.write_text(heading[:-2]+',\n  "factored_targets": [\n'+joined+"\n  ]\n}\n",
-                        encoding="utf-8",newline="\n")
+    write_report(output,args.out)
     print(args.source,output["counts"],flush=True)
 
 

@@ -1,0 +1,4191 @@
+{
+  "counts": {
+    "after_both_real_classes": 3678,
+    "coarse_candidates": 1017363,
+    "denominator_excluded": 11693049,
+    "fully_factored": 21580,
+    "last_gaussian_targets": 10,
+    "reduced_fractions": 19498722,
+    "unresolved": 0
+  },
+  "windows": [
+    {
+      "denominator_window": [
+        2,
+        19
+      ],
+      "forbidden_primes": [
+        2,
+        3,
+        7,
+        31,
+        67,
+        79,
+        139,
+        223
+      ],
+      "enumeration": {
+        "reduced_fractions": 1843005,
+        "denominator_excluded": 913761,
+        "coarse_candidates": 132360
+      },
+      "by_denominator": {
+        "2": {
+          "reduced_fractions": 15487,
+          "denominator_excluded": 15487
+        },
+        "3": {
+          "reduced_fractions": 30973,
+          "denominator_excluded": 30973
+        },
+        "4": {
+          "reduced_fractions": 30975,
+          "denominator_excluded": 30975
+        },
+        "5": {
+          "reduced_fractions": 61949,
+          "coarse_candidates": 7694,
+          "product_passed": 159
+        },
+        "6": {
+          "reduced_fractions": 30976,
+          "denominator_excluded": 30976
+        },
+        "7": {
+          "reduced_fractions": 92923,
+          "denominator_excluded": 92923
+        },
+        "8": {
+          "reduced_fractions": 61949,
+          "denominator_excluded": 61949
+        },
+        "9": {
+          "reduced_fractions": 92926,
+          "denominator_excluded": 92926
+        },
+        "10": {
+          "reduced_fractions": 61950,
+          "denominator_excluded": 61950
+        },
+        "11": {
+          "reduced_fractions": 154873,
+          "coarse_candidates": 19356,
+          "product_passed": 429
+        },
+        "12": {
+          "reduced_fractions": 61950,
+          "denominator_excluded": 61950
+        },
+        "13": {
+          "reduced_fractions": 185849,
+          "coarse_candidates": 23151,
+          "product_passed": 471
+        },
+        "14": {
+          "reduced_fractions": 92926,
+          "denominator_excluded": 92926
+        },
+        "15": {
+          "reduced_fractions": 123901,
+          "denominator_excluded": 123901
+        },
+        "16": {
+          "reduced_fractions": 123901,
+          "denominator_excluded": 123901
+        },
+        "17": {
+          "reduced_fractions": 247799,
+          "coarse_candidates": 30940,
+          "product_passed": 661
+        },
+        "18": {
+          "reduced_fractions": 92924,
+          "denominator_excluded": 92924
+        },
+        "19": {
+          "reduced_fractions": 278774,
+          "coarse_candidates": 51219,
+          "product_passed": 1087
+        }
+      },
+      "class_counts": {
+        "allocations": 4950,
+        "factored": 2807,
+        "product_passed": 2807,
+        "surviving_allocations": 578,
+        "surviving_targets": 498,
+        "targets": 132360
+      },
+      "gaussian_counts": {
+        "Euler_closed_allocations": 490,
+        "allocations_with_anchors": 2,
+        "anchors": 132,
+        "incoming_allocations": 578,
+        "incoming_targets": 498,
+        "newly_closed_targets": 496,
+        "surviving_anchors": 3
+      },
+      "class_report_sha256": "ffb1d1268ca71a5df5fe8743ca4c43aed47146b3e67314e61c399ec6d1227ae6",
+      "gaussian_report_sha256": "9e0f169f0d22a10eb1f24f993d419f597a9a2370ef4acfb7f6de8314769e1419",
+      "final_allocations": [
+        {
+          "tag": [
+            2173,
+            1806,
+            1974,
+            11718,
+            13
+          ],
+          "N": "52520714952532652261833489",
+          "factors": {
+            "52520714952532652261833489": 1
+          },
+          "L": "1",
+          "Q": "52520714952532652261833489",
+          "gaussian_anchors": [
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "eisenstein_units": [
+            {
+              "base": [
+                "-6946803597357",
+                "567285616520"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-6946803597357",
+                "567285616520"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "prime": "19",
+                "kind": "extra_prime"
+              }
+            },
+            {
+              "base": [
+                "-6946803597357",
+                "567285616520"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-6946803597357",
+                "567285616520"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-6946803597357",
+                "567285616520"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-6946803597357",
+                "567285616520"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7514089213877",
+                "-567285616520"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7514089213877",
+                "-567285616520"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7514089213877",
+                "-567285616520"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7514089213877",
+                "-567285616520"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "prime": "19",
+                "kind": "extra_prime"
+              }
+            },
+            {
+              "base": [
+                "-7514089213877",
+                "-567285616520"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7514089213877",
+                "-567285616520"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            }
+          ],
+          "elliptic_quotient": {
+            "Q": "52520714952532652261833489",
+            "rank": [
+              0,
+              0,
+              2
+            ],
+            "torsion": [
+              2,
+              [
+                2
+              ]
+            ],
+            "isogenous_rank": [
+              0,
+              0,
+              2
+            ],
+            "good_reductions": [
+              [
+                5,
+                8
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                13,
+                16
+              ],
+              [
+                17,
+                20
+              ]
+            ],
+            "closed": true
+          },
+          "closed": true
+        },
+        {
+          "tag": [
+            2245,
+            1050,
+            1680,
+            4494,
+            5
+          ],
+          "N": "1619931185106407419045969",
+          "factors": {
+            "13": 1,
+            "17": 1,
+            "181": 1,
+            "40497267195980285969": 1
+          },
+          "L": "688453542331664861473",
+          "Q": "2353",
+          "gaussian_anchors": [
+            [
+              "2762251113",
+              "26092594948"
+            ],
+            [
+              "9841587817",
+              "24322760772"
+            ]
+          ],
+          "eisenstein_units": [
+            {
+              "base": [
+                "56",
+                "27"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "56",
+                "27"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "prime": "13",
+                "kind": "quartic_support"
+              }
+            },
+            {
+              "base": [
+                "56",
+                "27"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "56",
+                "27"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "56",
+                "27"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "56",
+                "27"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "48",
+                "-1"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "48",
+                "-1"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "48",
+                "-1"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "48",
+                "-1"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "48",
+                "-1"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "48",
+                "-1"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "49",
+                "1"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "49",
+                "1"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "49",
+                "1"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "49",
+                "1"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "49",
+                "1"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "49",
+                "1"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "29",
+                "-27"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "29",
+                "-27"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "29",
+                "-27"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "29",
+                "-27"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "prime": "13",
+                "kind": "quartic_support"
+              }
+            },
+            {
+              "base": [
+                "29",
+                "-27"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "29",
+                "-27"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            }
+          ],
+          "elliptic_quotient": null,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "denominator_window": [
+        20,
+        37
+      ],
+      "forbidden_primes": [
+        2,
+        3,
+        7,
+        31,
+        67,
+        79,
+        139,
+        223
+      ],
+      "enumeration": {
+        "reduced_fractions": 4832091,
+        "denominator_excluded": 3190421,
+        "coarse_candidates": 205042
+      },
+      "by_denominator": {
+        "20": {
+          "reduced_fractions": 123899,
+          "denominator_excluded": 123899
+        },
+        "21": {
+          "reduced_fractions": 185852,
+          "denominator_excluded": 185852
+        },
+        "22": {
+          "reduced_fractions": 154874,
+          "denominator_excluded": 154874
+        },
+        "23": {
+          "reduced_fractions": 340724,
+          "coarse_candidates": 42575,
+          "product_passed": 960
+        },
+        "24": {
+          "reduced_fractions": 123901,
+          "denominator_excluded": 123901
+        },
+        "25": {
+          "reduced_fractions": 309750,
+          "coarse_candidates": 38768,
+          "product_passed": 820
+        },
+        "26": {
+          "reduced_fractions": 185850,
+          "denominator_excluded": 185850
+        },
+        "27": {
+          "reduced_fractions": 278774,
+          "denominator_excluded": 278774
+        },
+        "28": {
+          "reduced_fractions": 185849,
+          "denominator_excluded": 185849
+        },
+        "29": {
+          "reduced_fractions": 433649,
+          "coarse_candidates": 54113,
+          "product_passed": 1095
+        },
+        "30": {
+          "reduced_fractions": 123900,
+          "denominator_excluded": 123900
+        },
+        "31": {
+          "reduced_fractions": 464624,
+          "denominator_excluded": 464624
+        },
+        "32": {
+          "reduced_fractions": 247798,
+          "denominator_excluded": 247798
+        },
+        "33": {
+          "reduced_fractions": 309751,
+          "denominator_excluded": 309751
+        },
+        "34": {
+          "reduced_fractions": 247799,
+          "denominator_excluded": 247799
+        },
+        "35": {
+          "reduced_fractions": 371701,
+          "denominator_excluded": 371701
+        },
+        "36": {
+          "reduced_fractions": 185849,
+          "denominator_excluded": 185849
+        },
+        "37": {
+          "reduced_fractions": 557547,
+          "coarse_candidates": 69586,
+          "product_passed": 1477
+        }
+      },
+      "class_counts": {
+        "allocations": 7703,
+        "factored": 4352,
+        "product_passed": 4352,
+        "surviving_allocations": 912,
+        "surviving_targets": 792,
+        "targets": 205042
+      },
+      "gaussian_counts": {
+        "Euler_closed_allocations": 790,
+        "allocations_with_anchors": 1,
+        "anchors": 157,
+        "incoming_allocations": 912,
+        "incoming_targets": 792,
+        "newly_closed_targets": 791,
+        "surviving_anchors": 1
+      },
+      "class_report_sha256": "a408c6b5353bfaa1cd8642273944fbe658426787ded64f7485e8b4db197de3af",
+      "gaussian_report_sha256": "c9c9b3a70a30dbf94f8bcad046254a3d347dc90408c3a98300dadde597afd820",
+      "final_allocations": [
+        {
+          "tag": [
+            2245,
+            1400,
+            1680,
+            26082,
+            37
+          ],
+          "N": "251160656195264309847307077201",
+          "factors": {
+            "3": 6,
+            "13": 1,
+            "601": 1,
+            "44096716895158259474213": 1
+          },
+          "L": "44096716895158259474213",
+          "Q": "7813",
+          "gaussian_anchors": [
+            [
+              "77588764913",
+              "195132520238"
+            ]
+          ],
+          "eisenstein_units": [
+            {
+              "base": [
+                "-97",
+                "-21"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-97",
+                "-21"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-97",
+                "-21"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-97",
+                "-21"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-97",
+                "-21"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 7,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-97",
+                "-21"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-99",
+                "-28"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-99",
+                "-28"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-99",
+                "-28"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 7,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-99",
+                "-28"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-99",
+                "-28"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-99",
+                "-28"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-71",
+                "28"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 7,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-71",
+                "28"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-71",
+                "28"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-71",
+                "28"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-71",
+                "28"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-71",
+                "28"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-76",
+                "21"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-76",
+                "21"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-76",
+                "21"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-76",
+                "21"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-76",
+                "21"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 7,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-76",
+                "21"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            }
+          ],
+          "elliptic_quotient": null,
+          "closed": true
+        }
+      ]
+    },
+    {
+      "denominator_window": [
+        38,
+        64
+      ],
+      "forbidden_primes": [
+        2,
+        3,
+        7,
+        31,
+        67,
+        79,
+        139,
+        223
+      ],
+      "enumeration": {
+        "reduced_fractions": 12823626,
+        "denominator_excluded": 7588867,
+        "coarse_candidates": 679961
+      },
+      "by_denominator": {
+        "38": {
+          "reduced_fractions": 278775,
+          "denominator_excluded": 278775
+        },
+        "39": {
+          "reduced_fractions": 371701,
+          "denominator_excluded": 371701
+        },
+        "40": {
+          "reduced_fractions": 247801,
+          "denominator_excluded": 247801
+        },
+        "41": {
+          "reduced_fractions": 619497,
+          "coarse_candidates": 77409,
+          "product_passed": 1606
+        },
+        "42": {
+          "reduced_fractions": 185849,
+          "denominator_excluded": 185849
+        },
+        "43": {
+          "reduced_fractions": 650473,
+          "coarse_candidates": 108161,
+          "product_passed": 2219
+        },
+        "44": {
+          "reduced_fractions": 309750,
+          "denominator_excluded": 309750
+        },
+        "45": {
+          "reduced_fractions": 371698,
+          "denominator_excluded": 371698
+        },
+        "46": {
+          "reduced_fractions": 340725,
+          "denominator_excluded": 340725
+        },
+        "47": {
+          "reduced_fractions": 712422,
+          "coarse_candidates": 88658,
+          "product_passed": 1882
+        },
+        "48": {
+          "reduced_fractions": 247798,
+          "denominator_excluded": 247798
+        },
+        "49": {
+          "reduced_fractions": 650475,
+          "denominator_excluded": 650475
+        },
+        "50": {
+          "reduced_fractions": 309750,
+          "denominator_excluded": 309750
+        },
+        "51": {
+          "reduced_fractions": 495600,
+          "denominator_excluded": 495600
+        },
+        "52": {
+          "reduced_fractions": 371698,
+          "denominator_excluded": 371698
+        },
+        "53": {
+          "reduced_fractions": 805347,
+          "coarse_candidates": 100326,
+          "product_passed": 2141
+        },
+        "54": {
+          "reduced_fractions": 278776,
+          "denominator_excluded": 278776
+        },
+        "55": {
+          "reduced_fractions": 619501,
+          "coarse_candidates": 77386,
+          "product_passed": 1762
+        },
+        "56": {
+          "reduced_fractions": 371701,
+          "denominator_excluded": 371701
+        },
+        "57": {
+          "reduced_fractions": 557550,
+          "denominator_excluded": 557550
+        },
+        "58": {
+          "reduced_fractions": 433649,
+          "denominator_excluded": 433649
+        },
+        "59": {
+          "reduced_fractions": 898271,
+          "coarse_candidates": 112100,
+          "product_passed": 2393
+        },
+        "60": {
+          "reduced_fractions": 247799,
+          "denominator_excluded": 247799
+        },
+        "61": {
+          "reduced_fractions": 929248,
+          "coarse_candidates": 115921,
+          "product_passed": 2418
+        },
+        "62": {
+          "reduced_fractions": 464624,
+          "denominator_excluded": 464624
+        },
+        "63": {
+          "reduced_fractions": 557548,
+          "denominator_excluded": 557548
+        },
+        "64": {
+          "reduced_fractions": 495600,
+          "denominator_excluded": 495600
+        }
+      },
+      "class_counts": {
+        "allocations": 25981,
+        "factored": 14421,
+        "product_passed": 14421,
+        "surviving_allocations": 2726,
+        "surviving_targets": 2388,
+        "targets": 679961
+      },
+      "gaussian_counts": {
+        "Euler_closed_allocations": 2360,
+        "allocations_with_anchors": 7,
+        "anchors": 488,
+        "incoming_allocations": 2726,
+        "incoming_targets": 2388,
+        "newly_closed_targets": 2381,
+        "surviving_anchors": 7
+      },
+      "class_report_sha256": "4b33ff9e39a9a39dfcbb4ccd79365cc54edf6bff9de021ae151e79c048bc02b5",
+      "gaussian_report_sha256": "4ec50b4b0efd73a694657557c907b38ea48bcc7445f68dbf59a97bc894bc9532",
+      "final_allocations": [
+        {
+          "tag": [
+            2173,
+            966,
+            1806,
+            90174,
+            59
+          ],
+          "N": "2405396822679790598718516935521",
+          "factors": {
+            "41170333": 1,
+            "58425488632306923500437": 1
+          },
+          "L": "41170333",
+          "Q": "58425488632306923500437",
+          "gaussian_anchors": [
+            [
+              "1227",
+              "6298"
+            ]
+          ],
+          "eisenstein_units": [
+            {
+              "base": [
+                "-247376576447",
+                "-11754778043"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-247376576447",
+                "-11754778043"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-247376576447",
+                "-11754778043"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-247376576447",
+                "-11754778043"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-247376576447",
+                "-11754778043"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-247376576447",
+                "-11754778043"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-235621798404",
+                "11754778043"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-235621798404",
+                "11754778043"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-235621798404",
+                "11754778043"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-235621798404",
+                "11754778043"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-235621798404",
+                "11754778043"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-235621798404",
+                "11754778043"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            }
+          ],
+          "elliptic_quotient": null,
+          "closed": true
+        },
+        {
+          "tag": [
+            2245,
+            1050,
+            2016,
+            51870,
+            43
+          ],
+          "N": "356972486982589436878767461041",
+          "factors": {
+            "641": 1,
+            "3746053": 1,
+            "7581567101": 1,
+            "19608474817": 1
+          },
+          "L": "18205010349560908273",
+          "Q": "19608474817",
+          "gaussian_anchors": [
+            [
+              "1732534343",
+              "3899145432"
+            ]
+          ],
+          "eisenstein_units": [
+            {
+              "base": [
+                "-142953",
+                "-6041"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-142953",
+                "-6041"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-142953",
+                "-6041"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-142953",
+                "-6041"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-142953",
+                "-6041"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-142953",
+                "-6041"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-136912",
+                "6041"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-136912",
+                "6041"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-136912",
+                "6041"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-136912",
+                "6041"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-136912",
+                "6041"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-136912",
+                "6041"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            }
+          ],
+          "elliptic_quotient": null,
+          "closed": true
+        },
+        {
+          "tag": [
+            2245,
+            1400,
+            1680,
+            75474,
+            41
+          ],
+          "N": "280738675657205210886939177849",
+          "factors": {
+            "3": 6,
+            "13": 1,
+            "29": 1,
+            "101": 1,
+            "5281": 1,
+            "1915119273888901013": 1
+          },
+          "L": "5609384353220591067077",
+          "Q": "68653",
+          "gaussian_anchors": [
+            [
+              "51499666246",
+              "54379855919"
+            ]
+          ],
+          "eisenstein_units": [
+            {
+              "base": [
+                "271",
+                "19"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "271",
+                "19"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "271",
+                "19"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "271",
+                "19"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "271",
+                "19"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "271",
+                "19"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "301",
+                "124"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 7,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "301",
+                "124"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "301",
+                "124"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "301",
+                "124"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "301",
+                "124"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "301",
+                "124"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "177",
+                "-124"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "177",
+                "-124"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "177",
+                "-124"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 7,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "177",
+                "-124"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "177",
+                "-124"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "177",
+                "-124"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "252",
+                "-19"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "252",
+                "-19"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "252",
+                "-19"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "252",
+                "-19"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "252",
+                "-19"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "252",
+                "-19"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            }
+          ],
+          "elliptic_quotient": null,
+          "closed": true
+        },
+        {
+          "tag": [
+            2245,
+            1400,
+            2016,
+            70602,
+            43
+          ],
+          "N": "213470970733654183006781505777",
+          "factors": {
+            "3": 6,
+            "6410909": 1,
+            "45676380736015458157": 1
+          },
+          "L": "6410909",
+          "Q": "45676380736015458157",
+          "gaussian_anchors": [
+            [
+              "950",
+              "2347"
+            ]
+          ],
+          "eisenstein_units": [
+            {
+              "base": [
+                "-5929995247",
+                "1428491652"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-5929995247",
+                "1428491652"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-5929995247",
+                "1428491652"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-5929995247",
+                "1428491652"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-5929995247",
+                "1428491652"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-5929995247",
+                "1428491652"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7358486899",
+                "-1428491652"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7358486899",
+                "-1428491652"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7358486899",
+                "-1428491652"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7358486899",
+                "-1428491652"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7358486899",
+                "-1428491652"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7358486899",
+                "-1428491652"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            }
+          ],
+          "elliptic_quotient": null,
+          "closed": true
+        },
+        {
+          "tag": [
+            2245,
+            1400,
+            2016,
+            91014,
+            53
+          ],
+          "N": "614348396882058082504862322225",
+          "factors": {
+            "3": 6,
+            "5": 2,
+            "1011697": 1,
+            "33319366084487694353": 1
+          },
+          "L": "832984152112192358825",
+          "Q": "1011697",
+          "gaussian_anchors": [
+            [
+              "4593781051",
+              "28493531332"
+            ]
+          ],
+          "eisenstein_units": [
+            {
+              "base": [
+                "-608",
+                "553"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "prime": "1011697",
+                "kind": "quartic_support"
+              }
+            },
+            {
+              "base": [
+                "-608",
+                "553"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-608",
+                "553"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-608",
+                "553"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-608",
+                "553"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-608",
+                "553"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-1161",
+                "-553"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-1161",
+                "-553"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-1161",
+                "-553"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "prime": "1011697",
+                "kind": "quartic_support"
+              }
+            },
+            {
+              "base": [
+                "-1161",
+                "-553"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-1161",
+                "-553"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-1161",
+                "-553"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            }
+          ],
+          "elliptic_quotient": null,
+          "closed": true
+        },
+        {
+          "tag": [
+            2245,
+            1400,
+            2016,
+            19614,
+            55
+          ],
+          "N": "1477046648191953776570181733689",
+          "factors": {
+            "3": 6,
+            "17": 1,
+            "19681": 1,
+            "6055787126510633995633": 1
+          },
+          "L": "102948381150680777925761",
+          "Q": "19681",
+          "gaussian_anchors": [
+            [
+              "11046600244",
+              "320665485785"
+            ]
+          ],
+          "eisenstein_units": [
+            {
+              "base": [
+                "-96",
+                "65"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-96",
+                "65"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-96",
+                "65"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-96",
+                "65"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-96",
+                "65"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-96",
+                "65"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-161",
+                "-65"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-161",
+                "-65"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-161",
+                "-65"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-161",
+                "-65"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-161",
+                "-65"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-161",
+                "-65"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            }
+          ],
+          "elliptic_quotient": null,
+          "closed": true
+        },
+        {
+          "tag": [
+            2245,
+            1680,
+            2016,
+            25074,
+            59
+          ],
+          "N": "1619854994630262374330111134993",
+          "factors": {
+            "13": 1,
+            "337": 1,
+            "617": 1,
+            "14593": 1,
+            "41065124102721876413": 1
+          },
+          "L": "25337181571379397746821",
+          "Q": "63931933",
+          "gaussian_anchors": [
+            [
+              "68355344010",
+              "143752316561"
+            ]
+          ],
+          "eisenstein_units": [
+            {
+              "base": [
+                "-4071",
+                "5141"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-4071",
+                "5141"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-4071",
+                "5141"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-4071",
+                "5141"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-4071",
+                "5141"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-4071",
+                "5141"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-6639",
+                "2237"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-6639",
+                "2237"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-6639",
+                "2237"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-6639",
+                "2237"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-6639",
+                "2237"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-6639",
+                "2237"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-9037",
+                "-6156"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-9037",
+                "-6156"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 7,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-9037",
+                "-6156"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-9037",
+                "-6156"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 7,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-9037",
+                "-6156"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-9037",
+                "-6156"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7861",
+                "-8124"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7861",
+                "-8124"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7861",
+                "-8124"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7861",
+                "-8124"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7861",
+                "-8124"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-7861",
+                "-8124"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "263",
+                "8124"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "263",
+                "8124"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "263",
+                "8124"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "263",
+                "8124"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "263",
+                "8124"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "263",
+                "8124"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-2881",
+                "6156"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-2881",
+                "6156"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 7,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-2881",
+                "6156"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-2881",
+                "6156"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": true,
+                "27": true
+              },
+              "obstruction": {
+                "modulus": 7,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-2881",
+                "6156"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-2881",
+                "6156"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-8876",
+                "-2237"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-8876",
+                "-2237"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-8876",
+                "-2237"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-8876",
+                "-2237"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-8876",
+                "-2237"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-8876",
+                "-2237"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-9212",
+                "-5141"
+              ],
+              "unit": [
+                1,
+                0
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-9212",
+                "-5141"
+              ],
+              "unit": [
+                -1,
+                0
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-9212",
+                "-5141"
+              ],
+              "unit": [
+                0,
+                1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-9212",
+                "-5141"
+              ],
+              "unit": [
+                0,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-9212",
+                "-5141"
+              ],
+              "unit": [
+                -1,
+                -1
+              ],
+              "passed": {
+                "16": false,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 16,
+                "kind": "two_components_and_sum"
+              }
+            },
+            {
+              "base": [
+                "-9212",
+                "-5141"
+              ],
+              "unit": [
+                1,
+                1
+              ],
+              "passed": {
+                "16": true,
+                "27": false
+              },
+              "obstruction": {
+                "modulus": 27,
+                "kind": "two_components_and_sum"
+              }
+            }
+          ],
+          "elliptic_quotient": null,
+          "closed": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,11 @@
 # 研究进展
 
+## 2026-12-05 · 有理第三项与椭圆指标的定向分母
+
+- 八条三项余数的任一底数若有正有理补全，其既约分母至少为 65。本轮对分母 2–64 的 19,498,722 个正既约分数排除了任意有理分母的两项补全。21,580 个余数完成严格分解，最后十条由 Eisenstein 朝向排除，其中一条另有秩零证书。[完整范围、证明及复算](geometry/rational_third_legs_and_formal_denominators.md) · [逐窗证书](computation/data/rational_third_leg_certificate.json)
+- 在 $Q=2353$ 的四次扭曲商上，用两个指标的一条形式群线性同余强制指定素数承担分母。得到三条精确的双六次幂，既约分母分别为 37、73、97。最大两个分子各 71,767 位。[椭圆指标和种子库](computation/data/steered_reciprocal_norm_seeds.json)
+- 两范数分配给出可逆的亏格二桥 $3r^2+Q_1w^6=L^2$。三个实际种子均通过两个椭圆读数、共同平方及原恒等式逆向复核。五项正整数反例仍未找到。[桥点、平方逆式与命令](geometry/rational_third_legs_and_formal_denominators.md#可逆的亏格二桥)
+
 ## 2026-12-05 · 指定六次类的范数构造与亏格 55 的全局障碍
 
 - 在同一比例上分配二次和四次范数的六次类，对 1,978 个通过基础筛的余数完成严格分解。39,449 个勾股目标和 15,484 个一般三加二目标的两项有理六次补全全部排除，目标固定三项，分母无上限。[范围、证明和复算](geometry/target_norm_classes_and_local_cover.md)
