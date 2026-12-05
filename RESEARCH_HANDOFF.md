@@ -6,7 +6,7 @@
 
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
-| 勾股余数与反向双六次构造 | 原匹配窗的 39,449 个勾股余数全高度关闭。八条一般三项余数只剩三个底数的既约分母皆至少 65 的范围。形式群新构造得到分母 37、73、97 的三条实际双六次幂 | [有理第三项、椭圆定向格与复算](geometry/rational_third_legs_and_formal_denominators.md) |
+| 勾股余数与反向双六次构造 | 原 39,449 个固定余数与旧四次平方类 $2353$ 的 383 个勾股权数均全高度关闭。八条一般三项余数的各项既约分母至少为 65。新的高斯范数种子与两个指定勾股权数处处局部匹配，全球补全未定 | [两个可继续的权数、共享曲线和证书](geometry/weighted_local_joins_and_triangle_square_norms.md) |
 | 等比三项与两项的自由尺度 | 经筛选的 29 组全部全高度排除。范围外的等比参数和一般形状仍可继续构造 | [累计结果与剩余两组联筛](computation/data/geometric_combined_descent.json) · [直接商和同源图](geometry/negative_direct_and_isogeny_pullbacks.md) |
 | 一般三加二自由尺度 | 170 条处处局部曲线中，原有 13 条及新的 7 条已全高度排除。乘积商恢复 8 个实际正立方种子，三条来源纤维均已关闭 | [乘积商和种子库](geometry/complementary_mordell_quotients.md#同时追踪立方与平方的乘积商) · [完整核验](computation/data/three_two_product_quotient.json) |
 | 直接反推单位位置 | 31 处单单位的全部 15 个位置分拆已查至 $F=25000000$，其中与 7 同项者至 $10^8$。形状至 64 的五单位三项组另有 340,750 条既约方向被任意有理尺度排除 | [必要条件与分支高度](descent/reverse_unit_owners.md) |
@@ -54,7 +54,7 @@
 | 等主项立方尺度 | 首批 62 条处处局部纤维排除 45 条，另核验新增 54 条处处局部纤维，合计 71 条未决。原签名点的所有后继切线均不能提供正部分提升 | [初批陪集](geometry/kq_three_coset_sieve.md) · [新输入、形式群与对偶覆盖](geometry/kq_signed_tangent_and_dual_direction.md) |
 | 固定圆周比的可动基 | 原轨道与二挠点平移轨道均有精确基点。Jacobi 与 Eisenstein 符号可用固定素数的倍点同余预筛。尚未获得处处局部可解的非等主项尺度 | [指标、构造与证书](geometry/kq_reciprocal_index_sieve.md) |
 
-**从实际带分母的双六次幂反推左侧。** 八条一般三项余数的单坐标既约分母至 64 均已排除，可更换左侧形状或继续放宽分母。形式群已在固定四次平方类上生成三条真正带分母的双六次幂，可在选指标时加入左余数的局部类，再用亏格二桥读取共同平方条件。[形式群指标、真种子和可逆桥](geometry/rational_third_legs_and_formal_denominators.md)
+**沿两个指定勾股权数，共用同一条亏格二曲线。** 取 $M=1800598915117443269376129988226$。若在 $y^2=3(t^6+M)$ 得到有理点，直接查 $3K/y$ 的立方类，再恢复第三项和右配对的共同尺度。仿射有理高度至百万无点。两个固定权数也可用各自的严格秩 1 椭圆商继续求点。[可逆公式、完整局部证书和秩记录](geometry/weighted_local_joins_and_triangle_square_norms.md#两个指定勾股权数的完整局部匹配)
 
 **接续双表示余数。** 在 $965:504$ 上只剩 $(3,42)$ 应继续，先使用 $15987\mid j$ 与 $v_{13}(i)-v_{13}(j)\equiv1\bmod3$。也可改变两条左臂或首末比例，把自动处处局部可补全的双表示右池用于新的真三项左余数。[复算与开放范围](geometry/unified_square_cube_seeds.md)
 

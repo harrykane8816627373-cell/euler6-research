@@ -4,6 +4,8 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [六次类配对](weighted_sixth_local_join.py)、[高斯三项平方种子](construct_triangle_square_norm_seeds.py)、[两端匹配](audit_triangle_norm_seed_matches.py)和[权数探针](probe_triangle_weighted_join.py) | 检验同一缩放的三个系数。生成真实双六次幂，核验指定权数的完整局部性，并可从共享亏格二点精确恢复原方程 | [局部证明、两个实际权数与复算](../geometry/weighted_local_joins_and_triangle_square_norms.md) |
+| [形式群的左右联筛](formal_denominator_joins.py) | 联合指定分母的下一位单位、5 进深赋值与左侧余数，另在四次平方类的坏支撑作全高度排除 | [分母指标与旧平方类的障碍](../geometry/weighted_local_joins_and_triangle_square_norms.md#扭曲类-2353-的全高度约束) |
 | [有理第三项](audit_rational_third_leg.py)、[最终朝向](certify_rational_third_leg.py)与[椭圆定向分母](construct_steered_reciprocal_seeds.py) | 用 CRT 枚举第三项的既约分数，记录二次、四次范数的配对失败。在线性形式群同余中选椭圆指标，生成真正带分母的双六次幂 | [完整分母窗、精确逆式和大整数导出](../geometry/rational_third_legs_and_formal_denominators.md) |
 | [两个范数的六次类](audit_split_norm_classes.py)、[指定分母格](steer_split_norm_lattices.py)与[覆盖证书](certify_target_norm_cover.py) | 从固定三项的余数分配支撑。高斯因子精确实现二次六次类，再把四次因子的支撑、局部类及分母根送进同一格。输出秩零商和 Eisenstein 联筛 | [判据、带分母正对照、完整局部证书和复算](../geometry/target_norm_classes_and_local_cover.md) |
 | [高斯因子分配](audit_gaussian_sixth_factor_transfer.py)与[单立方格](search_gaussian_projective_cubes.py) | 从同一双立方图分出线性和二次因子，核验支撑素数的六次及十二次幂类。单立方格枚举含分母相消的射影方向，输出完整分母窗 | [全高度证书、带分母对照和复算](../geometry/gaussian_factor_transfer_for_triangle_remainders.md) |

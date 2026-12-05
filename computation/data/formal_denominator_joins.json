@@ -1,0 +1,4403 @@
+{
+  "coefficient_bound": 1600,
+  "prime_limit": 229,
+  "ramified_unit_characters": {
+    "13": 12,
+    "181": 180
+  },
+  "quartic_class_image_mod_31": [
+    1,
+    25,
+    26
+  ],
+  "global_filters": [
+    {
+      "source": "general",
+      "tag": [
+        2173,
+        966,
+        1806
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "general",
+      "tag": [
+        2173,
+        966,
+        1974
+      ],
+      "obstruction": {
+        "p": 181,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "general",
+      "tag": [
+        2173,
+        1806,
+        1974
+      ],
+      "obstruction": {
+        "p": 181,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "general",
+      "tag": [
+        2245,
+        1050,
+        1680
+      ],
+      "obstruction": {
+        "p": 19,
+        "obstruction": "elliptic_coset"
+      }
+    },
+    {
+      "source": "general",
+      "tag": [
+        2245,
+        1050,
+        2016
+      ],
+      "obstruction": {
+        "p": 181,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "general",
+      "tag": [
+        2245,
+        1400,
+        1680
+      ],
+      "obstruction": {
+        "p": 181,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "general",
+      "tag": [
+        2245,
+        1400,
+        2016
+      ],
+      "obstruction": {
+        "p": 181,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "general",
+      "tag": [
+        2245,
+        1680,
+        2016
+      ],
+      "obstruction": {
+        "p": 181,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        27,
+        316
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        85,
+        428
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        197,
+        540
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1247,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2915,
+        2916
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        256,
+        1715
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        643,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        729,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        27,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        540,
+        883
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        2003
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        964
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1345,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        652,
+        995
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        716,
+        999
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        113,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        1399
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1161,
+        1504
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2141,
+        2484
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        1188
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        68,
+        1647
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        628,
+        1087
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4348,
+        4913
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        764,
+        1107
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        211,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        527,
+        1188
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        265,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        439,
+        1276
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        864,
+        1715
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        108,
+        1715
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        351,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        2101
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        1412
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        121,
+        1836
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1873,
+        1900
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        545,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        1485
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1161,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        589,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        212,
+        4459
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1107,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        783,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1021,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        869,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        923,
+        1372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        1612
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1084,
+        3375
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        284,
+        1715
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        3375
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        621,
+        2336
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        857,
+        2916
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        1836
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1952,
+        2295
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        3753
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        1679
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1404,
+        1715
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1715,
+        2916
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        1723
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        2060
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        3988
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1012,
+        1715
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1228,
+        1715
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1809,
+        1964
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        3232
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        20,
+        3773
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        407,
+        4052
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1485,
+        1828
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        992,
+        2707
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1228,
+        4603
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4621,
+        4640
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        928,
+        2845
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        864,
+        2909
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1597,
+        1940
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4444,
+        4817
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        139,
+        4320
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        1917
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        4747
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1715,
+        2012
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        513,
+        2228
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2164,
+        2295
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        3680
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        2476
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1709,
+        2052
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2727,
+        3104
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        2057
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4628,
+        4633
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3537,
+        4352
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        2700
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3044,
+        3773
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        2155
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1917,
+        2260
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1163,
+        3296
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1593,
+        2180
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4397,
+        4864
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        2241
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        736,
+        3773
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2029,
+        2372
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        108,
+        3665
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        2924
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2052,
+        2395
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        2295
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2052,
+        2407
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3029,
+        3488
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3645,
+        4244
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1404,
+        2369
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        2381
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        108,
+        3881
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2164,
+        2507
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        3124
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        172,
+        3601
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1975,
+        2484
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        2479
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        544,
+        4459
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2276,
+        2619
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        2533
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1919,
+        2540
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1715,
+        2524
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        3348
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        675,
+        4448
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        2619
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3923,
+        4652
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        361,
+        3412
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1073,
+        2788
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2484,
+        2827
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        577,
+        3196
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        668,
+        3105
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        641,
+        3132
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        3572
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3773,
+        4192
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3977,
+        4320
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2596,
+        2939
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        2813
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        864,
+        4637
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1188,
+        2903
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        2857
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3169,
+        3348
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2708,
+        3051
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4493,
+        4768
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2740,
+        3091
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3773,
+        4320
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4297,
+        4640
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4320,
+        4663
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        412,
+        3773
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4612,
+        4649
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        864,
+        4967
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        3051
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2699,
+        3132
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        3137
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2133,
+        4384
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        540,
+        3773
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3488,
+        4401
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        3191
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1715,
+        3132
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        463,
+        3996
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1028,
+        3431
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        540,
+        3919
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        3289
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        596,
+        3863
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        839,
+        3620
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        783,
+        3676
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1715,
+        3308
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        3429
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1633,
+        3348
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2524,
+        3307
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        3515
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        436,
+        4459
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3773,
+        3996
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1748,
+        3463
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2980,
+        3537
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        3613
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3429,
+        3772
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3040,
+        4849
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1715,
+        3524
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4324,
+        4459
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        3667
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4577,
+        4684
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1836,
+        3551
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3541,
+        3884
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2921,
+        3596
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2889,
+        3628
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        655,
+        4428
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3653,
+        3996
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3796,
+        4093
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1532,
+        3773
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        428,
+        4887
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4556,
+        4705
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        3947
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2132,
+        3699
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3773,
+        4124
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        3991
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1924,
+        3773
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3004,
+        3773
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2052,
+        3773
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2612,
+        3773
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2484,
+        3773
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1971,
+        3860
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4537,
+        4724
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4147,
+        4428
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2700,
+        3817
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        540,
+        4999
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3996,
+        4339
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        4185
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1795,
+        4036
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        871,
+        4644
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1076,
+        4459
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        4271
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4516,
+        4745
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4108,
+        4451
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        4325
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4100,
+        4459
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1188,
+        4459
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2308,
+        4023
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4220,
+        4563
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        4423
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1715,
+        4252
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1404,
+        4427
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1403,
+        4428
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4459,
+        4748
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2396,
+        4111
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        4509
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4481,
+        4780
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1187,
+        4644
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        836,
+        4995
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        4563
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1060,
+        4833
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4465,
+        4796
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1715,
+        4428
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2273,
+        4244
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4460,
+        4801
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        4649
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1724,
+        4459
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4509,
+        4852
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1836,
+        4459
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1124,
+        4897
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2116,
+        4401
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4621,
+        4964
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        4801
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3773,
+        4516
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1715,
+        4644
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4409,
+        4852
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        4887
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3460,
+        4459
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3773,
+        4556
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3348,
+        4459
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1836,
+        4681
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2700,
+        4459
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4388,
+        4873
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3931,
+        4644
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2812,
+        4459
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4369,
+        4892
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3348,
+        4541
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4459,
+        4972
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2889,
+        4604
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4313,
+        4948
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3229,
+        4660
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2956,
+        4671
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4297,
+        4964
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4292,
+        4969
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4276,
+        4985
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3148,
+        4741
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3707,
+        4868
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3699,
+        4876
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3773,
+        4948
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2916,
+        5659
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4192,
+        5069
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        108,
+        6517
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2852,
+        6625
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4117,
+        10976
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        343,
+        5500
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        10795
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1331,
+        10592
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        10508,
+        10633
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        256,
+        5575
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        307,
+        9568
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2656,
+        6517
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        916,
+        5375
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1372,
+        5125
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        500,
+        6331
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1715,
+        8788
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1724,
+        9261
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        351,
+        10976
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1,
+        9260
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4864,
+        5207
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        6291,
+        6400
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2781,
+        5108
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        9261,
+        9788
+      ],
+      "obstruction": {
+        "p": 31,
+        "obstruction": "full_quartic_squareclass"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1715,
+        6304
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        5324,
+        7889
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        8864,
+        9261
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        729,
+        5188
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        599,
+        11232
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        13,
+        9248
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        743,
+        10976
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        5831,
+        6560
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3625,
+        5636
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        8707,
+        10976
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3569,
+        5692
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        239,
+        9500
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        5,
+        7884
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1429,
+        5888
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3193,
+        6068
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        10625,
+        10976
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        979,
+        10240
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        10976,
+        15889
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        9261,
+        9364
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        9947,
+        9952
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2727,
+        6500
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        211,
+        9472
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        692,
+        8569
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        13,
+        10976
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1081,
+        6912
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2500,
+        6761
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2444,
+        6817
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3375,
+        6572
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        6860,
+        6991
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3359,
+        6588
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3373,
+        5888
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1625,
+        7636
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        6517,
+        6912
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4864,
+        14125
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        6364,
+        15625
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        7884,
+        8237
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        27,
+        17836
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1663,
+        6912
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        12844,
+        15625
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1715,
+        6912
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        67,
+        5764
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3629,
+        7004
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2484,
+        7463
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2036,
+        7911
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        9261,
+        15748
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1504,
+        18179
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3773,
+        7148
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3375,
+        10976
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        729,
+        10976
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        27,
+        10976
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        8532,
+        8875
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        32,
+        10665
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1593,
+        7424
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        751,
+        7268
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        9472,
+        19683
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        473,
+        6304
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        11689,
+        16148
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1280,
+        7981
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        108,
+        5723
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        556,
+        8019
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2528,
+        12221
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        5804,
+        5831
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3139,
+        6912
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1901,
+        8732
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        9157,
+        9500
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        5831,
+        5860
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        9947,
+        15104
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        108,
+        5939
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        109,
+        5940
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        932,
+        10193
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3721,
+        6912
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1184,
+        5643
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        5876,
+        6517
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        6007,
+        10976
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        5536,
+        5831
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1636,
+        9261
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        3328,
+        7101
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        5401,
+        11232
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        7601,
+        10976
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1748,
+        9261
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4509,
+        10240
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        9388,
+        9477
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        10976,
+        10989
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        5284,
+        13581
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        1499,
+        10976
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        527,
+        12164
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        8636,
+        9261
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        6436,
+        18603
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        79,
+        6860
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2916,
+        6517
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2252,
+        9261
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        4045,
+        5216
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        160,
+        9101
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        188,
+        5831
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        864,
+        6517
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        8575,
+        11108
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    },
+    {
+      "source": "triangle",
+      "tag": [
+        2336,
+        10355
+      ],
+      "obstruction": {
+        "p": 13,
+        "obstruction": "quartic_valuation_and_unit"
+      }
+    }
+  ],
+  "results": [
+    {
+      "denominator": 37,
+      "index_candidates": 168,
+      "stage_counts": {},
+      "first_empty_counts": {
+        "empty_at_5": 168
+      },
+      "survivors": [],
+      "preliminary_surviving_indices": 42,
+      "preliminary_pairs": 42
+    },
+    {
+      "denominator": 61,
+      "index_candidates": 28,
+      "stage_counts": {},
+      "first_empty_counts": {
+        "empty_at_5": 28
+      },
+      "survivors": [],
+      "preliminary_surviving_indices": 10,
+      "preliminary_pairs": 12
+    },
+    {
+      "denominator": 73,
+      "index_candidates": 18,
+      "stage_counts": {},
+      "first_empty_counts": {
+        "empty_at_5": 18
+      },
+      "survivors": [],
+      "preliminary_surviving_indices": 4,
+      "preliminary_pairs": 4
+    },
+    {
+      "denominator": 97,
+      "index_candidates": 24,
+      "stage_counts": {},
+      "first_empty_counts": {
+        "empty_at_5": 24
+      },
+      "survivors": [],
+      "preliminary_surviving_indices": 8,
+      "preliminary_pairs": 8
+    }
+  ],
+  "constructed_five_adic_seed": {
+    "indices": [
+      331,
+      370
+    ],
+    "denominator": 37,
+    "quartic_valuation": 6,
+    "numerator_digits": [
+      133756,
+      133756
+    ],
+    "sum_digits": 802525,
+    "numerator_hashes": [
+      "238f2ead923acbd92eb43cb1e06b3e665342af5accbe7f37416b5555a55e8e23",
+      "6f87809fcec5613b2aa58d78650989dad918ed9235017d07c9899f1e9c263571"
+    ],
+    "sum_hash": "daa8bfce61c495057345c2232cff8ac848b0fbb168f008f3cdb827d689fcc263",
+    "signature_at_5": [
+      2,
+      4
+    ],
+    "signature_at_denominator": [
+      0,
+      36
+    ],
+    "index_branch": [
+      15,
+      17,
+      1,
+      -4
+    ],
+    "next_odd_valuation_prime_through_20000": null
+  }
+}
