@@ -4,6 +4,7 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [两个范数的六次类](audit_split_norm_classes.py)、[指定分母格](steer_split_norm_lattices.py)与[覆盖证书](certify_target_norm_cover.py) | 从固定三项的余数分配支撑。高斯因子精确实现二次六次类，再把四次因子的支撑、局部类及分母根送进同一格。输出秩零商和 Eisenstein 联筛 | [判据、带分母正对照、完整局部证书和复算](../geometry/target_norm_classes_and_local_cover.md) |
 | [高斯因子分配](audit_gaussian_sixth_factor_transfer.py)与[单立方格](search_gaussian_projective_cubes.py) | 从同一双立方图分出线性和二次因子，核验支撑素数的六次及十二次幂类。单立方格枚举含分母相消的射影方向，输出完整分母窗 | [全高度证书、带分母对照和复算](../geometry/gaussian_factor_transfer_for_triangle_remainders.md) |
 | [勾股 CRT 参数](construct_triangle_crt_pool.py)、[筛后生成](construct_screened_triangle_remainders.py)与[双分母种子](construct_split_denominator_sixths.py) | 前置 2、3、7 的赋值限制。保存第一级和第二级高斯筛之间的实际恒等式。将两个分母素因子分配给不同范数因子并生成真实双六次幂，用精确六次类接回原方程 | [输入边界、种子库和命令](../geometry/gaussian_factor_transfer_for_triangle_remainders.md#复算) |
 | [二三下降联筛](audit_geometric_combined_descent.py)、[勾股高斯图](search_triangle_gaussian_single_square.py)和[筛后生成](construct_screened_triangle_remainders.py) | 在同一六次点约束直接商和乘积商，有限域读出立方类。对高斯因子分配使用支撑特征及含共同因子的赋值，全高度排除后再枚举合法分母 | [29 组证书、31 例障碍与两个新种子](../geometry/attachment_joint_descent_and_triangle_seeds.md) |

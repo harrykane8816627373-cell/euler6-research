@@ -1,0 +1,8063 @@
+{
+  "prime_limit": 229,
+  "search_cap": 120,
+  "lattice_cap": 128,
+  "index_bound": 3,
+  "p_values": [
+    5,
+    17
+  ],
+  "q_values": [
+    13,
+    37,
+    61
+  ],
+  "counts": {
+    "Euler_closed_allocations": 635,
+    "allocations_with_anchors": 1,
+    "anchors": 69,
+    "full_local_survivors": 0,
+    "hits": 0,
+    "incoming_allocations": 690,
+    "incoming_targets": 639,
+    "lattices": 9216,
+    "newly_closed_targets": 638,
+    "primitive_partial_seeds": 72282,
+    "searched_templates": 6,
+    "surviving_anchors": 1
+  },
+  "rows": [
+    {
+      "tag": [
+        85,
+        428,
+        23
+      ],
+      "L": "3247946057633570834186",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        85,
+        428,
+        197
+      ],
+      "L": "3247945999181990560946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        85,
+        428,
+        199
+      ],
+      "L": "3247945995529878271274",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        85,
+        428,
+        359
+      ],
+      "L": "3247943916880077248234",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1247,
+        1372,
+        229
+      ],
+      "L": "518628055554796088876186",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1247,
+        1372,
+        257
+      ],
+      "L": "518628055410875098162658",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1247,
+        1372,
+        293
+      ],
+      "L": "518628055066300414463258",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2915,
+        2916,
+        331
+      ],
+      "L": "2129160572158377851930594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        256,
+        1715,
+        79
+      ],
+      "L": "7691576863163263225489154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        256,
+        1715,
+        101
+      ],
+      "L": "7691576863162444792794074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        256,
+        1715,
+        143
+      ],
+      "L": "7691576863154955326365826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        256,
+        1715,
+        169
+      ],
+      "L": "7691576863140208227822194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        256,
+        1715,
+        299
+      ],
+      "L": "7691576862448965351596474",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        729,
+        1372,
+        19
+      ],
+      "L": "31901188795957539461905994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        729,
+        1372,
+        31
+      ],
+      "L": "31901188795957538621448194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        729,
+        1372,
+        227
+      ],
+      "L": "31901188795820717758242986",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        27,
+        1372,
+        191
+      ],
+      "L": "37666391440671640175008034",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2003,
+        109
+      ],
+      "L": "166502227763853851103984962",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2003,
+        263
+      ],
+      "L": "377719664896870525466",
+      "Q": "440809",
+      "anchors": [
+        {
+          "anchor": [
+            "8868447479",
+            "17293649245"
+          ],
+          "obstruction": {
+            "prime": 188859832448435262733,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1372,
+        2003,
+        263
+      ],
+      "L": "166502227763524599460141994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        964,
+        79
+      ],
+      "L": "172587731874982080658098554",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        964,
+        181
+      ],
+      "L": "2",
+      "Q": "86293865937473580958613497",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "1"
+          ],
+          "obstruction": {
+            "prime": 54034981801799361902701,
+            "type": "quartic_support_sixth",
+            "values": [
+              25225259986712470006418,
+              21640798158338048116553,
+              28809721815086891896283,
+              32394183643461313786148
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        343,
+        964,
+        181
+      ],
+      "L": "172587731874947161917226994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        964,
+        319
+      ],
+      "L": "172587731873928557948179994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1345,
+        1372,
+        37
+      ],
+      "L": "545920538700895147438017266",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1345,
+        1372,
+        211
+      ],
+      "L": "545920538700806904064110914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1345,
+        1372,
+        251
+      ],
+      "L": "545920538700645091096554674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1345,
+        1372,
+        311
+      ],
+      "L": "724943357183254394",
+      "Q": "753052681",
+      "anchors": [
+        {
+          "anchor": [
+            "159416963",
+            "836378855"
+          ],
+          "obstruction": {
+            "prime": 733,
+            "type": "quartic_support_sixth",
+            "values": [
+              552,
+              181,
+              184,
+              549
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1345,
+        1372,
+        311
+      ],
+      "L": "545920538699990329706730314",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        652,
+        995,
+        247
+      ],
+      "L": "588023058962098104703651946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        1399,
+        1
+      ],
+      "L": "664658109555925845665613674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        1399,
+        307
+      ],
+      "L": "664658109555088643673893426",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1161,
+        1504,
+        107
+      ],
+      "L": "1134090086039781692968594226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1161,
+        1504,
+        151
+      ],
+      "L": "1134090086039771339787357674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1161,
+        1504,
+        251
+      ],
+      "L": "1134090086039533134791757074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1161,
+        1504,
+        317
+      ],
+      "L": "1134090086038768451845715906",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1161,
+        1504,
+        341
+      ],
+      "L": "1134090086038210926790330034",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2141,
+        2484,
+        53
+      ],
+      "L": "1151767551368539980346655738",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2141,
+        2484,
+        197
+      ],
+      "L": "1151767551368481550782707738",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2141,
+        2484,
+        205
+      ],
+      "L": "1151767551368465782132251242",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2141,
+        2484,
+        209
+      ],
+      "L": "1151767551368456657863026626",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2141,
+        2484,
+        215
+      ],
+      "L": "1151767551368441231213376242",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2141,
+        2484,
+        317
+      ],
+      "L": "1151767551367525260657786698",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        1188,
+        257
+      ],
+      "L": "1420304354703726547170090026",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        68,
+        1647,
+        23
+      ],
+      "L": "1484693464639163142443900186",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        68,
+        1647,
+        113
+      ],
+      "L": "1484693464639161060640183466",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        68,
+        1647,
+        317
+      ],
+      "L": "1484693464638148400738705906",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4348,
+        4913,
+        323
+      ],
+      "L": "2096407505615298385149534386",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4348,
+        4913,
+        341
+      ],
+      "L": "2096407505614861691439721634",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        764,
+        1107,
+        13
+      ],
+      "L": "2107900127631097943487636266",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        764,
+        1107,
+        101
+      ],
+      "L": "2107900127631096881972312474",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        764,
+        1107,
+        169
+      ],
+      "L": "2107900127631074645407340594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        211,
+        1372,
+        173
+      ],
+      "L": "2297764490066714448094200986",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        211,
+        1372,
+        209
+      ],
+      "L": "2297764490066657912199542834",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        211,
+        1372,
+        341
+      ],
+      "L": "2297764490065168989938917034",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        265,
+        1372,
+        89
+      ],
+      "L": "3618333960369418222553705114",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        265,
+        1372,
+        113
+      ],
+      "L": "3618333960369416637583243466",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        265,
+        1372,
+        197
+      ],
+      "L": "3618333960369360267806686946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        265,
+        1372,
+        311
+      ],
+      "L": "3618333960368513899237982714",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        265,
+        1372,
+        319
+      ],
+      "L": "3618333960368364953737621994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        108,
+        1715,
+        149
+      ],
+      "L": "5612554849630445107705121474",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        108,
+        1715,
+        187
+      ],
+      "L": "5612554849630413289055832866",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        108,
+        1715,
+        311
+      ],
+      "L": "5612554849629551229934694714",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        351,
+        1372,
+        137
+      ],
+      "L": "5386672209587215650602",
+      "Q": "1171633",
+      "anchors": [
+        {
+          "anchor": [
+            "315456989",
+            "73393274191"
+          ],
+          "obstruction": {
+            "prime": 1171633,
+            "type": "quartic_support_sixth",
+            "values": [
+              517271,
+              654362,
+              562968,
+              608665
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        351,
+        1372,
+        137
+      ],
+      "L": "6311202920935298234361773066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        351,
+        1372,
+        191
+      ],
+      "L": "6311202920935256294991751034",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        351,
+        1372,
+        209
+      ],
+      "L": "6311202920935221501570033434",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2101,
+        59
+      ],
+      "L": "6332760549193288051266192434",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2101,
+        73
+      ],
+      "L": "6332760549193287942112499786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        1412,
+        71
+      ],
+      "L": "8046202233940938963012883754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        1412,
+        239
+      ],
+      "L": "8046202233940752716220785114",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1873,
+        1900,
+        97
+      ],
+      "L": "2",
+      "Q": "7278989821051145473026068473",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "1"
+          ],
+          "obstruction": {
+            "prime": 23,
+            "type": "empty_direction_set"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1873,
+        1900,
+        97
+      ],
+      "L": "610218369539434587167378",
+      "Q": "23857",
+      "anchors": [
+        {
+          "anchor": [
+            "337323374587",
+            "704578817803"
+          ],
+          "obstruction": {
+            "prime": 23857,
+            "type": "quartic_support_sixth",
+            "values": [
+              11800,
+              12057,
+              19838,
+              4019
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1873,
+        1900,
+        97
+      ],
+      "L": "47714",
+      "Q": "305109184769717293583689",
+      "anchors": [
+        {
+          "anchor": [
+            "25",
+            "217"
+          ],
+          "obstruction": {
+            "prime": 23857,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1873,
+        1900,
+        97
+      ],
+      "L": "14557979642102290946052136946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1873,
+        1900,
+        191
+      ],
+      "L": "2",
+      "Q": "7278989821051121613898934617",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "1"
+          ],
+          "obstruction": {
+            "prime": 192949,
+            "type": "quartic_support_sixth",
+            "values": [
+              123317,
+              69632,
+              105422,
+              87527
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1873,
+        1900,
+        191
+      ],
+      "L": "14557979642102243227797869234",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1873,
+        1900,
+        193
+      ],
+      "L": "2",
+      "Q": "7278989821051120048241796313",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "1"
+          ],
+          "obstruction": {
+            "prime": 6121602712837,
+            "type": "quartic_support_sixth",
+            "values": [
+              5756399612778,
+              365203100059,
+              5025993412660,
+              1095609300177
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1873,
+        1900,
+        193
+      ],
+      "L": "14557979642102240096483592626",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1873,
+        1900,
+        353
+      ],
+      "L": "14557979642100356924878543346",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        545,
+        1372,
+        47
+      ],
+      "L": "14592155728699172112611704346",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        545,
+        1372,
+        107
+      ],
+      "L": "14592155728699170622660567826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        545,
+        1372,
+        199
+      ],
+      "L": "14592155728699110019550320874",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        545,
+        1372,
+        209
+      ],
+      "L": "14592155728699088778742929434",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        545,
+        1372,
+        349
+      ],
+      "L": "3314",
+      "Q": "4403185192727026296515641",
+      "anchors": [
+        {
+          "anchor": [
+            "17",
+            "55"
+          ],
+          "obstruction": {
+            "prime": 627164980537213,
+            "type": "quartic_support_sixth",
+            "values": [
+              450411967357512,
+              96905940998110,
+              176753013179701,
+              530259039539103
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        545,
+        1372,
+        349
+      ],
+      "L": "14592155728697365146652834274",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1161,
+        1372,
+        71
+      ],
+      "L": "16534098300079166892073336154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1161,
+        1372,
+        73
+      ],
+      "L": "16534098300079166868839393786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1161,
+        1372,
+        107
+      ],
+      "L": "16534098300079165519443268226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1161,
+        1372,
+        293
+      ],
+      "L": "16534098300078534308682405026",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1161,
+        1372,
+        337
+      ],
+      "L": "16534098300077702216551421066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1161,
+        1372,
+        349
+      ],
+      "L": "16534098300077360043435534674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        923,
+        1372,
+        11
+      ],
+      "L": "27832463279206157578682165114",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        923,
+        1372,
+        83
+      ],
+      "L": "27832463279206157251743563306",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        923,
+        1372,
+        107
+      ],
+      "L": "27832463279206156077953584826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        923,
+        1372,
+        197
+      ],
+      "L": "27832463279206099126955627546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        923,
+        1372,
+        319
+      ],
+      "L": "27832463279205103812886562594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        284,
+        1715,
+        61
+      ],
+      "L": "38753417256394018055962116314",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3375,
+        257
+      ],
+      "L": "47781567674053689613183708034",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        621,
+        2336,
+        167
+      ],
+      "L": "63105650452307698836287992706",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        621,
+        2336,
+        227
+      ],
+      "L": "63105650452307583706498880186",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        857,
+        2916,
+        31
+      ],
+      "L": "96447357918249547572882664994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        857,
+        2916,
+        167
+      ],
+      "L": "96447357918249525881808572306",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        857,
+        2916,
+        227
+      ],
+      "L": "96447357918249410752019459786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        857,
+        2916,
+        229
+      ],
+      "L": "96447357918249403357953366554",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        857,
+        2916,
+        289
+      ],
+      "L": "96447357918248964951532938914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        1679,
+        229
+      ],
+      "L": "224965183226639430546448564754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        2916,
+        139
+      ],
+      "L": "303860232516054415827402870914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        2916,
+        317
+      ],
+      "L": "22427726821154",
+      "Q": "13548418657812889",
+      "anchors": [
+        {
+          "anchor": [
+            "955423",
+            "4638415"
+          ],
+          "obstruction": {
+            "prime": 11213863410577,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1715,
+        2916,
+        317
+      ],
+      "L": "303860232516053408298099053906",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        1723,
+        53
+      ],
+      "L": "339299018236672716588430559546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        2060,
+        53
+      ],
+      "L": "353409388164616147248142747946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        2060,
+        263
+      ],
+      "L": "353409388164615816341563155266",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        3988,
+        19
+      ],
+      "L": "358963408434362882584719624194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        3988,
+        37
+      ],
+      "L": "358963408434362882582200943666",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        3988,
+        157
+      ],
+      "L": "358963408434362867608694838626",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        3988,
+        299
+      ],
+      "L": "358963408434362168043805321874",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1012,
+        1715,
+        43
+      ],
+      "L": "2",
+      "Q": "190279903223455791459544657513",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "1"
+          ],
+          "obstruction": {
+            "prime": 38833,
+            "type": "quartic_support_sixth",
+            "values": [
+              5659,
+              16977,
+              33174,
+              21856
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1012,
+        1715,
+        43
+      ],
+      "L": "50776722597709360077554",
+      "Q": "7494769",
+      "anchors": [
+        {
+          "anchor": [
+            "60716189177",
+            "217002919265"
+          ],
+          "obstruction": {
+            "prime": 193,
+            "type": "quartic_support_sixth",
+            "values": [
+              2,
+              191,
+              6,
+              187
+            ]
+          }
+        },
+        {
+          "anchor": [
+            "82377707075",
+            "209739447827"
+          ],
+          "obstruction": {
+            "prime": 193,
+            "type": "quartic_support_sixth",
+            "values": [
+              25,
+              168,
+              75,
+              118
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1012,
+        1715,
+        43
+      ],
+      "L": "14989538",
+      "Q": "25388361298854680038777",
+      "anchors": [
+        {
+          "anchor": [
+            "1117",
+            "3707"
+          ],
+          "obstruction": {
+            "prime": 193,
+            "type": "quadratic_support_unit"
+          }
+        },
+        {
+          "anchor": [
+            "2677",
+            "2797"
+          ],
+          "obstruction": {
+            "prime": 193,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1012,
+        1715,
+        43
+      ],
+      "L": "380559806446911582919089315026",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1012,
+        1715,
+        73
+      ],
+      "L": "316869114443723216298148586",
+      "Q": "1201",
+      "anchors": [
+        {
+          "anchor": [
+            "10754967880169",
+            "14184490838245"
+          ],
+          "obstruction": {
+            "prime": 158434557221861608149074293,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1012,
+        1715,
+        73
+      ],
+      "L": "380559806446911582774076451786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1012,
+        1715,
+        157
+      ],
+      "L": "380559806446911567949338846626",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1012,
+        1715,
+        271
+      ],
+      "L": "380559806446911186815466572954",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1012,
+        1715,
+        293
+      ],
+      "L": "380559806446910950213919463026",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1012,
+        1715,
+        331
+      ],
+      "L": "380559806446910267797597352594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1228,
+        1715,
+        19
+      ],
+      "L": "394288896147251064638832492194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1228,
+        1715,
+        47
+      ],
+      "L": "394288896147251064628100322746",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1228,
+        1715,
+        71
+      ],
+      "L": "74",
+      "Q": "5328228326314203574469989921",
+      "anchors": [
+        {
+          "anchor": [
+            "5",
+            "7"
+          ],
+          "obstruction": {
+            "prime": 241,
+            "type": "quartic_support_sixth",
+            "values": [
+              191,
+              50,
+              144,
+              97
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1228,
+        1715,
+        71
+      ],
+      "L": "394288896147251064510779254154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1228,
+        1715,
+        127
+      ],
+      "L": "394288896147251060443006623386",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1228,
+        1715,
+        143
+      ],
+      "L": "394288896147251056087892959226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        407,
+        4052,
+        89
+      ],
+      "L": "592587851088878645141414399114",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        407,
+        4052,
+        251
+      ],
+      "L": "592587851088878395579488501074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1485,
+        1828,
+        269
+      ],
+      "L": "640041786428828654353766559194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1228,
+        4603,
+        31
+      ],
+      "L": "891786446371556619995944743122",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1228,
+        4603,
+        83
+      ],
+      "L": "891786446371556619669891873434",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1228,
+        4603,
+        145
+      ],
+      "L": "891786446371556610702717856178",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1228,
+        4603,
+        185
+      ],
+      "L": "891786446371556579907357106178",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1228,
+        4603,
+        227
+      ],
+      "L": "891786446371556483175081537914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1228,
+        4603,
+        229
+      ],
+      "L": "891786446371556475781015444682",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1228,
+        4603,
+        235
+      ],
+      "L": "891786446371556451571592731178",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1228,
+        4603,
+        247
+      ],
+      "L": "891786446371556392915350423074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4621,
+        4640,
+        11
+      ],
+      "L": "894152509163052983075224567514",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4621,
+        4640,
+        163
+      ],
+      "L": "894152509163052964319856761066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4621,
+        4640,
+        311
+      ],
+      "L": "894152509163052078254929325714",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        2909,
+        1
+      ],
+      "L": "1089393060934137358266618513674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        2909,
+        31
+      ],
+      "L": "19344933708192698",
+      "Q": "56314127376553",
+      "anchors": [
+        {
+          "anchor": [
+            "56932787",
+            "126899927"
+          ],
+          "obstruction": {
+            "prime": 6397,
+            "type": "quadratic_support_unit"
+          }
+        },
+        {
+          "anchor": [
+            "67918427",
+            "121375537"
+          ],
+          "obstruction": {
+            "prime": 6397,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        864,
+        2909,
+        31
+      ],
+      "L": "1089393060934137358265731009994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        2909,
+        37
+      ],
+      "L": "1089393060934137358264052787266",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        2909,
+        67
+      ],
+      "L": "1089393060934137358176160131506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        2909,
+        247
+      ],
+      "L": "1089393060934137131185136689946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        2909,
+        289
+      ],
+      "L": "1089393060934136775644381283914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        1917,
+        41
+      ],
+      "L": "1500659519581749280251647322434",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        1917,
+        79
+      ],
+      "L": "1500659519581749280013309971154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4747,
+        163
+      ],
+      "L": "1508980535485569298046692827794",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4747,
+        247
+      ],
+      "L": "1508980535485569089720580582074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        2012,
+        43
+      ],
+      "L": "1558035425673680036858349690026",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        2012,
+        191
+      ],
+      "L": "1558035425673679988313444780434",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        2012,
+        233
+      ],
+      "L": "1558035425673679876858944513506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        2012,
+        269
+      ],
+      "L": "1558035425673679657974202671194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        2012,
+        307
+      ],
+      "L": "1558035425673679199662679332826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        2012,
+        347
+      ],
+      "L": "1633292048925434",
+      "Q": "953923351735369",
+      "anchors": [
+        {
+          "anchor": [
+            "3316403",
+            "40277705"
+          ],
+          "obstruction": {
+            "prime": 11,
+            "type": "empty_direction_set"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1715,
+        2012,
+        347
+      ],
+      "L": "1558035425673678291135581475146",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2164,
+        2295,
+        43
+      ],
+      "L": "1821470732716952442899133426026",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2164,
+        2295,
+        353
+      ],
+      "L": "1821470732716950508051309190546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        3680,
+        101
+      ],
+      "L": "1830233077320601538879902394474",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        3680,
+        167
+      ],
+      "L": "1830233077320601518249460948706",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        3680,
+        313
+      ],
+      "L": "1830233077320600599642312040866",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1709,
+        2052,
+        53
+      ],
+      "L": "2275448524741342999357254671546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1709,
+        2052,
+        169
+      ],
+      "L": "2275448524741342976081333910194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1709,
+        2052,
+        283
+      ],
+      "L": "2275448524741342485668717287706",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4628,
+        4633,
+        97
+      ],
+      "L": "3963002810834720898541151067746",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        2700,
+        101
+      ],
+      "L": "5292795732916788847125506851274",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        2700,
+        167
+      ],
+      "L": "5292795732916788826495065405506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        2700,
+        211
+      ],
+      "L": "5292795732916788759941087369114",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        2700,
+        253
+      ],
+      "L": "5292795732916788585932419449146",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        2700,
+        257
+      ],
+      "L": "5292795732916788560050219486226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        2700,
+        347
+      ],
+      "L": "5292795732916787102457937423946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3044,
+        3773,
+        73
+      ],
+      "L": "5395757184063624798456561413786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3044,
+        3773,
+        193
+      ],
+      "L": "5395757184063624746925355090826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2155,
+        113
+      ],
+      "L": "6208279953616632884805701036066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2155,
+        253
+      ],
+      "L": "6208279953616632624633045235946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1593,
+        2180,
+        163
+      ],
+      "L": "6872911476985338451886906273666",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        108,
+        3665,
+        97
+      ],
+      "L": "11149930220388400300529031660146",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        108,
+        3665,
+        317
+      ],
+      "L": "11149930220388399286620150434906",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        2924,
+        169
+      ],
+      "L": "11745809233073688251273844469394",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        2924,
+        271
+      ],
+      "L": "11745809233073687878461985486754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        2924,
+        281
+      ],
+      "L": "11745809233073687782262766174194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        2924,
+        313
+      ],
+      "L": "11745809233073687334272819087666",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2052,
+        2395,
+        23
+      ],
+      "L": "12154422321331378207796912606786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2052,
+        2395,
+        47
+      ],
+      "L": "12154422321331378207786281427346",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2052,
+        2395,
+        131
+      ],
+      "L": "12154422321331378202743147498394",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2052,
+        2395,
+        137
+      ],
+      "L": "12154422321331378201185204392066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2052,
+        2395,
+        139
+      ],
+      "L": "12154422321331378200584511229514",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2052,
+        2395,
+        197
+      ],
+      "L": "12154422321331378149345332333546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2052,
+        2407,
+        265
+      ],
+      "L": "1850",
+      "Q": "7229867430809572684046916313",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "43"
+          ],
+          "obstruction": {
+            "prime": 37,
+            "type": "quadratic_support_unit"
+          }
+        },
+        {
+          "anchor": [
+            "13",
+            "41"
+          ],
+          "obstruction": {
+            "prime": 37,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        2052,
+        2407,
+        269
+      ],
+      "L": "13375254746997709432914469437794",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2052,
+        2407,
+        341
+      ],
+      "L": "13375254746997708239538029203634",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3645,
+        4244,
+        79
+      ],
+      "L": "15697205255974346368371274501154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3645,
+        4244,
+        227
+      ],
+      "L": "15697205255974346231792611247786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1404,
+        2369,
+        73
+      ],
+      "L": "18437556826281705273178600071386",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1404,
+        2369,
+        89
+      ],
+      "L": "18437556826281705272832953006714",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2164,
+        2507,
+        61
+      ],
+      "L": "19868596363945108428894490229714",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        172,
+        3601,
+        53
+      ],
+      "L": "23712049350122286386617300229546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        172,
+        3601,
+        113
+      ],
+      "L": "23712049350122286384557512838066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        172,
+        3601,
+        179
+      ],
+      "L": "156711338647322",
+      "Q": "151310361807872257",
+      "anchors": [
+        {
+          "anchor": [
+            "4643149",
+            "11625511"
+          ],
+          "obstruction": {
+            "prime": 939506633269,
+            "type": "quartic_support_sixth",
+            "values": [
+              191886828305,
+              747619804964,
+              575660484915,
+              363846148354
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        172,
+        3601,
+        179
+      ],
+      "L": "23712049350122286353745351145754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        172,
+        3601,
+        221
+      ],
+      "L": "23712049350122286270132029303354",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        172,
+        3601,
+        251
+      ],
+      "L": "23712049350122286136580557401674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        544,
+        4459,
+        23
+      ],
+      "L": "31396815933470751209727453125186",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        544,
+        4459,
+        79
+      ],
+      "L": "31396815933470751209484513705554",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2276,
+        2619,
+        113
+      ],
+      "L": "31739478792351824881412951746466",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2533,
+        61
+      ],
+      "L": "37373777220224674674966529866314",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2533,
+        163
+      ],
+      "L": "37373777220224674656262680662666",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2533,
+        239
+      ],
+      "L": "37373777220224674488643157858114",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2533,
+        311
+      ],
+      "L": "37373777220224673770197753227314",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1919,
+        2540,
+        79
+      ],
+      "L": "29876738264104382584188531266",
+      "Q": "1369",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1919,
+        2540,
+        79
+      ],
+      "L": "40901254683558899757754099303154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1919,
+        2540,
+        103
+      ],
+      "L": "40901254683558899756803134462146",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1919,
+        2540,
+        167
+      ],
+      "L": "40901254683558899736305225162306",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1919,
+        2540,
+        227
+      ],
+      "L": "40901254683558899621175436049786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1919,
+        2540,
+        353
+      ],
+      "L": "40901254683558897823143041160146",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2619,
+        41
+      ],
+      "L": "53424132760875990563135664278834",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2619,
+        131
+      ],
+      "L": "53424132760875990558086501238794",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2619,
+        151
+      ],
+      "L": "53424132760875990551286502794674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2619,
+        197
+      ],
+      "L": "53424132760875990504688686073946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3923,
+        4652,
+        109
+      ],
+      "L": "53521585704502267058429812681034",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3923,
+        4652,
+        149
+      ],
+      "L": "53521585704502267049164386205274",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3923,
+        4652,
+        173
+      ],
+      "L": "53521585704502267033298159459786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3923,
+        4652,
+        211
+      ],
+      "L": "53521585704502266971860973159114",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        361,
+        3412,
+        1
+      ],
+      "L": "60908973581508181306804686360674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        361,
+        3412,
+        31
+      ],
+      "L": "60908973581508181306803798856994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        361,
+        3412,
+        211
+      ],
+      "L": "60908973581508181218558746727914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        361,
+        3412,
+        277
+      ],
+      "L": "60908973581508180855075018392186",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1073,
+        2788,
+        19
+      ],
+      "L": "68319398308138818220905511920194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1073,
+        2788,
+        71
+      ],
+      "L": "375158576906",
+      "Q": "182108053803757165009",
+      "anchors": [
+        {
+          "anchor": [
+            "80725",
+            "607159"
+          ],
+          "obstruction": {
+            "prime": 13,
+            "type": "empty_direction_set"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1073,
+        2788,
+        71
+      ],
+      "L": "68319398308138818220777458682154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1073,
+        2788,
+        163
+      ],
+      "L": "15237314",
+      "Q": "4483690387173147327813169",
+      "anchors": [
+        {
+          "anchor": [
+            "1975",
+            "3367"
+          ],
+          "obstruction": {
+            "prime": 7618657,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1073,
+        2788,
+        163
+      ],
+      "L": "68319398308138818202150189388066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2484,
+        2827,
+        73
+      ],
+      "L": "71753265902409284782549942239386",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2484,
+        2827,
+        131
+      ],
+      "L": "71753265902409284777647363321394",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        668,
+        3105,
+        47
+      ],
+      "L": "80908060236392447482980572332346",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        668,
+        3105,
+        71
+      ],
+      "L": "80908060236392447482863251263754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        641,
+        3132,
+        17
+      ],
+      "L": "81300618183637459470862199250506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        641,
+        3132,
+        271
+      ],
+      "L": "81300618183637459074752279282954",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        641,
+        3132,
+        337
+      ],
+      "L": "81300618183637458006058601189066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3977,
+        4320,
+        79
+      ],
+      "L": "97078299385449407004146785344554",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2596,
+        2939,
+        107
+      ],
+      "L": "108456906426466929039322052080826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2596,
+        2939,
+        113
+      ],
+      "L": "108456906426466929038740830680066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2596,
+        2939,
+        251
+      ],
+      "L": "108456906426466928790763875243674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        4637,
+        67
+      ],
+      "L": "116911277011940282572033561145906",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        4637,
+        223
+      ],
+      "L": "116911277011940282449145523280586",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        4637,
+        257
+      ],
+      "L": "116911277011940282283987212012426",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2857,
+        227
+      ],
+      "L": "133668146617806176882217829175186",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        2857,
+        277
+      ],
+      "L": "133668146617806176567309911915586",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4493,
+        4768,
+        269
+      ],
+      "L": "93985706702868039480547145858",
+      "Q": "1993",
+      "anchors": [
+        {
+          "anchor": [
+            "96353371153267",
+            "291035624228837"
+          ],
+          "obstruction": {
+            "prime": 1993,
+            "type": "quartic_support_sixth",
+            "values": [
+              578,
+              1734,
+              1415,
+              259
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        4493,
+        4768,
+        269
+      ],
+      "L": "187313513458816002684730461694994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4493,
+        4768,
+        299
+      ],
+      "L": "187313513458816002349079968728674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2740,
+        3091,
+        247
+      ],
+      "L": "191222403409532854084915882027946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2740,
+        3091,
+        251
+      ],
+      "L": "191222403409532854061938456662674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2740,
+        3091,
+        257
+      ],
+      "L": "191222403409532854023860556336026",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3773,
+        4320,
+        233
+      ],
+      "L": "192476399074090134705283925385506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4297,
+        4640,
+        209
+      ],
+      "L": "204093648991522159673186485989434",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4297,
+        4640,
+        349
+      ],
+      "L": "204093648991522157949554395894274",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4612,
+        4649,
+        227
+      ],
+      "L": "217014033810761970177975164825186",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4612,
+        4649,
+        271
+      ],
+      "L": "217014033810761969918686971428954",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4612,
+        4649,
+        299
+      ],
+      "L": "217014033810761969600255954185874",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        4967,
+        13
+      ],
+      "L": "232637124184934474105872683252266",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        4967,
+        67
+      ],
+      "L": "232637124184934474105782229696906",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        4967,
+        317
+      ],
+      "L": "232637124184934473091130834848906",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3051,
+        251
+      ],
+      "L": "264575752467269858667242510943674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2699,
+        3132,
+        199
+      ],
+      "L": "290994864540928237274367972303074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2699,
+        3132,
+        311
+      ],
+      "L": "290994864540928236431651515888514",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3137,
+        113
+      ],
+      "L": "352501946868218207165054494141466",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3137,
+        283
+      ],
+      "L": "352501946868218206653425744149106",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3137,
+        299
+      ],
+      "L": "352501946868218206452595484545874",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        540,
+        3773,
+        167
+      ],
+      "L": "372371595275137562410343970328706",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        540,
+        3773,
+        211
+      ],
+      "L": "372371595275137562343789992292314",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        540,
+        3773,
+        337
+      ],
+      "L": "372371595275137560967232309726066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3488,
+        4401,
+        131
+      ],
+      "L": "415270271937760833342435563128394",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3488,
+        4401,
+        271
+      ],
+      "L": "415270271937760832951379532167554",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3488,
+        4401,
+        331
+      ],
+      "L": "415270271937760832032361662947194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        3132,
+        193
+      ],
+      "L": "483735076970353461852507662773826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        3132,
+        349
+      ],
+      "L": "483735076970353460097213465237674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        463,
+        3996,
+        247
+      ],
+      "L": "486346419748812984939932387095946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        596,
+        3863,
+        83
+      ],
+      "L": "574027649342045220596157178067306",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        596,
+        3863,
+        277
+      ],
+      "L": "574027649342045220144754450472186",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        783,
+        3676,
+        47
+      ],
+      "L": "601414986245449101749952399556346",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        783,
+        3676,
+        163
+      ],
+      "L": "601414986245449101731207809193666",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        783,
+        3676,
+        293
+      ],
+      "L": "601414986245449101117251687556626",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3429,
+        113
+      ],
+      "L": "878044437582944621140813980939266",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3429,
+        199
+      ],
+      "L": "878044437582944621080792092093074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3429,
+        317
+      ],
+      "L": "878044437582944620128154079461706",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3515,
+        121
+      ],
+      "L": "1130440033302863038195518085814354",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3515,
+        263
+      ],
+      "L": "1130440033302863037867727770237266",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        3463,
+        37
+      ],
+      "L": "1448751747776011684131226028564666",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        3463,
+        47
+      ],
+      "L": "1448751747776011684131217815075746",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        3463,
+        71
+      ],
+      "L": "1448751747776011684131100494007154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        3463,
+        191
+      ],
+      "L": "1448751747776011684082677368018434",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        3463,
+        271
+      ],
+      "L": "1448751747776011683735118650185954",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2980,
+        3537,
+        187
+      ],
+      "L": "1464356365238747867938751998552466",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2980,
+        3537,
+        229
+      ],
+      "L": "1464356365238747867837297357625554",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2980,
+        3537,
+        277
+      ],
+      "L": "1464356365238747867529783506459186",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2980,
+        3537,
+        281
+      ],
+      "L": "1464356365238747867489204011009994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2980,
+        3537,
+        353
+      ],
+      "L": "1464356365238747866046659028829146",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3613,
+        271
+      ],
+      "L": "1495619763197694362662349546183954",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3429,
+        3772,
+        59
+      ],
+      "L": "1506667456660569527744113097468234",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3429,
+        3772,
+        353
+      ],
+      "L": "1506667456660569525809301132403346",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4324,
+        4459,
+        31
+      ],
+      "L": "1700598711574643802718510106944994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4324,
+        4459,
+        83
+      ],
+      "L": "1700598711574643802718184054075306",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4324,
+        4459,
+        103
+      ],
+      "L": "1700598711574643802717316942152146",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4324,
+        4459,
+        181
+      ],
+      "L": "1700598711574643802683349166121594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4324,
+        4459,
+        281
+      ],
+      "L": "1700598711574643802226201831030994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3667,
+        37
+      ],
+      "L": "1739052768526333477145567559240266",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3667,
+        53
+      ],
+      "L": "1739052768526333477145547960605546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3667,
+        253
+      ],
+      "L": "1739052768526333476883315517413946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4577,
+        4684,
+        73
+      ],
+      "L": "1814896702567871466262629645090386",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2889,
+        3628,
+        109
+      ],
+      "L": "2577080525624402822686629401456234",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2889,
+        3628,
+        131
+      ],
+      "L": "122",
+      "Q": "21123610865773793628551250724777",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "11"
+          ],
+          "obstruction": {
+            "prime": 61,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        2889,
+        3628,
+        131
+      ],
+      "L": "2577080525624402822683252588422794",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2889,
+        3628,
+        269
+      ],
+      "L": "2577080525624402822309416033185194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2889,
+        3628,
+        313
+      ],
+      "L": "2",
+      "Q": "1288540262812201410874003695531433",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "1"
+          ],
+          "obstruction": {
+            "prime": 1288540262812201410874003695531433,
+            "type": "quartic_support_sixth",
+            "values": [
+              1054071235741212993131093883981712,
+              585133181599236157645274260882270,
+              234469027070988417742909811549721,
+              703407081212965253228729434649163
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        2889,
+        3628,
+        313
+      ],
+      "L": "2577080525624402821748007391062866",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        655,
+        4428,
+        83
+      ],
+      "L": "2715365303134547787083976879035306",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        655,
+        4428,
+        107
+      ],
+      "L": "2715365303134547787082803089056826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        655,
+        4428,
+        179
+      ],
+      "L": "196751344332624287156829918554",
+      "Q": "13801",
+      "anchors": [
+        {
+          "anchor": [
+            "110090316539773",
+            "429687638333705"
+          ],
+          "obstruction": {
+            "prime": 13,
+            "type": "empty_direction_set"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        655,
+        4428,
+        179
+      ],
+      "L": "2715365303134547787051409705963754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        655,
+        4428,
+        317
+      ],
+      "L": "2715365303134547786069561966178506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3796,
+        4093,
+        199
+      ],
+      "L": "2813430842133042911493115709038874",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1532,
+        3773,
+        193
+      ],
+      "L": "2838794285154471753502942896239426",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        428,
+        4887,
+        221
+      ],
+      "L": "3111324655734173826824964190519754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3947,
+        53
+      ],
+      "L": "3666825576207624415508847624990746",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3947,
+        101
+      ],
+      "L": "3666825576207624415507808269201274",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3947,
+        253
+      ],
+      "L": "3666825576207624415246615181799146",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        3947,
+        263
+      ],
+      "L": "3666825576207624415177941045398066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2132,
+        3699,
+        47
+      ],
+      "L": "3771654250444394919067167535661546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2132,
+        3699,
+        341
+      ],
+      "L": "3771654250444394917494911406260834",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1924,
+        3773,
+        199
+      ],
+      "L": "4112916535082805445594838767660274",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1924,
+        3773,
+        241
+      ],
+      "L": "4112916535082805445461012014113634",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3004,
+        3773,
+        23
+      ],
+      "L": "4126568430246437378263657012691186",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3004,
+        3773,
+        53
+      ],
+      "L": "4126568430246437378263634996365946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3004,
+        3773,
+        61
+      ],
+      "L": "4126568430246437378263605640352714",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3004,
+        3773,
+        71
+      ],
+      "L": "4126568430246437378263529060443154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3004,
+        3773,
+        169
+      ],
+      "L": "4126568430246437378240359075604594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3004,
+        3773,
+        173
+      ],
+      "L": "31527022922",
+      "Q": "130889885811795438838513",
+      "anchors": [
+        {
+          "anchor": [
+            "13831",
+            "177019"
+          ],
+          "obstruction": {
+            "prime": 15763511461,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        3004,
+        3773,
+        173
+      ],
+      "L": "4126568430246437378236848407394986",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3004,
+        3773,
+        307
+      ],
+      "L": "4126568430246437377426455169006826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2052,
+        3773,
+        83
+      ],
+      "L": "4481081131958459486566156654578506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2052,
+        3773,
+        103
+      ],
+      "L": "4481081131958459486565289542655346",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2612,
+        3773,
+        17
+      ],
+      "L": "5174030157204599370448094168892506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2612,
+        3773,
+        71
+      ],
+      "L": "5174030157204599370447966092746154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2612,
+        3773,
+        97
+      ],
+      "L": "5174030157204599370447261221025146",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2612,
+        3773,
+        131
+      ],
+      "L": "5174030157204599370443040279885794",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2612,
+        3773,
+        179
+      ],
+      "L": "5174030157204599370415200079585154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2612,
+        3773,
+        197
+      ],
+      "L": "298649169608546",
+      "Q": "17324776640050439401",
+      "anchors": [
+        {
+          "anchor": [
+            "10936835",
+            "13380389"
+          ],
+          "obstruction": {
+            "prime": 11,
+            "type": "empty_direction_set"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        2612,
+        3773,
+        197
+      ],
+      "L": "5174030157204599370389642464720946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2612,
+        3773,
+        211
+      ],
+      "L": "5174030157204599370359848253397314",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2612,
+        3773,
+        283
+      ],
+      "L": "5174030157204599369934383491285106",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2612,
+        3773,
+        349
+      ],
+      "L": "5174030157204599368641117454944674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2484,
+        3773,
+        19
+      ],
+      "L": "5201241927509384630304038990145794",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2484,
+        3773,
+        101
+      ],
+      "L": "5201241927509384630302977517041074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2484,
+        3773,
+        151
+      ],
+      "L": "5201241927509384630292185125603274",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1971,
+        3860,
+        59
+      ],
+      "L": "5417262886904488286422274770024034",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4147,
+        4428,
+        223
+      ],
+      "L": "5797736255657198126099755083279386",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4147,
+        4428,
+        299
+      ],
+      "L": "5797736255657198125508192618178674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4147,
+        4428,
+        347
+      ],
+      "L": "5797736255657198124477004489948946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2700,
+        3817,
+        149
+      ],
+      "L": "5879483161734312656648210994415274",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2700,
+        3817,
+        167
+      ],
+      "L": "5879483161734312656637461559405506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2700,
+        3817,
+        211
+      ],
+      "L": "6122",
+      "Q": "960386011390773057264114273337",
+      "anchors": [
+        {
+          "anchor": [
+            "49",
+            "61"
+          ],
+          "obstruction": {
+            "prime": 3061,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        2700,
+        3817,
+        211
+      ],
+      "L": "5879483161734312656570907581369114",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        540,
+        4999,
+        53
+      ],
+      "L": "6211351657146251456680706897252546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        540,
+        4999,
+        71
+      ],
+      "L": "6211351657146251456680600961329754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        540,
+        4999,
+        251
+      ],
+      "L": "6211351657146251456430670154424674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3996,
+        4339,
+        253
+      ],
+      "L": "6503502633312137490249035310577946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4325,
+        1
+      ],
+      "L": "9234512674431888033997352320051874",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4325,
+        197
+      ],
+      "L": "9234512674431888033938900591742746",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4325,
+        347
+      ],
+      "L": "26609114433237541226030138",
+      "Q": "347043217",
+      "anchors": [
+        {
+          "anchor": [
+            "1371179024543",
+            "4972824400267"
+          ],
+          "obstruction": {
+            "prime": 13,
+            "type": "empty_direction_set"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1372,
+        4325,
+        347
+      ],
+      "L": "9234512674431888032251623230473946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4100,
+        4459,
+        121
+      ],
+      "L": "9287995624937434710232680347425154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4100,
+        4459,
+        319
+      ],
+      "L": "29674107427915126866396335394338",
+      "Q": "313",
+      "anchors": [
+        {
+          "anchor": [
+            "2123619617645083",
+            "5016407793179107"
+          ],
+          "obstruction": {
+            "prime": 313,
+            "type": "quartic_support_sixth",
+            "values": [
+              256,
+              142,
+              57,
+              171
+            ]
+          }
+        },
+        {
+          "anchor": [
+            "3202448134625897",
+            "4406635153146473"
+          ],
+          "obstruction": {
+            "prime": 349,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        4100,
+        4459,
+        319
+      ],
+      "L": "9287995624937434709182052978427794",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1188,
+        4459,
+        13
+      ],
+      "L": "9490858807712021209410640714925066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1188,
+        4459,
+        31
+      ],
+      "L": "9490858807712021209410639832248194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1188,
+        4459,
+        227
+      ],
+      "L": "9490858807712021209273818969042986",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2308,
+        4023,
+        17
+      ],
+      "L": "10281751965595416848833310924268506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2308,
+        4023,
+        71
+      ],
+      "L": "10281751965595416848833182848122154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2308,
+        4023,
+        209
+      ],
+      "L": "10281751965595416848749966300415834",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4220,
+        4563,
+        1
+      ],
+      "L": "407299114281149361159918611858",
+      "Q": "26953",
+      "anchors": [
+        {
+          "anchor": [
+            "3083504848003",
+            "638192452383293"
+          ],
+          "obstruction": {
+            "prime": 26953,
+            "type": "quartic_support_sixth",
+            "values": [
+              10102,
+              16851,
+              3353,
+              23600
+            ]
+          }
+        },
+        {
+          "anchor": [
+            "130195853112793",
+            "624778484035247"
+          ],
+          "obstruction": {
+            "prime": 26953,
+            "type": "quartic_support_sixth",
+            "values": [
+              3092,
+              23861,
+              9276,
+              17677
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        4220,
+        4563,
+        1
+      ],
+      "L": "10977933027219818731343286345408674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4220,
+        4563,
+        193
+      ],
+      "L": "10977933027219818731291603804859426",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4220,
+        4563,
+        347
+      ],
+      "L": "10977933027219818729597557255830746",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4423,
+        137
+      ],
+      "L": "11574005370670647325589060254391066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4423,
+        191
+      ],
+      "L": "11574005370670647325547120884369034",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4423,
+        293
+      ],
+      "L": "11574005370670647324962960619426626",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        4252,
+        155
+      ],
+      "L": "1850",
+      "Q": "6363222253578077779877328673177",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "43"
+          ],
+          "obstruction": {
+            "prime": 13,
+            "type": "empty_direction_set"
+          }
+        },
+        {
+          "anchor": [
+            "13",
+            "41"
+          ],
+          "obstruction": {
+            "prime": 37,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1715,
+        4252,
+        167
+      ],
+      "L": "11771961169119443892765233328796706",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        4252,
+        263
+      ],
+      "L": "11771961169119443892455996546439266",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        4252,
+        313
+      ],
+      "L": "11771961169119443891846626179888866",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1404,
+        4427,
+        121
+      ],
+      "L": "2",
+      "Q": "6104542373300167695326475162130177",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "1"
+          ],
+          "obstruction": {
+            "prime": 6104542373300167695326475162130177,
+            "type": "quartic_support_sixth",
+            "values": [
+              5116302164929624206555589523767745,
+              3139821748188537229013818247042881,
+              988240208370543488770885638362432,
+              2964720625111630466312656915087296
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1404,
+        4427,
+        121
+      ],
+      "L": "12209084746600335390652950324260354",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1404,
+        4427,
+        139
+      ],
+      "L": "12209084746600335390648876203223914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1404,
+        4427,
+        157
+      ],
+      "L": "12209084746600335390641112680805626",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1404,
+        4427,
+        307
+      ],
+      "L": "12209084746600335389818886760916826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1404,
+        4427,
+        359
+      ],
+      "L": "12209084746600335388515335111015234",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1403,
+        4428,
+        251
+      ],
+      "L": "12220202229480429520177561506427874",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4509,
+        293
+      ],
+      "L": "14051355092808004199818626913563626",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4509,
+        349
+      ],
+      "L": "14051355092808004198644361666693274",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1187,
+        4644,
+        121
+      ],
+      "L": "14249312086997068241568411880592354",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4563,
+        109
+      ],
+      "L": "15840530515163879995148452428446234",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4563,
+        263
+      ],
+      "L": "15840530515163879994819200784603266",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1060,
+        4833,
+        31
+      ],
+      "L": "17000158654582545044758159470550394",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1060,
+        4833,
+        221
+      ],
+      "L": "17000158654582545044641652922766754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1060,
+        4833,
+        299
+      ],
+      "L": "17000158654582545044043619396705874",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1060,
+        4833,
+        307
+      ],
+      "L": "17000158654582545043920958366333826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1060,
+        4833,
+        359
+      ],
+      "L": "17000158654582545042617406716432234",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4465,
+        4796,
+        23
+      ],
+      "L": "17367565355629240360010466080429786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4465,
+        4796,
+        101
+      ],
+      "L": "17367565355629240360009404708315074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4465,
+        4796,
+        107
+      ],
+      "L": "17367565355629240360008965498113826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4465,
+        4796,
+        109
+      ],
+      "L": "2",
+      "Q": "8683782677814620180004394564177417",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "1"
+          ],
+          "obstruction": {
+            "prime": 109,
+            "type": "quartic_support_sixth",
+            "values": [
+              89,
+              49,
+              20,
+              60
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        4465,
+        4796,
+        109
+      ],
+      "L": "17367565355629240360008789128354834",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4465,
+        4796,
+        179
+      ],
+      "L": "17367565355629240359977572115020754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4465,
+        4796,
+        293
+      ],
+      "L": "17367565355629240359377754737250626",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        4428,
+        29
+      ],
+      "L": "17804156477085578082975351762514754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        4428,
+        187
+      ],
+      "L": "2413240402402752252218082578",
+      "Q": "7377697",
+      "anchors": [
+        {
+          "anchor": [
+            "18903619984037",
+            "45341962395797"
+          ],
+          "obstruction": null
+        },
+        {
+          "anchor": [
+            "27123142413707",
+            "40958217099973"
+          ],
+          "obstruction": {
+            "prime": 4175156405541093861969001,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": [
+        {
+          "anchor": [
+            "18903619984037",
+            "45341962395797"
+          ],
+          "p": 5,
+          "q": 13,
+          "linear_roots": 2,
+          "quartic_roots": 12,
+          "steering_places": [
+            19,
+            43,
+            127
+          ],
+          "lattices": 3072,
+          "primitive_partial_seeds": 22140,
+          "full_local_survivors": 0,
+          "short_partial_seed": {
+            "gaussian_parameter": [
+              "97798",
+              "29469"
+            ],
+            "numerators": [
+              "11615908602021151627347365218439479476373139",
+              "54561486155259213368855194382263210438403077"
+            ],
+            "quadratic_denominator": "10432870765",
+            "quartic_after_q": "1756604194308638478231083973019824663615679883432321002121202327707934241577344109854110178495406649705748244272377286586465067175288028056976578898498929174570772970697",
+            "first_quartic_obstruction": 7377697
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            "18903619984037",
+            "45341962395797"
+          ],
+          "p": 5,
+          "q": 37,
+          "linear_roots": 2,
+          "quartic_roots": 12,
+          "steering_places": [
+            19,
+            43,
+            127
+          ],
+          "lattices": 3072,
+          "primitive_partial_seeds": 23110,
+          "full_local_survivors": 0,
+          "short_partial_seed": {
+            "gaussian_parameter": [
+              "-723792",
+              "12451"
+            ],
+            "numerators": [
+              "3377999192054338301300251202658113214772858322179",
+              "6209854637603665157427548621742165700464979397203"
+            ],
+            "quadratic_denominator": "524029886665",
+            "quartic_after_q": "458828755528820476535894589742835108425111847055925565001242631132701141469551090176928332496852744643789141087386290032945384453620550729169288028013820980839753463467088227977486708777",
+            "first_quartic_obstruction": 7377697
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            "18903619984037",
+            "45341962395797"
+          ],
+          "p": 5,
+          "q": 61,
+          "linear_roots": 2,
+          "quartic_roots": 0,
+          "steering_places": [],
+          "lattices": 0,
+          "primitive_partial_seeds": 0,
+          "full_local_survivors": 0,
+          "short_partial_seed": null,
+          "hits": []
+        },
+        {
+          "anchor": [
+            "18903619984037",
+            "45341962395797"
+          ],
+          "p": 17,
+          "q": 13,
+          "linear_roots": 1,
+          "quartic_roots": 12,
+          "steering_places": [
+            19,
+            43,
+            127
+          ],
+          "lattices": 1536,
+          "primitive_partial_seeds": 13224,
+          "full_local_survivors": 0,
+          "short_partial_seed": {
+            "gaussian_parameter": [
+              "44042",
+              "27333"
+            ],
+            "numerators": [
+              "192994459515391865228357312374537020605869",
+              "933049361511725734586860695296363508324901"
+            ],
+            "quadratic_denominator": "2686790653",
+            "quartic_after_q": "150590666745273834124280349633913113465331015703905374635620920940948264380774268214482297662777215590669189770709118136436806619252675472934327371750387312033929",
+            "first_quartic_obstruction": 7377697
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            "18903619984037",
+            "45341962395797"
+          ],
+          "p": 17,
+          "q": 37,
+          "linear_roots": 1,
+          "quartic_roots": 12,
+          "steering_places": [
+            19,
+            43,
+            127
+          ],
+          "lattices": 1536,
+          "primitive_partial_seeds": 13808,
+          "full_local_survivors": 0,
+          "short_partial_seed": {
+            "gaussian_parameter": [
+              "-911581",
+              "500384"
+            ],
+            "numerators": [
+              "16298265426952457441779048218407923077389278535459",
+              "59941539505375809062458653625695792376897609100851"
+            ],
+            "quadratic_denominator": "1081364067017",
+            "quartic_after_q": "4687057487749566309627595348406002709960985422468176089837014814985012024412461716556417797008385864177272864791984310241582219848535392520855523918151567429131679939721142980092719413690409",
+            "first_quartic_obstruction": 7377697
+          },
+          "hits": []
+        },
+        {
+          "anchor": [
+            "18903619984037",
+            "45341962395797"
+          ],
+          "p": 17,
+          "q": 61,
+          "linear_roots": 1,
+          "quartic_roots": 0,
+          "steering_places": [],
+          "lattices": 0,
+          "primitive_partial_seeds": 0,
+          "full_local_survivors": 0,
+          "short_partial_seed": null,
+          "hits": []
+        }
+      ]
+    },
+    {
+      "tag": [
+        1715,
+        4428,
+        253
+      ],
+      "L": "17804156477085578082713097749785346",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2273,
+        4244,
+        13
+      ],
+      "L": "18032592516765584764089454056171866",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2273,
+        4244,
+        137
+      ],
+      "L": "18032592516765584764082842204748066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2273,
+        4244,
+        157
+      ],
+      "L": "18032592516765584764074477989167226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2273,
+        4244,
+        167
+      ],
+      "L": "18032592516765584764067762099402306",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2273,
+        4244,
+        211
+      ],
+      "L": "18032592516765584764001208121365914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2273,
+        4244,
+        215
+      ],
+      "L": "93433121848526345927412864058850",
+      "Q": "193",
+      "anchors": [
+        {
+          "anchor": [
+            "2000188419230137",
+            "9456868833609991"
+          ],
+          "obstruction": {
+            "prime": 193,
+            "type": "quartic_support_sixth",
+            "values": [
+              18,
+              175,
+              54,
+              139
+            ]
+          }
+        },
+        {
+          "anchor": [
+            "4568104155871729",
+            "8518541322881153"
+          ],
+          "obstruction": {
+            "prime": 193,
+            "type": "quartic_support_sixth",
+            "values": [
+              6,
+              187,
+              18,
+              175
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        2273,
+        4244,
+        215
+      ],
+      "L": "9650",
+      "Q": "1868662436970526918548257281177",
+      "anchors": [
+        {
+          "anchor": [
+            "37",
+            "91"
+          ],
+          "obstruction": {
+            "prime": 193,
+            "type": "quadratic_support_unit"
+          }
+        },
+        {
+          "anchor": [
+            "61",
+            "77"
+          ],
+          "obstruction": {
+            "prime": 193,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        2273,
+        4244,
+        289
+      ],
+      "L": "18032592516765584763506831823768914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1724,
+        4459,
+        107
+      ],
+      "L": "19297681855819173224100801688162826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1724,
+        4459,
+        109
+      ],
+      "L": "19297681855819173224100625318403834",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1724,
+        4459,
+        113
+      ],
+      "L": "19297681855819173224100220466762066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1724,
+        4459,
+        323
+      ],
+      "L": "19297681855819173222966729219711386",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1836,
+        4459,
+        53
+      ],
+      "L": "21600976690994621447736937599220946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1836,
+        4459,
+        107
+      ],
+      "L": "21600976690994621447735459033230226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1836,
+        4459,
+        151
+      ],
+      "L": "21600976690994621447725105851993674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1836,
+        4459,
+        317
+      ],
+      "L": "21600976690994621446722217910351906",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4621,
+        4964,
+        157
+      ],
+      "L": "26303498609718160373939525859499226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4621,
+        4964,
+        271
+      ],
+      "L": "26303498609718160373558391987225554",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4801,
+        137
+      ],
+      "L": "26417905137842055065273401413317066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        4801,
+        253
+      ],
+      "L": "26417905137842055065017758662014946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4409,
+        4852,
+        167
+      ],
+      "L": "31109087780223840618783186786014306",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4409,
+        4852,
+        173
+      ],
+      "L": "31109087780223840618778069994278586",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3460,
+        4459,
+        101
+      ],
+      "L": "33046077877550708633545186329048074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3460,
+        4459,
+        359
+      ],
+      "L": "33046077877550708631405494207576834",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4459,
+        4972,
+        107
+      ],
+      "L": "50039170781121707740161257210971826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4459,
+        4972,
+        109
+      ],
+      "L": "50039170781121707740161080841212834",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4459,
+        4972,
+        221
+      ],
+      "L": "50039170781121707740046250506036354",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4459,
+        4972,
+        265
+      ],
+      "L": "12048921449824634659238247001850",
+      "Q": "4153",
+      "anchors": [
+        {
+          "anchor": [
+            "465847454338427",
+            "3439754002702961"
+          ],
+          "obstruction": {
+            "prime": 240978428996492693184764940037,
+            "type": "quadratic_support_unit"
+          }
+        },
+        {
+          "anchor": [
+            "1410344676921719",
+            "3171726555380083"
+          ],
+          "obstruction": {
+            "prime": 240978428996492693184764940037,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        4459,
+        4972,
+        299
+      ],
+      "L": "50039170781121707739448216979975474",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4459,
+        4972,
+        307
+      ],
+      "L": "2",
+      "Q": "25019585390560853869662777974801713",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "1"
+          ],
+          "obstruction": {
+            "prime": 25019585390560853869662777974801713,
+            "type": "quartic_support_sixth",
+            "values": [
+              20567988432220432469268468008998112,
+              4451596958340421400394309965803601,
+              15195857940927095446310415327933275,
+              9823727449633758423352362646868438
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        4459,
+        4972,
+        307
+      ],
+      "L": "50039170781121707739325555949603426",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4313,
+        4948,
+        277
+      ],
+      "L": "63916446672849223501702604898706586",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3229,
+        4660,
+        29
+      ],
+      "L": "65172369061113899157646276840352354",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3229,
+        4660,
+        41
+      ],
+      "L": "65172369061113899157646272685071434",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3229,
+        4660,
+        157
+      ],
+      "L": "65172369061113899157631301363344226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3229,
+        4660,
+        289
+      ],
+      "L": "65172369061113899157063655197945914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2956,
+        4671,
+        169
+      ],
+      "L": "66580625877952772899158150964830194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2956,
+        4671,
+        209
+      ],
+      "L": "66580625877952772899098104401962434",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4297,
+        4964,
+        223
+      ],
+      "L": "122",
+      "Q": "578033271506365474451794931893513",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "11"
+          ],
+          "obstruction": {
+            "prime": 11,
+            "type": "empty_direction_set"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        4297,
+        4964,
+        223
+      ],
+      "L": "70520059123776587883118981691008586",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4297,
+        4964,
+        331
+      ],
+      "L": "70520059123776587881926832373930594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4297,
+        4964,
+        353
+      ],
+      "L": "70520059123776587881307106041657546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4292,
+        4969,
+        149
+      ],
+      "L": "72650214988502195643608153999140274",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4292,
+        4969,
+        211
+      ],
+      "L": "72650214988502195643530850586094114",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4292,
+        4969,
+        283
+      ],
+      "L": "72650214988502195643105385823981906",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4292,
+        4969,
+        347
+      ],
+      "L": "72650214988502195641873367436148946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4276,
+        4985,
+        17
+      ],
+      "L": "79679574033237691557826440890965106",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3148,
+        4741,
+        31
+      ],
+      "L": "80669871596352806219932920705949994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3148,
+        4741,
+        181
+      ],
+      "L": "80669871596352806219897759765126594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3148,
+        4741,
+        251
+      ],
+      "L": "80669871596352806219682862686264674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3773,
+        4948,
+        31
+      ],
+      "L": "914175120319269298454685722",
+      "Q": "131198377",
+      "anchors": [
+        {
+          "anchor": [
+            "6512518938469",
+            "29525619678431"
+          ],
+          "obstruction": {
+            "prime": 154849,
+            "type": "quadratic_support_unit"
+          }
+        },
+        {
+          "anchor": [
+            "9476262496349",
+            "28711941233911"
+          ],
+          "obstruction": {
+            "prime": 154849,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        3773,
+        4948,
+        31
+      ],
+      "L": "119938292079667853783183374771473194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3773,
+        4948,
+        127
+      ],
+      "L": "119938292079667853783179179786062186",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3773,
+        4948,
+        359
+      ],
+      "L": "119938292079667853781042622017355034",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4192,
+        5069,
+        157
+      ],
+      "L": "121902806218029960117702636938",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4192,
+        5069,
+        181
+      ],
+      "L": "121902806218029939931946141306",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4117,
+        10976,
+        103
+      ],
+      "L": "300068777638553288245566089546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4117,
+        10976,
+        143
+      ],
+      "L": "300068777638553280888631807226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4117,
+        10976,
+        191
+      ],
+      "L": "300068777638553240888392113434",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4117,
+        10976,
+        197
+      ],
+      "L": "300068777638553230987890076946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4117,
+        10976,
+        229
+      ],
+      "L": "300068777638553145223801583954",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4117,
+        10976,
+        317
+      ],
+      "L": "300068777638552274697765155906",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4117,
+        10976,
+        331
+      ],
+      "L": "300068777638551974311805060594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4117,
+        10976,
+        341
+      ],
+      "L": "300068777638551717172709770034",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        5500,
+        47
+      ],
+      "L": "416934155494910257816066612418",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        343,
+        5500,
+        127
+      ],
+      "L": "416934155494910253630972913058",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        10795,
+        47
+      ],
+      "L": "597071725517313803314101441746",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        10795,
+        211
+      ],
+      "L": "597071725517313715078941024314",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1372,
+        10795,
+        319
+      ],
+      "L": "2",
+      "Q": "298535862758656374779541641497",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "1"
+          ],
+          "obstruction": {
+            "prime": 41675678101,
+            "type": "quartic_support_sixth",
+            "values": [
+              33140192397,
+              8535485704,
+              11046730799,
+              30628947302
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1372,
+        10795,
+        319
+      ],
+      "L": "597071725517312749559083282994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1331,
+        10592,
+        23
+      ],
+      "L": "606832239156560216423707605986",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1331,
+        10592,
+        143
+      ],
+      "L": "606832239156560207872869063026",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2656,
+        6517,
+        181
+      ],
+      "L": "2015205812585734825938482507594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2656,
+        6517,
+        199
+      ],
+      "L": "2015205812585734798996470235874",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2656,
+        6517,
+        293
+      ],
+      "L": "2015205812585734228388819619626",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        8788,
+        13
+      ],
+      "L": "3649163988446594694269736021866",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        8788,
+        41
+      ],
+      "L": "3649163988446594694264990744434",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        8788,
+        139
+      ],
+      "L": "3649163988446594687057191435514",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        8788,
+        241
+      ],
+      "L": "3649163988446594498339146703234",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        8788,
+        289
+      ],
+      "L": "3649163988446594111647503618914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        8788,
+        299
+      ],
+      "L": "3649163988446593979728779500474",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1724,
+        9261,
+        149
+      ],
+      "L": "6232108616687250531912851519474",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1,
+        9260,
+        17
+      ],
+      "L": "10134337666603356327947228689106",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1,
+        9260,
+        137
+      ],
+      "L": "10134337666603356321335396576066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4864,
+        5207,
+        13
+      ],
+      "L": "10530733269846154232729250366266",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4864,
+        5207,
+        173
+      ],
+      "L": "10530733269846154205920501860986",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4864,
+        5207,
+        211
+      ],
+      "L": "10530733269846154144483315560314",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4864,
+        5207,
+        251
+      ],
+      "L": "10530733269846153982670348004074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4864,
+        5207,
+        341
+      ],
+      "L": "10530733269846152660462346577034",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        6304,
+        31
+      ],
+      "L": "666194",
+      "Q": "20281342612557791129212201",
+      "anchors": [
+        {
+          "anchor": [
+            "487",
+            "655"
+          ],
+          "obstruction": {
+            "prime": 333097,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1715,
+        6304,
+        31
+      ],
+      "L": "13511308760430325103534393032994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        6304,
+        229
+      ],
+      "L": "13511308760430324959319463734554",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5324,
+        7889,
+        53
+      ],
+      "L": "20516537913092128762808494532546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5324,
+        7889,
+        79
+      ],
+      "L": "20516537913092128762587571438154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5324,
+        7889,
+        127
+      ],
+      "L": "20516537913092128758634785978986",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5324,
+        7889,
+        181
+      ],
+      "L": "20516537913092128727668830566594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5324,
+        7889,
+        293
+      ],
+      "L": "20516537913092128130119167678626",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5324,
+        7889,
+        359
+      ],
+      "L": "20516537913092126622077017271834",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        729,
+        5188,
+        17
+      ],
+      "L": "22494379135405909014341175663506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        729,
+        5188,
+        271
+      ],
+      "L": "22494379135405908618231255695954",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        743,
+        10976,
+        257
+      ],
+      "L": "30625689560219036959202902276274",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        743,
+        10976,
+        295
+      ],
+      "L": "30625689560219036588268871651298",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3625,
+        5636,
+        13
+      ],
+      "L": "40846525454059248613592230011434",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3625,
+        5636,
+        47
+      ],
+      "L": "40846525454059248613581455622914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3625,
+        5636,
+        127
+      ],
+      "L": "866",
+      "Q": "47166888515079963752189794369",
+      "anchors": [
+        {
+          "anchor": [
+            "5",
+            "29"
+          ],
+          "obstruction": {
+            "prime": 433,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        3625,
+        5636,
+        127
+      ],
+      "L": "40846525454059248609396361923554",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3625,
+        5636,
+        323
+      ],
+      "L": "40846525454059247478019036034954",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3625,
+        5636,
+        341
+      ],
+      "L": "40846525454059247041325326222202",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        8707,
+        10976,
+        293
+      ],
+      "L": "45112720267160930637778536436826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        8707,
+        10976,
+        323
+      ],
+      "L": "45112720267160930134916828848586",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        8707,
+        10976,
+        341
+      ],
+      "L": "45112720267160929698223119035834",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3569,
+        5692,
+        19
+      ],
+      "L": "30592620162794",
+      "Q": "1486433907171527689",
+      "anchors": [
+        {
+          "anchor": [
+            "175487",
+            "5528275"
+          ],
+          "obstruction": {
+            "prime": 15296310081397,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        3569,
+        5692,
+        19
+      ],
+      "L": "45473907919196342893136858603066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3569,
+        5692,
+        145
+      ],
+      "L": "45473907919196342883842791258322",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3569,
+        5692,
+        149
+      ],
+      "L": "45473907919196342882194379062346",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3569,
+        5692,
+        155
+      ],
+      "L": "45473907919196342879269660633322",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3569,
+        5692,
+        325
+      ],
+      "L": "45473907919196341714716739633322",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3569,
+        5692,
+        335
+      ],
+      "L": "45473907919196341479724684258322",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        239,
+        9500,
+        257
+      ],
+      "L": "47851657377448414362438625349474",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1429,
+        5888,
+        47
+      ],
+      "L": "54206239696118652101867806165346",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1429,
+        5888,
+        101
+      ],
+      "L": "54206239696118652100817065230074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1429,
+        5888,
+        139
+      ],
+      "L": "54206239696118652094666035967514",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1429,
+        5888,
+        157
+      ],
+      "L": "54206239696118652086902513549226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        10976,
+        15889,
+        67
+      ],
+      "L": "104285021736279060539907858009506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        10976,
+        15889,
+        187
+      ],
+      "L": "104285021736279060497237140516466",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        10976,
+        15889,
+        251
+      ],
+      "L": "104285021736279060289939409202674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        10976,
+        15889,
+        359
+      ],
+      "L": "104285021736279058399244674769834",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2727,
+        6500,
+        115
+      ],
+      "L": "131532912346420916578476090786458",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        13,
+        10976,
+        53
+      ],
+      "L": "146498513475767142731411462405546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        13,
+        10976,
+        109
+      ],
+      "L": "146498513475767142729756526655834",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        13,
+        10976,
+        169
+      ],
+      "L": "146498513475767142708135541644194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        13,
+        10976,
+        173
+      ],
+      "L": "146498513475767142704624873434586",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        13,
+        10976,
+        211
+      ],
+      "L": "146498513475767142643187687133914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        13,
+        10976,
+        233
+      ],
+      "L": "146498513475767142571427900227106",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        13,
+        10976,
+        307
+      ],
+      "L": "146498513475767141894231635046426",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        13,
+        10976,
+        311
+      ],
+      "L": "146498513475767141826613329753314",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2500,
+        6761,
+        73
+      ],
+      "L": "168059562042895699493962214864786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2500,
+        6761,
+        97
+      ],
+      "L": "168059562042895699493280577086146",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3359,
+        6588,
+        1
+      ],
+      "L": "211370059088347560004096465334546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3359,
+        6588,
+        155
+      ],
+      "L": "211370059088347559990229220318922",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3359,
+        6588,
+        337
+      ],
+      "L": "211370059088347558539292843135538",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3359,
+        6588,
+        341
+      ],
+      "L": "211370059088347558431829556718506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4864,
+        14125,
+        179
+      ],
+      "L": "248357453621669750530403322654026",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4864,
+        14125,
+        275
+      ],
+      "L": "248357453621669750130787426333322",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        6364,
+        15625,
+        151
+      ],
+      "L": "297486905973920032293248479184522",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        6364,
+        15625,
+        163
+      ],
+      "L": "2",
+      "Q": "148743452986960016143173510597457",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "1"
+          ],
+          "obstruction": {
+            "prime": 3492780829,
+            "type": "quartic_support_sixth",
+            "values": [
+              3064051680,
+              428729149,
+              2206593382,
+              1286187447
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        6364,
+        15625,
+        163
+      ],
+      "L": "297486905973920032286347021194914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        6364,
+        15625,
+        197
+      ],
+      "L": "297486905973920032246650662463794",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        6364,
+        15625,
+        221
+      ],
+      "L": "297486905973920032188594955485602",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        27,
+        17836,
+        169
+      ],
+      "L": "332328542397332734927181049570002",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        27,
+        17836,
+        269
+      ],
+      "L": "332328542397332734571588666310602",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        27,
+        17836,
+        355
+      ],
+      "L": "332328542397332732948912198426858",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1663,
+        6912,
+        17
+      ],
+      "L": "364948813766316464562904204664306",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1663,
+        6912,
+        79
+      ],
+      "L": "364948813766316464562661141346354",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        12844,
+        15625,
+        23
+      ],
+      "L": "378364589312363971211415531229634",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        12844,
+        15625,
+        55
+      ],
+      "L": "378364589312363971211387998624898",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        12844,
+        15625,
+        131
+      ],
+      "L": "378364589312363971206361766121242",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        12844,
+        15625,
+        179
+      ],
+      "L": "378364589312363971178521565820602",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        12844,
+        15625,
+        199
+      ],
+      "L": "378364589312363971149311838666722",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        12844,
+        15625,
+        241
+      ],
+      "L": "378364589312363971015485085120082",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        12844,
+        15625,
+        337
+      ],
+      "L": "378364589312363969746612057066514",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        6912,
+        31
+      ],
+      "L": "387786668737080152362647910540394",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        6912,
+        143
+      ],
+      "L": "387786668737080152354097811465226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1715,
+        6912,
+        227
+      ],
+      "L": "387786668737080152225827047335186",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2484,
+        7463,
+        65
+      ],
+      "L": "451415930886964630528554716422202",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1504,
+        18179,
+        41
+      ],
+      "L": "573066930190263682551779349097634",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1504,
+        18179,
+        163
+      ],
+      "L": "573066930190263682533028729623866",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1504,
+        18179,
+        211
+      ],
+      "L": "573066930190263682463538159569114",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3375,
+        10976,
+        229
+      ],
+      "L": "620689325978829414070265405876282",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3375,
+        10976,
+        247
+      ],
+      "L": "620689325978829413987399740854674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        27,
+        10976,
+        149
+      ],
+      "L": "631937374653452344951184045190074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        27,
+        10976,
+        181
+      ],
+      "L": "461605094706685423613560806026",
+      "Q": "1369",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        27,
+        10976,
+        181
+      ],
+      "L": "631937374653452344926964743449594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1593,
+        7424,
+        299
+      ],
+      "L": "685951611482818977693180981393674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        11689,
+        16148,
+        347
+      ],
+      "L": "776234048377600158008494026726218",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        108,
+        5723,
+        137
+      ],
+      "L": "961103953136844102537061140739466",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        108,
+        5723,
+        331
+      ],
+      "L": "961103953136844101228545183664594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5831,
+        5860,
+        149
+      ],
+      "L": "1370307802400801771069102473971074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5831,
+        5860,
+        281
+      ],
+      "L": "1370307802400801770587735837139994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        9947,
+        15104,
+        13
+      ],
+      "L": "1376604436451070364854113852088554",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        9947,
+        15104,
+        115
+      ],
+      "L": "1376604436451070364851800796149738",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        9947,
+        15104,
+        121
+      ],
+      "L": "1376604436451070364850975428538642",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        9947,
+        15104,
+        137
+      ],
+      "L": "1376604436451070364847502000664754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        9947,
+        15104,
+        163
+      ],
+      "L": "1376604436451070364835358487337354",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        109,
+        5940,
+        127
+      ],
+      "L": "1420374447873388411301579367984986",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        109,
+        5940,
+        173
+      ],
+      "L": "1420374447873388411278966487567586",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        109,
+        5940,
+        307
+      ],
+      "L": "1420374447873388410468573249179426",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        932,
+        10193,
+        53
+      ],
+      "L": "1471149576222117959517888747600218",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        932,
+        10193,
+        299
+      ],
+      "L": "1471149576222117958803369950613146",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1184,
+        5643,
+        23
+      ],
+      "L": "1561796440307234265341385726191786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1184,
+        5643,
+        71
+      ],
+      "L": "1561796440307234265341257773943754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1184,
+        5643,
+        101
+      ],
+      "L": "1561796440307234265340324354077074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1184,
+        5643,
+        181
+      ],
+      "L": "370303050349814662001368082",
+      "Q": "4217617",
+      "anchors": [
+        {
+          "anchor": [
+            "13209454857421",
+            "13993332437971"
+          ],
+          "obstruction": {
+            "prime": 185151525174907331000684041,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1184,
+        5643,
+        181
+      ],
+      "L": "1561796440307234265306224045900594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5876,
+        6517,
+        37
+      ],
+      "L": "1201846194817690311020168281514",
+      "Q": "1369",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5876,
+        6517,
+        37
+      ],
+      "L": "1645327440705418035786610377392666",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5876,
+        6517,
+        121
+      ],
+      "L": "1645327440705418035783474514742354",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5876,
+        6517,
+        157
+      ],
+      "L": "1645327440705418035771636871287626",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5536,
+        5831,
+        157
+      ],
+      "L": "1672737501534233281456028830327226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5536,
+        5831,
+        233
+      ],
+      "L": "1672737501534233281310999175619106",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1636,
+        9261,
+        107
+      ],
+      "L": "1734461291977494458673280940608754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3328,
+        7101,
+        23
+      ],
+      "L": "1745570350462600280168904754043786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        3328,
+        7101,
+        53
+      ],
+      "L": "1745570350462600280168882737718546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5401,
+        11232,
+        47
+      ],
+      "L": "1825905518807608308690914875017698",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5401,
+        11232,
+        137
+      ],
+      "L": "1825905518807608308684313797982418",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5401,
+        11232,
+        223
+      ],
+      "L": "1825905518807608308567947157985538",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5401,
+        11232,
+        325
+      ],
+      "L": "1825905518807608307512505488217402",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        7601,
+        10976,
+        53
+      ],
+      "L": "1900474849325066517987957366855194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        7601,
+        10976,
+        101
+      ],
+      "L": "1900474849325066517986918011065722",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        7601,
+        10976,
+        283
+      ],
+      "L": "1900474849325066517474268829471354",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        9261,
+        1
+      ],
+      "L": "1978900929563249796232842035615666",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        9261,
+        37
+      ],
+      "L": "1978900929563249796232839469889258",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        9261,
+        113
+      ],
+      "L": "1978900929563249796230760083863058",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        9261,
+        127
+      ],
+      "L": "3842021858",
+      "Q": "515067587510651220305641",
+      "anchors": [
+        {
+          "anchor": [
+            "4267",
+            "61837"
+          ],
+          "obstruction": {
+            "prime": 1921010929,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1748,
+        9261,
+        127
+      ],
+      "L": "1978900929563249796228646162700978",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        9261,
+        131
+      ],
+      "L": "1978900929563249796227788122471386",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        9261,
+        139
+      ],
+      "L": "1978900929563249796225629486202506",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        9261,
+        173
+      ],
+      "L": "1978900929563249796206033282283578",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        9261,
+        263
+      ],
+      "L": "1978900929563249795901913291661858",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        9261,
+        305
+      ],
+      "L": "1978900929563249795427836186225042",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        9261,
+        311
+      ],
+      "L": "2",
+      "Q": "989450464781624897664010869301153",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "1"
+          ],
+          "obstruction": {
+            "prime": 731157976909,
+            "type": "quartic_support_sixth",
+            "values": [
+              403649823876,
+              479791494719,
+              327508153033,
+              251366482190
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1748,
+        9261,
+        311
+      ],
+      "L": "1978900929563249795328021738602306",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1748,
+        9261,
+        337
+      ],
+      "L": "1978900929563249794768038413416658",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4509,
+        10240,
+        97
+      ],
+      "L": "1990774463066753857211158513371146",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4509,
+        10240,
+        113
+      ],
+      "L": "1990774463066753857209909533623466",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4509,
+        10240,
+        269
+      ],
+      "L": "1990774463066753856833101016994194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        4509,
+        10240,
+        325
+      ],
+      "L": "3164901650",
+      "Q": "629016217002115644267673",
+      "anchors": [
+        {
+          "anchor": [
+            "23009",
+            "51337"
+          ],
+          "obstruction": {
+            "prime": 63298033,
+            "type": "quadratic_support_unit"
+          }
+        },
+        {
+          "anchor": [
+            "36463",
+            "42841"
+          ],
+          "obstruction": {
+            "prime": 56473,
+            "type": "quartic_support_sixth",
+            "values": [
+              12721,
+              38163,
+              43752,
+              18310
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        5284,
+        13581,
+        19
+      ],
+      "L": "2577110182004005408774753381806194",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5284,
+        13581,
+        73
+      ],
+      "L": "2577110182004005408774602094625786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5284,
+        13581,
+        79
+      ],
+      "L": "2577110182004005408774510341396554",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        5284,
+        13581,
+        101
+      ],
+      "L": "20738",
+      "Q": "124269948018324110751938080273",
+      "anchors": [
+        {
+          "anchor": [
+            "17",
+            "143"
+          ],
+          "obstruction": {
+            "prime": 10369,
+            "type": "quadratic_support_unit"
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        5284,
+        13581,
+        101
+      ],
+      "L": "2577110182004005408773691908701474",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1499,
+        10976,
+        121
+      ],
+      "L": "2670053927156323156635668674750154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        1499,
+        10976,
+        215
+      ],
+      "L": "46250",
+      "Q": "57730895722298879060325098497",
+      "anchors": [
+        {
+          "anchor": [
+            "71",
+            "203"
+          ],
+          "obstruction": {
+            "prime": 37,
+            "type": "quadratic_support_unit"
+          }
+        },
+        {
+          "anchor": [
+            "133",
+            "169"
+          ],
+          "obstruction": {
+            "prime": 57730895722298879060325098497,
+            "type": "quartic_support_sixth",
+            "values": [
+              55384933205755374891301755372,
+              50693008172668366553255069122,
+              2345962516543504169023343125,
+              7037887549630512507070029375
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        1499,
+        10976,
+        251
+      ],
+      "L": "2670053927156323156388748195937874",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        8636,
+        9261,
+        13
+      ],
+      "L": "2879032897746367831756143404889266",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        8636,
+        9261,
+        53
+      ],
+      "L": "2879032897746367831756121245354946",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        8636,
+        9261,
+        139
+      ],
+      "L": "2879032897746367831748930860302914",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        8636,
+        9261,
+        163
+      ],
+      "L": "2879032897746367831737388040138066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        8636,
+        9261,
+        199
+      ],
+      "L": "2879032897746367831694039569117274",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        160,
+        9101,
+        29
+      ],
+      "L": "3409074998679141934964462031772754",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        160,
+        9101,
+        73
+      ],
+      "L": "3409074998679141934964311292369786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        160,
+        9101,
+        89
+      ],
+      "L": "3409074998679141934963965645305114",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        160,
+        9101,
+        131
+      ],
+      "L": "2",
+      "Q": "1704537499339570967479704356725897",
+      "anchors": [
+        {
+          "anchor": [
+            "1",
+            "1"
+          ],
+          "obstruction": {
+            "prime": 1342969,
+            "type": "quartic_support_sixth",
+            "values": [
+              1142540,
+              741682,
+              200429,
+              601287
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        160,
+        9101,
+        131
+      ],
+      "L": "3409074998679141934959408713451794",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        160,
+        9101,
+        143
+      ],
+      "L": "3409074998679141934955911640017226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        160,
+        9101,
+        257
+      ],
+      "L": "3409074998679141934676325819080426",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        160,
+        9101,
+        337
+      ],
+      "L": "3409074998679141933499659004397066",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        188,
+        5831,
+        107
+      ],
+      "L": "3510998773982895217969430350678226",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        188,
+        5831,
+        167
+      ],
+      "L": "3510998773982895217949239119433706",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        188,
+        5831,
+        169
+      ],
+      "L": "3510998773982895217947632995907594",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        188,
+        5831,
+        223
+      ],
+      "L": "3510998773982895217847952584782586",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        188,
+        5831,
+        353
+      ],
+      "L": "3510998773982895216036076935431546",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        6517,
+        67
+      ],
+      "L": "3521614776363207733864782709499906",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        6517,
+        109
+      ],
+      "L": "3521614776363207733863196067771234",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        6517,
+        251
+      ],
+      "L": "71786182937464739662327787282",
+      "Q": "49057",
+      "anchors": [
+        {
+          "anchor": [
+            "31288979949191",
+            "266096190636401"
+          ],
+          "obstruction": {
+            "prime": 49057,
+            "type": "quartic_support_sixth",
+            "values": [
+              42830,
+              6227,
+              30376,
+              18681
+            ]
+          }
+        }
+      ],
+      "templates": []
+    },
+    {
+      "tag": [
+        864,
+        6517,
+        251
+      ],
+      "L": "3521614776363207733614814260693074",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        864,
+        6517,
+        299
+      ],
+      "L": "3521614776363207733150332206533874",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        8575,
+        11108,
+        43
+      ],
+      "L": "3597456227528000381973466090513826",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2336,
+        10355,
+        71
+      ],
+      "L": "3605555563128517830618270980116154",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2336,
+        10355,
+        73
+      ],
+      "L": "3605555563128517830618247746173786",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2336,
+        10355,
+        181
+      ],
+      "L": "3605555563128517830583237252072994",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    },
+    {
+      "tag": [
+        2336,
+        10355,
+        349
+      ],
+      "L": "3605555563128517828811422342314674",
+      "Q": "1",
+      "obstruction": "Euler_quartic_square"
+    }
+  ]
+}

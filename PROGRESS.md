@@ -1,5 +1,11 @@
 # 研究进展
 
+## 2026-12-05 · 指定六次类的范数构造与亏格 55 的全局障碍
+
+- 在同一比例上分配二次和四次范数的六次类，对 1,978 个通过基础筛的余数完成严格分解。39,449 个勾股目标和 15,484 个一般三加二目标的两项有理六次补全全部排除，目标固定三项，分母无上限。[范围、证明和复算](geometry/target_norm_classes_and_local_cover.md)
+- 唯一留下的高斯覆盖对应 $(m,n,c)=(1715,4428,187)$，完整核验每个完备域都有点。全局由 $Q=7377697$ 的秩零椭圆商排除，也由 12 个 Eisenstein 朝向的模 16、27 联筛独立排除。[局部见证和两种全局证书](computation/data/target_norm_cover_certificate.json)
+- 把目标支撑和 $p\le509$ 的类同时加入分母格，构造 16 个部分种子。二次范数逐项精确，四次范数在 99 个素数处属于指定六次类，较大底数达 819 位。五项反例仍未找到。[短格试验和种子库](geometry/target_norm_classes_and_local_cover.md#种子库记录构造达到的层次)
+
 ## 2026-12-05 · 高斯因子分配与双分母反向构造
 
 - 把 $u^3+iv^3$ 拆为互素的高斯线性因子与二次因子，分别分配支撑和分母。上轮 $F=5557273,8667425$ 的 96 条剩余分支在支撑处全部失败，固定二项六次目标全高度无解。另得三条精确勾股混合恒等式，其固定余数的 112 条分支也全高度排除。[证明与复算](geometry/gaussian_factor_transfer_for_triangle_remainders.md) · [三条新恒等式](computation/data/transfer_screened_triangle_remainders_large.json)

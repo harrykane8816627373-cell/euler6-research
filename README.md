@@ -13,6 +13,7 @@
 
 ## 证明、文献与代码
 
+- [目标六次类、54,933 个固定余数的全高度排除及亏格 55 覆盖](geometry/target_norm_classes_and_local_cover.md)
 - [勾股余数的高斯因子分配、五条全高度排除与双分母恒等式](geometry/gaussian_factor_transfer_for_triangle_remainders.md)
 - [29 个固定等比候选全高度排除与两条勾股混合恒等式](geometry/attachment_joint_descent_and_triangle_seeds.md)
 - [负号直接商排除两族、同源覆盖与 207 条正立方尺度](geometry/negative_direct_and_isogeny_pullbacks.md)

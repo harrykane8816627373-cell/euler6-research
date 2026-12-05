@@ -6,7 +6,7 @@
 
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
-| 勾股余数与反向双六次构造 | 附件 31 个勾股余数、两个固定单平方纤维及后续五个固定勾股余数的双六次目标均全高度关闭。9,506 条双分母双六次幂与 39,449 个勾股余数有 144 个首轮局部匹配，追加素数全部排除 | [分配证书、分母窗和种子](geometry/gaussian_factor_transfer_for_triangle_remainders.md) |
+| 勾股余数与反向双六次构造 | 原匹配窗的 39,449 个勾股余数，另加八组固定首末和两项产生的 15,484 个一般三加二余数，均在任意有理分母上关闭。最深的覆盖处处局部可解，终由秩零商和 Eisenstein 联筛关闭 | [全高度证书、16 条定向种子和命令](geometry/target_norm_classes_and_local_cover.md) |
 | 等比三项与两项的自由尺度 | 经筛选的 29 组全部全高度排除。范围外的等比参数和一般形状仍可继续构造 | [累计结果与剩余两组联筛](computation/data/geometric_combined_descent.json) · [直接商和同源图](geometry/negative_direct_and_isogeny_pullbacks.md) |
 | 一般三加二自由尺度 | 170 条处处局部曲线中，原有 13 条及新的 7 条已全高度排除。乘积商恢复 8 个实际正立方种子，三条来源纤维均已关闭 | [乘积商和种子库](geometry/complementary_mordell_quotients.md#同时追踪立方与平方的乘积商) · [完整核验](computation/data/three_two_product_quotient.json) |
 | 直接反推单位位置 | 31 处单单位的全部 15 个位置分拆已查至 $F=25000000$，其中与 7 同项者至 $10^8$。形状至 64 的五单位三项组另有 340,750 条既约方向被任意有理尺度排除 | [必要条件与分支高度](descent/reverse_unit_owners.md) |
@@ -54,7 +54,7 @@
 | 等主项立方尺度 | 首批 62 条处处局部纤维排除 45 条，另核验新增 54 条处处局部纤维，合计 71 条未决。原签名点的所有后继切线均不能提供正部分提升 | [初批陪集](geometry/kq_three_coset_sieve.md) · [新输入、形式群与对偶覆盖](geometry/kq_signed_tangent_and_dual_direction.md) |
 | 固定圆周比的可动基 | 原轨道与二挠点平移轨道均有精确基点。Jacobi 与 Eisenstein 符号可用固定素数的倍点同余预筛。尚未获得处处局部可解的非等主项尺度 | [指标、构造与证书](geometry/kq_reciprocal_index_sieve.md) |
 
-**沿双六次幂反向构造，联合选择分母根和目标局部类。** 目前种子由两种不同的范数因子承担分母，可将目标 $3K^2-c^6$ 的可行六次类直接加入格同余，再选短向量。一般三加二形状也可用 $N/M\in\mathbb Q^{\times6}$ 接入这一匹配。继续生成勾股余数时，在初次联合立方筛后使用线性与二次高斯因子分配。[逆构造与匹配窗](geometry/gaussian_factor_transfer_for_triangle_remainders.md#从真实双六次幂反向匹配)
+**移动第三项或左侧形状，再沿双六次幂反向构造。** 原勾股匹配窗与八组一般余数的整第三项窗均已结案。可将第三项取有理坐标再生成新目标，或另换一般形状。对每个规范化余数先分配两范数的六次类并联筛两环，剩余朝向再用分母根和支撑素数生成定向格。亏格 55 的例子给出比较格搜索与全局下降的对照。[构造、全高度证书和精确边界](geometry/target_norm_classes_and_local_cover.md)
 
 **接续双表示余数。** 在 $965:504$ 上只剩 $(3,42)$ 应继续，先使用 $15987\mid j$ 与 $v_{13}(i)-v_{13}(j)\equiv1\bmod3$。也可改变两条左臂或首末比例，把自动处处局部可补全的双表示右池用于新的真三项左余数。[复算与开放范围](geometry/unified_square_cube_seeds.md)
 
