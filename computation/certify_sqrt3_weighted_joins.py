@@ -77,7 +77,8 @@ def sqrt3_split(p):
 def pass_k_prime(g, q):
     """Exact O(log q) criterion for exists (u,v)!=0 mod q with g*(u+v*sqrt(3))^6 in (F_q^*)^3."""
     if pow(3, (q - 1) // 2, q) == q - 1:
-        # q is inert in Z[sqrt(3)]: (F_{q^2}^*)^6 subset (F_q^*)^3 since 6 | (q+1)*gcd(3, q-1).
+        # q is inert in Z[sqrt(3)]: (F_q^*)^3 subset (F_{q^2}^*)^6 since 6 | (q+1)*gcd(3, q-1),
+        # so exists beta in F_{q^2}^* with g*beta^6 in (F_q^*)^3 iff g in (F_{q^2}^*)^6.
         return pow3_mod(g, (q * q - 1) // 6, q) == (1, 0)
     s3 = int(sqrt_mod(3, q))
     gp = (g[0] + g[1] * s3) % q

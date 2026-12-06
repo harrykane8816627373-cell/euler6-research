@@ -171,7 +171,11 @@ def run_cpp_multiprime_search(exe, bound, g, M_red, m_odd_factors, K_red, k_fact
     )
     visited = parity_ok = cand_count = 0
     exact_solutions = []
-    q_factor = prod(q ** k_factors[q] for q in shared_primes)
+    # For each shared prime q with e = v_q(K) in {1, 2} and v_q(M) = 2*e:
+    # c = q*c1 gives q^{6-2e}*c1^6 + M_red*s^6 = 3*K_red^2*z^6, so X = Re(g*beta^6) = q^{3-e}*c1^3.
+    c_scale = prod(q for q in shared_primes)
+    x_scale = prod(q ** (3 - k_factors[q]) for q in shared_primes)
+    k_scale = prod(q ** k_factors[q] for q in shared_primes)
     for line in proc.stdout.splitlines():
         parts = line.split()
         if not parts:
@@ -181,15 +185,15 @@ def run_cpp_multiprime_search(exe, bound, g, M_red, m_odd_factors, K_red, k_fact
         elif parts[0] == "CAND":
             u, v = int(parts[2]), int(parts[3])
             X, Y = mul3(g, pow3((u, v), 6))
-            if Y % K_red != 0 or X % (q_factor * q_factor) != 0:
+            if Y % K_red != 0 or X % x_scale != 0:
                 continue
-            c1, ok_c = integer_nthroot(abs(X) // (q_factor * q_factor), 3)
+            c1, ok_c = integer_nthroot(abs(X) // x_scale, 3)
             z, ok_z = integer_nthroot(abs(Y // K_red), 3)
             if ok_c and ok_z and c1 > 0 and z > 0:
-                c = c1 * q_factor
+                c = c1 * c_scale
                 s = abs(u * u - 3 * v * v)
-                M_full = M_red * (q_factor * q_factor)
-                K_full = K_red * q_factor
+                M_full = M_red * (k_scale * k_scale)
+                K_full = K_red * k_scale
                 assert c**6 + M_full * s**6 == 3 * K_full * K_full * z**6
                 exact_solutions.append({"u": u, "v": v, "c": int(c), "s": int(s), "z": int(z)})
     return {

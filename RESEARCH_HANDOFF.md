@@ -6,7 +6,7 @@
 
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
-| 勾股余数与反向双六次构造 | 原 39,449 个固定余数、旧四次平方类 $2353$ 的 383 个权数及上轮 5 条种子匹配记录（含 $(2915,2916)$、$(4621,4640)$）均全高度关闭。在 61,942,016 组新配对中以 $\mathbb{Z}[\sqrt{3}]$ 下降再关闭 554 条，筛出 **11 条全局无阻拼接**（7 条大素数 $P$ 查至 $|u|,|v|\le 2\times 10^{11}$，4 条 15–17 位紧凑多素数 $M$ 全类查至 $10^{12}$），全局仍开放 | [$\mathbb{Z}[\sqrt{3}]$ 下降、11 条无阻拼接与格搜索](geometry/sqrt3_weighted_join_descent_and_lattices.md) · [紧凑多素数证书](computation/data/compact_sqrt3_joins.json) |
+| 勾股余数与反向双六次构造 | 原 39,449 个固定余数、旧四次平方类 $2353$ 的 383 个权数及上轮 5 条种子匹配记录（含 $(2915,2916)$、$(4621,4640)$）均全高度关闭。在 61,806,968 组去重新配对中以 $\mathbb{Z}[\sqrt{3}]$ 下降再关闭 540 条，筛出 **11 条全局无阻拼接**（7 条大素数 $P$ 查至 $|u|,|v|\le 2\times 10^{11}$，4 条 15–17 位紧凑多素数 $M$ 全类查至 $10^{12}$，累计 6,492,773,590 个格向量），全局仍开放 | [$\mathbb{Z}[\sqrt{3}]$ 下降、11 条无阻拼接与格搜索](geometry/sqrt3_weighted_join_descent_and_lattices.md) · [紧凑多素数证书](computation/data/compact_sqrt3_joins.json) |
 | 非对称圆锥曲线与低次有理曲线 | 全部 $d\in\{1,2,3\}$ 有理曲线无条件满足 $m=1$ 与 $X_1\equiv\zeta X_6\pmod{7^{6k}}$；一切对称、单/双对径配对及 $\min v_7(A_i)$ 重数 $\ge 2$ 的 $\mathbb{Q}$-有理圆锥曲线对全部 $D>0$ 全域排除。对照地在 $U_5(\mathbb{R})$ 上以 Kantorovich 严格证得一维非对称对径实圆锥曲线族 | [普遍 $7$-adic 刚性与实一维存在性](geometry/asymmetric_conics_rigidity.md) · [机器证书](computation/data/asymmetric_conics_certificate.json) |
 | 等比三项与两项的自由尺度 | 经筛选的 29 组全部全高度排除。范围外的等比参数和一般形状仍可继续构造 | [累计结果与剩余两组联筛](computation/data/geometric_combined_descent.json) · [直接商和同源图](geometry/negative_direct_and_isogeny_pullbacks.md) |
 | 一般三加二自由尺度 | 170 条处处局部曲线中，原有 13 条及新的 7 条已全高度排除。乘积商恢复 8 个实际正立方种子，三条来源纤维均已关闭 | [乘积商和种子库](geometry/complementary_mordell_quotients.md#同时追踪立方与平方的乘积商) · [完整核验](computation/data/three_two_product_quotient.json) |
