@@ -1,0 +1,107 @@
+{
+  "p7_rigidity_and_Q_exclusion": {
+    "f7_five_sixth_powers_verified": true,
+    "positive_control_seven_sixth_powers_mod7_vanishes": true,
+    "degree_rigidity_bounds": {
+      "1": {
+        "max_non_7_divisible_left_coords": 1,
+        "max_if_X6_has_F7_root": 1,
+        "forced_m_equals_1": true
+      },
+      "2": {
+        "max_non_7_divisible_left_coords": 1,
+        "max_if_X6_has_F7_root": 1,
+        "forced_m_equals_1": true
+      },
+      "3": {
+        "max_non_7_divisible_left_coords": 1,
+        "max_if_X6_has_F7_root": 1,
+        "forced_m_equals_1": true
+      },
+      "4": {
+        "max_non_7_divisible_left_coords": 2,
+        "max_if_X6_has_F7_root": 1,
+        "forced_m_equals_1": false
+      },
+      "5": {
+        "max_non_7_divisible_left_coords": 2,
+        "max_if_X6_has_F7_root": 2,
+        "forced_m_equals_1": false
+      },
+      "6": {
+        "max_non_7_divisible_left_coords": 4,
+        "max_if_X6_has_F7_root": 3,
+        "forced_m_equals_1": false
+      },
+      "7": {
+        "max_non_7_divisible_left_coords": 5,
+        "max_if_X6_has_F7_root": 5,
+        "forced_m_equals_1": false
+      }
+    },
+    "mu6_mod_7_to_6": [
+      1,
+      34967,
+      34968,
+      82681,
+      82682,
+      117648
+    ],
+    "valuation_gap_certified": "v_7(A_1) = 0 < k <= min_{j>=2} v_7(A_j) for all Q-rational conics (both r=0 and r=1)",
+    "excluded_subfamilies_all_D": [
+      "symmetric conics (A_1=...=A_5=0, recovers Theorem R3.1)",
+      "single antipodal-paired conics (A_1, -A_1, 0, 0, 0) and (A_1, A_1, 0, 0, 0)",
+      "double antipodal-paired conics (A_1, +-A_1, A_2, +-A_2, 0)",
+      "any conic where min_i v_7(A_i) is attained by >= 2 coordinates"
+    ]
+  },
+  "real_1d_antipodal_conic_family": {
+    "working_decimal_precision": 100,
+    "certified_points_on_1d_family": [
+      {
+        "A_exact_rational": "4/5",
+        "y_approx_20dig": [
+          "-0.11117516413904044274",
+          "-0.15109547984086162461",
+          "-0.67720170355363345012",
+          "0.49828102486658528158",
+          "0.2319149905819817562",
+          "-0.74417387399034111372",
+          "-0.77947374400067689582"
+        ],
+        "max_poly13_residual": "4.00046e-100",
+        "jacobian_det": "-8851196469.0",
+        "kantorovich_beta_Jinv_inf": "0.4017787966",
+        "kantorovich_eta_step_inf": "9.194e-102",
+        "kantorovich_L_lipschitz_inf": "8903.909598",
+        "kantorovich_h_product": "3.28906e-98",
+        "certified_unique_root_ball_radius": "1.8388e-101",
+        "positive_orthant_witness_theta_rad": "2.513274123",
+        "positive_orthant_min_coord": "0.6250375969",
+        "min_pairwise_linear_independence_cross_norm": "0.3001429468"
+      },
+      {
+        "A_exact_rational": "41/50",
+        "y_approx_20dig": [
+          "-0.09659726802066103707",
+          "-0.13171908155643349552",
+          "-0.65647132726288184115",
+          "0.48142862824565764795",
+          "0.22655964107342701591",
+          "-0.718972263121821951",
+          "-0.75382384288495044546"
+        ],
+        "max_poly13_residual": "2.28597e-100",
+        "jacobian_det": "-3348727023.0",
+        "kantorovich_beta_Jinv_inf": "0.4734434955",
+        "kantorovich_eta_step_inf": "3.84055e-102",
+        "kantorovich_L_lipschitz_inf": "8042.579657",
+        "kantorovich_h_product": "1.46237e-98",
+        "certified_unique_root_ball_radius": "7.6811e-102",
+        "positive_orthant_witness_theta_rad": "2.513274123",
+        "positive_orthant_min_coord": "0.6058918929",
+        "min_pairwise_linear_independence_cross_norm": "0.2678825852"
+      }
+    ]
+  }
+}

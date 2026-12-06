@@ -1,0 +1,444 @@
+{
+  "positive_control_multiprime": {
+    "c": 496577,
+    "s": 11,
+    "z": 100141,
+    "K": 85,
+    "M": "3875082896248623275965185026",
+    "M_odd_factors": {
+      "61": 1,
+      "13297": 1,
+      "2388732387712637804389": 1
+    },
+    "surviving_sign_reduced_classes": 4,
+    "recovered_solutions": [
+      {
+        "u": -1,
+        "v": 2,
+        "c": 496577,
+        "s": 11,
+        "z": 100141
+      },
+      {
+        "u": -4,
+        "v": 3,
+        "c": 496577,
+        "s": 11,
+        "z": 100141
+      }
+    ]
+  },
+  "v0_bound": 600,
+  "r_bound": 26,
+  "n_bound": 30000,
+  "compact_seed_count": 5047,
+  "pythagorean_k_count": 11254,
+  "pairs_tested": 56798938,
+  "everywhere_locally_soluble_pairs": 401,
+  "closed_all_heights_by_Z_sqrt3": 397,
+  "shared_prime_closed_count": 1,
+  "globally_unobstructed_pairs": 4,
+  "default_uv_bound": 1000000000000,
+  "five_term_counterexamples": [],
+  "unobstructed_joins": [
+    {
+      "seed": {
+        "pool": "integral_d1",
+        "u0": 205,
+        "v0": 277,
+        "d": 1,
+        "M": "525950046734114",
+        "M_odd_factors": {
+          "61": 1,
+          "59377": 1,
+          "72604981": 1
+        }
+      },
+      "target": {
+        "m": 4663,
+        "n": 13924,
+        "A": "129855224",
+        "B": "172134207",
+        "F": "215621345",
+        "G": "42",
+        "K": "65053473194075347045",
+        "kfac": {
+          "4663": 1,
+          "59": 2,
+          "18587": 1,
+          "5": 1,
+          "43124269": 1
+        }
+      },
+      "shared_primes": [],
+      "total_sign_reduced_classes": 48,
+      "surviving_sign_reduced_classes": 4,
+      "all_sign_reduced_class_searches": [
+        {
+          "unit_exponent": 1,
+          "varpi_signs": [
+            1,
+            1,
+            1
+          ],
+          "lattice_count": 48,
+          "lattice_determinant": "13010694638815069409",
+          "min_basis_norm_sq": "311118085101275345",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 7378521,
+          "parity_mod3_vectors": 2459614,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        },
+        {
+          "unit_exponent": 1,
+          "varpi_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "lattice_count": 48,
+          "lattice_determinant": "13010694638815069409",
+          "min_basis_norm_sq": "1494807921274182026",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 7378566,
+          "parity_mod3_vectors": 2459547,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        },
+        {
+          "unit_exponent": 4,
+          "varpi_signs": [
+            1,
+            1,
+            1
+          ],
+          "lattice_count": 48,
+          "lattice_determinant": "13010694638815069409",
+          "min_basis_norm_sq": "188812747150217986",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 7378528,
+          "parity_mod3_vectors": 2459487,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        },
+        {
+          "unit_exponent": 4,
+          "varpi_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "lattice_count": 48,
+          "lattice_determinant": "13010694638815069409",
+          "min_basis_norm_sq": "370659263802372605",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 7378396,
+          "parity_mod3_vectors": 2459453,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        }
+      ]
+    },
+    {
+      "seed": {
+        "pool": "integral_d1",
+        "u0": 149,
+        "v0": 319,
+        "d": 1,
+        "M": "1064708323960682",
+        "M_odd_factors": {
+          "37": 1,
+          "181": 1,
+          "61981": 1,
+          "1282513": 1
+        }
+      },
+      "target": {
+        "m": 10976,
+        "n": 29875,
+        "A": "655816000",
+        "B": "772043049",
+        "F": "1012988201",
+        "G": "420",
+        "K": "6922772197516833293",
+        "kfac": {
+          "239": 1,
+          "18899": 1,
+          "17": 1,
+          "89": 1,
+          "1012988201": 1
+        }
+      },
+      "shared_primes": [],
+      "total_sign_reduced_classes": 96,
+      "surviving_sign_reduced_classes": 4,
+      "all_sign_reduced_class_searches": [
+        {
+          "unit_exponent": 1,
+          "varpi_signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "lattice_count": 864,
+          "lattice_determinant": "6922772197516833293",
+          "min_basis_norm_sq": "11388875065260445",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 249613431,
+          "parity_mod3_vectors": 83204322,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        },
+        {
+          "unit_exponent": 1,
+          "varpi_signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "lattice_count": 864,
+          "lattice_determinant": "6922772197516833293",
+          "min_basis_norm_sq": "17179712351857997",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 249610043,
+          "parity_mod3_vectors": 83203634,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        },
+        {
+          "unit_exponent": 4,
+          "varpi_signs": [
+            1,
+            1,
+            1,
+            -1
+          ],
+          "lattice_count": 864,
+          "lattice_determinant": "6922772197516833293",
+          "min_basis_norm_sq": "33667769880830650",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 249610465,
+          "parity_mod3_vectors": 83203569,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        },
+        {
+          "unit_exponent": 4,
+          "varpi_signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "lattice_count": 864,
+          "lattice_determinant": "6922772197516833293",
+          "min_basis_norm_sq": "35905148047678025",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 249610465,
+          "parity_mod3_vectors": 83203825,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        }
+      ]
+    },
+    {
+      "seed": {
+        "pool": "integral_d1",
+        "u0": 65,
+        "v0": 337,
+        "d": 1,
+        "M": "1464879041089634",
+        "M_odd_factors": {
+          "58897": 1,
+          "12435939361": 1
+        }
+      },
+      "target": {
+        "m": 10636,
+        "n": 21949,
+        "A": "466899128",
+        "B": "368634105",
+        "F": "594883097",
+        "G": "42",
+        "K": "1381981830274448119235",
+        "kfac": {
+          "2659": 1,
+          "47": 1,
+          "467": 1,
+          "419": 1,
+          "5": 1,
+          "19": 1,
+          "594883097": 1
+        }
+      },
+      "shared_primes": [],
+      "total_sign_reduced_classes": 24,
+      "surviving_sign_reduced_classes": 4,
+      "all_sign_reduced_class_searches": [
+        {
+          "unit_exponent": 0,
+          "varpi_signs": [
+            -1,
+            1
+          ],
+          "lattice_count": 192,
+          "lattice_determinant": "276396366054889623847",
+          "min_basis_norm_sq": "1064718317642802785",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 1389174,
+          "parity_mod3_vectors": 463045,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        },
+        {
+          "unit_exponent": 2,
+          "varpi_signs": [
+            1,
+            -1
+          ],
+          "lattice_count": 192,
+          "lattice_determinant": "276396366054889623847",
+          "min_basis_norm_sq": "2390074472012048225",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 1389077,
+          "parity_mod3_vectors": 463257,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        },
+        {
+          "unit_exponent": 3,
+          "varpi_signs": [
+            -1,
+            1
+          ],
+          "lattice_count": 192,
+          "lattice_determinant": "276396366054889623847",
+          "min_basis_norm_sq": "438821319462197093",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 1389679,
+          "parity_mod3_vectors": 463997,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        },
+        {
+          "unit_exponent": 5,
+          "varpi_signs": [
+            1,
+            -1
+          ],
+          "lattice_count": 192,
+          "lattice_determinant": "276396366054889623847",
+          "min_basis_norm_sq": "1442912976548904229",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 1389121,
+          "parity_mod3_vectors": 463176,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        }
+      ]
+    },
+    {
+      "seed": {
+        "pool": "integral_d1",
+        "u0": 515,
+        "v0": 559,
+        "d": 1,
+        "M": "49169079190446266",
+        "M_odd_factors": {
+          "61": 1,
+          "288853": 1,
+          "1395260701": 1
+        }
+      },
+      "target": {
+        "m": 5940,
+        "n": 12239,
+        "A": "145399320",
+        "B": "114509521",
+        "F": "185076721",
+        "G": "42",
+        "K": "41591817494608325615",
+        "kfac": {
+          "5": 1,
+          "11": 1,
+          "12239": 1,
+          "6299": 1,
+          "53": 1,
+          "185076721": 1
+        }
+      },
+      "shared_primes": [],
+      "total_sign_reduced_classes": 48,
+      "surviving_sign_reduced_classes": 4,
+      "all_sign_reduced_class_searches": [
+        {
+          "unit_exponent": 1,
+          "varpi_signs": [
+            1,
+            1,
+            1
+          ],
+          "lattice_count": 288,
+          "lattice_determinant": "8318363498921665123",
+          "min_basis_norm_sq": "82047623466911114",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 69243254,
+          "parity_mod3_vectors": 23080249,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        },
+        {
+          "unit_exponent": 1,
+          "varpi_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "lattice_count": 288,
+          "lattice_determinant": "8318363498921665123",
+          "min_basis_norm_sq": "9936474499191917",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 69243746,
+          "parity_mod3_vectors": 23081339,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        },
+        {
+          "unit_exponent": 4,
+          "varpi_signs": [
+            1,
+            1,
+            1
+          ],
+          "lattice_count": 288,
+          "lattice_determinant": "8318363498921665123",
+          "min_basis_norm_sq": "42663438569617289",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 69244109,
+          "parity_mod3_vectors": 23081509,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        },
+        {
+          "unit_exponent": 4,
+          "varpi_signs": [
+            -1,
+            -1,
+            -1
+          ],
+          "lattice_count": 288,
+          "lattice_determinant": "8318363498921665123",
+          "min_basis_norm_sq": "8078350285100650",
+          "uv_bound": 1000000000000,
+          "visited_vectors": 69244445,
+          "parity_mod3_vectors": 23082120,
+          "cpp_modular_survivors": 0,
+          "exact_solutions": []
+        }
+      ]
+    }
+  ]
+}

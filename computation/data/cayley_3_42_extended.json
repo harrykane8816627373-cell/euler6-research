@@ -1,0 +1,520 @@
+{
+  "ratio": [
+    965,
+    504
+  ],
+  "seeds": [
+    3,
+    42
+  ],
+  "L_base": 93360,
+  "base_residue_count": 720,
+  "ramified_4621_threshold": 24919699047,
+  "allowed_ratio_mod_13": [
+    2,
+    3,
+    10,
+    11
+  ],
+  "filter_names": [
+    "p=127(d=1)",
+    "p=5503(d=1)",
+    "p=907(d=1)",
+    "p=19(d=1)",
+    "p=97(d=1)",
+    "p=5(d=3)",
+    "p=461(d=1)",
+    "p=113(d=1)",
+    "p=31(d=2)",
+    "p=43(d=2)",
+    "p=101(d=2)",
+    "p=109(d=2)",
+    "p=29(d=2)",
+    "p=139(d=1)",
+    "p=223(d=1)",
+    "p=241(d=2)",
+    "p=157(d=2)",
+    "p=53(d=2)",
+    "p=137(d=2)"
+  ],
+  "cross_check_3m": {
+    "old_sparse_survivors": 9,
+    "cpp_survivors_with_expanded_filters": 0,
+    "dropped_verified": [
+      [
+        367341,
+        2669829
+      ],
+      [
+        841971,
+        2669829
+      ],
+      [
+        911781,
+        271779
+      ],
+      [
+        1401309,
+        271779
+      ],
+      [
+        2187861,
+        47961
+      ],
+      [
+        2201589,
+        687441
+      ],
+      [
+        2349789,
+        2318115
+      ],
+      [
+        2796339,
+        2318115
+      ],
+      [
+        2816931,
+        271779
+      ]
+    ],
+    "retained": []
+  },
+  "extended_window": {
+    "maximum_odd_index": 1000000000,
+    "cpp_seconds": 1.185,
+    "right_indices_after_73": 10282,
+    "pairs_after_base_and_13": 1872953826,
+    "pairs_after_cpp_filters": 8431,
+    "pairs_after_deep_primes": 7104,
+    "lexicographic_first": [
+      198339,
+      472815525
+    ],
+    "lexicographic_last": [
+      999938589,
+      933528891
+    ]
+  },
+  "finishing_summary": {
+    "prime_cap": 100000,
+    "precision": 3,
+    "finishing_seconds": 17.348,
+    "total_finished": 7104,
+    "undecided": 0,
+    "witness_sha256": "20ee3f6672753dc281a5322bcee725337db554281b19be01ff779c621ba1fa3d",
+    "max_witness_prime_record": {
+      "indices": [
+        803134371,
+        519209799
+      ],
+      "first_obstruction": {
+        "prime": 23473,
+        "valuation_classes_and_units": [
+          [
+            0,
+            16904
+          ],
+          [
+            1,
+            2695
+          ],
+          [
+            0,
+            5555
+          ]
+        ]
+      }
+    },
+    "witness_prime_counts": {
+      "353": 2229,
+      "829": 1276,
+      "313": 914,
+      "29": 690,
+      "181": 463,
+      "229": 307,
+      "337": 249,
+      "233": 168,
+      "409": 158,
+      "349": 130,
+      "101": 84,
+      "193": 83,
+      "53": 72,
+      "569": 55,
+      "601": 30,
+      "397": 23,
+      "457": 22,
+      "761": 17,
+      "769": 17,
+      "701": 14,
+      "617": 13,
+      "677": 11,
+      "1109": 11,
+      "449": 10,
+      "661": 10,
+      "521": 9,
+      "613": 8,
+      "541": 7,
+      "421": 6,
+      "3329": 4,
+      "4129": 3,
+      "281": 2,
+      "821": 2,
+      "877": 2,
+      "2341": 2,
+      "953": 1,
+      "7937": 1,
+      "23473": 1
+    },
+    "sample_first_10": [
+      {
+        "indices": [
+          198339,
+          472815525
+        ],
+        "first_obstruction": {
+          "prime": 229,
+          "valuation_classes_and_units": [
+            [
+              0,
+              169
+            ],
+            [
+              2,
+              125
+            ],
+            [
+              0,
+              78
+            ]
+          ]
+        }
+      },
+      {
+        "indices": [
+          461019,
+          723619581
+        ],
+        "first_obstruction": {
+          "prime": 353,
+          "valuation_classes_and_units": [
+            [
+              0,
+              177
+            ],
+            [
+              1,
+              144
+            ],
+            [
+              0,
+              124
+            ]
+          ]
+        }
+      },
+      {
+        "indices": [
+          773331,
+          991721571
+        ],
+        "first_obstruction": {
+          "prime": 353,
+          "valuation_classes_and_units": [
+            [
+              0,
+              352
+            ],
+            [
+              1,
+              267
+            ],
+            [
+              0,
+              124
+            ]
+          ]
+        }
+      },
+      {
+        "indices": [
+          918411,
+          280204149
+        ],
+        "first_obstruction": {
+          "prime": 829,
+          "valuation_classes_and_units": [
+            [
+              2,
+              632
+            ],
+            [
+              0,
+              127
+            ],
+            [
+              0,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "indices": [
+          987909,
+          459674211
+        ],
+        "first_obstruction": {
+          "prime": 829,
+          "valuation_classes_and_units": [
+            [
+              2,
+              327
+            ],
+            [
+              0,
+              127
+            ],
+            [
+              0,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "indices": [
+          1040091,
+          991721571
+        ],
+        "first_obstruction": {
+          "prime": 337,
+          "valuation_classes_and_units": [
+            [
+              0,
+              190
+            ],
+            [
+              2,
+              321
+            ],
+            [
+              0,
+              85
+            ]
+          ]
+        }
+      },
+      {
+        "indices": [
+          1106781,
+          131141361
+        ],
+        "first_obstruction": {
+          "prime": 677,
+          "valuation_classes_and_units": [
+            [
+              1,
+              244
+            ],
+            [
+              0,
+              285
+            ],
+            [
+              0,
+              528
+            ]
+          ]
+        }
+      },
+      {
+        "indices": [
+          1194141,
+          280204149
+        ],
+        "first_obstruction": {
+          "prime": 353,
+          "valuation_classes_and_units": [
+            [
+              0,
+              47
+            ],
+            [
+              1,
+              312
+            ],
+            [
+              0,
+              124
+            ]
+          ]
+        }
+      },
+      {
+        "indices": [
+          1242501,
+          409794771
+        ],
+        "first_obstruction": {
+          "prime": 353,
+          "valuation_classes_and_units": [
+            [
+              0,
+              335
+            ],
+            [
+              1,
+              163
+            ],
+            [
+              0,
+              124
+            ]
+          ]
+        }
+      },
+      {
+        "indices": [
+          1278381,
+          300987249
+        ],
+        "first_obstruction": {
+          "prime": 829,
+          "valuation_classes_and_units": [
+            [
+              2,
+              505
+            ],
+            [
+              0,
+              127
+            ],
+            [
+              0,
+              3
+            ]
+          ]
+        }
+      }
+    ],
+    "sample_last_5": [
+      {
+        "indices": [
+          999569859,
+          472815525
+        ],
+        "first_obstruction": {
+          "prime": 229,
+          "valuation_classes_and_units": [
+            [
+              0,
+              169
+            ],
+            [
+              2,
+              125
+            ],
+            [
+              0,
+              78
+            ]
+          ]
+        }
+      },
+      {
+        "indices": [
+          999639381,
+          972281379
+        ],
+        "first_obstruction": {
+          "prime": 601,
+          "valuation_classes_and_units": [
+            [
+              2,
+              464
+            ],
+            [
+              0,
+              181
+            ],
+            [
+              0,
+              22
+            ]
+          ]
+        }
+      },
+      {
+        "indices": [
+          999669411,
+          609312531
+        ],
+        "first_obstruction": {
+          "prime": 29,
+          "valuation_classes_and_units": [
+            [
+              2,
+              15
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              25
+            ]
+          ]
+        }
+      },
+      {
+        "indices": [
+          999855051,
+          898197621
+        ],
+        "first_obstruction": {
+          "prime": 353,
+          "valuation_classes_and_units": [
+            [
+              0,
+              331
+            ],
+            [
+              1,
+              254
+            ],
+            [
+              0,
+              124
+            ]
+          ]
+        }
+      },
+      {
+        "indices": [
+          999938589,
+          933528891
+        ],
+        "first_obstruction": {
+          "prime": 541,
+          "valuation_classes_and_units": [
+            [
+              2,
+              93
+            ],
+            [
+              0,
+              301
+            ],
+            [
+              0,
+              196
+            ]
+          ]
+        }
+      }
+    ],
+    "undecided_records": []
+  }
+}

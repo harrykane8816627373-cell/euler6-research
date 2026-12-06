@@ -4,6 +4,9 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [$\mathbb{Z}[\sqrt{3}]$ 全局下降认证](certify_sqrt3_weighted_joins.py)、[C++17 约化格搜索](search_sqrt3_join_lattices.cpp)、[素数池无阻构造](construct_unobstructed_sqrt3_joins.py)与[紧凑多素数无阻构造](search_compact_sqrt3_joins.py) | 对 $c^6+M s^6=3K^2 z^6$（$P_j\equiv 1\pmod{12}$，含共享素数 $v_q(M)=2v_q(K)$）作唯一分解全局下降与 $O(\log q)$ 闭式特征筛；为存活类构造 Gauss 约化二维子格并用 32 核 C++17 OpenMP 遍历大盒后精确验立方与 `certify_candidate` | 纯 Python + SymPy + C++17（无 PARI 依赖），含素数与多素数端到端带分母正对照与斜格 `--selftest`。[证明、11 条无阻清单与复算](../geometry/sqrt3_weighted_join_descent_and_lattices.md) |
+| [C++17 $(3,42)$ 稀疏周期筛](search_cayley_3_42_sparse.cpp)与[终筛证书器](extend_cayley_3_42.py) | 在 $965:504$ 的 $(3,42)$ 轨道上以 $L_{\text{base}}=93360$、19 路周期筛并入 OpenMP 扫描双奇指标盒，幸存对用独立除法多项式与赋值读数结案并输出 SHA-256 紧凑证书 | 含原 300 万窗逐对回归对照；10 亿窗以内严格覆盖奇指标无遗漏。[十亿窗口说明与命令](../geometry/sqrt3_weighted_join_descent_and_lattices.md#4-965504-唯一剩余轨道-342-推进至双臂奇指标-109) |
+| [非对称圆锥曲线认证器](verify_asymmetric_conics.py) | 穷举核验 $\mathbb{F}_7^5$ 刚性与 $\mathbb{Z}/7^6\mathbb{Z}$ 系数赋值落差，并在 100 位精度下执行 7×7 解析 Jacobi 与 Newton–Kantorovich 存在性认证 | 纯 Python + SymPy + SciPy + mpmath，含 $k=7$ 正对照。[定理、Kantorovich 证书与开放边界](../geometry/asymmetric_conics_rigidity.md) |
 | [六次类配对](weighted_sixth_local_join.py)、[高斯三项平方种子](construct_triangle_square_norm_seeds.py)、[两端匹配](audit_triangle_norm_seed_matches.py)和[权数探针](probe_triangle_weighted_join.py) | 检验同一缩放的三个系数。生成真实双六次幂，核验指定权数的完整局部性，并可从共享亏格二点精确恢复原方程 | [局部证明、两个实际权数与复算](../geometry/weighted_local_joins_and_triangle_square_norms.md) |
 | [形式群的左右联筛](formal_denominator_joins.py) | 联合指定分母的下一位单位、5 进深赋值与左侧余数，另在四次平方类的坏支撑作全高度排除 | [分母指标与旧平方类的障碍](../geometry/weighted_local_joins_and_triangle_square_norms.md#扭曲类-2353-的全高度约束) |
 | [有理第三项](audit_rational_third_leg.py)、[最终朝向](certify_rational_third_leg.py)与[椭圆定向分母](construct_steered_reciprocal_seeds.py) | 用 CRT 枚举第三项的既约分数，记录二次、四次范数的配对失败。在线性形式群同余中选椭圆指标，生成真正带分母的双六次幂 | [完整分母窗、精确逆式和大整数导出](../geometry/rational_third_legs_and_formal_denominators.md) |

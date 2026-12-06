@@ -13,6 +13,8 @@
 
 ## 证明、文献与代码
 
+- [$\mathbb{Z}[\sqrt{3}]$ 唯一分解下降、11 条全局无阻勾股拼接格搜索与 $(3,42)$ 十亿指标窗](geometry/sqrt3_weighted_join_descent_and_lattices.md)
+- [非对称圆锥曲线的 $7$-adic 刚性、对径族全域排除与实数域一维存在性](geometry/asymmetric_conics_rigidity.md)
 - [左右六次类联合筛、两个完整局部勾股拼接与新真种子](geometry/weighted_local_joins_and_triangle_square_norms.md)
 - [有理第三项的完整分母窗、椭圆定向分母与三条真双六次种子](geometry/rational_third_legs_and_formal_denominators.md)
 - [目标六次类、54,933 个固定余数的全高度排除及亏格 55 覆盖](geometry/target_norm_classes_and_local_cover.md)

@@ -1,0 +1,699 @@
+{
+  "controls": {
+    "exhaustive_p1_checked_primes_below": 80,
+    "integral_positive_control": {
+      "c": 1,
+      "s": 1,
+      "z": 1,
+      "K": 85,
+      "P": 10837,
+      "survivors": 8
+    },
+    "rational_denominator_control": {
+      "c": 1,
+      "s": 1,
+      "z": 7,
+      "K": 85,
+      "P": 1275021037,
+      "survivors": 8
+    }
+  },
+  "input_matches_file": "triangle_norm_seed_matches.json",
+  "total_seed_match_records": 5,
+  "excluded_all_coordinate_heights": 5,
+  "undecided": 0,
+  "closures": [
+    {
+      "seed_index": 24,
+      "M": "1800598915117443269376129988226",
+      "denominator": "305",
+      "source": "triangle",
+      "tag": [
+        2915,
+        2916
+      ],
+      "R": "2129160573473505665256075",
+      "method": "global_Z_sqrt3_unique_factorization_descent",
+      "status": "excluded_all_coordinate_heights",
+      "common_curve_classes": {
+        "surviving_sign_reduced": [
+          {
+            "unit_exponent": 0,
+            "varpi_sign": 1
+          },
+          {
+            "unit_exponent": 0,
+            "varpi_sign": -1
+          },
+          {
+            "unit_exponent": 2,
+            "varpi_sign": 1
+          },
+          {
+            "unit_exponent": 2,
+            "varpi_sign": -1
+          },
+          {
+            "unit_exponent": 3,
+            "varpi_sign": 1
+          },
+          {
+            "unit_exponent": 3,
+            "varpi_sign": -1
+          },
+          {
+            "unit_exponent": 5,
+            "varpi_sign": 1
+          },
+          {
+            "unit_exponent": 5,
+            "varpi_sign": -1
+          }
+        ],
+        "blocked_sign_reduced": [
+          {
+            "unit_exponent": 1,
+            "varpi_sign": 1,
+            "obstruction": "mod_9"
+          },
+          {
+            "unit_exponent": 1,
+            "varpi_sign": -1,
+            "obstruction": "mod_9"
+          },
+          {
+            "unit_exponent": 4,
+            "varpi_sign": 1,
+            "obstruction": "mod_9"
+          },
+          {
+            "unit_exponent": 4,
+            "varpi_sign": -1,
+            "obstruction": "mod_9"
+          }
+        ]
+      },
+      "descent_certificate": {
+        "P": "900299457558721634688064994113",
+        "M": "1800598915117443269376129988226",
+        "K": "842448924955",
+        "sqrt3_generator": [
+          "967133112182119",
+          "108084841860996"
+        ],
+        "total_classes": 24,
+        "surviving_count": 0,
+        "surviving_classes": [],
+        "class_records": [
+          {
+            "sign": 1,
+            "unit_exponent": 0,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 17
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 0,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 1,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 1,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 2,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 2,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 17
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 3,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 17
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 3,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 4,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 4,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 5,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 5,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 17
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 0,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 17
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 0,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 1,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 1,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 2,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 2,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 17
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 3,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 17
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 3,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 4,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 4,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 5,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 5,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 17
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed_index": 24,
+      "M": "1800598915117443269376129988226",
+      "denominator": "305",
+      "source": "triangle",
+      "tag": [
+        4621,
+        4640
+      ],
+      "R": "894152509163052983075226339075",
+      "method": "global_Z_sqrt3_unique_factorization_descent",
+      "status": "excluded_all_coordinate_heights",
+      "common_curve_classes": {
+        "surviving_sign_reduced": [
+          {
+            "unit_exponent": 0,
+            "varpi_sign": 1
+          },
+          {
+            "unit_exponent": 0,
+            "varpi_sign": -1
+          },
+          {
+            "unit_exponent": 2,
+            "varpi_sign": 1
+          },
+          {
+            "unit_exponent": 2,
+            "varpi_sign": -1
+          },
+          {
+            "unit_exponent": 3,
+            "varpi_sign": 1
+          },
+          {
+            "unit_exponent": 3,
+            "varpi_sign": -1
+          },
+          {
+            "unit_exponent": 5,
+            "varpi_sign": 1
+          },
+          {
+            "unit_exponent": 5,
+            "varpi_sign": -1
+          }
+        ],
+        "blocked_sign_reduced": [
+          {
+            "unit_exponent": 1,
+            "varpi_sign": 1,
+            "obstruction": "mod_9"
+          },
+          {
+            "unit_exponent": 1,
+            "varpi_sign": -1,
+            "obstruction": "mod_9"
+          },
+          {
+            "unit_exponent": 4,
+            "varpi_sign": 1,
+            "obstruction": "mod_9"
+          },
+          {
+            "unit_exponent": 4,
+            "varpi_sign": -1,
+            "obstruction": "mod_9"
+          }
+        ]
+      },
+      "descent_certificate": {
+        "P": "900299457558721634688064994113",
+        "M": "1800598915117443269376129988226",
+        "K": "545940323101055",
+        "sqrt3_generator": [
+          "967133112182119",
+          "108084841860996"
+        ],
+        "total_classes": 24,
+        "surviving_count": 0,
+        "surviving_classes": [],
+        "class_records": [
+          {
+            "sign": 1,
+            "unit_exponent": 0,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 29
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 0,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 1,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 1,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 2,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 2,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 29
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 3,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 29
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 3,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 4,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 4,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 5,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": 1,
+            "unit_exponent": 5,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 29
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 0,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 29
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 0,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 1,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 1,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 2,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 2,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 29
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 3,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 29
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 3,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 4,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 4,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "mod_27",
+              "modulus": 27
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 5,
+            "varpi_sign": 1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 5
+            }
+          },
+          {
+            "sign": -1,
+            "unit_exponent": 5,
+            "varpi_sign": -1,
+            "obstruction": {
+              "stage": "inert_norm_torus",
+              "prime": 29
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed_index": 108,
+      "M_digits": 186,
+      "denominator": "48315234621921148205",
+      "source": "general",
+      "tag": [
+        2245,
+        1050,
+        1680
+      ],
+      "R": "104202799465401015625",
+      "method": "certified_support_prime_local_obstruction",
+      "witness_prime": 704269,
+      "M_valuation_at_witness": 1,
+      "R_signature": [
+        0,
+        553616
+      ],
+      "M_signature": [
+        1,
+        150654
+      ],
+      "status": "excluded_all_coordinate_heights"
+    },
+    {
+      "seed_index": 114,
+      "M_digits": 195,
+      "denominator": "538766466351205826645",
+      "source": "triangle",
+      "tag": [
+        1372,
+        2155
+      ],
+      "R": "6208279953616632886887652788675",
+      "method": "certified_support_prime_local_obstruction",
+      "witness_prime": 452893360009,
+      "M_valuation_at_witness": 1,
+      "R_signature": [
+        0,
+        443344609673
+      ],
+      "M_signature": [
+        1,
+        1
+      ],
+      "status": "excluded_all_coordinate_heights"
+    },
+    {
+      "seed_index": 116,
+      "M_digits": 195,
+      "denominator": "538766466351205826645",
+      "source": "triangle",
+      "tag": [
+        1372,
+        2155
+      ],
+      "R": "6208279953616632886887652788675",
+      "method": "certified_support_prime_local_obstruction",
+      "witness_prime": 452893360009,
+      "M_valuation_at_witness": 1,
+      "R_signature": [
+        0,
+        443344609673
+      ],
+      "M_signature": [
+        1,
+        1
+      ],
+      "status": "excluded_all_coordinate_heights"
+    }
+  ]
+}
