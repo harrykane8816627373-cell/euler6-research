@@ -103,7 +103,11 @@ static std::string relations(const mpz_class& d, Wide center, const std::vector<
         a *= prime.p;
         a_support.push_back(prime.p);
     }
-    b += a * ((center - b + a / 2) / a);
+    if (center) {
+        b += a * ((center - b + a / 2) / a);
+    } else if (b > a / 2) {
+        b -= a;
+    }
     const mpz_class big_b = to_big(b);
     const Wide c = from_big((big_b * big_b - d) / to_big(a));
     std::vector<int> scores(2 * radius + 1);
@@ -158,8 +162,10 @@ int main(int argc, char** argv) {
     const int lo = std::stoi(argv[4]), hi = std::stoi(argv[5]), terms = std::stoi(argv[6]), threads = std::stoi(argv[7]);
     mpz_class d, root;
     std::cin >> d;
-    mpz_sqrt(root.get_mpz_t(), d.get_mpz_t());
-    const Wide center = from_big(root);
+    if (d == 0) throw std::runtime_error("nonzero quadratic radicand required");
+    const mpz_class absolute_d = abs(d);
+    mpz_sqrt(root.get_mpz_t(), absolute_d.get_mpz_t());
+    const Wide center = d > 0 ? from_big(root) : 0;
     std::vector<Prime> primes;
     int p, r;
     while (std::cin >> p >> r) primes.push_back({p, r, static_cast<int>(std::lround(16 * std::log2(p)))});
@@ -180,7 +186,7 @@ int main(int argc, char** argv) {
         throw std::runtime_error("invalid sieve parameters");
     const double log_radius = std::log2(static_cast<double>(radius) + 1);
     const double log_a = terms * std::log2(hi) + (forced ? std::log2(forced->p) : 0);
-    if (log_a + 2 * log_radius > 124 || std::log2(static_cast<long double>(center)) + log_radius > 124)
+    if (log_a + 2 * log_radius > 124 || std::log2(static_cast<long double>(from_big(root))) + log_radius > 124)
         throw std::runtime_error("norm polynomial would exceed the integer width");
     #pragma omp parallel for schedule(dynamic, 16) num_threads(threads)
     for (int i = start; i < start + count; ++i) {

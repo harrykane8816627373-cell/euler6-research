@@ -6,7 +6,7 @@
 
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
-| 勾股余数与反向双六次构造 | 原 39,449 个固定余数、旧四次平方类 $2353$ 的 383 个权数及五条旧匹配已全高度关闭。旧实二次筛的 11 条拼接中，四条紧凑权数和最小大权数 $(5076,5419)$ 均已无条件关闭，**余六条大权数** | [无分歧三次扩张证书](geometry/minimum_large_join_artin_closure.md) · [支撑素数联筛及定向范数](geometry/weighted_join_support_and_oriented_norms.md) · [有理圆锥起点](computation/data/weighted_join_conic_probes.json) |
+| 勾股余数与反向双六次构造 | 原 39,449 个固定余数、旧四次平方类 $2353$ 的 383 个权数及五条旧匹配已全高度关闭。旧实二次筛的 11 条拼接中，四条紧凑权数与三条大权数 $(5076,5419)$、$(343,5948)$、$(7244,7587)$ 均已无条件关闭，**余四条大权数** | [椭圆商与三次类证书](geometry/weighted_343_and_7244_elliptic_closure.md) · [无分歧三次扩张证书](geometry/minimum_large_join_artin_closure.md) · [有理圆锥起点](computation/data/weighted_join_conic_probes.json) |
 | 非对称圆锥曲线与低次有理曲线 | 全部 $d\in\{1,2,3\}$ 有理曲线无条件满足 $m=1$ 与 $X_1\equiv\zeta X_6\pmod{7^{6k}}$；一切对称、单/双对径配对及 $\min v_7(A_i)$ 重数 $\ge 2$ 的 $\mathbb{Q}$-有理圆锥曲线对全部 $D>0$ 全域排除。对照地在 $U_5(\mathbb{R})$ 上以 Kantorovich 严格证得一维非对称对径实圆锥曲线族 | [普遍 $7$-adic 刚性与实一维存在性](geometry/asymmetric_conics_rigidity.md) · [机器证书](computation/data/asymmetric_conics_certificate.json) |
 | 等比三项与两项的自由尺度 | 经筛选的 29 组全部全高度排除。范围外的等比参数和一般形状仍可继续构造 | [累计结果与剩余两组联筛](computation/data/geometric_combined_descent.json) · [直接商和同源图](geometry/negative_direct_and_isogeny_pullbacks.md) |
 | 一般三加二自由尺度 | 170 条处处局部曲线中，原有 13 条及新的 7 条已全高度排除。乘积商恢复 8 个实际正立方种子，三条来源纤维均已关闭 | [乘积商和种子库](geometry/complementary_mordell_quotients.md#同时追踪立方与平方的乘积商) · [完整核验](computation/data/three_two_product_quotient.json) |
@@ -55,7 +55,7 @@
 | 等主项立方尺度 | 首批 62 条处处局部纤维排除 45 条，另核验新增 54 条处处局部纤维，合计 71 条未决。原签名点的所有后继切线均不能提供正部分提升 | [初批陪集](geometry/kq_three_coset_sieve.md) · [新输入、形式群与对偶覆盖](geometry/kq_signed_tangent_and_dual_direction.md) |
 | 固定圆周比的可动基 | 原轨道与二挠点平移轨道均有精确基点。Jacobi 与 Eisenstein 符号可用固定素数的倍点同余预筛。尚未获得处处局部可解的非等主项尺度 | [指标、构造与证书](geometry/kq_reciprocal_index_sieve.md) |
 
-**六条尚未结案的大权数从 $(343,5948)$ 继续。** 六条均已有定向圆锥起点。可先验证候选的三次理想关系，再按实际排除见证素数决定需要哪些镜像域三次类证书。对于最小大权数，范数筛已给出直接算 Artin 值的无分歧扩张，分支结案只用到三个特定镜像素理想的三次可除性。[可复用的全高度证明](geometry/minimum_large_join_artin_closure.md)
+**剩余大权数为 $(9261,12196)$、$(1593,19772)$、$(4192,13453)$、$(5375,14636)$。** 四条均已有定向圆锥起点。可用有符号范数关系给七个或更多支撑素理想分别造单坐标证书，再组合朝向。椭圆商方面，$(5375,14636)$ 的第二张倒数商已知秩 1，直接商秩上界 2。其余四条曲线的完整尝试范围与资源边界已列于数据文件。[方法与结案记录](geometry/weighted_343_and_7244_elliptic_closure.md) · [椭圆商批次](computation/data/large_join_elliptic_quotients.json)
 
 **接续双表示余数与 $(3,42)$ 轨道。** 在 $965:504$ 上只剩 $(3,42)$，已用 19 路 C++17 周期筛将双奇指标窗扩至 $10^9$ 全排除（仍低于 $4621$ 分歧门槛 $24,919,699,047$ 与 $3\cdot 73^5$）；继续扩窗可在 C++ 层追加 $353,829,313$ 等高命中素数，或换左侧三项配双表示右池。[十亿窗口证书](geometry/sqrt3_weighted_join_descent_and_lattices.md#4-965504-唯一剩余轨道-342-推进至双臂奇指标-109) · [原复算](geometry/unified_square_cube_seeds.md)
 

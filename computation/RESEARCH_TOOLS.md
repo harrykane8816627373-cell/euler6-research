@@ -4,6 +4,8 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [大权数的椭圆商审计](audit_large_join_elliptic_quotients.py) | 检查三张亏格二图及其倒数图的椭圆商，保存精确秩区间、挠子群、二 Selmer 维数和独立良好约化群阶 | 六条大权数的批次中两条全高度排除。可用 `--tag m n` 复跑指定权数。[结案与复算](../geometry/weighted_343_and_7244_elliptic_closure.md) |
+| [三次理想提升](audit_343_cubic_relations.py)与[镜像域类证书](certify_343_mirror_classes.py) | 用有符号光滑范数关系构造七个单坐标理想立方类证书，组合 128 个朝向，另核验镜像域的局部 3 处分歧和 19 上素理想类 | Python、SymPy 与扩展到负判别式的范数筛。两个精确校验器可直接读取仓库证书。[理想恒等式及筛窗命令](../geometry/weighted_343_and_7244_elliptic_closure.md#复算与范围) |
 | [镜像范数关系筛](sieve_mirror_norm_relations.cpp)及 [Artin 证书校验器](certify_minimum_join_artin.py) | 生成光滑范数的精确分解，模 3 消元构造实镜像虚单位。校验四个素理想上的 Artin 值及三个镜像素理想类的三次可除性 | GMP、C++17 OpenMP 与 Python/SymPy。已无条件关闭 $(5076,5419)$ 的 64 个朝向。[证明、验算及完整生成命令](../geometry/minimum_large_join_artin_closure.md) |
 | [精确三次理想提升](audit_large_join_cubic_lifts.py) | 由定向圆锥起点直接构造 $I=(Z,C+Sj)$，认证循环子群阶，逐项核验 $B^3=(\lambda)I'$ 和 $\mathfrak A B^6=(\gamma_6)$，并联筛 $\gamma_6$ | 最小大权数 $(5076,5419)$ 的 64 个朝向及带分母正对照。输出 144 个原像、3 进镜像域证据及尚待认证的类群边界。[推导与命令](../geometry/minimum_large_join_cubic_lifts.md) |
 | [支撑素数的单位联筛](audit_weighted_join_support.py) | 从已认证的虚二次类群证书恢复幸存配对，在 $p\mid MK$ 处用模幂比较共同立方单位的六次类 | 两条最后紧凑权数全高度排空，带独立小素数枚举及带分母正对照。[判据与复算](../geometry/weighted_join_support_and_oriented_norms.md) |

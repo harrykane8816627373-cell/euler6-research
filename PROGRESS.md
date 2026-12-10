@@ -1,5 +1,10 @@
 # 研究进展
 
+## 2026-12-11 · 两条大权数由倒数椭圆商全高度结案
+
+- **$(343,5948)$ 与 $(7244,7587)$ 无条件排除。** 两条权数的第二张亏格二图都映入 $Y^2=X^3-M^3(3K^2)^2$，其秩为零，挠子群平凡。二 Selmer 维数依次为 0、2，Cassels 配对秩依次为 0、2。原 11 条拼接剩四条。五项正整数反例仍未找到。[映射和秩证书](geometry/weighted_343_and_7244_elliptic_closure.md) · [六权数批次](computation/data/large_join_elliptic_quotients.json)
+- **$(343,5948)$ 的 128 个理想朝向全部完成精确三次提升核验。** 七个单坐标范数关系直接给出所有朝向的根。镜像域的 3 处分歧虚单位及 19 上方的三次可除证书，使模 19、81 的筛选可覆盖额外的三挠类，独立关闭 104 个朝向。椭圆商排除余下 24 个。[逐朝向证书](computation/data/weighted_343_cubic_relations.json) · [镜像域证书](computation/data/weighted_343_mirror_classes.json)
+
 ## 2026-12-11 · 无分歧三次扩张全高度关闭 $(5076,5419)$
 
 - **最小大权数无条件结案。** 实镜像域的 14,719 条精确范数关系给出一个无分歧三次扩张的 Kummer 根元。已知三阶类上的 Artin 值非零，直接排除 40 个朝向的三次提升。另认证镜像域中 $31,5419,55131337$ 上的素理想类可被 3 整除，使先前 144 个根代表的逐类局部排除覆盖全部三挠分支，关闭余下 24 个朝向。[证明与复算](geometry/minimum_large_join_artin_closure.md) · [全高度证书](computation/data/minimum_large_join_artin.json)
