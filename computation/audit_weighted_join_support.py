@@ -85,7 +85,7 @@ def nonzero_embedding(a, b, root, p):
     return root, unit
 
 
-def at_support(g_real, g_imag, ideal_norm, M, K, p, signs):
+def at_support(g_real, g_imag, ideal_norm, M, K, p, signs, imaginary_degree=6):
     """Check the common scale on the forced unit coordinates at p | MK."""
     real_sign, norm_sign, imag_sign = signs
     g0, g1 = (residue(x, p) for x in g_imag)
@@ -93,11 +93,11 @@ def at_support(g_real, g_imag, ideal_norm, M, K, p, signs):
         r, unit = nonzero_embedding(g_real[0], g_real[1], real_root(p), p)
         z_ratio = pow(K * r % p, -1, p)
         imag_unit = imag_sign * g0 % p
-        if z_ratio * imag_unit % p != pow(residue(ideal_norm, p), 3, p):
+        if z_ratio * imag_unit % p != pow(residue(ideal_norm, p), imaginary_degree // 2, p):
             return False
         return in_power_group(z_ratio, 3, p) and any(
             in_power_group(2 * c * real_sign * pow(unit, -1, p), 6, p)
-            and in_power_group(c * pow(imag_unit, -1, p), 6, p)
+            and in_power_group(c * pow(imag_unit, -1, p), imaginary_degree, p)
             for c in cube_classes(p)
         )
 
@@ -105,7 +105,7 @@ def at_support(g_real, g_imag, ideal_norm, M, K, p, signs):
     r, unit = nonzero_embedding(g0, g1, sqrt_mod(-M, p), p)
     s_ratio = pow(r % p, -1, p)
     return in_power_group(s_ratio, 3, p) and any(
-        in_power_group(2 * c * imag_sign * pow(unit, -1, p), 6, p)
+        in_power_group(2 * c * imag_sign * pow(unit, -1, p), imaginary_degree, p)
         and real_at_k(g_real, c, c * s_ratio % p, real_sign, norm_sign, p)
         for c in cube_classes(p)
     )
