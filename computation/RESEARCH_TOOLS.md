@@ -4,6 +4,8 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [实、虚映像联筛](audit_imaginary_weighted_joins.py)与[约化型类数计数器](count_imaginary_reduced_forms.cpp) | 对紧凑勾股权数枚举虚二次理想类的六次根，精确认证类群，检查两侧是否可给出同一射影立方三元组 | Python、PARI/GP 和 C++17 OpenMP。计数器适用于平方自由偶数 $6\le M<10^{17}$，绘制局部图前先去掉代表理想的支撑。[双侧推导与三条复算命令](../geometry/joint_real_imaginary_weighted_descent.md#复算) |
+| [圆锥起点与单立方提升](probe_weighted_join_conics.py) | 在 11 条旧拼接上用 `qfsolve` 求本原圆锥坐标，枚举三张单立方提升图并调用五项身份校验 | Python、PARI/GP 和 SymPy。有限窗完结、超时和计算错误单独记录。[三张图、反解与起点库](../geometry/joint_real_imaginary_weighted_descent.md#有理圆锥起点与三张可反解的图) |
 | [$\mathbb{Z}[\sqrt{3}]$ 全局下降认证](certify_sqrt3_weighted_joins.py)、[C++17 约化格搜索](search_sqrt3_join_lattices.cpp)、[素数池无阻构造](construct_unobstructed_sqrt3_joins.py)与[紧凑多素数无阻构造](search_compact_sqrt3_joins.py) | 对 $c^6+M s^6=3K^2 z^6$（$P_j\equiv 1\pmod{12}$，含共享素数 $v_q(M)=2v_q(K)$）作唯一分解全局下降与 $O(\log q)$ 闭式特征筛；为存活类构造 Gauss 约化二维子格并用 32 核 C++17 OpenMP 遍历大盒后精确验立方与 `certify_candidate` | 纯 Python + SymPy + C++17（无 PARI 依赖），含素数与多素数端到端带分母正对照与斜格 `--selftest`。[证明、11 条无阻清单与复算](../geometry/sqrt3_weighted_join_descent_and_lattices.md) |
 | [C++17 $(3,42)$ 稀疏周期筛](search_cayley_3_42_sparse.cpp)与[终筛证书器](extend_cayley_3_42.py) | 在 $965:504$ 的 $(3,42)$ 轨道上以 $L_{\text{base}}=93360$、19 路周期筛并入 OpenMP 扫描双奇指标盒，幸存对用独立除法多项式与赋值读数结案并输出 SHA-256 紧凑证书 | 含原 300 万窗逐对回归对照；10 亿窗以内严格覆盖奇指标无遗漏。[十亿窗口说明与命令](../geometry/sqrt3_weighted_join_descent_and_lattices.md#4-965504-唯一剩余轨道-342-推进至双臂奇指标-109) |
 | [非对称圆锥曲线认证器](verify_asymmetric_conics.py) | 穷举核验 $\mathbb{F}_7^5$ 刚性与 $\mathbb{Z}/7^6\mathbb{Z}$ 系数赋值落差，并在 100 位精度下执行 7×7 解析 Jacobi 与 Newton–Kantorovich 存在性认证 | 纯 Python + SymPy + SciPy + mpmath，含 $k=7$ 正对照。[定理、Kantorovich 证书与开放边界](../geometry/asymmetric_conics_rigidity.md) |

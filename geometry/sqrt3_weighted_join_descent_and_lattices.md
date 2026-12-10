@@ -1,5 +1,7 @@
 # $\mathbb{Z}[\sqrt{3}]$ 唯一分解下降、11 条全局无阻勾股拼接的百亿至万亿格搜索与 $(3,42)$ 十亿指标窗
 
+后续实、虚二次联筛已全高度排除下文名单中的两条紧凑权数，余九条。[最新证书与圆锥起点库](joint_real_imaginary_weighted_descent.md)
+
 本报告接续[左右六次类联筛与两个处处局部勾股拼接](weighted_local_joins_and_triangle_square_norms.md)以及[单平方与单立方的同余数构造](unified_square_cube_seeds.md)。主要推进包括：
 
 1. 建立并机器认证针对加权勾股六次曲线 $c^6+M s^6=3K^2 z^6$ 的 **$\mathbb{Z}[\sqrt{3}]$ 唯一分解全局下降定理**及每个素因子 $q\mid K$ 处的 $O(\log q)$ 闭式特征判据，**在任意坐标高度全数关闭** [triangle_norm_seed_matches.json](../computation/data/triangle_norm_seed_matches.json) 中的全部 5 条种子匹配记录（包含此前未决的两条处处局部可解曲线），明确归结为全局 Hasse 原理失效与认证支撑素数局部障碍。
