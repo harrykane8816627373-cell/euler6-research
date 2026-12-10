@@ -13,6 +13,7 @@
 
 ## 证明、文献与代码
 
+- [无分歧三次扩张与最小大权数的无条件全高度排除](geometry/minimum_large_join_artin_closure.md)
 - [最小大权数的三阶理想证书、三次原像与镜像域](geometry/minimum_large_join_cubic_lifts.md)
 - [四条紧凑勾股拼接全高度结案与七条大权数的定向范数构造](geometry/weighted_join_support_and_oriented_norms.md)
 - [实、虚二次理想类联筛，两条勾股拼接全高度排除及有理圆锥起点库](geometry/joint_real_imaginary_weighted_descent.md)
