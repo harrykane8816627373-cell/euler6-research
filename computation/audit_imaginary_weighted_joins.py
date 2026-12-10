@@ -200,13 +200,14 @@ def remove_ideal_support(g,nB,M,p):
         # No such chart in the compact data; leave a failed normalization unsieved.
         return None
     degree=strip(nB.numerator,p)
-    if p==2:
+    if M%p==0:
         theta=imag_power((0,1),degree,M)
     elif pow(-M,(p-1)//2,p)==p-1:
         assert degree%2==0
         theta=p**(degree//2),0
     else:
-        modulus=p**(6*degree+2)
+        # The anchor contributes at most four additional valuation steps at p | K.
+        modulus=p**(6*degree+5)
         r=int(sqrt_mod(-M,modulus))
         mod=lambda x:x.numerator*pow(x.denominator,-1,modulus)%modulus
         a,b=map(mod,g)

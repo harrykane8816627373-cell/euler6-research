@@ -13,6 +13,7 @@
 
 ## 证明、文献与代码
 
+- [四条紧凑勾股拼接全高度结案与七条大权数的定向范数构造](geometry/weighted_join_support_and_oriented_norms.md)
 - [实、虚二次理想类联筛，两条勾股拼接全高度排除及有理圆锥起点库](geometry/joint_real_imaginary_weighted_descent.md)
 - [$\mathbb{Z}[\sqrt{3}]$ 唯一分解下降、11 条全局无阻勾股拼接格搜索与 $(3,42)$ 十亿指标窗](geometry/sqrt3_weighted_join_descent_and_lattices.md)
 - [非对称圆锥曲线的 $7$-adic 刚性、对径族全域排除与实数域一维存在性](geometry/asymmetric_conics_rigidity.md)

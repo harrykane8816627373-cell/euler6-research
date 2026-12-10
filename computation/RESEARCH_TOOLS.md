@@ -4,6 +4,8 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [支撑素数的单位联筛](audit_weighted_join_support.py) | 从已认证的虚二次类群证书恢复幸存配对，在 $p\mid MK$ 处用模幂比较共同立方单位的六次类 | 两条最后紧凑权数全高度排空，带独立小素数枚举及带分母正对照。[判据与复算](../geometry/weighted_join_support_and_oriented_norms.md) |
+| [按朝向构造范数起点](construct_oriented_norm_seeds.py) | 用定向割线与 CRT 生成本原圆锥点和虚二次平方下降代表，可用 `--full` 输出全部朝向 | 七条 $M=2P$ 大权数，覆盖 1,216 种朝向。[构造、三次类条件与数据](../geometry/weighted_join_support_and_oriented_norms.md#从有理圆锥点构造每一种虚二次朝向) |
 | [实、虚映像联筛](audit_imaginary_weighted_joins.py)与[约化型类数计数器](count_imaginary_reduced_forms.cpp) | 对紧凑勾股权数枚举虚二次理想类的六次根，精确认证类群，检查两侧是否可给出同一射影立方三元组 | Python、PARI/GP 和 C++17 OpenMP。计数器适用于平方自由偶数 $6\le M<10^{17}$，绘制局部图前先去掉代表理想的支撑。[双侧推导与三条复算命令](../geometry/joint_real_imaginary_weighted_descent.md#复算) |
 | [圆锥起点与单立方提升](probe_weighted_join_conics.py) | 在 11 条旧拼接上用 `qfsolve` 求本原圆锥坐标，枚举三张单立方提升图并调用五项身份校验 | Python、PARI/GP 和 SymPy。有限窗完结、超时和计算错误单独记录。[三张图、反解与起点库](../geometry/joint_real_imaginary_weighted_descent.md#有理圆锥起点与三张可反解的图) |
 | [$\mathbb{Z}[\sqrt{3}]$ 全局下降认证](certify_sqrt3_weighted_joins.py)、[C++17 约化格搜索](search_sqrt3_join_lattices.cpp)、[素数池无阻构造](construct_unobstructed_sqrt3_joins.py)与[紧凑多素数无阻构造](search_compact_sqrt3_joins.py) | 对 $c^6+M s^6=3K^2 z^6$（$P_j\equiv 1\pmod{12}$，含共享素数 $v_q(M)=2v_q(K)$）作唯一分解全局下降与 $O(\log q)$ 闭式特征筛；为存活类构造 Gauss 约化二维子格并用 32 核 C++17 OpenMP 遍历大盒后精确验立方与 `certify_candidate` | 纯 Python + SymPy + C++17（无 PARI 依赖），含素数与多素数端到端带分母正对照与斜格 `--selftest`。[证明、11 条无阻清单与复算](../geometry/sqrt3_weighted_join_descent_and_lattices.md) |

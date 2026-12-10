@@ -1,5 +1,10 @@
 # 研究进展
 
+## 2026-12-11 · 权数支撑处排空紧凑拼接，构造 1,216 个定向范数起点
+
+- **最后两条紧凑勾股拼接全高度排除。** 重建上一轮 64、128 个幸存类配对，在 $p\mid MK$ 处检查非零嵌入与同一个立方单位的六次类。$(10636,21949)$ 由 $5,19$ 排空，$(5940,12239)$ 由 $5,11,53,61,12239,185076721$ 排空。全部四条紧凑权数结案，已独立核验 2,688 次小素数判据。[推导与复算](geometry/weighted_join_support_and_oriented_norms.md#在支撑素数处核对相同的立方坐标) · [逐类证书](computation/data/weighted_join_support_descent.json)
+- **七条大权数均完成虚二次下降的平方部分。** 从原有理圆锥点按局部割线方向做 CRT，生成覆盖 $3K$ 的全部 1,216 种理想朝向，并把下一阶段归约到 $[I]\in 3\,\mathrm{Cl}(\mathbb Q(\sqrt{-M}))$。五项反例仍未找到，七条大权数仍待判定。[构造与反解](geometry/weighted_join_support_and_oriented_norms.md#从有理圆锥点构造每一种虚二次朝向) · [精确起点库](computation/data/oriented_weighted_norm_seeds.json)
+
 ## 2026-12-11 · 同一射影点的实、虚二次联合下降
 
 - **两条紧凑勾股拼接全高度排除。** 复算旧五条匹配证书后，对 11 条仍开放拼接中的四条紧凑权数认证虚二次类群。在同一 $(c^3:s^3:z^3)$ 上联筛 13,184 个实、虚类配对，关闭 $(4663,13924)$ 和 $(10976,29875)$。其余两条分别剩 64、128 个配对，七条大权数仍待虚二次认证。[推导与复算](geometry/joint_real_imaginary_weighted_descent.md) · [全高度证书](computation/data/imaginary_weighted_join_descent.json)

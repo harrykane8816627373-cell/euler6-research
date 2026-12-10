@@ -1,6 +1,6 @@
 # $\mathbb{Z}[\sqrt{3}]$ 唯一分解下降、11 条全局无阻勾股拼接的百亿至万亿格搜索与 $(3,42)$ 十亿指标窗
 
-后续实、虚二次联筛已全高度排除下文名单中的两条紧凑权数，余九条。[最新证书与圆锥起点库](joint_real_imaginary_weighted_descent.md)
+后续实、虚二次联筛及支撑素数判据已全高度排除下文名单中的四条紧凑权数，余七条大权数。[最新证书与定向圆锥起点库](weighted_join_support_and_oriented_norms.md)
 
 本报告接续[左右六次类联筛与两个处处局部勾股拼接](weighted_local_joins_and_triangle_square_norms.md)以及[单平方与单立方的同余数构造](unified_square_cube_seeds.md)。主要推进包括：
 
