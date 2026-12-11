@@ -1,0 +1,794 @@
+{
+  "search": {
+    "bound": 40000,
+    "tested": 248813215860,
+    "modular_passed": 23106326,
+    "hits": 25
+  },
+  "controls": {
+    "small_mordell_curves": [
+      [
+        -1,
+        0,
+        0,
+        2
+      ],
+      [
+        -16,
+        0,
+        0,
+        1
+      ],
+      [
+        -1728,
+        0,
+        0,
+        2
+      ],
+      [
+        -6912,
+        0,
+        0,
+        1
+      ]
+    ],
+    "primitive_pythagorean_product": [
+      5,
+      3,
+      4,
+      60
+    ],
+    "cube_classes": [
+      1,
+      4,
+      3,
+      1,
+      5
+    ]
+  },
+  "triples": [
+    {
+      "three_terms": [
+        1,
+        1,
+        1
+      ],
+      "W": 1,
+      "factors": [],
+      "cube_support_size": 0,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        5,
+        17,
+        43
+      ],
+      "W": 45991,
+      "factors": [
+        [
+          11,
+          1
+        ],
+        [
+          37,
+          1
+        ],
+        [
+          113,
+          1
+        ]
+      ],
+      "cube_support_size": 3,
+      "status": "cube_class_obstruction",
+      "class_sieve": {
+        "initial_classes": 48,
+        "steps": [
+          [
+            3,
+            4,
+            3
+          ],
+          [
+            7,
+            2,
+            0
+          ]
+        ],
+        "remaining_classes": []
+      },
+      "quotients": [
+        {
+          "coefficient": "-8460688324",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "excluded": false
+        },
+        {
+          "coefficient": "8460688324",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 3,
+          "excluded": false
+        },
+        {
+          "coefficient": "71583246915869928976",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 3,
+          "excluded": true
+        }
+      ]
+    },
+    {
+      "three_terms": [
+        11,
+        31,
+        85
+      ],
+      "W": 354983,
+      "factors": [
+        [
+          354983,
+          1
+        ]
+      ],
+      "cube_support_size": 1,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        83,
+        197,
+        607
+      ],
+      "W": 129199393,
+      "factors": [
+        [
+          401,
+          1
+        ],
+        [
+          322193,
+          1
+        ]
+      ],
+      "cube_support_size": 2,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        151,
+        155,
+        209
+      ],
+      "W": 6029533,
+      "factors": [
+        [
+          71,
+          1
+        ],
+        [
+          163,
+          1
+        ],
+        [
+          521,
+          1
+        ]
+      ],
+      "cube_support_size": 3,
+      "status": "cube_class_obstruction",
+      "class_sieve": {
+        "initial_classes": 48,
+        "steps": [
+          [
+            7,
+            2,
+            3
+          ],
+          [
+            13,
+            1,
+            0
+          ]
+        ],
+        "remaining_classes": []
+      },
+      "quotients": [
+        {
+          "coefficient": "-145421072792356",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "excluded": false
+        },
+        {
+          "coefficient": "145421072792356",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 3,
+          "excluded": true
+        }
+      ]
+    },
+    {
+      "three_terms": [
+        187,
+        505,
+        587
+      ],
+      "W": 138490591,
+      "factors": [
+        [
+          1721,
+          1
+        ],
+        [
+          80471,
+          1
+        ]
+      ],
+      "cube_support_size": 2,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        199,
+        5311,
+        13151
+      ],
+      "W": 1315999387289,
+      "factors": [
+        [
+          3001,
+          1
+        ],
+        [
+          7687,
+          1
+        ],
+        [
+          57047,
+          1
+        ]
+      ],
+      "cube_support_size": 3,
+      "status": "cube_class_obstruction",
+      "class_sieve": {
+        "initial_classes": 48,
+        "steps": [
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            7,
+            2,
+            0
+          ]
+        ],
+        "remaining_classes": []
+      },
+      "quotients": [
+        {
+          "coefficient": "-6927417549380093659078084",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "excluded": false
+        },
+        {
+          "coefficient": "6927417549380093659078084",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 3,
+          "excluded": true
+        }
+      ]
+    },
+    {
+      "three_terms": [
+        215,
+        893,
+        1133
+      ],
+      "W": 934978241,
+      "factors": [
+        [
+          29,
+          1
+        ],
+        [
+          32240629,
+          1
+        ]
+      ],
+      "cube_support_size": 2,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        235,
+        817,
+        1927
+      ],
+      "W": 4143265981,
+      "factors": [
+        [
+          4143265981,
+          1
+        ]
+      ],
+      "cube_support_size": 1,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        253,
+        257,
+        985
+      ],
+      "W": 551923499,
+      "factors": [
+        [
+          241,
+          1
+        ],
+        [
+          2290139,
+          1
+        ]
+      ],
+      "cube_support_size": 2,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        271,
+        535,
+        719
+      ],
+      "W": 232380553,
+      "factors": [
+        [
+          3331,
+          1
+        ],
+        [
+          69763,
+          1
+        ]
+      ],
+      "cube_support_size": 2,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        319,
+        1025,
+        2591
+      ],
+      "W": 10061740193,
+      "factors": [
+        [
+          10061740193,
+          1
+        ]
+      ],
+      "cube_support_size": 1,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        529,
+        30151,
+        33799
+      ],
+      "W": 27338053317121,
+      "factors": [
+        [
+          27338053317121,
+          1
+        ]
+      ],
+      "cube_support_size": 1,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        661,
+        2651,
+        3835
+      ],
+      "W": 34294778323,
+      "factors": [
+        [
+          13,
+          1
+        ],
+        [
+          20899,
+          1
+        ],
+        [
+          126229,
+          1
+        ]
+      ],
+      "cube_support_size": 3,
+      "status": "cube_class_obstruction",
+      "class_sieve": {
+        "initial_classes": 48,
+        "steps": [
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            7,
+            2,
+            0
+          ]
+        ],
+        "remaining_classes": []
+      },
+      "quotients": [
+        {
+          "coefficient": "-4704527280894842769316",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "excluded": true
+        }
+      ]
+    },
+    {
+      "three_terms": [
+        1121,
+        1829,
+        2839
+      ],
+      "W": 13699282451,
+      "factors": [
+        [
+          3217,
+          1
+        ],
+        [
+          4258403,
+          1
+        ]
+      ],
+      "cube_support_size": 2,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        1415,
+        2237,
+        4357
+      ],
+      "W": 48216285431,
+      "factors": [
+        [
+          48216285431,
+          1
+        ]
+      ],
+      "cube_support_size": 1,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        1915,
+        10043,
+        24863
+      ],
+      "W": 8892854507431,
+      "factors": [
+        [
+          167,
+          1
+        ],
+        [
+          2027,
+          1
+        ],
+        [
+          26270659,
+          1
+        ]
+      ],
+      "cube_support_size": 3,
+      "status": "cube_class_obstruction",
+      "class_sieve": {
+        "initial_classes": 48,
+        "steps": [
+          [
+            3,
+            4,
+            3
+          ],
+          [
+            7,
+            2,
+            0
+          ]
+        ],
+        "remaining_classes": []
+      },
+      "quotients": [
+        {
+          "coefficient": "-316331445161343414536879044",
+          "rank": [
+            1,
+            1
+          ],
+          "torsion_order": 1,
+          "excluded": false
+        },
+        {
+          "coefficient": "316331445161343414536879044",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 3,
+          "excluded": true
+        }
+      ]
+    },
+    {
+      "three_terms": [
+        2575,
+        5599,
+        14293
+      ],
+      "W": 1688885428805,
+      "factors": [
+        [
+          5,
+          1
+        ],
+        [
+          337777085761,
+          1
+        ]
+      ],
+      "cube_support_size": 2,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        2587,
+        5303,
+        13487
+      ],
+      "W": 1419048187843,
+      "factors": [
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          9923413901,
+          1
+        ]
+      ],
+      "cube_support_size": 3,
+      "status": "cube_class_obstruction",
+      "class_sieve": {
+        "initial_classes": 48,
+        "steps": [
+          [
+            3,
+            4,
+            10
+          ],
+          [
+            7,
+            2,
+            2
+          ],
+          [
+            13,
+            1,
+            0
+          ]
+        ],
+        "remaining_classes": []
+      },
+      "quotients": [
+        {
+          "coefficient": "-8054791037682008851970596",
+          "rank": [
+            0,
+            2
+          ],
+          "torsion_order": 1,
+          "excluded": false
+        },
+        {
+          "coefficient": "8054791037682008851970596",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 3,
+          "excluded": true
+        }
+      ]
+    },
+    {
+      "three_terms": [
+        4297,
+        10375,
+        21493
+      ],
+      "W": 5768650319851,
+      "factors": [
+        [
+          19,
+          1
+        ],
+        [
+          303613174729,
+          1
+        ]
+      ],
+      "cube_support_size": 2,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        5513,
+        6245,
+        8041
+      ],
+      "W": 345303518965,
+      "factors": [
+        [
+          5,
+          1
+        ],
+        [
+          69060703793,
+          1
+        ]
+      ],
+      "cube_support_size": 2,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        7205,
+        8987,
+        21997
+      ],
+      "W": 6163167950939,
+      "factors": [
+        [
+          29,
+          1
+        ],
+        [
+          212523032791,
+          1
+        ]
+      ],
+      "cube_support_size": 2,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        10991,
+        12521,
+        30731
+      ],
+      "W": 16811735044691,
+      "factors": [
+        [
+          16811735044691,
+          1
+        ]
+      ],
+      "cube_support_size": 1,
+      "status": "fewer_than_three_support_primes"
+    },
+    {
+      "three_terms": [
+        14869,
+        25015,
+        28489
+      ],
+      "W": 16232371802683,
+      "factors": [
+        [
+          73,
+          1
+        ],
+        [
+          74209,
+          1
+        ],
+        [
+          2996419,
+          1
+        ]
+      ],
+      "cube_support_size": 3,
+      "status": "cube_class_obstruction",
+      "class_sieve": {
+        "initial_classes": 48,
+        "steps": [
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            7,
+            2,
+            0
+          ]
+        ],
+        "remaining_classes": []
+      },
+      "quotients": [
+        {
+          "coefficient": "-1053959577362152588343993956",
+          "rank": [
+            0,
+            0
+          ],
+          "torsion_order": 1,
+          "excluded": true
+        }
+      ]
+    },
+    {
+      "three_terms": [
+        16075,
+        19261,
+        19651
+      ],
+      "W": 6478130624477,
+      "factors": [
+        [
+          569,
+          1
+        ],
+        [
+          11385115333,
+          1
+        ]
+      ],
+      "cube_support_size": 2,
+      "status": "fewer_than_three_support_primes"
+    }
+  ]
+}

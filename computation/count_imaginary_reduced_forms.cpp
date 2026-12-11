@@ -179,7 +179,7 @@ int main(int argc, char** argv) {
     if (argc < 2 || argc > 3) throw std::invalid_argument("m and optional thread count");
     const u64 m = std::stoull(argv[1]);
     const int threads = argc == 3 ? std::stoi(argv[2]) : 4;
-    if (m < 6 || m >= 100000000000000000ULL || m % 4 != 2 || threads < 1)
+    if (m < 6 || m >= 200000000000000000ULL || m % 4 != 2 || threads < 1)
         throw std::invalid_argument("use squarefree even m in range, and positive thread count");
     const u64 h = class_number(m, threads);
     std::cout << "{\"M\":" << m << ",\"b_max\":" << isqrt(m / 3)

@@ -1,0 +1,187 @@
+{
+  "height": 2000000,
+  "rows": [
+    {
+      "tag": [
+        1372,
+        52753
+      ],
+      "charts": [
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        }
+      ]
+    },
+    {
+      "tag": [
+        34735,
+        37044
+      ],
+      "charts": [
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        }
+      ]
+    },
+    {
+      "tag": [
+        15223,
+        21740
+      ],
+      "charts": [
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "timeout",
+          "counterexamples": []
+        }
+      ]
+    },
+    {
+      "tag": [
+        509,
+        45796
+      ],
+      "charts": [
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "timeout",
+          "counterexamples": []
+        }
+      ]
+    },
+    {
+      "tag": [
+        761,
+        5756
+      ],
+      "charts": [
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        }
+      ]
+    },
+    {
+      "tag": [
+        729,
+        43604
+      ],
+      "charts": [
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        }
+      ]
+    },
+    {
+      "tag": [
+        18719,
+        37044
+      ],
+      "charts": [
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        }
+      ]
+    },
+    {
+      "tag": [
+        28640,
+        49221
+      ],
+      "charts": [
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        },
+        {
+          "status": "complete",
+          "affine_points": [],
+          "counterexamples": []
+        }
+      ]
+    }
+  ]
+}

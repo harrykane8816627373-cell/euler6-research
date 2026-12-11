@@ -6,6 +6,7 @@
 
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
+| 新勾股带权拼接 | 两盒各生成 8、6 条，共 13 条新拼接，11 条无条件排除。$(18719,37044),(28640,49221)$ 仍缺可用全局覆盖或类群证书 | [反向生成、前置筛和逐条状态](geometry/inverse_weighted_kummer_construction.md) · [新种子库一](computation/data/inverse_weighted_seeds.json) · [新种子库二](computation/data/inverse_weighted_seeds_low_m.json) |
 | 勾股余数与反向双六次构造 | 原 39,449 个固定余数、旧四次平方类 $2353$ 的 383 个权数及五条旧匹配已全高度关闭。**旧实二次筛的 11 条拼接全部无条件结案。** 最新四条由完整二覆盖类联筛或 Cassels 配对的秩零证书关闭 | [11 条结案总表](geometry/large_join_two_cover_closures.md) · [椭圆商与三次类证书](geometry/weighted_343_and_7244_elliptic_closure.md) · [无分歧三次扩张证书](geometry/minimum_large_join_artin_closure.md) |
 | 非对称圆锥曲线与低次有理曲线 | 全部 $d\in\{1,2,3\}$ 有理曲线无条件满足 $m=1$ 与 $X_1\equiv\zeta X_6\pmod{7^{6k}}$；一切对称、单/双对径配对及 $\min v_7(A_i)$ 重数 $\ge 2$ 的 $\mathbb{Q}$-有理圆锥曲线对全部 $D>0$ 全域排除。对照地在 $U_5(\mathbb{R})$ 上以 Kantorovich 严格证得一维非对称对径实圆锥曲线族 | [普遍 $7$-adic 刚性与实一维存在性](geometry/asymmetric_conics_rigidity.md) · [机器证书](computation/data/asymmetric_conics_certificate.json) |
 | 等比三项与两项的自由尺度 | 经筛选的 29 组全部全高度排除。范围外的等比参数和一般形状仍可继续构造 | [累计结果与剩余两组联筛](computation/data/geometric_combined_descent.json) · [直接商和同源图](geometry/negative_direct_and_isogeny_pullbacks.md) |
@@ -55,7 +56,9 @@
 | 等主项立方尺度 | 首批 62 条处处局部纤维排除 45 条，另核验新增 54 条处处局部纤维，合计 71 条未决。原签名点的所有后继切线均不能提供正部分提升 | [初批陪集](geometry/kq_three_coset_sieve.md) · [新输入、形式群与对偶覆盖](geometry/kq_signed_tangent_and_dual_direction.md) |
 | 固定圆周比的可动基 | 原轨道与二挠点平移轨道均有精确基点。Jacobi 与 Eisenstein 符号可用固定素数的倍点同余预筛。尚未获得处处局部可解的非等主项尺度 | [指标、构造与证书](geometry/kq_reciprocal_index_sieve.md) |
 
-**当前勾股拼接名单已全高度排空。** 三条倒数商由同一个全局二类在多处不能同时满足完整坐标而关闭，说明正秩商仍可直接形成证书。新权数可先筛完整商像，再选择值得构造圆锥起点并推进的分支。五项无权问题仍未判定。[结案方法与复算](geometry/large_join_two_cover_closures.md)
+**新拼接只余两个最大判别式分支。** 可先求任何一张可用的椭圆商二覆盖，再按掩码构造圆锥参数族。第一张直接与倒数商在同一三次域给出相同平方类，额外证据优先来自范数代表或别的商。[新构造与证书](geometry/inverse_weighted_kummer_construction.md)
+
+**上一批 11 条勾股拼接已全高度排空。** 三条倒数商由同一个全局二类在多处不能同时满足完整坐标而关闭，说明正秩商仍可直接形成证书。新权数可先筛完整商像，再选择值得构造圆锥起点并推进的分支。五项无权问题仍未判定。[结案方法与复算](geometry/large_join_two_cover_closures.md)
 
 **接续双表示余数与 $(3,42)$ 轨道。** 在 $965:504$ 上只剩 $(3,42)$，已用 19 路 C++17 周期筛将双奇指标窗扩至 $10^9$ 全排除（仍低于 $4621$ 分歧门槛 $24,919,699,047$ 与 $3\cdot 73^5$）；继续扩窗可在 C++ 层追加 $353,829,313$ 等高命中素数，或换左侧三项配双表示右池。[十亿窗口证书](geometry/sqrt3_weighted_join_descent_and_lattices.md#4-965504-唯一剩余轨道-342-推进至双臂奇指标-109) · [原复算](geometry/unified_square_cube_seeds.md)
 

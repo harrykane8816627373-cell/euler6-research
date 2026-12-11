@@ -4,6 +4,9 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [反向生成带权拼接](generate_inverse_weighted_joins.py) | 把 $R=3K^2$ 的必要局部六次类反索引成位集，交集后验支撑与实二次下降 | 两盒生成 13 条新拼接，按 $(M,K)$ 去重。[输入范围](../geometry/inverse_weighted_kummer_construction.md#从必要条件反向选择参数) |
+| [前置覆盖、镜像域与理想朝向](audit_inverse_weighted_joins.py) | 同一射影点读取通用两商标签。保存二覆盖基，认证实镜像 3 秩上界，复核虚二次类群及范数代表 | 支持保存基重放、正六次带分母对照及约化型类数认证。[逐条状态](../geometry/inverse_weighted_kummer_construction.md#逐条状态) |
+| [三次域圆锥参数族](construct_inverse_kummer_pencil.py)与[范数联合筛](couple_inverse_kummer_norms.py) | 直接将任意幸存掩码变成两张四次平方式与一张六次立方式，在同一射影坐标上联筛带符号范数类 | $(37044,79367)$ 的掩码 7 与最后 24 对均已排除。保存有理形式、局部证书与有界寻点。[方法和复算](../geometry/inverse_weighted_kummer_construction.md#把幸存二类变成两个平方和一个立方) |
 | [全局二覆盖类筛](sieve_large_join_two_cover_labels.py) | 枚举完整六次坐标的有限域像，读取二覆盖基的局部二下降标签并筛全局类 | 旧名单三条大权数全高度关闭。支持读取保存的基重算局部证书。[数学证明与复算](../geometry/large_join_two_cover_closures.md) |
 | [同一点的两商联合筛](sieve_surviving_join_pair.py)与[唯一覆盖的局部和有界审计](audit_surviving_large_two_cover.py) | 同时检查正反椭圆商的二覆盖类，以平方和立方方向筛本原四次覆盖坐标 | $(4192,13453)$ 的掩码对从三对降到一对。保存有界窗口和坏素数检查，该权数最终由秩零证书关闭。[联合过程](../geometry/large_join_two_cover_closures.md#最后一个权数-419213453) |
 | [大权数的椭圆商审计](audit_large_join_elliptic_quotients.py) | 检查三张亏格二图及其倒数图的椭圆商，保存精确秩区间、挠子群、二 Selmer 维数和独立良好约化群阶 | 六条大权数的批次中两条全高度排除。可用 `--tag m n` 复跑指定权数。[结案与复算](../geometry/weighted_343_and_7244_elliptic_closure.md) |
