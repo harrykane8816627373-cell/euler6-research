@@ -13,6 +13,7 @@ from sympy.ntheory.modular import crt
 
 from audit_elliptic_residuals import pari
 from audit_imaginary_weighted_joins import DATA
+from probe_weighted_join_conics import conic
 
 
 def second_intersection(base, direction, M):
@@ -95,6 +96,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--gp", required=True)
     parser.add_argument("--full", action="store_true")
+    parser.add_argument("--source", type=Path, help="alternative M=2P weighted seed library")
+    parser.add_argument("--tag", type=int, nargs=2, action="append")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     control = {"M": 2550042074, "K": 85, "point": [1, 1, 343]}
@@ -109,13 +112,19 @@ def main():
         parameter = (0, 1)
     C, S, Z = covers_point(M, (a, b, h), parameter, 1)
     assert 343 * C == 343 * S == Z
-    conics = json.loads((DATA / "weighted_join_conic_probes.json").read_text(encoding="utf-8"))
-    bases = {tuple(r["tag"]): tuple(map(int, r["conic_anchor"])) for r in conics["rows"]}
-    source = json.loads((DATA / "unobstructed_sqrt3_joins.json").read_text(encoding="utf-8"))
+    if args.source:
+        source = json.loads(args.source.read_text(encoding="utf-8"))["new_joins"]
+        bases = {}
+    else:
+        conics = json.loads((DATA / "weighted_join_conic_probes.json").read_text(encoding="utf-8"))
+        bases = {tuple(r["tag"]): tuple(map(int, r["conic_anchor"])) for r in conics["rows"]}
+        source = json.loads((DATA / "unobstructed_sqrt3_joins.json").read_text(encoding="utf-8"))["unobstructed_joins"]
     results = []
-    for row in source["unobstructed_joins"]:
+    for row in source:
         target = row["target"]
         tag = (target["m"], target["n"])
+        if args.tag and list(tag) not in args.tag:
+            continue
         M, K = int(row["seed"]["M"]), int(target["K"])
         factors = {int(p): e for p, e in target["kfac"].items()}
         P = M // 2
@@ -124,18 +133,21 @@ def main():
         support = [3, *sorted(factors)]
         tests = json.loads(pari(args.gp, f"print(apply(isprime,{[P, *support]}));quit(0);\n"))
         assert all(tests)
-        roots, representatives = construct(bases[tag], M, K, support)
+        base = bases[tag] if tag in bases else conic(args.gp, M, K)
+        roots, representatives = construct(base, M, K, support)
         for record in representatives:
             seed = tuple(map(int, record["conic_point"]))
             for multiplier in (1, 2):
                 c, s, z = covers_point(M, seed, (2, 1), multiplier)
                 assert c * c + M * s * s == 3 * K * K * z * z
         digest = sha256(json.dumps(representatives, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
-        results.append({"tag": tag, "M": str(M), "K": str(K), "support_primes": support, "roots": roots,
+        results.append({"tag": tag, "M": str(M), "K": str(K), "support_primes": support, "roots": roots, "conic_anchor": list(map(str, base)),
                         "orientations": len(representatives), "square_norm_representatives": 2 * len(representatives),
                         "representatives_sha256": digest,
                         "representatives": representatives if args.full else representatives[:2]})
         print(tag, len(representatives), flush=True)
+    if not results:
+        parser.error("no matching seed")
     report = {"positive_control": control, "rows": results}
     args.out.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8", newline="\n")
 

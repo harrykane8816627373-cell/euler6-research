@@ -1,6 +1,6 @@
 # 从完整五项反推带权拼接
 
-2026-12-11。本轮在两个明确的参数盒中构造 **13 条新拼接，11 条已无条件全高度排除**。两条最大判别式分支仍缺全局证书。没有找到五项正整数反例。[新种子库一](../computation/data/inverse_weighted_seeds.json) · [新种子库二](../computation/data/inverse_weighted_seeds_low_m.json) · [覆盖审计](../computation/data/inverse_weighted_cover_audit.json) · [小权数审计](../computation/data/inverse_weighted_cover_audit_low_m.json) · [圆锥参数族证书](../computation/data/inverse_weighted_kummer_pencils.json)
+2026-12-11。本轮在两个明确的参数盒中构造 **13 条新拼接，11 条已无条件全高度排除**。两条最大判别式分支仍缺全局证书，分别保存了 128 和 256 个定向有理圆锥起点。没有找到五项正整数反例。[新种子库一](../computation/data/inverse_weighted_seeds.json) · [新种子库二](../computation/data/inverse_weighted_seeds_low_m.json) · [覆盖审计](../computation/data/inverse_weighted_cover_audit.json) · [小权数审计](../computation/data/inverse_weighted_cover_audit_low_m.json) · [圆锥参数族证书](../computation/data/inverse_weighted_kummer_pencils.json)
 
 ## 从必要条件反向选择参数
 
@@ -74,7 +74,9 @@ $(37044,79367)$ 说明了这一步的作用。它同时通过首对二覆盖、�
 | $(37044,79367)$ | 首对二覆盖和双侧范数原本均有幸存者。同一射影像联筛在模 89、313 排空 |
 | $(25292,101871),(88684,97945)$ | 圆锥参数式排空全部 1 个和 8 个直接掩码 |
 | $(23627,69932),(67247,73764)$ | 第一直接商二类空 |
-| $(18719,37044),(28640,49221)$ | 常规覆盖计算超时，仍待全局证书 |
+| $(18719,37044),(28640,49221)$ | 各六张椭圆商在每张 95 秒、3.6 GB PARI 栈下仍超时。已核验 384 个定向圆锥起点 |
+
+[余下两条的定向起点](../computation/data/inverse_weighted_open_norm_seeds.json)覆盖 3 和全部 $K$ 支撑素数上的朝向。它们满足二次范数恒等式，下一道条件是理想的三次提升及原坐标同时为立方。
 
 ## 独立从后三项直接反推
 
@@ -93,6 +95,7 @@ python computation/audit_inverse_weighted_joins.py --gp gp --in seeds-low.json -
 python computation/audit_inverse_weighted_joins.py --in computation/data/inverse_weighted_seeds.json --replay-covers computation/data/inverse_weighted_cover_audit.json --out replay.json
 python computation/construct_inverse_kummer_pencil.py --gp gp --seeds seeds-low.json --covers audit-low.json --tag 37044 79367 --prime-limit 1200 --height 1000000000 --budget 3000000 --out pencils.json
 python computation/couple_inverse_kummer_norms.py --gp gp --seeds seeds-low.json --audit audit-low.json --pencils pencils.json --out coupled.json
+python computation/construct_oriented_norm_seeds.py --gp gp --source seeds.json --tag 18719 37044 --tag 28640 49221 --full --out open-norm-seeds.json
 g++ -O3 -std=c++17 -fopenmp computation/count_imaginary_reduced_forms.cpp -o reduced-forms
 ./reduced-forms 107057358155472986 8 > count.json
 python computation/audit_inverse_weighted_joins.py --gp gp --in seeds.json --tag 15223 21740 --replay-covers replay.json --reduced-class-count count.json --out class-certificate.json

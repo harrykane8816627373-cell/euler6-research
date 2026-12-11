@@ -6,7 +6,7 @@
 
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
-| 新勾股带权拼接 | 两盒各生成 8、6 条，共 13 条新拼接，11 条无条件排除。$(18719,37044),(28640,49221)$ 仍缺可用全局覆盖或类群证书 | [反向生成、前置筛和逐条状态](geometry/inverse_weighted_kummer_construction.md) · [新种子库一](computation/data/inverse_weighted_seeds.json) · [新种子库二](computation/data/inverse_weighted_seeds_low_m.json) |
+| 新勾股带权拼接 | 两盒各生成 8、6 条，共 13 条新拼接，11 条无条件排除。$(18719,37044),(28640,49221)$ 仍缺可用全局覆盖或类群证书。已保存 384 个定向起点 | [反向生成、前置筛和逐条状态](geometry/inverse_weighted_kummer_construction.md) · [新种子库一](computation/data/inverse_weighted_seeds.json) · [新种子库二](computation/data/inverse_weighted_seeds_low_m.json) · [定向起点](computation/data/inverse_weighted_open_norm_seeds.json) |
 | 勾股余数与反向双六次构造 | 原 39,449 个固定余数、旧四次平方类 $2353$ 的 383 个权数及五条旧匹配已全高度关闭。**旧实二次筛的 11 条拼接全部无条件结案。** 最新四条由完整二覆盖类联筛或 Cassels 配对的秩零证书关闭 | [11 条结案总表](geometry/large_join_two_cover_closures.md) · [椭圆商与三次类证书](geometry/weighted_343_and_7244_elliptic_closure.md) · [无分歧三次扩张证书](geometry/minimum_large_join_artin_closure.md) |
 | 非对称圆锥曲线与低次有理曲线 | 全部 $d\in\{1,2,3\}$ 有理曲线无条件满足 $m=1$ 与 $X_1\equiv\zeta X_6\pmod{7^{6k}}$；一切对称、单/双对径配对及 $\min v_7(A_i)$ 重数 $\ge 2$ 的 $\mathbb{Q}$-有理圆锥曲线对全部 $D>0$ 全域排除。对照地在 $U_5(\mathbb{R})$ 上以 Kantorovich 严格证得一维非对称对径实圆锥曲线族 | [普遍 $7$-adic 刚性与实一维存在性](geometry/asymmetric_conics_rigidity.md) · [机器证书](computation/data/asymmetric_conics_certificate.json) |
 | 等比三项与两项的自由尺度 | 经筛选的 29 组全部全高度排除。范围外的等比参数和一般形状仍可继续构造 | [累计结果与剩余两组联筛](computation/data/geometric_combined_descent.json) · [直接商和同源图](geometry/negative_direct_and_isogeny_pullbacks.md) |
