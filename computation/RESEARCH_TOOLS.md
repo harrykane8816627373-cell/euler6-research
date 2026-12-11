@@ -4,6 +4,8 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [全局二覆盖类筛](sieve_large_join_two_cover_labels.py) | 枚举完整六次坐标的有限域像，读取二覆盖基的局部二下降标签并筛全局类 | 旧名单三条大权数全高度关闭。支持读取保存的基重算局部证书。[数学证明与复算](../geometry/large_join_two_cover_closures.md) |
+| [同一点的两商联合筛](sieve_surviving_join_pair.py)与[唯一覆盖的局部和有界审计](audit_surviving_large_two_cover.py) | 同时检查正反椭圆商的二覆盖类，以平方和立方方向筛本原四次覆盖坐标 | $(4192,13453)$ 的掩码对从三对降到一对。保存有界窗口和坏素数检查，该权数最终由秩零证书关闭。[联合过程](../geometry/large_join_two_cover_closures.md#最后一个权数-419213453) |
 | [大权数的椭圆商审计](audit_large_join_elliptic_quotients.py) | 检查三张亏格二图及其倒数图的椭圆商，保存精确秩区间、挠子群、二 Selmer 维数和独立良好约化群阶 | 六条大权数的批次中两条全高度排除。可用 `--tag m n` 复跑指定权数。[结案与复算](../geometry/weighted_343_and_7244_elliptic_closure.md) |
 | [三次理想提升](audit_343_cubic_relations.py)与[镜像域类证书](certify_343_mirror_classes.py) | 用有符号光滑范数关系构造七个单坐标理想立方类证书，组合 128 个朝向，另核验镜像域的局部 3 处分歧和 19 上素理想类 | Python、SymPy 与扩展到负判别式的范数筛。两个精确校验器可直接读取仓库证书。[理想恒等式及筛窗命令](../geometry/weighted_343_and_7244_elliptic_closure.md#复算与范围) |
 | [镜像范数关系筛](sieve_mirror_norm_relations.cpp)及 [Artin 证书校验器](certify_minimum_join_artin.py) | 生成光滑范数的精确分解，模 3 消元构造实镜像虚单位。校验四个素理想上的 Artin 值及三个镜像素理想类的三次可除性 | GMP、C++17 OpenMP 与 Python/SymPy。已无条件关闭 $(5076,5419)$ 的 64 个朝向。[证明、验算及完整生成命令](../geometry/minimum_large_join_artin_closure.md) |

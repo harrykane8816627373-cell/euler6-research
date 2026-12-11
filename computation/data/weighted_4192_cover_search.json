@@ -1,0 +1,350 @@
+{
+  "tag": [
+    4192,
+    13453
+  ],
+  "limits": [
+    7,
+    1100000
+  ],
+  "local": {
+    "2": {
+      "status": "local_ratios_satisfied",
+      "checked": 30,
+      "modulus_exponent": 5,
+      "direction": [
+        1,
+        1
+      ]
+    },
+    "3": {
+      "status": "local_ratios_satisfied",
+      "checked": 8,
+      "modulus_exponent": 2,
+      "direction": [
+        2,
+        1
+      ]
+    },
+    "5": {
+      "status": "local_ratios_satisfied",
+      "checked": 17,
+      "modulus_exponent": 3,
+      "direction": [
+        6,
+        1
+      ]
+    },
+    "7": {
+      "status": "local_ratios_satisfied",
+      "checked": 1,
+      "modulus_exponent": 1,
+      "direction": [
+        0,
+        1
+      ]
+    },
+    "11": {
+      "status": "local_ratios_satisfied",
+      "checked": 24,
+      "modulus_exponent": 3,
+      "direction": [
+        4,
+        1
+      ]
+    },
+    "13": {
+      "status": "local_ratios_satisfied",
+      "checked": 7,
+      "modulus_exponent": 1,
+      "direction": [
+        6,
+        1
+      ]
+    },
+    "17": {
+      "status": "local_ratios_satisfied",
+      "checked": 36,
+      "modulus_exponent": 3,
+      "direction": [
+        13,
+        1
+      ]
+    },
+    "19": {
+      "status": "local_ratios_satisfied",
+      "checked": 1,
+      "modulus_exponent": 1,
+      "direction": [
+        0,
+        1
+      ]
+    },
+    "31": {
+      "status": "local_ratios_satisfied",
+      "checked": 67,
+      "modulus_exponent": 3,
+      "direction": [
+        3635,
+        1
+      ]
+    },
+    "43": {
+      "status": "local_ratios_satisfied",
+      "checked": 3,
+      "modulus_exponent": 1,
+      "direction": [
+        2,
+        1
+      ]
+    },
+    "53": {
+      "status": "local_ratios_satisfied",
+      "checked": 161,
+      "modulus_exponent": 3,
+      "direction": [
+        91,
+        1
+      ]
+    },
+    "109": {
+      "status": "local_ratios_satisfied",
+      "checked": 14,
+      "modulus_exponent": 1,
+      "direction": [
+        13,
+        1
+      ]
+    },
+    "131": {
+      "status": "local_ratios_satisfied",
+      "checked": 657,
+      "modulus_exponent": 3,
+      "direction": [
+        517,
+        1
+      ]
+    },
+    "271": {
+      "status": "local_ratios_satisfied",
+      "checked": 4,
+      "modulus_exponent": 1,
+      "direction": [
+        3,
+        1
+      ]
+    },
+    "331": {
+      "status": "local_ratios_satisfied",
+      "checked": 2,
+      "modulus_exponent": 1,
+      "direction": [
+        1,
+        1
+      ]
+    },
+    "349": {
+      "status": "local_ratios_satisfied",
+      "checked": 4,
+      "modulus_exponent": 1,
+      "direction": [
+        3,
+        1
+      ]
+    },
+    "1223": {
+      "status": "local_ratios_satisfied",
+      "checked": 4894,
+      "modulus_exponent": 3,
+      "direction": [
+        3181,
+        1
+      ]
+    },
+    "3529": {
+      "status": "local_ratios_satisfied",
+      "checked": 14118,
+      "modulus_exponent": 3,
+      "direction": [
+        10470,
+        1
+      ]
+    },
+    "220373": {
+      "status": "local_ratios_satisfied",
+      "checked": 440748,
+      "modulus_exponent": 3,
+      "direction": [
+        33139,
+        1
+      ]
+    },
+    "132306488160494174620648273551845328020504323727267006534593": {
+      "status": "local_ratios_satisfied",
+      "checked": 4,
+      "modulus_exponent": 1,
+      "direction": [
+        3,
+        1
+      ]
+    }
+  },
+  "joint_classes": [
+    1,
+    1
+  ],
+  "joint_chart_places": {
+    "2": {
+      "depth": 8,
+      "ratio_digits": 3,
+      "image_sizes": [
+        1,
+        1
+      ],
+      "undetermined": [
+        0,
+        0
+      ],
+      "common_known_ratios": 1,
+      "excluded": false
+    },
+    "3": {
+      "depth": 7,
+      "ratio_digits": 3,
+      "image_sizes": [
+        9,
+        9
+      ],
+      "undetermined": [
+        0,
+        0
+      ],
+      "common_known_ratios": 9,
+      "excluded": false
+    },
+    "5": {
+      "depth": 5,
+      "ratio_digits": 3,
+      "image_sizes": [
+        53,
+        53
+      ],
+      "undetermined": [
+        0,
+        0
+      ],
+      "common_known_ratios": 53,
+      "excluded": false
+    },
+    "7": {
+      "depth": 4,
+      "ratio_digits": 2,
+      "image_sizes": [
+        21,
+        21
+      ],
+      "undetermined": [
+        0,
+        0
+      ],
+      "common_known_ratios": 21,
+      "excluded": false
+    },
+    "11": {
+      "depth": 4,
+      "ratio_digits": 2,
+      "image_sizes": [
+        56,
+        56
+      ],
+      "undetermined": [
+        0,
+        0
+      ],
+      "common_known_ratios": 56,
+      "excluded": false
+    },
+    "17": {
+      "depth": 4,
+      "ratio_digits": 2,
+      "image_sizes": [
+        137,
+        137
+      ],
+      "undetermined": [
+        0,
+        0
+      ],
+      "common_known_ratios": 137,
+      "excluded": false
+    },
+    "53": {
+      "depth": 3,
+      "ratio_digits": 1,
+      "image_sizes": [
+        27,
+        27
+      ],
+      "undetermined": [
+        0,
+        0
+      ],
+      "common_known_ratios": 27,
+      "excluded": false
+    }
+  },
+  "excluded_all_heights": false,
+  "bounded_search": {
+    "height": 112556188,
+    "modulus": "178783454728891",
+    "lattices": 28224,
+    "chosen_places": [
+      [
+        31,
+        1,
+        false
+      ],
+      [
+        61,
+        2,
+        false
+      ],
+      [
+        67,
+        4,
+        false
+      ],
+      [
+        109,
+        7,
+        false
+      ],
+      [
+        103,
+        7,
+        false
+      ],
+      [
+        79,
+        6,
+        false
+      ],
+      [
+        37,
+        3,
+        false
+      ],
+      [
+        43,
+        4,
+        false
+      ]
+    ],
+    "counts": {
+      "primitive_vectors": 2104708,
+      "exact_squares": 0
+    },
+    "quartic_points": [],
+    "counterexamples": []
+  }
+}

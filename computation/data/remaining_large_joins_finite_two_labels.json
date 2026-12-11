@@ -1,0 +1,1307 @@
+{
+  "prime_limit": 1400,
+  "rows": [
+    {
+      "tag": [
+        9261,
+        12196
+      ],
+      "chart": 2,
+      "direction": "reciprocal",
+      "checks": [
+        {
+          "p": 37,
+          "roots": [
+            18,
+            24,
+            32
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 151,
+          "roots": [
+            4,
+            19,
+            128
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        9261,
+        12196
+      ],
+      "chart": 1,
+      "direction": "direct",
+      "checks": [
+        {
+          "p": 241,
+          "roots": [
+            2,
+            30,
+            209
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 823,
+          "roots": [
+            514,
+            552,
+            580
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        9261,
+        12196
+      ],
+      "chart": 1,
+      "direction": "reciprocal",
+      "checks": [
+        {
+          "p": 241,
+          "roots": [
+            79,
+            182,
+            221
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 823,
+          "roots": [
+            69,
+            270,
+            484
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        9261,
+        12196
+      ],
+      "chart": 2,
+      "direction": "direct",
+      "checks": [
+        {
+          "p": 37,
+          "roots": [
+            6,
+            8,
+            23
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 151,
+          "roots": [
+            25,
+            45,
+            81
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        9261,
+        12196
+      ],
+      "chart": 3,
+      "direction": "direct",
+      "checks": [
+        {
+          "p": 13,
+          "roots": [
+            1,
+            3,
+            9
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 19,
+          "roots": [
+            5,
+            16,
+            17
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 223,
+          "roots": [
+            74,
+            162,
+            210
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        9261,
+        12196
+      ],
+      "chart": 3,
+      "direction": "reciprocal",
+      "checks": [
+        {
+          "p": 13,
+          "roots": [
+            7,
+            8,
+            11
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 19,
+          "roots": [
+            2,
+            3,
+            14
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 223,
+          "roots": [
+            43,
+            64,
+            116
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        1593,
+        19772
+      ],
+      "chart": 2,
+      "direction": "reciprocal",
+      "checks": [
+        {
+          "p": 211,
+          "roots": [
+            19,
+            55,
+            137
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        1593,
+        19772
+      ],
+      "chart": 1,
+      "direction": "direct",
+      "checks": [
+        {
+          "p": 31,
+          "roots": [
+            1,
+            5,
+            25
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 181,
+          "roots": [
+            90,
+            115,
+            157
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 199,
+          "roots": [
+            8,
+            52,
+            139
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 421,
+          "roots": [
+            5,
+            100,
+            316
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        1593,
+        19772
+      ],
+      "chart": 1,
+      "direction": "reciprocal",
+      "checks": [
+        {
+          "p": 31,
+          "roots": [
+            2,
+            10,
+            19
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 181,
+          "roots": [
+            15,
+            170,
+            177
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 199,
+          "roots": [
+            45,
+            160,
+            193
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 421,
+          "roots": [
+            114,
+            132,
+            175
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        1593,
+        19772
+      ],
+      "chart": 2,
+      "direction": "direct",
+      "checks": [
+        {
+          "p": 211,
+          "roots": [
+            37,
+            78,
+            96
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        1593,
+        19772
+      ],
+      "chart": 3,
+      "direction": "direct",
+      "checks": [
+        {
+          "p": 13,
+          "roots": [
+            4,
+            10,
+            12
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 19,
+          "roots": [
+            5,
+            16,
+            17
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 67,
+          "roots": [
+            25,
+            54,
+            55
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 79,
+          "roots": [
+            4,
+            13,
+            62
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 1093,
+          "roots": [
+            191,
+            423,
+            479
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        1593,
+        19772
+      ],
+      "chart": 3,
+      "direction": "reciprocal",
+      "checks": [
+        {
+          "p": 13,
+          "roots": [
+            7,
+            8,
+            11
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 19,
+          "roots": [
+            2,
+            3,
+            14
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 67,
+          "roots": [
+            34,
+            48,
+            52
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 79,
+          "roots": [
+            10,
+            72,
+            76
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 1093,
+          "roots": [
+            671,
+            750,
+            765
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        4192,
+        13453
+      ],
+      "chart": 2,
+      "direction": "reciprocal",
+      "checks": [
+        {
+          "p": 271,
+          "roots": [
+            23,
+            102,
+            146
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 331,
+          "roots": [
+            24,
+            82,
+            225
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 349,
+          "roots": [
+            131,
+            277,
+            290
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        4192,
+        13453
+      ],
+      "chart": 1,
+      "direction": "direct",
+      "checks": [
+        {
+          "p": 79,
+          "roots": [
+            22,
+            25,
+            32
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 151,
+          "roots": [
+            6,
+            41,
+            104
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 331,
+          "roots": [
+            180,
+            198,
+            284
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        4192,
+        13453
+      ],
+      "chart": 1,
+      "direction": "reciprocal",
+      "checks": [
+        {
+          "p": 79,
+          "roots": [
+            1,
+            23,
+            55
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 151,
+          "roots": [
+            69,
+            94,
+            139
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 331,
+          "roots": [
+            36,
+            123,
+            172
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        4192,
+        13453
+      ],
+      "chart": 2,
+      "direction": "direct",
+      "checks": [
+        {
+          "p": 271,
+          "roots": [
+            96,
+            197,
+            249
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 331,
+          "roots": [
+            125,
+            234,
+            303
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 349,
+          "roots": [
+            162,
+            220,
+            316
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        4192,
+        13453
+      ],
+      "chart": 3,
+      "direction": "direct",
+      "checks": [
+        {
+          "p": 13,
+          "roots": [
+            4,
+            10,
+            12
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 19,
+          "roots": [
+            1,
+            7,
+            11
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 31,
+          "roots": [
+            16,
+            18,
+            28
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 43,
+          "roots": [
+            21,
+            25,
+            40
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 109,
+          "roots": [
+            9,
+            22,
+            78
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 331,
+          "roots": [
+            177,
+            191,
+            294
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        4192,
+        13453
+      ],
+      "chart": 3,
+      "direction": "reciprocal",
+      "checks": [
+        {
+          "p": 13,
+          "roots": [
+            7,
+            8,
+            11
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 19,
+          "roots": [
+            10,
+            13,
+            15
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 31,
+          "roots": [
+            11,
+            24,
+            27
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 43,
+          "roots": [
+            26,
+            27,
+            33
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 109,
+          "roots": [
+            43,
+            82,
+            93
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 331,
+          "roots": [
+            64,
+            269,
+            329
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        5375,
+        14636
+      ],
+      "chart": 2,
+      "direction": "reciprocal",
+      "checks": [
+        {
+          "p": 37,
+          "roots": [
+            18,
+            24,
+            32
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 61,
+          "roots": [
+            23,
+            44,
+            55
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 109,
+          "roots": [
+            1,
+            45,
+            63
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 421,
+          "roots": [
+            28,
+            139,
+            254
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        5375,
+        14636
+      ],
+      "chart": 1,
+      "direction": "direct",
+      "checks": [
+        {
+          "p": 127,
+          "roots": [
+            29,
+            43,
+            55
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 151,
+          "roots": [
+            22,
+            29,
+            100
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 211,
+          "roots": [
+            115,
+            133,
+            174
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 751,
+          "roots": [
+            165,
+            615,
+            722
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        5375,
+        14636
+      ],
+      "chart": 1,
+      "direction": "reciprocal",
+      "checks": [
+        {
+          "p": 127,
+          "roots": [
+            16,
+            50,
+            61
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 151,
+          "roots": [
+            39,
+            40,
+            72
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 211,
+          "roots": [
+            36,
+            82,
+            93
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 751,
+          "roots": [
+            93,
+            688,
+            721
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        5375,
+        14636
+      ],
+      "chart": 2,
+      "direction": "direct",
+      "checks": [
+        {
+          "p": 37,
+          "roots": [
+            6,
+            8,
+            23
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 61,
+          "roots": [
+            28,
+            35,
+            59
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 109,
+          "roots": [
+            3,
+            26,
+            80
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 421,
+          "roots": [
+            16,
+            85,
+            320
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        5375,
+        14636
+      ],
+      "chart": 3,
+      "direction": "direct",
+      "checks": [
+        {
+          "p": 13,
+          "roots": [
+            4,
+            10,
+            12
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 67,
+          "roots": [
+            36,
+            39,
+            59
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    },
+    {
+      "tag": [
+        5375,
+        14636
+      ],
+      "chart": 3,
+      "direction": "reciprocal",
+      "checks": [
+        {
+          "p": 13,
+          "roots": [
+            7,
+            8,
+            11
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "p": 67,
+          "roots": [
+            4,
+            14,
+            49
+          ],
+          "image_labels": [
+            3,
+            5,
+            6
+          ]
+        }
+      ],
+      "surviving_classes": null,
+      "excluded_all_heights": false
+    }
+  ]
+}

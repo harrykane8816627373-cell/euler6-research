@@ -13,6 +13,7 @@
 
 ## 证明、文献与代码
 
+- [二覆盖联筛完成 11 条勾股拼接的全高度结案](geometry/large_join_two_cover_closures.md)
 - [两条大权数的秩零椭圆商与 128 个三次理想提升](geometry/weighted_343_and_7244_elliptic_closure.md)
 - [无分歧三次扩张与最小大权数的无条件全高度排除](geometry/minimum_large_join_artin_closure.md)
 - [最小大权数的三阶理想证书、三次原像与镜像域](geometry/minimum_large_join_cubic_lifts.md)
