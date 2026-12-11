@@ -4,6 +4,7 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [整数 Euler 上界](bound_quadratic_euler_product.cpp)与[最后两条的认证器](certify_open_weighted_joins.py) | 从精确循环子群与固定分母乘积认证虚类群 3 秩为零。逐朝向验证三次提升，并联筛同一镜像三次类 | C++20/GMP、Python/SymPy、PARI/GP。支持保存证书复核，全部 384 个朝向已结案。[数学证明](../geometry/open_weighted_mirror_closure.md) |
 | [反向生成带权拼接](generate_inverse_weighted_joins.py) | 把 $R=3K^2$ 的必要局部六次类反索引成位集，交集后验支撑与实二次下降 | 两盒生成 13 条新拼接，按 $(M,K)$ 去重。[输入范围](../geometry/inverse_weighted_kummer_construction.md#从必要条件反向选择参数) |
 | [前置覆盖、镜像域与理想朝向](audit_inverse_weighted_joins.py) | 同一射影点读取通用两商标签。保存二覆盖基，认证实镜像 3 秩上界，复核虚二次类群及范数代表 | 支持保存基重放、正六次带分母对照及约化型类数认证。[逐条状态](../geometry/inverse_weighted_kummer_construction.md#逐条状态) |
 | [三次域圆锥参数族](construct_inverse_kummer_pencil.py)与[范数联合筛](couple_inverse_kummer_norms.py) | 直接将任意幸存掩码变成两张四次平方式与一张六次立方式，在同一射影坐标上联筛带符号范数类 | $(37044,79367)$ 的掩码 7 与最后 24 对均已排除。保存有理形式、局部证书与有界寻点。[方法和复算](../geometry/inverse_weighted_kummer_construction.md#把幸存二类变成两个平方和一个立方) |

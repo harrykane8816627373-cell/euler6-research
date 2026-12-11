@@ -1,5 +1,7 @@
 # 从完整五项反推带权拼接
 
+后续以类数上界、完整双侧范数筛及镜像虚单位联筛关闭了最后两条。下面保存本构造轮的参数与中间状态。[结案证明与证书](open_weighted_mirror_closure.md)
+
 2026-12-11。本轮在两个明确的参数盒中构造 **13 条新拼接，11 条已无条件全高度排除**。两条最大判别式分支仍缺全局证书，分别保存了 128 和 256 个定向有理圆锥起点。没有找到五项正整数反例。[新种子库一](../computation/data/inverse_weighted_seeds.json) · [新种子库二](../computation/data/inverse_weighted_seeds_low_m.json) · [覆盖审计](../computation/data/inverse_weighted_cover_audit.json) · [小权数审计](../computation/data/inverse_weighted_cover_audit_low_m.json) · [圆锥参数族证书](../computation/data/inverse_weighted_kummer_pencils.json)
 
 ## 从必要条件反向选择参数

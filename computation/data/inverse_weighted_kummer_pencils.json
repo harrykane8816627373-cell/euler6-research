@@ -9254,14 +9254,18 @@
         18719,
         37044
       ],
-      "status": "unresolved"
+      "status": "excluded_all_heights",
+      "certificate": "mirror_virtual_unit_image",
+      "report": "inverse_weighted_final_closure.json"
     },
     {
       "tag": [
         28640,
         49221
       ],
-      "status": "unresolved"
+      "status": "excluded_all_heights",
+      "certificate": "complete_real_imaginary_norm_sieve",
+      "report": "inverse_weighted_final_closure.json"
     }
   ],
   "five_term_counterexamples": []
