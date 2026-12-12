@@ -1,5 +1,11 @@
 # 研究进展
 
+## 2026-12-12 · 大支撑素数的共同三次核与双侧范数同点检验
+
+- **同一批 9,954 个权数中，整族排除累计 6,079 个。** 实二次域判据新增 3,061 个，实类和镜像指数在同一局部方向的检验再增 95 个。三批互不重叠，均允许任意右侧 $3W^2$ 和有理尺度。[证明与复算](geometry/common_kernel_blocks.md) · [实类证书](computation/data/weighted_sqrt3_family_witnesses.json) · [同点证书](computation/data/weighted_joint_family_witnesses.json)
+- **45 条新拼接全部无条件全高度排除。** 用共同指数生成五个互素因子，重点权数 $95^6+233^6$ 查到 $n=10^8$，另有 35 个新权数查到 $n=2400$ 万。45 条通过镜像和普通支撑的拼接中，44 条由实二次下降关闭。最后的 $(17480516,79556999)$ 通过预筛，双侧范数与镜像联筛把 320 个组合在模 1171 时排空。[七个窗口](computation/data/kernel_block_search.json) · [逐条核对](computation/data/kernel_support_audit.json) · [最终证书](computation/data/kernel_join_closure.json)
+- 二覆盖预筛用于选择方向，有 8 个权数超时。上述证明不依赖二覆盖基完整性。五项正整数问题仍开放。运行 `python computation/audit_kernel_hits.py --verify computation/data/kernel_support_audit.json` 复核 45 条的支撑与实类，最后一条和整族的独立验证见[完整命令](geometry/common_kernel_blocks.md#复算)。
+
 ## 2026-12-12 · 先排除整族，再联筛镜像与二覆盖
 
 - **9,954 个平方自由偶权数中，2,923 个已无条件整族排除。** 用一份 $a^2+Mb^2=n^3$ 的非平凡模 9 见证，结合反射与 3 处的分歧矛盾，排除 $c^6+Ms^6=3W^2$ 的全部非零有理点。该结论允许任意右权数和有理尺度。[证明与复算](geometry/frontloaded_weighted_joins.md) · [整数证书](computation/data/weighted_family_witnesses.json)

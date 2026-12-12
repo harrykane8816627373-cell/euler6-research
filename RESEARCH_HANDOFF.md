@@ -6,6 +6,7 @@
 
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
+| 勾股五因子共同三次核 | 9,954 个权数中已证 6,079 个整族无解。新增 45 条固定拼接全部关闭，最后一条需同时读取双侧范数和镜像类 | [证明与复算](geometry/common_kernel_blocks.md) · [七个窗口和种子库](computation/data/kernel_block_search.json) · [最终证书](computation/data/kernel_join_closure.json) |
 | 整族反射与联合筛 | 9,954 个 $M$ 中 2,923 个已整族排除。另按 $(M,K)$ 统计，28 条实二次筛命中和 11 条前置联合筛命中均已全高度关闭，两个层级有重叠 | [证明与下一步](geometry/frontloaded_weighted_joins.md) · [整族证书](computation/data/weighted_family_witnesses.json) · [联合窗口](computation/data/joint_weighted_windows.json) |
 | 新勾股带权拼接 | 两盒共得 13 条新拼接，全部无条件排除。最后两条的 384 个朝向已全部完成三次提升与全高度排除 | [最终结案](geometry/open_weighted_mirror_closure.md) · [新种子库一](computation/data/inverse_weighted_seeds.json) · [新种子库二](computation/data/inverse_weighted_seeds_low_m.json) · [定向起点](computation/data/inverse_weighted_open_norm_seeds.json) |
 | 勾股余数与反向双六次构造 | 原 39,449 个固定余数、旧四次平方类 $2353$ 的 383 个权数及五条旧匹配已全高度关闭。**旧实二次筛的 11 条拼接全部无条件结案。** 最新四条由完整二覆盖类联筛或 Cassels 配对的秩零证书关闭 | [11 条结案总表](geometry/large_join_two_cover_closures.md) · [椭圆商与三次类证书](geometry/weighted_343_and_7244_elliptic_closure.md) · [无分歧三次扩张证书](geometry/minimum_large_join_artin_closure.md) |
@@ -57,7 +58,7 @@
 | 等主项立方尺度 | 首批 62 条处处局部纤维排除 45 条，另核验新增 54 条处处局部纤维，合计 71 条未决。原签名点的所有后继切线均不能提供正部分提升 | [初批陪集](geometry/kq_three_coset_sieve.md) · [新输入、形式群与对偶覆盖](geometry/kq_signed_tangent_and_dual_direction.md) |
 | 固定圆周比的可动基 | 原轨道与二挠点平移轨道均有精确基点。Jacobi 与 Eisenstein 符号可用固定素数的倍点同余预筛。尚未获得处处局部可解的非等主项尺度 | [指标、构造与证书](geometry/kq_reciprocal_index_sieve.md) |
 
-**下一轮先控制大支撑素数。** 已验证的 2,923 条整族证书可直接传给 `generate_inverse_weighted_joins.py --family-witnesses computation/data/weighted_family_witnesses.json`。其余权数先约束模 27 指数，再要求所有 $q\mid K$ 在同一指数上读为 1。可反向给五个勾股因子分配允许的素数，同时保留被完整立方吸收的因子。11 条前置联筛候选都在这一关失败。另可扩展非勾股的双向形状匹配，放开正侧与 42 互素的限制。[验证与重建](geometry/frontloaded_weighted_joins.md#复算)
+**下一轮让同一个实类也贯穿五因子。** `construct_kernel_blocks.py` 默认跳过三批已证整族。对每个未被整立方吸收的 $q$，将 `pass_k_prime` 允许的实类与镜像指数成对保存，再合并五块。对 8 个二覆盖超时的权数可单独走实类和镜像筛。重点权数 $95^6+233^6$ 已查至 $n=10^8$，原七个窗口的 45 条命中均已全高度关闭。[新判据与下一步](geometry/common_kernel_blocks.md#下一步) · [失败路线](failed_attempts/obstructed_routes.md)
 
 **此前的 13 条新拼接已全高度排空。** 对新的 $M=2P$ 拼接，可复用循环子群与整数 Euler 上界认证三挠。若镜像域 3 秩为零，可在原方程完整射影像上联筛同一个镜像三次虚单位，或用它配合定向范数代表。[证明与复算](geometry/open_weighted_mirror_closure.md)
 

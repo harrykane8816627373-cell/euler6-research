@@ -4,6 +4,9 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [实类整族筛](sieve_universal_sqrt3_classes.py)与[镜像同点检验](couple_free_weight_families.py) | 放宽 $Kz^3$ 为任意 $W$，再约束一个全局实类、两个符号和一个镜像指数 | 前者新增 3,061 个整族，后者在 219 个中再排除 95 个。[证明](../geometry/common_kernel_blocks.md) |
+| [权数选择](select_kernel_weights.py)、[五因子生成](generate_kernel_blocks.cpp)和[驱动](construct_kernel_blocks.py) | 大支撑素数先构成共同三次核，再筛模 27 和二覆盖。默认应用三批整族排除 | C++17、GMP，$n\le10^8$，镜像基至多三维。[复算](../geometry/common_kernel_blocks.md#复算) |
+| [支撑复算](audit_kernel_hits.py)与[同点范数证书](certify_common_kernel_join.py) | 从勾股参数还原每个支撑，在同一射影点求实、虚两侧与镜像的交集 | [45 条复核](data/kernel_support_audit.json) · [最后一条的 480 个理想类根和联筛](data/kernel_join_closure.json) |
 | [整族虚单位证书](exclude_weighted_families.py) | 用虚二次范数等式和模 9 读数排除 $c^6+Ms^6=3W^2$，整族核验不需 GP | $M$ 平方自由且模 8、9 均为 2。[2,923 份证书](data/weighted_family_witnesses.json) |
 | [镜像联筛](screen_weighted_mirror.py)与[复核](verify_frontloaded_joins.py) | 认证实镜像虚单位空间，覆盖模 27、惰性、分裂与 $K$ 的全部支撑素数 | 复核 30 个空间及 39 条固定拼接。[证明和命令](../geometry/frontloaded_weighted_joins.md) |
 | [权数选择](select_mirror_rank_seeds.py)、[二覆盖表](prepare_joint_weight_tables.py)与[原生枚举](construct_mirror_steered_joins.py) | 在分解勾股乘积前，通过同一射影点的三次、二次读数选择分支，再用[批处理器](screen_weighted_join_batch.py)尝试圆锥反解 | 原生枚举用 C++17。预筛只导向构造，独立检验闭合证书。[联合记录](data/joint_weighted_windows.json) |

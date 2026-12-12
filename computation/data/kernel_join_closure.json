@@ -1,0 +1,347 @@
+{
+  "control": {
+    "M": 2550042074,
+    "K": 85,
+    "point": [
+      1,
+      1,
+      7
+    ],
+    "remaining": 8
+  },
+  "rows": [
+    {
+      "tag": [
+        17480516,
+        79556999
+      ],
+      "mirror": {
+        "changes": [
+          {
+            "p": 3,
+            "modulus": 27,
+            "mirror_unit_reductions": [
+              [
+                4,
+                23
+              ],
+              [
+                10,
+                15
+              ]
+            ],
+            "alpha_cosets": [
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                8
+              ]
+            ],
+            "remaining": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          }
+        ],
+        "places": 114,
+        "surviving_exponents": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "class_number_check": {
+        "status": "certified_by_reduced_forms",
+        "M": 160740818430194,
+        "b_max": 7319854,
+        "class_number": 10137264
+      },
+      "invariants": [
+        2534316,
+        4
+      ],
+      "prime_order": [
+        3,
+        5,
+        6703,
+        4370129,
+        19407503,
+        79556999,
+        6634884529512257
+      ],
+      "orders_checked": [
+        [
+          2,
+          2,
+          [
+            [
+              63314,
+              0
+            ],
+            [
+              31657,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        [
+          3,
+          1,
+          [
+            [
+              10105190,
+              5826816
+            ]
+          ]
+        ],
+        [
+          211193,
+          1,
+          [
+            [
+              729,
+              68
+            ]
+          ]
+        ]
+      ],
+      "orientations": 40,
+      "sixth_roots": 480,
+      "coupled": {
+        "signed_total": 15360,
+        "support_exclusions": {
+          "5": 7680,
+          "6703": 6400,
+          "31657": 640,
+          "4370129": 320,
+          "19407503": 160
+        },
+        "support_survivors": 160,
+        "cross_checks": 15360,
+        "joint_start": 320,
+        "changes": [
+          {
+            "p": 37,
+            "projective_points": 90,
+            "characters": [
+              [
+                10,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "image_sizes": [
+              [
+                [
+                  1,
+                  0
+                ],
+                8
+              ],
+              [
+                [
+                  10,
+                  0
+                ],
+                10
+              ],
+              [
+                [
+                  26,
+                  0
+                ],
+                10
+              ]
+            ],
+            "before": 320,
+            "after": 64,
+            "remaining_sha256": "76826713124cfed3ca31b5378747c725b043c78c03a9c7c80350ede556babec3"
+          },
+          {
+            "p": 349,
+            "projective_points": 294,
+            "characters": [
+              [
+                226,
+                0
+              ],
+              [
+                122,
+                0
+              ]
+            ],
+            "image_sizes": [
+              [
+                [
+                  1,
+                  0
+                ],
+                32
+              ],
+              [
+                [
+                  122,
+                  0
+                ],
+                18
+              ],
+              [
+                [
+                  226,
+                  0
+                ],
+                18
+              ]
+            ],
+            "before": 64,
+            "after": 48,
+            "remaining_sha256": "8af15171d9e902bc799254c6a999075a1bef042a27c4f83bf47ce5881192587c"
+          },
+          {
+            "p": 661,
+            "projective_points": 792,
+            "characters": [
+              [
+                1,
+                0
+              ],
+              [
+                364,
+                0
+              ]
+            ],
+            "image_sizes": [
+              [
+                [
+                  1,
+                  0
+                ],
+                80
+              ],
+              [
+                [
+                  296,
+                  0
+                ],
+                48
+              ],
+              [
+                [
+                  364,
+                  0
+                ],
+                48
+              ]
+            ],
+            "before": 48,
+            "after": 32,
+            "remaining_sha256": "3e6a6304762151a88ae55ec0bf7b749f2f779be719c9c289da0d4b27a7e1d86d"
+          },
+          {
+            "p": 877,
+            "projective_points": 1098,
+            "characters": [
+              [
+                282,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "image_sizes": [
+              [
+                [
+                  1,
+                  0
+                ],
+                72
+              ],
+              [
+                [
+                  282,
+                  0
+                ],
+                90
+              ],
+              [
+                [
+                  594,
+                  0
+                ],
+                90
+              ]
+            ],
+            "before": 32,
+            "after": 16,
+            "remaining_sha256": "05cc0aa95f8dd702b3adb4c9e0c9b018fa6a05ff00026ac21472877c6e4cc3af"
+          },
+          {
+            "p": 1171,
+            "projective_points": 1512,
+            "characters": [
+              [
+                420,
+                0
+              ],
+              [
+                420,
+                0
+              ]
+            ],
+            "image_sizes": [
+              [
+                [
+                  1,
+                  0
+                ],
+                72
+              ],
+              [
+                [
+                  420,
+                  0
+                ],
+                132
+              ],
+              [
+                [
+                  750,
+                  0
+                ],
+                132
+              ]
+            ],
+            "before": 16,
+            "after": 0,
+            "remaining_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+          }
+        ],
+        "survivors": []
+      },
+      "status": "excluded_all_heights"
+    }
+  ]
+}

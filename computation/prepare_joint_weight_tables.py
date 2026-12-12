@@ -20,7 +20,7 @@ from sieve_rank_three_two_covers import finite_labels
 from weighted_sixth_local_join import allowed_scales
 
 
-def joint_tables(row, products, basis):
+def joint_tables(row, products, basis, places=PLACES_SMALL):
     """Return a bit for every possible (cubic class up to conjugation, cover class)."""
     M = row["seed"]["M"]
     assert all(e == 1 for e in row["seed"]["fac"].values())
@@ -35,7 +35,7 @@ def joint_tables(row, products, basis):
     mod27 = [sum(1 << i for i, (e, b) in enumerate(pairs) if e in r) for r in residues]
     tables = []
     full = (1 << len(pairs)) - 1
-    for p in PLACES_SMALL:
+    for p in places:
         if p < 5:
             continue
         m_sig = integer_signature(M, p)
