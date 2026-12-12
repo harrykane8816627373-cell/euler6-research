@@ -18,7 +18,7 @@ int main(int argc, char** argv) {
     try {
         if (argc != 2) throw std::invalid_argument("usage: search_pythagorean_complements MAX");
         const int high = std::stoi(argv[1]);
-        if (high < 1 || high > 40000) throw std::invalid_argument("require 1 <= MAX <= 40000");
+        if (high < 1 || high > 60000) throw std::invalid_argument("require 1 <= MAX <= 60000");
         constexpr std::array<int, 15> primes{13,19,31,37,43,61,5,11,17,23,29,41,47,53,59};
         using Residues = std::array<int, primes.size()>;
         std::array<std::array<bool, 61>, primes.size()> allowed{};

@@ -35,8 +35,8 @@ notprincipal(B,I,M)={
   if(n<=1 || n>=M || denominator(H)!=1 || content(H)!=1,error("no reduced ideal witness"));
   [n,H[1,2]]
 };
-group_orders(B,M)={
-  my(d=B.cyc,F=B.gen,fs=factor(prod(i=1,#d,d[i]))[,1],T=List());
+subgroup_orders(B,M,d,F)={
+  my(fs=factor(prod(i=1,#d,d[i]))[,1],T=List());
   if(B.zk!=[1,x],error("unexpected integer basis"));
   for(i=1,#d,if(idealnorm(B,redpow(B,F[i],d[i]))!=1,error("invalid group relation")));
   for(i=1,#fs,my(p=fs[i],idx=select(j->d[j]%p==0,[1..#d]),H=vector(#idx,j,redpow(B,F[idx[j]],d[idx[j]]/p)),w=List());
@@ -51,6 +51,7 @@ group_orders(B,M)={
   );
   Vec(T)
 };
+group_orders(B,M)=subgroup_orders(B,M,B.cyc,B.gen);
 anchors(M,S,E)={
   my(B=bnfinit(x^2+M,1),d=B.cyc,F=B.gen,P=vector(#S,i,idealprimedec(B,S[i])),
       V=vector(#S,i,bnfisprincipal(B,P[i][1],0)), opts=vector(#S,i,[1,2]),

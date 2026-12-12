@@ -1,5 +1,12 @@
 # 研究进展
 
+## 2026-12-12 · 先排除整族，再联筛镜像与二覆盖
+
+- **9,954 个平方自由偶权数中，2,923 个已无条件整族排除。** 用一份 $a^2+Mb^2=n^3$ 的非平凡模 9 见证，结合反射与 3 处的分歧矛盾，排除 $c^6+Ms^6=3W^2$ 的全部非零有理点。该结论允许任意右权数和有理尺度。[证明与复算](geometry/frontloaded_weighted_joins.md) · [整数证书](computation/data/weighted_family_witnesses.json)
+- **新构造的 39 条不同 $(M,K)$ 全高度排除。** 28 条通过实二次下降，另 11 条通过前置镜像与二覆盖联筛及普通支撑检查，后者均被 $K$ 的大支撑素数排除。完整复核 30 个镜像空间及两组正对照。部分二覆盖基的类群认证超时，所有 39 条排除都独立由镜像证书给出。整族和固定拼接有重叠。[种子库](computation/data/frontloaded_weighted_joins.json) · [镜像证书](computation/data/frontloaded_weighted_certificates.json) · [联合窗口](computation/data/joint_weighted_windows.json)
+- **独立放开勾股关系。** 正侧三底数均与 42 互素，独立约分后右侧高度至 2,000,000、正侧形状至 800，6 组匹配均未通过精确六次方检查。另将三倍平方的正侧形状扩至 60,000，28 个本原种子的勾股来源全部排除。五项正整数问题仍开放。[精确比值](computation/data/reverse_three_square_weights.json) · [28 条种子](computation/data/pythagorean_cube_classes_60000.json)
+- 复核本轮证书可运行 `python computation/verify_frontloaded_joins.py --gp gp --euler-exe ./quadratic-euler-upper`。编译、搜索和独立整数复核见[完整命令](geometry/frontloaded_weighted_joins.md#复算)。
+
 ## 2026-12-11 · 镜像三次虚单位与范数筛关闭最后两条新拼接
 
 - **$(18719,37044)$、$(28640,49221)$ 均无条件全高度结案。本批 13 条新勾股拼接全部排除。** 精确循环子群阶配合有理数 Euler 乘积上界，证明两个虚二次类群的 3 秩均为零。Scholz 反射同样排除实镜像域的非平凡无分歧循环三次扩张。[上界证明、逐条证书与复算](geometry/open_weighted_mirror_closure.md)

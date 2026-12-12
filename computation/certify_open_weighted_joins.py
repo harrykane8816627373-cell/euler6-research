@@ -83,7 +83,7 @@ def gp_lines(gp, program):
     return list(map(json.loads, pari(gp, command, stack=800_000_000, timeout=90).splitlines()))
 
 
-def euler_bound(exe, M, order, prime_limit, log_bound, exponential_bound):
+def quadratic_index_bound(exe, M, order, prime_limit, log_bound, exponential_bound=None):
     D = 4 * M
     raw = subprocess.run([str(exe.resolve()), str(-D), str(prime_limit)],
                          text=True, capture_output=True, check=True, timeout=120)
@@ -95,13 +95,21 @@ def euler_bound(exe, M, order, prime_limit, log_bound, exponential_bound):
     exponent = (Fraction(5, 18) * log_bound + Fraction(11, 6)) / 32
     terms = 10
     tail = exponent**terms / factorial(terms) / (1 - exponent / (terms + 1))
-    assert sum(exponent**i / factorial(i) for i in range(terms)) + tail < exponential_bound
+    exp_upper = sum(exponent**i / factorial(i) for i in range(terms)) + tail
+    if exponential_bound is None:
+        exponential_bound = Fraction((10000 * exp_upper).__floor__() + 1, 10000)
+    assert exp_upper < exponential_bound
     upper_L = 33 * exponential_bound * Fraction(int(report["upper_numerator"]), int(report["upper_denominator"]))
     index_upper = upper_L * (isqrt(D) + 1) / (Fraction(157, 50) * order)
-    assert gcd(3, order) == 1 and index_upper < 3
     return {**report, "log_discriminant_upper": log_bound, "exponential_upper": str(exponential_bound),
             "L_upper": str(upper_L), "class_group_index_upper": str(index_upper),
             "possible_class_numbers": [i * order for i in (1, 2) if i < index_upper]}
+
+
+def euler_bound(exe, M, order, prime_limit, log_bound, exponential_bound):
+    report = quadratic_index_bound(exe, M, order, prime_limit, log_bound, exponential_bound)
+    assert gcd(3, order) == 1 and Fraction(report["class_group_index_upper"]) < 3
+    return report
 
 
 def certify_order(gp, M, order, previous=None):
@@ -142,8 +150,9 @@ def remove_powers(a, p):
     return a, valuation
 
 
-def scalar_character(factors, D, root, p):
+def split_unit_residue(factors, D, root, p, precision=1):
     unit, valuation = 1, 0
+    modulus = p**precision
     for a, b, e in factors:
         a, b = Fraction(a), Fraction(b)
         denominator = lcm(a.denominator, b.denominator)
@@ -155,11 +164,19 @@ def scalar_character(factors, D, root, p):
             lift += ((D - lift*lift) // q) * pow(2 * lift, -1, p) % p * q
             q *= p
             up += 1
+        target = p**up * modulus
+        while q < target:
+            lift += ((D - lift*lift) // q) * pow(2 * lift, -1, p) % p * q
+            q *= p
         numerator = (A + B * lift) // p**up
-        unit = unit * pow(numerator * pow(denominator, -1, p) % p, e, p) % p
+        unit = unit * pow(numerator * pow(denominator, -1, modulus) % modulus, e, modulus) % modulus
         valuation += e * (up - down)
     assert valuation % 3 == 0
-    return pow(unit, (p - 1) // 3, p)
+    return unit
+
+
+def scalar_character(factors, D, root, p):
+    return pow(split_unit_residue(factors, D, root, p), (p - 1) // 3, p)
 
 
 def projective_character(c, s, z, K, root, p):

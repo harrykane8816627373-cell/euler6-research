@@ -6,6 +6,7 @@
 
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
+| 整族反射与联合筛 | 9,954 个 $M$ 中 2,923 个已整族排除。另按 $(M,K)$ 统计，28 条实二次筛命中和 11 条前置联合筛命中均已全高度关闭，两个层级有重叠 | [证明与下一步](geometry/frontloaded_weighted_joins.md) · [整族证书](computation/data/weighted_family_witnesses.json) · [联合窗口](computation/data/joint_weighted_windows.json) |
 | 新勾股带权拼接 | 两盒共得 13 条新拼接，全部无条件排除。最后两条的 384 个朝向已全部完成三次提升与全高度排除 | [最终结案](geometry/open_weighted_mirror_closure.md) · [新种子库一](computation/data/inverse_weighted_seeds.json) · [新种子库二](computation/data/inverse_weighted_seeds_low_m.json) · [定向起点](computation/data/inverse_weighted_open_norm_seeds.json) |
 | 勾股余数与反向双六次构造 | 原 39,449 个固定余数、旧四次平方类 $2353$ 的 383 个权数及五条旧匹配已全高度关闭。**旧实二次筛的 11 条拼接全部无条件结案。** 最新四条由完整二覆盖类联筛或 Cassels 配对的秩零证书关闭 | [11 条结案总表](geometry/large_join_two_cover_closures.md) · [椭圆商与三次类证书](geometry/weighted_343_and_7244_elliptic_closure.md) · [无分歧三次扩张证书](geometry/minimum_large_join_artin_closure.md) |
 | 非对称圆锥曲线与低次有理曲线 | 全部 $d\in\{1,2,3\}$ 有理曲线无条件满足 $m=1$ 与 $X_1\equiv\zeta X_6\pmod{7^{6k}}$；一切对称、单/双对径配对及 $\min v_7(A_i)$ 重数 $\ge 2$ 的 $\mathbb{Q}$-有理圆锥曲线对全部 $D>0$ 全域排除。对照地在 $U_5(\mathbb{R})$ 上以 Kantorovich 严格证得一维非对称对径实圆锥曲线族 | [普遍 $7$-adic 刚性与实一维存在性](geometry/asymmetric_conics_rigidity.md) · [机器证书](computation/data/asymmetric_conics_certificate.json) |
@@ -56,7 +57,9 @@
 | 等主项立方尺度 | 首批 62 条处处局部纤维排除 45 条，另核验新增 54 条处处局部纤维，合计 71 条未决。原签名点的所有后继切线均不能提供正部分提升 | [初批陪集](geometry/kq_three_coset_sieve.md) · [新输入、形式群与对偶覆盖](geometry/kq_signed_tangent_and_dual_direction.md) |
 | 固定圆周比的可动基 | 原轨道与二挠点平移轨道均有精确基点。Jacobi 与 Eisenstein 符号可用固定素数的倍点同余预筛。尚未获得处处局部可解的非等主项尺度 | [指标、构造与证书](geometry/kq_reciprocal_index_sieve.md) |
 
-**本批 13 条新拼接已全高度排空。** 对新的 $M=2P$ 拼接，可复用循环子群与整数 Euler 上界认证三挠。若镜像域 3 秩为零，可在原方程完整射影像上联筛同一个镜像三次虚单位，或用它配合定向范数代表。[证明与复算](geometry/open_weighted_mirror_closure.md)
+**下一轮先控制大支撑素数。** 已验证的 2,923 条整族证书可直接传给 `generate_inverse_weighted_joins.py --family-witnesses computation/data/weighted_family_witnesses.json`。其余权数先约束模 27 指数，再要求所有 $q\mid K$ 在同一指数上读为 1。可反向给五个勾股因子分配允许的素数，同时保留被完整立方吸收的因子。11 条前置联筛候选都在这一关失败。另可扩展非勾股的双向形状匹配，放开正侧与 42 互素的限制。[验证与重建](geometry/frontloaded_weighted_joins.md#复算)
+
+**此前的 13 条新拼接已全高度排空。** 对新的 $M=2P$ 拼接，可复用循环子群与整数 Euler 上界认证三挠。若镜像域 3 秩为零，可在原方程完整射影像上联筛同一个镜像三次虚单位，或用它配合定向范数代表。[证明与复算](geometry/open_weighted_mirror_closure.md)
 
 **上一批 11 条勾股拼接已全高度排空。** 三条倒数商由同一个全局二类在多处不能同时满足完整坐标而关闭，说明正秩商仍可直接形成证书。新权数可先筛完整商像，再选择值得构造圆锥起点并推进的分支。五项无权问题仍未判定。[结案方法与复算](geometry/large_join_two_cover_closures.md)
 

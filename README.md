@@ -13,6 +13,7 @@
 
 ## 证明、文献与代码
 
+- [非平凡模 9 证书排除 2,923 个整族，镜像与二覆盖前置后关闭 39 条新拼接](geometry/frontloaded_weighted_joins.md)
 - [二覆盖联筛完成 11 条勾股拼接的全高度结案](geometry/large_join_two_cover_closures.md)
 - [两条大权数的秩零椭圆商与 128 个三次理想提升](geometry/weighted_343_and_7244_elliptic_closure.md)
 - [无分歧三次扩张与最小大权数的无条件全高度排除](geometry/minimum_large_join_artin_closure.md)

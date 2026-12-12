@@ -4,6 +4,10 @@
 
 | 工具 | 输入与输出 | 适用范围 |
 | --- | --- | --- |
+| [整族虚单位证书](exclude_weighted_families.py) | 用虚二次范数等式和模 9 读数排除 $c^6+Ms^6=3W^2$，整族核验不需 GP | $M$ 平方自由且模 8、9 均为 2。[2,923 份证书](data/weighted_family_witnesses.json) |
+| [镜像联筛](screen_weighted_mirror.py)与[复核](verify_frontloaded_joins.py) | 认证实镜像虚单位空间，覆盖模 27、惰性、分裂与 $K$ 的全部支撑素数 | 复核 30 个空间及 39 条固定拼接。[证明和命令](../geometry/frontloaded_weighted_joins.md) |
+| [权数选择](select_mirror_rank_seeds.py)、[二覆盖表](prepare_joint_weight_tables.py)与[原生枚举](construct_mirror_steered_joins.py) | 在分解勾股乘积前，通过同一射影点的三次、二次读数选择分支，再用[批处理器](screen_weighted_join_batch.py)尝试圆锥反解 | 原生枚举用 C++17。预筛只导向构造，独立检验闭合证书。[联合记录](data/joint_weighted_windows.json) |
+| [反向三项匹配](search_reverse_three_square_weights.cpp)与[有理比复核](verify_reverse_three_square_weights.py) | 两侧独立本原化，可不设勾股关系或三倍平方，精确验证六次比值 | 正三项均与 42 互素。[独立高度窗](data/reverse_three_square_weights.json) |
 | [整数 Euler 上界](bound_quadratic_euler_product.cpp)与[最后两条的认证器](certify_open_weighted_joins.py) | 从精确循环子群与固定分母乘积认证虚类群 3 秩为零。逐朝向验证三次提升，并联筛同一镜像三次类 | C++20/GMP、Python/SymPy、PARI/GP。支持保存证书复核，全部 384 个朝向已结案。[数学证明](../geometry/open_weighted_mirror_closure.md) |
 | [反向生成带权拼接](generate_inverse_weighted_joins.py) | 把 $R=3K^2$ 的必要局部六次类反索引成位集，交集后验支撑与实二次下降 | 两盒生成 13 条新拼接，按 $(M,K)$ 去重。[输入范围](../geometry/inverse_weighted_kummer_construction.md#从必要条件反向选择参数) |
 | [前置覆盖、镜像域与理想朝向](audit_inverse_weighted_joins.py) | 同一射影点读取通用两商标签。保存二覆盖基，认证实镜像 3 秩上界，复核虚二次类群及范数代表 | 支持保存基重放、正六次带分母对照及约化型类数认证。[逐条状态](../geometry/inverse_weighted_kummer_construction.md#逐条状态) |

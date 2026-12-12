@@ -38,11 +38,17 @@ def index_bits(bits):
         bits ^= bit
 
 
-def old_keys():
+def old_keys(extra_banks=()):
+    banks = (
+        ("compact_sqrt3_joins.json", "unobstructed_joins"),
+        ("unobstructed_sqrt3_joins.json", "unobstructed_joins"),
+    )
+    banks += tuple((path, "new_joins") for path in extra_banks)
     return {
         (int(row["seed"]["M"]), int(row["target"]["K"]))
-        for path in ("compact_sqrt3_joins.json", "unobstructed_sqrt3_joins.json")
-        for row in json.loads((DATA / path).read_text(encoding="utf-8"))["unobstructed_joins"]
+        for path, key in banks
+        for row in json.loads((DATA / path).read_text(encoding="utf-8"))[key]
+        if "target" in row
     }
 
 
@@ -59,14 +65,27 @@ def mask_control():
             ]
 
 
-def generate(v0_bound, r_bound, n_bound, max_m=None):
-    seeds = [
-        row for row in collect_compact_seeds(v0_bound, r_bound)
-        if all(e == 1 for e in row["fac"].values()) and (max_m is None or row["M"] <= max_m)
-    ]
+def generate(v0_bound, r_bound, n_bound, max_m=None, exclude_banks=(), seed_bank=None, family_witnesses=None):
+    if seed_bank is None:
+        seeds = [row for row in collect_compact_seeds(v0_bound, r_bound)
+                 if all(e == 1 for e in row["fac"].values())]
+    else:
+        seeds = json.loads(seed_bank.read_text(encoding="utf-8"))["seeds"]
+        for row in seeds:
+            row["fac"] = {int(p): e for p, e in row["fac"].items()}
+    if max_m is not None:
+        seeds = [row for row in seeds if row["M"] <= max_m]
+    excluded = 0
+    if family_witnesses:
+        from exclude_weighted_families import verify
+        bank = json.loads(family_witnesses.read_text(encoding="utf-8"))
+        verify(bank)
+        closed = {row[3] for row in bank["witnesses"]}
+        excluded = sum(s["M"] in closed for s in seeds)
+        seeds = [s for s in seeds if s["M"] not in closed]
     targets = generate_pythagorean_pool(n_bound)
-    print(f"{len(seeds)} squarefree-even seeds and {len(targets)} targets", flush=True)
-    previous = old_keys()
+    print(f"{len(seeds)} even-weight seeds and {len(targets)} targets", flush=True)
+    previous = old_keys(exclude_banks)
     small_places = set(PLACES_SMALL)
     by_prime = {p: signature_masks(targets, p) for p in PLACES_SMALL}
     inverse = {(p, sig): inverse_signature_mask(by_prime[p], p, sig)
@@ -107,7 +126,8 @@ def generate(v0_bound, r_bound, n_bound, max_m=None):
             assert A*A + B*B == F*F and A*B*F == G**3*K
             survivors.append({"seed": s, "target": t, "sqrt3": result})
             print(f"new join ({t['m']},{t['n']}) with M={M}, K={K}", flush=True)
-    return {"bounds": {"v0": v0_bound, "r": r_bound, "n": n_bound, "max_M": max_m},
+    return {**({"excluded_before_generation": excluded} if family_witnesses else {}),
+            "bounds": {"v0": v0_bound, "r": r_bound, "n": n_bound, "max_M": max_m},
             "seed_count": len(seeds), "target_count": len(targets),
             "candidate_pairs": len(seeds) * len(targets), "counts": dict(counts),
             "new_joins": survivors}
@@ -119,12 +139,16 @@ def main():
     parser.add_argument("--r-bound", type=int, default=26)
     parser.add_argument("--n-bound", type=int, default=55000)
     parser.add_argument("--max-m", type=int)
+    parser.add_argument("--seed-bank", type=Path)
+    parser.add_argument("--family-witnesses", type=Path)
+    parser.add_argument("--exclude-bank", type=Path, action="append", default=[])
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     if min(args.v0_bound, args.r_bound, args.n_bound) < 2 or (args.max_m is not None and args.max_m < 2):
         parser.error("bounds must be at least 2")
     mask_control()
-    result = generate(args.v0_bound, args.r_bound, args.n_bound, args.max_m)
+    result = generate(args.v0_bound, args.r_bound, args.n_bound, args.max_m,
+                      tuple(p.resolve() for p in args.exclude_bank), args.seed_bank, args.family_witnesses)
     args.out.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print(result["counts"], flush=True)
 
