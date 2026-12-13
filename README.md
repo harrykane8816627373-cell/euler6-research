@@ -13,7 +13,8 @@
 
 ## 证明、文献与代码
 
-- [有理圆锥曲线必有反射对称及剩余三项分解](geometry/conic_reflection.md)
+- [五项超曲面上不存在定义在有理数域的光滑圆锥曲线](geometry/reflection_closure.md) · [三进反射](geometry/conic_reflection.md) · [显式二下降与 OpenAI Math 006 的扭转应用](geometry/reflection_two_descent.md)
+- [单点反射构造与秩为 2、3 的两条处处局部纤维](geometry/reflection_point_fibres.md)
 - [Pearson 六项等式的 56 种直接替换](geometry/pearson_replacements.md)
 - [勾股形状的密度零结论与 OpenAI Math 020 的平方自由值应用](geometry/weighted_pair_density.md)
 

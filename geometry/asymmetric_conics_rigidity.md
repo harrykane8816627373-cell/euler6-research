@@ -1,5 +1,7 @@
 # 非对称圆锥曲线的 $7$-adic 刚性、对径族全域排除与实数域一维存在性
 
+> 后续进展见[三进反射](conic_reflection.md)和[全部光滑有理系数圆锥曲线的排除](reflection_closure.md)。本文的实数域构造不受影响。
+
 本报告推进[未证明问题 4](../conjectures/open_conjectures.md)与[定理 R3.1](../theory/round3_conics_and_surface.md)，在不作任何对称假设的前提下建立四维 Calabi–Yau 超曲面 $X_5 : \sum_{i=1}^5 X_i^6 = X_6^6$ 上低次 $\mathbb{Q}$-有理曲线的普遍 $7$-adic 刚性，由此一次性排除全部对径配对及等首项圆锥曲线族；同时以 100 位精度的 Newton–Kantorovich 证书严格证明，同一对径配对族在正实开簇 $U_5(\mathbb{R})$ 上确有一维光滑实圆锥曲线族。全部数值与代数核验由 [verify_asymmetric_conics.py](../computation/verify_asymmetric_conics.py) 生成并保存在 [asymmetric_conics_certificate.json](../computation/data/asymmetric_conics_certificate.json)。
 
 ---

@@ -1,5 +1,22 @@
 # 研究进展
 
+## 2026-12-13 · 排除全部光滑有理系数圆锥曲线，并检验两条单点反射纤维
+
+- **全高度几何结论。** 五项六次超曲面不含定义在 $\mathbb Q$ 上的光滑平面圆锥曲线。上轮留下的变化中心也已排除，无需加大 1024 的高度界。三阶子式的平方性给出固定椭圆曲线 $Y^2=X^3-2275X-37150$。显式二下降证明它只有无穷远点。三进论证和 11 的两立方和障碍补齐了没有有理点的圆锥。[证明和边界](geometry/reflection_closure.md) · [独立二下降](geometry/reflection_two_descent.md) · [符号与整数核验](computation/verify_reflection_closure.py)
+- **单列依赖预印本的推论。** 借助 OpenAI Math 006，得到带符号平方自由扭转中通过非退化四次条件的密度为 $1/2$。这只描述一个必要条件。无权排除不依赖该预印本。[扭转与解析秩](geometry/reflection_two_descent.md#4-带权反射为何会给出不同答案)
+- **单点构造。** 固定 $(F,e,a,b)=(43,42,6,35),(43,42,7,36)$，其中 $a,b$ 是两对带符号底数的和。两条处处局部可解的纤维均有正有理三次点，椭圆商秩区间分别为 $[2,2],[3,3]$。对所用素数逐个认证饱和，模 5040、110880 排空全部双平方提升。另一个有限整数种子窗至 $F=410$ 未命中。[可逆构造和复算](geometry/reflection_point_fibres.md) · [全群筛](computation/verify_reflection_fibres.py)
+- **五项正整数问题仍未判定。** 几何和下降证明以书面推导为主，Lean 只覆盖反射步骤中的有限域推论。运行以下命令复核，Python 需启用断言，GP 须输出最后的验证通过信息。
+
+~~~sh
+python computation/verify_conic_reflection.py
+lean formalization/ConicReflection.lean
+python computation/verify_reflection_closure.py
+gp -q -f -s 1200000000 computation/verify_reflection_ranks.gp
+python computation/verify_reflection_fibres.py
+g++ -O3 -std=c++17 computation/search_reflection_points.cpp -o search_reflection_points
+./search_reflection_points 410
+~~~
+
 ## 2026-12-13 · 二次参数式必有反射，Pearson 六项替换与勾股权数密度
 
 - **全高度结构定理。** 任意非恒定的有理二次参数式经变号和排列后都有反射交换两项、固定三项。三进首项表排除不同赋值，混合二次项迫使一个反射精确成立。剩余有理圆锥归结为一条二元二次约束及一个三项六次式分解。[证明与反解](geometry/conic_reflection.md) · [符号验算](computation/verify_conic_reflection.py) · [Lean 有限域步骤](formalization/ConicReflection.lean)

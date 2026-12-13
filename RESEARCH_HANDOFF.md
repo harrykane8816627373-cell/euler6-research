@@ -6,7 +6,8 @@
 
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
-| 有理二次参数式 | 全高度证明必有一对坐标在反射下互换，另三项不动。恒定中心排除，变化中心的两个形状参数各至 1024 无解。秩三时核三次式须完全分裂 | [反射、三项分解与复算](geometry/conic_reflection.md) |
+| 光滑圆锥与二次参数式 | 全高度排除全部定义在有理数域上的光滑圆锥，包括没有有理点的圆锥。无需继续扩大形状高度。四次及以上有理参数式仍可研究 | [完整证明](geometry/reflection_closure.md) · [显式二下降](geometry/reflection_two_descent.md) |
+| 独立两对的单点反射 | $(F,e,a,b)=(43,42,6,35),(43,42,7,36)$ 处处局部但已全高度排除。可更换两对的和，沿三次点切线生成正点，再检验同点双平方。另一个小整数种子窗至 410 | [反解与复算](geometry/reflection_point_fibres.md) |
 | Pearson 六项的降项 | 保持三个原底数与右端之比已排除。保持两个时余 9 组，共同分母至 10 已排除。仅保持一个时余 5 组 | [构造边界](geometry/pearson_replacements.md) · [逐组证书](computation/data/pearson_replacements.json) |
 | 勾股形状密度 | 一次赋值素数排除密度一的形状。固定底数的平方自由权数密度公式引用 OpenAI Math 020。已筛过这类素数的旧表不增加排除数 | [范围与证明](geometry/weighted_pair_density.md) |
 | 勾股五因子共同三次核 | 9,954 个权数中已证 6,079 个整族无解。新增 45 条固定拼接全部关闭，最后一条需同时读取双侧范数和镜像类 | [证明与复算](geometry/common_kernel_blocks.md) · [七个窗口和种子库](computation/data/kernel_block_search.json) · [最终证书](computation/data/kernel_join_closure.json) |
