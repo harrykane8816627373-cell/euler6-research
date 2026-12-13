@@ -6,6 +6,9 @@
 
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
+| 有理二次参数式 | 全高度证明必有一对坐标在反射下互换，另三项不动。恒定中心排除，变化中心的两个形状参数各至 1024 无解。秩三时核三次式须完全分裂 | [反射、三项分解与复算](geometry/conic_reflection.md) |
+| Pearson 六项的降项 | 保持三个原底数与右端之比已排除。保持两个时余 9 组，共同分母至 10 已排除。仅保持一个时余 5 组 | [构造边界](geometry/pearson_replacements.md) · [逐组证书](computation/data/pearson_replacements.json) |
+| 勾股形状密度 | 一次赋值素数排除密度一的形状。固定底数的平方自由权数密度公式引用 OpenAI Math 020。已筛过这类素数的旧表不增加排除数 | [范围与证明](geometry/weighted_pair_density.md) |
 | 勾股五因子共同三次核 | 9,954 个权数中已证 6,079 个整族无解。新增 45 条固定拼接全部关闭，最后一条需同时读取双侧范数和镜像类 | [证明与复算](geometry/common_kernel_blocks.md) · [七个窗口和种子库](computation/data/kernel_block_search.json) · [最终证书](computation/data/kernel_join_closure.json) |
 | 整族反射与联合筛 | 9,954 个 $M$ 中 2,923 个已整族排除。另按 $(M,K)$ 统计，28 条实二次筛命中和 11 条前置联合筛命中均已全高度关闭，两个层级有重叠 | [证明与下一步](geometry/frontloaded_weighted_joins.md) · [整族证书](computation/data/weighted_family_witnesses.json) · [联合窗口](computation/data/joint_weighted_windows.json) |
 | 新勾股带权拼接 | 两盒共得 13 条新拼接，全部无条件排除。最后两条的 384 个朝向已全部完成三次提升与全高度排除 | [最终结案](geometry/open_weighted_mirror_closure.md) · [新种子库一](computation/data/inverse_weighted_seeds.json) · [新种子库二](computation/data/inverse_weighted_seeds_low_m.json) · [定向起点](computation/data/inverse_weighted_open_norm_seeds.json) |

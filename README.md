@@ -13,6 +13,10 @@
 
 ## 证明、文献与代码
 
+- [有理圆锥曲线必有反射对称及剩余三项分解](geometry/conic_reflection.md)
+- [Pearson 六项等式的 56 种直接替换](geometry/pearson_replacements.md)
+- [勾股形状的密度零结论与 OpenAI Math 020 的平方自由值应用](geometry/weighted_pair_density.md)
+
 - [从共同三次核构造勾股五因子，整族排除累计 6,079 个，45 条新拼接全高度结案](geometry/common_kernel_blocks.md)
 - [非平凡模 9 证书排除 2,923 个整族，镜像与二覆盖前置后关闭 39 条新拼接](geometry/frontloaded_weighted_joins.md)
 - [二覆盖联筛完成 11 条勾股拼接的全高度结案](geometry/large_join_two_cover_closures.md)

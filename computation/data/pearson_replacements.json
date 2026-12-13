@@ -1,0 +1,424 @@
+{
+  "f": 32673727,
+  "bases": [
+    31884216,
+    21743400,
+    17333484,
+    16860816,
+    14329791,
+    10874440
+  ],
+  "rows": {
+    "12": {
+      "obstruction": [
+        7,
+        2
+      ]
+    },
+    "13": {
+      "obstruction": [
+        7,
+        2
+      ]
+    },
+    "14": {
+      "obstruction": [
+        7,
+        2
+      ]
+    },
+    "15": {
+      "obstruction": [
+        7,
+        2
+      ]
+    },
+    "16": {
+      "obstruction": [
+        19,
+        2
+      ]
+    },
+    "23": {
+      "obstruction": [
+        7,
+        2
+      ]
+    },
+    "24": {
+      "obstruction": [
+        7,
+        2
+      ]
+    },
+    "25": {
+      "obstruction": [
+        7,
+        2
+      ]
+    },
+    "26": {
+      "obstruction": [
+        19,
+        12
+      ]
+    },
+    "34": {
+      "obstruction": [
+        7,
+        2
+      ]
+    },
+    "35": {
+      "obstruction": [
+        7,
+        2
+      ]
+    },
+    "36": {
+      "obstruction": [
+        19,
+        2
+      ]
+    },
+    "45": {
+      "obstruction": [
+        7,
+        2
+      ]
+    },
+    "46": {
+      "obstruction": [
+        19,
+        2
+      ]
+    },
+    "56": {
+      "obstruction": [
+        19,
+        12
+      ]
+    },
+    "123": {
+      "obstruction": [
+        7,
+        3
+      ]
+    },
+    "124": {
+      "obstruction": [
+        7,
+        3
+      ]
+    },
+    "125": {
+      "obstruction": [
+        7,
+        3
+      ]
+    },
+    "126": {
+      "obstruction": [
+        19,
+        13
+      ]
+    },
+    "134": {
+      "obstruction": [
+        7,
+        3
+      ]
+    },
+    "135": {
+      "obstruction": [
+        7,
+        3
+      ]
+    },
+    "136": {
+      "obstruction": [
+        31,
+        22
+      ]
+    },
+    "145": {
+      "obstruction": [
+        7,
+        3
+      ]
+    },
+    "146": {
+      "obstruction": [
+        31,
+        26
+      ]
+    },
+    "156": {
+      "obstruction": [
+        19,
+        13
+      ]
+    },
+    "234": {
+      "obstruction": [
+        7,
+        3
+      ]
+    },
+    "235": {
+      "obstruction": [
+        7,
+        3
+      ]
+    },
+    "236": {
+      "obstruction": [
+        19,
+        13
+      ]
+    },
+    "245": {
+      "obstruction": [
+        7,
+        3
+      ]
+    },
+    "246": {
+      "obstruction": [
+        19,
+        13
+      ]
+    },
+    "256": {
+      "obstruction": [
+        19,
+        4
+      ]
+    },
+    "345": {
+      "obstruction": [
+        7,
+        3
+      ]
+    },
+    "346": {
+      "obstruction": [
+        31,
+        14
+      ]
+    },
+    "356": {
+      "obstruction": [
+        19,
+        13
+      ]
+    },
+    "456": {
+      "obstruction": [
+        19,
+        13
+      ]
+    },
+    "1234": {
+      "obstruction": [
+        7,
+        4
+      ]
+    },
+    "1235": {
+      "obstruction": [
+        7,
+        4
+      ]
+    },
+    "1236": {
+      "obstruction": null,
+      "factor": 4,
+      "1": {
+        "x_count": 80,
+        "xy_count": 1493395,
+        "root_checks": 14,
+        "hits": []
+      },
+      "5": {
+        "x_count": 401,
+        "xy_count": 36427996,
+        "root_checks": 512,
+        "hits": []
+      }
+    },
+    "1245": {
+      "obstruction": [
+        7,
+        4
+      ]
+    },
+    "1246": {
+      "obstruction": null,
+      "factor": 8,
+      "1": {
+        "x_count": 38,
+        "xy_count": 551036,
+        "root_checks": 29,
+        "hits": []
+      },
+      "5": {
+        "x_count": 178,
+        "xy_count": 9603805,
+        "root_checks": 237,
+        "hits": []
+      }
+    },
+    "1256": {
+      "obstruction": null,
+      "factor": 1,
+      "1": {
+        "x_count": 318,
+        "xy_count": 22216056,
+        "root_checks": 0,
+        "hits": []
+      },
+      "5": {
+        "x_count": 1589,
+        "xy_count": 578314692,
+        "root_checks": 0,
+        "hits": []
+      }
+    },
+    "1345": {
+      "obstruction": [
+        7,
+        4
+      ]
+    },
+    "1346": {
+      "obstruction": [
+        31,
+        30
+      ]
+    },
+    "1356": {
+      "obstruction": null,
+      "factor": 1,
+      "1": {
+        "x_count": 315,
+        "xy_count": 21837296,
+        "root_checks": 206,
+        "hits": []
+      },
+      "5": {
+        "x_count": 1573,
+        "xy_count": 567733820,
+        "root_checks": 7463,
+        "hits": []
+      }
+    },
+    "1456": {
+      "obstruction": null,
+      "factor": 1,
+      "1": {
+        "x_count": 315,
+        "xy_count": 21817578,
+        "root_checks": 32,
+        "hits": []
+      },
+      "5": {
+        "x_count": 1572,
+        "xy_count": 567146424,
+        "root_checks": 813,
+        "hits": []
+      }
+    },
+    "2345": {
+      "obstruction": [
+        7,
+        4
+      ]
+    },
+    "2346": {
+      "obstruction": null,
+      "factor": 4,
+      "1": {
+        "x_count": 58,
+        "xy_count": 919473,
+        "root_checks": 16,
+        "hits": []
+      },
+      "5": {
+        "x_count": 285,
+        "xy_count": 17289953,
+        "root_checks": 117,
+        "hits": []
+      }
+    },
+    "2356": {
+      "obstruction": null,
+      "factor": 1,
+      "1": {
+        "x_count": 226,
+        "xy_count": 12818780,
+        "root_checks": 0,
+        "hits": []
+      },
+      "5": {
+        "x_count": 1121,
+        "xy_count": 287348576,
+        "root_checks": 0,
+        "hits": []
+      }
+    },
+    "2456": {
+      "obstruction": null,
+      "factor": 1,
+      "1": {
+        "x_count": 224,
+        "xy_count": 12549264,
+        "root_checks": 0,
+        "hits": []
+      },
+      "5": {
+        "x_count": 1116,
+        "xy_count": 284177814,
+        "root_checks": 0,
+        "hits": []
+      }
+    },
+    "3456": {
+      "obstruction": null,
+      "factor": 1,
+      "1": {
+        "x_count": 196,
+        "xy_count": 9909212,
+        "root_checks": 13,
+        "hits": []
+      },
+      "5": {
+        "x_count": 972,
+        "xy_count": 219148554,
+        "root_checks": 230,
+        "hits": []
+      }
+    },
+    "12345": {
+      "obstruction": [
+        7,
+        5
+      ]
+    },
+    "12346": {
+      "obstruction": null
+    },
+    "12356": {
+      "obstruction": null
+    },
+    "12456": {
+      "obstruction": null
+    },
+    "13456": {
+      "obstruction": null
+    },
+    "23456": {
+      "obstruction": null
+    }
+  }
+}

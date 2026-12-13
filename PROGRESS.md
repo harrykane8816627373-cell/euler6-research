@@ -1,5 +1,21 @@
 # 研究进展
 
+## 2026-12-13 · 二次参数式必有反射，Pearson 六项替换与勾股权数密度
+
+- **全高度结构定理。** 任意非恒定的有理二次参数式经变号和排列后都有反射交换两项、固定三项。三进首项表排除不同赋值，混合二次项迫使一个反射精确成立。剩余有理圆锥归结为一条二元二次约束及一个三项六次式分解。[证明与反解](geometry/conic_reflection.md) · [符号验算](computation/verify_conic_reflection.py) · [Lean 有限域步骤](formalization/ConicReflection.lean)
+- **反射形状。** 恒定中心全部排除。两个不随尺度变化的参数各取既约高度至 1024，模 729 留下 13,133,082 对，无一通过有理六次幂检验。[行列式与空窗](geometry/conic_reflection.md#6-两个形状参数与精确空窗)
+- **直接构造的精确边界。** Pearson 六项中任取三项都不能换成两个有理六次幂。四换三的 15 组中，6 组对任意分母排除，其余 9 组排除共同分母至 10。五换四剩下 5 组未判定。[分母与复算](geometry/pearson_replacements.md) · [56 组记录](computation/data/pearson_replacements.json)
+- **勾股子族。** 对固定 $v$，可使 $c^6+(u^6+v^6)s^6=3W^2$ 有非零有理点的 $u$ 密度为零。另以 OpenAI Math 020 的定理 1.1 为输入，求出固定 $\gcd(v,42)=1$ 时互素条件下平方自由权数的正密度。[证明与有限对照](geometry/weighted_pair_density.md)
+- 五项全正整数问题仍开放。从仓库根目录运行下列命令，Python 启用断言。第二条仅形式化反射证明的有限域推论。
+
+~~~sh
+python computation/verify_conic_reflection.py
+lean formalization/ConicReflection.lean
+python computation/reflection_shapes.py
+python computation/pearson_replacements.py > pearson.json
+python computation/weighted_pair_density.py
+~~~
+
 ## 2026-12-12 · 大支撑素数的共同三次核与双侧范数同点检验
 
 - **同一批 9,954 个权数中，整族排除累计 6,079 个。** 实二次域判据新增 3,061 个，实类和镜像指数在同一局部方向的检验再增 95 个。三批互不重叠，均允许任意右侧 $3W^2$ 和有理尺度。[证明与复算](geometry/common_kernel_blocks.md) · [实类证书](computation/data/weighted_sqrt3_family_witnesses.json) · [同点证书](computation/data/weighted_joint_family_witnesses.json)
