@@ -1,5 +1,17 @@
 # 研究进展
 
+## 2026-12-13 · 单点反射的二进障碍与有理拐点
+
+- **对任意本原五项解的必要条件。** 至少可在两个位置选出 $42\mid e$，余下四项任意分对和变号。椭圆商无非零有理挠点，切线起点 $P$ 无限阶。真正的双平方点 $Q$ 必在 $\mathbb ZP+3\mathcal J(\mathbb Q)$ 之外。无有理拐点时，$P,Q$ 模 3 独立，故秩至少为 2。[二进证明、另两处约化与有理拐点例外](geometry/reflection_local_images.md)
+- **固定参数的全高度排除。** 固定 $(F,e)=(43,42)$，归一化后两对和为整数，实数大小及单位分布留下 84 组，全部无有理拐点。29 组局部受阻，另 21 组由秩及全群检验排除，余 34 组。后 21 组中有八组已验证处处局部可解并有正有理三次点。$(9,28)$ 的秩区间收紧为 $[3,3]$，同点双平方在模 210 排空。[无分母映射、饱和与各组数据](geometry/reflection_point_fibres.md) · [窗口复核](computation/verify_reflection_images.py)
+- **五项正整数问题仍未判定。** 局部域与几何部分为书面证明。下面三项共同完成计算复核。Python 启用断言，GP 需运行到最后的验证通过信息。
+
+~~~sh
+python computation/verify_reflection_images.py
+python computation/verify_reflection_fibres.py
+gp -q -f -s 1200000000 computation/verify_reflection_ranks.gp
+~~~
+
 ## 2026-12-13 · 排除全部光滑有理系数圆锥曲线，并检验两条单点反射纤维
 
 - **全高度几何结论。** 五项六次超曲面不含定义在 $\mathbb Q$ 上的光滑平面圆锥曲线。上轮留下的变化中心也已排除，无需加大 1024 的高度界。三阶子式的平方性给出固定椭圆曲线 $Y^2=X^3-2275X-37150$。显式二下降证明它只有无穷远点。三进论证和 11 的两立方和障碍补齐了没有有理点的圆锥。[证明和边界](geometry/reflection_closure.md) · [独立二下降](geometry/reflection_two_descent.md) · [符号与整数核验](computation/verify_reflection_closure.py)
