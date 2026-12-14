@@ -111,6 +111,9 @@ def window():
     gp = Path(__file__).with_name("verify_reflection_ranks.gp").read_text(encoding="utf-8")
     core = {(int(a), int(b)): int(r) for a, b, r in
             re.findall(r"check_cubic_quotient\((\d+),(\d+),(\d+)\)", gp)}
+    # The final 3-saturation certificate is applied after the Selmer step.
+    final_bound = core.pop((16, 21))
+    assert final_bound == 3
     assert core == {ab: len(points) for ab, points in POINTS.items()} | dict.fromkeys(RANK_ONE, 1)
     extra = json.loads(gp.split("window_rank_one = ")[1].split(";")[0])
     rank_one = set(map(tuple, extra))

@@ -38,5 +38,6 @@ cover_product(a,b,C,idx) = {
   if(!issquare(X^3+c*X^2*Z+E[4]*X*Z^2+E[5]*Z^3,&Y),error("invalid covering"));
   my(k=m/(g*d),D=vector(3,j,k*sum(i=0,2,polcoef(L[j],i)*f^i*h^(2-i))));
   my(r=lcm(vector(3,i,lcm(vector(3,j,denominator(polcoef(D[i],j-1)))))));
-  [a,b,idx,Vecrev(Z),Vecrev(X),Vecrev(Y),r,vector(3,i,Vecrev(r*D[i]))];
+  \\ Keep all three columns even when a component is linear.
+  [a,b,idx,Vecrev(Z),Vecrev(X),Vecrev(Y),r,vector(3,i,vector(3,j,polcoef(r*D[i],j-1)))];
 };

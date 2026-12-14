@@ -37,6 +37,8 @@ verify_ranks() = {
     check_cubic_quotient(ab[1],ab[2],1));
   check_cubic_quotient(21,50,2);
   partial_rank();
+  \\ Used only by verify_reflection_joint.py, after the 34-curve descent.
+  check_cubic_quotient(16,21,3);
   print("reflection rank bounds verified");
 };
 iferr(verify_ranks(), err, print(err); quit(1));

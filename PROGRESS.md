@@ -1,5 +1,20 @@
 # 研究进展
 
+## 2026-12-15 · 两个反射交点的联合检验完成整数对和窗口
+
+- **固定条件下全高度排除 84/84。** 归一化 $(F,e)=(43,42)$。若其它四个有理底数能通过换序、变号使两对和同时为整数，则不存在解。两对内部的差可有任意分母。此前两步分别排除 50 组、28 组。[本轮排除最后六组](geometry/reflection_joint.md)，并给出原整数底数上的等价配对检验。
+- **五组靠同一行检验，一组靠全群读数。** 对 $(6,49),(7,12),(9,14),(11,42),(12,49)$，同时检验 $Q,P-Q$ 的两个平方类，保留无穷远图。$(16,21)$ 取得三个模 3 独立的有理点，秩区间为 $[3,3]$，仅使用 3 饱和性。整个有理点群的 $\chi_3$ 为零，目标读数为 2。[验证器](computation/verify_reflection_joint.py) · [四份新增参数证书](computation/data/reflection_joint.json)
+- **五项正整数问题仍未判定。** 同一比例下无法使两对和同时为整数的情形仍待构造，其它比例也未由此排除。另由 [OpenAI Math 第 383 组定理 A 推出条件性联合根基界](geometry/reflection_heights.md)，在某个真闭集外同时限制全部底数、两项和与两项差。该推论不参与 84 组的排除。
+- **复核。** 采用书面证明和计算证书，未全程形式化。以下从根目录执行，Python 启用断言。第四条省略两个参数时沿用表中基底长度。第四条输出的六组进入第五条。
+
+~~~sh
+python computation/verify_reflection_images.py
+python computation/verify_reflection_fibres.py
+gp -q -f -s 2000000000 computation/verify_reflection_ranks.gp
+python computation/verify_reflection_selmer.py --gp gp
+python computation/verify_reflection_joint.py
+~~~
+
 ## 2026-12-13 · 反射构造的二下降、四次幂和同线交点
 
 - **固定参数全高度排除再增 28 组。** 归一化取 $(F,e)=(43,42)$，两对带符号底数的和 $a,b$ 为整数。上轮 84 组余 34 组。本轮用完整二 Selmer 群的局部像排除 20 组，对 24 个剩余覆盖类加四次幂条件又排除 6 组。最后用同线交点 $P-Q$ 的平方类排除 $(7,24),(20,21)$。合计排除 **78 组**。仅余 $(6,49),(7,12),(9,14),(11,42),(12,49),(16,21)$。差的有理分母无界，窗口外的两对和未作同样排除。[完整论证与逐组表](geometry/reflection_selmer.md) · [验证器](computation/verify_reflection_selmer.py)
