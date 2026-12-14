@@ -13,12 +13,12 @@ check_cubic_quotient(a,b,r) = {
 
 window_rank_one = [[19,42],[21,26],[21,34],[21,40],[21,44],[23,42],[25,42],[27,28],[28,39],[30,49],[35,36],[35,48]];
 
-\\ Diagnostic only. The subgroup of known points does not prove exclusion.
+\\ Diagnostic only. The full exclusion uses the separate Selmer certificate.
 partial_rank() = {
   my(a=8,b=21,q=60*(a^4-b^4),c=360*(a^4+b^4),h=12*(32*(43^6-42^6)-176*(a^6+b^6)));
   my(E=ellinit([0,c,0,12*q^2,12*q^2*c-3*h^2]),x0=h^2/(4*q^2)-c);
   my(B=ellrank(E,4,[[x0,-x0*h/(2*q)]]));
-  print("unresolved (8,21) rank interval ",B[1..2]);
+  print("(8,21) rank interval ",B[1..2]);
 };
 
 verify_ranks() = {

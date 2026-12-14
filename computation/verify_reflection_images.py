@@ -121,7 +121,7 @@ def window():
     print("No rational flex, by prime:", dict(sorted(primes.items())))
     print("Local exclusions:", dict(excluded))
     print("With GP and fibre checks:", len(certified), "additional exclusions")
-    print("Unresolved in this window:", len(left), sorted(left))
+    print("Input to verify_reflection_selmer.py:", len(left), sorted(left))
     return left
 
 
