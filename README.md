@@ -16,6 +16,8 @@
 - [五项超曲面上不存在定义在有理数域的光滑圆锥曲线](geometry/reflection_closure.md) · [三进反射](geometry/conic_reflection.md) · [显式二下降与 OpenAI Math 006 的扭转应用](geometry/reflection_two_descent.md)
 - [单点反射构造与八条处处局部可解的纤维](geometry/reflection_point_fibres.md) · [二进障碍、有理拐点与秩的必要条件](geometry/reflection_local_images.md)
 - [单点反射的二下降及同线交点](geometry/reflection_selmer.md) · [两交点联合检验，$F:e=43:42$ 的整数对和窗口已排除 84/84](geometry/reflection_joint.md)
+- [对和分母为 5 的 1,404 条处处局部纤维、925 组联合构造与 OpenAI Math 386、387 的条件性推论](geometry/reflection_denominators.md)
+- [四个底数的共同分母至 110,000、重复项的有理局部判据及四个比例各至 1,000,000](geometry/reflection_repeat.md)
 - [OpenAI Math 383 的条件性推论，覆盖共同分母及 26 个底数、对和与对差的联合根基](geometry/reflection_heights.md)
 - [Pearson 六项等式的 56 种直接替换](geometry/pearson_replacements.md)
 - [勾股形状的密度零结论与 OpenAI Math 020 的平方自由值应用](geometry/weighted_pair_density.md)

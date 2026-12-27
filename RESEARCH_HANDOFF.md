@@ -7,7 +7,8 @@
 | 对象 | 已知范围 | 研究入口 |
 | --- | --- | --- |
 | 光滑圆锥与二次参数式 | 全高度排除全部定义在有理数域上的光滑圆锥，包括没有有理点的圆锥。无需继续扩大形状高度。四次及以上有理参数式仍可研究 | [完整证明](geometry/reflection_closure.md) · [显式二下降](geometry/reflection_two_descent.md) |
-| 独立两对的单点反射 | 归一化 $(F,e)=(43,42)$ 的整数对和已排除 84/84，差可为任意有理数。旧脚本的 34 组及 6 组均为阶段输出。下一步取对和最小公分母 $L>1$，使用 $(43L,42L,aL,bL)$ 并保留差的额外分母，或更换 $F:e$。若原右端为 $43m$，模整个 $m$ 检查有无同一带符号配对 | [最后六组和分母条件](geometry/reflection_joint.md) · [二下降](geometry/reflection_selmer.md) · [条件性高度限制](geometry/reflection_heights.md) |
+| 独立两对的单点反射 | $43:42$ 下 $L=1$ 已全高度排除 84/84。$L=5$ 时放大为 $(215,210)$，1,404 组处处局部可解，其中 925 组能在同一正有理三次点上过 11 处双平方。优先在正号 465 组中找 $\chi_2\ne0$ 且 $\chi_3$ 匹配的独立点，可从 $(7,102)$ 开始。OpenAI Math 386、387 的推论均为条件性。保留差的额外分母 | [分母五的构造及脚本](geometry/reflection_denominators.md) · [整数对和与分母条件](geometry/reflection_joint.md) · [二下降](geometry/reflection_selmer.md) · [条件性高度限制](geometry/reflection_heights.md) |
+| 四个底数的共同分母及重复项 | 固定 $43:42$ 的全四项 $m\le110000$ 未命中。另在 $43\le F\le83$、$\gcd(F,42)=1$、第五项为 42 的重复项分支，仅 $59,65,71,79$ 处处局部可解，各至 $m=10^6$ 未命中。$79:42$ 下固定 $(0,13)$ 已严格排除。不应把 $m$ 与 $L$ 混用 | [完整局部判据、秩证书及编译复算](geometry/reflection_repeat.md) |
 | Pearson 六项的降项 | 保持三个原底数与右端之比已排除。保持两个时余 9 组，共同分母至 10 已排除。仅保持一个时余 5 组 | [构造边界](geometry/pearson_replacements.md) · [逐组证书](computation/data/pearson_replacements.json) |
 | 勾股形状密度 | 一次赋值素数排除密度一的形状。固定底数的平方自由权数密度公式引用 OpenAI Math 020。已筛过这类素数的旧表不增加排除数 | [范围与证明](geometry/weighted_pair_density.md) |
 | 勾股五因子共同三次核 | 9,954 个权数中已证 6,079 个整族无解。新增 45 条固定拼接全部关闭，最后一条需同时读取双侧范数和镜像类 | [证明与复算](geometry/common_kernel_blocks.md) · [七个窗口和种子库](computation/data/kernel_block_search.json) · [最终证书](computation/data/kernel_join_closure.json) |

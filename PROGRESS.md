@@ -1,5 +1,20 @@
 # 研究进展
 
+## 2026-12-27 · 分母五的反射构造与重复项局部判据
+
+- **无条件构造。** 固定 $43:42$，两对带符号底数的和有最小公分母 $L=5$，允许两差有额外分母。1,920 组中恰有 1,404 组在所有完备域能开出两个平方。925 组各有无穷多个正有理三次点，在同一组的 11 个指定素数处同时满足双平方。$(215,210;7,102)$ 的 $-9P$ 在包括 3 和 7 的 20 个奇素数处通过，但在 2 处失败。[证明和显式点](geometry/reflection_denominators.md) · [验证器](computation/verify_reflection_denominators.py)
+- **条件性构造。** 采用 OpenAI Math 第 386 组的秩等式，925 组中的 465 组可同时跳出 $\mathbb ZP+3\mathcal J(\mathbb Q)$。第 387 组的首项公式另给出独立方向的高度界。尚未证明新方向有非零 $\chi_2$，未独立验证两篇预印本。[假设及推导](geometry/reflection_denominators.md#4-利用-openai-math-的两条新结论) · [根数符号](computation/data/reflection_denominator5.txt) · [GP 复核](computation/reflection_denominators.gp)
+- **重复项的全高度结果。** $2x^6+y^6+z^6=D>0$ 的有理局部可解性完全由 $2,3,7,19,31,223$ 决定。$(79,42;0,13)$ 处处局部可解，但商秩 $[1,1]$，严格排除。另两例 $(395,210;0,143)$ 与 $(67,42;0,19)$ 秩为 $[1,1]$ 与 $[2,2]$，分别还有 11 和 19 处的障碍。[证明、范围与三个例子](geometry/reflection_repeat.md) · [局部验证器](computation/verify_reflection_repeat.py)
+- **有限搜索未命中。** 对 $43:42$ 的四个底数查最小公分母 $m\le110000$。重复项分支中 $59,65,71,79$ 与 42 的四个比例均查至 $m=10^6$。没有找到五项正整数反例，原问题仍开放。[独立四项搜索](computation/search_reflection_denominators.cpp) · [重复项搜索](computation/search_reflection_repeat.cpp)
+- **复算。** 在仓库根目录执行，启用 Python 断言。省略 --search 跳过有限搜索，省略 --gp 跳过根数符号重算和秩上界复核。
+
+~~~sh
+g++ -O3 -std=c++17 -fopenmp computation/search_reflection_denominators.cpp -o reflection_denominators
+g++ -O3 -std=c++17 -fopenmp computation/search_reflection_repeat.cpp -o reflection_repeat
+python computation/verify_reflection_denominators.py --gp gp --search ./reflection_denominators
+python computation/verify_reflection_repeat.py --search ./reflection_repeat
+~~~
+
 ## 2026-12-15 · 两个反射交点的联合检验完成整数对和窗口
 
 - **固定条件下全高度排除 84/84。** 归一化 $(F,e)=(43,42)$。若其它四个有理底数能通过换序、变号使两对和同时为整数，则不存在解。两对内部的差可有任意分母。此前两步分别排除 50 组、28 组。[本轮排除最后六组](geometry/reflection_joint.md)，并给出原整数底数上的等价配对检验。
